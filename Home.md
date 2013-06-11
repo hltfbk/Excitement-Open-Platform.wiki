@@ -12,9 +12,9 @@
 * [[Release Managers | How do we Make a New Release?]]
 
 ### Supported Entailment Decision Algorithms (EDAs):
-* 1. [[BIUTEE | BIUTEE]]
-* 2. [[EDITS]]
-* 3. [[TIE (MaxEntClassificationEDA) | MaxEntClassificationEDA]]
+* 1. [[The BIUTEE EDA | BIUTEE]]
+* 2. [[The EDITS (Edit Distance) EDA | EDITS]]
+* 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ### Lexical Resources:
 * 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
