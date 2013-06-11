@@ -3,6 +3,19 @@
 If you need a '''quick user manual''', please read the [[Quick manual for novice users | Quick (15-minutes) manual]]. If you are already familiar with this system, i.e., you are an advanced user, please refer to [[Advanced-users | this manual]].
 
 == Introduction ==
+As regards the EOP system architecture the most important top-level distinction is between the Linguistic Analysis Pipeline (LAP) and the Entailment Core. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the Entailment Core only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the LAP and the Entailment Core can be run independently of one another (e.g.,to preprocess all data beforehand).
+Since it has been shown that deciding entailment on the basis of unprocessed text is a very difficult
+endeavor, the Linguistic Analysis Pipeline is essentially a series of annotation modules that provide
+linguistic annotation on various layers for the input. The Entailment Core then performs the actual en-
+tailment computation on the basis of the processed text.
+The Entailment Core itself can be further decomposed into exactly one Entailment Decision Algorithm
+(EDA) and zero or more Components. An Entailment Decision Algorithm is a special Component which
+computes an entailment decision for a given Text/Hypothesis pair. Trivially, each complete Entailment
+Core is an EDA. However, the goal of EXCITEMENT is exactly to identify functionality within Entailment
+Cores that can be re-used and, for example, combined with other EDAs. Examples of functionality that
+are strong candidates for Components are WordNet (on the knowledge side) and distance computations
+between text and hypothesis (on the algorithmic side). Both of these can be combined with EDAs of
+different natures, and should therefore be encapsulated in Components.
 
 === Supported Platforms ===
 The following instructions are for Debian and Ubuntu GNU/Linux distributions on the x86-64
