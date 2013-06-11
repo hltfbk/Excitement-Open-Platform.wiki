@@ -18,8 +18,8 @@
 
 ### Lexical Resources:
 * 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
-* 2. [[Doc for the German knowledge resources | GermanLexicalResources]]
-* 3. [[Doc for the Italian knowledge resources | ItalianLexicalResources]]
+* 2. [[Doc for the Italian knowledge resources | ItalianLexicalResources]]
+* 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
 
 ### Quick Links:
 * [[TODO list for the first major distribution release (EOP v1.0.0) | TODO list for the first distribution release]]
