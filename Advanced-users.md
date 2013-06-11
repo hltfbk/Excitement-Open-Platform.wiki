@@ -7,10 +7,10 @@ Please note that if you are not already familiar with this system, then you are 
 
 ## Configuration Files
 
-### [Overview of the common configuration (first draft)](https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/Overview-of-the-common-configuration)
+### [Overview of the common configuration (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Overview-of-the-common-configuration)
 @TODO
 
-### [Configuration file format and syntax (first draft)](https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/Configuration_files_format)
+### [Configuration file format and syntax (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Configuration_files_format)
 @TODO
 
 ### Sample configurations? How to customize or develop users' own config?
