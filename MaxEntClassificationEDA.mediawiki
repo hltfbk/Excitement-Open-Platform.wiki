@@ -58,7 +58,7 @@ MaxEntClassificationEDA</tt>
 | <tt>eu.excitementproject.eop.core.
 MaxEntClassificationEDA</tt>
 | <tt>classifier</tt>
-| The setting for the maximum entropy classifier. For the moment, there are two parameters supported, xxx and xxx, which are separated by comma. The default value is <tt>10000,1</tt>.
+| The setting for the maximum entropy classifier. For the moment, there are two parameters supported, maximum iteration number and the cutoff threshold, which are separated by comma. The default value is <tt>10000,1</tt>.
 | N/A
 
 |-
