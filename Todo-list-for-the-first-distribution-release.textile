@@ -1,4 +1,7 @@
-TODOs for the first version of the EOP distribution:
+Distribution release version 1.0.0
+Planned distribution release date: Monday 1st of July 2013
+
+TODOs for the first version of the EOP distribution
 
 The following table lists the items and the responsible ones for that:
 
