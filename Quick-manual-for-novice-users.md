@@ -9,5 +9,3 @@ However, please note that you will get a very basic functionality by using this 
 
 ## Quick Installation
 @TODO: We will try to see how much we could ease and automate the process of download and installation for the end user.
-
-Test
