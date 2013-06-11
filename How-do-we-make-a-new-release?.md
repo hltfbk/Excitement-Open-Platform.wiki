@@ -3,7 +3,7 @@ As shown in the picture below, the EOP repository contains two main branches, na
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/EOP_Repository.jpg?login=amirhmoin&token=4f88de5aad351a42e2faee9081705f46)
 
-For each new distribution release, release managers should first follow the procedure mentioned below and then upgrade the EOP website as explained below on page.
+For each new distribution release, release managers should first follow the procedure mentioned below and then upgrade the EOP website as explained on this page.
 
 # The Procedure
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually) . At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
