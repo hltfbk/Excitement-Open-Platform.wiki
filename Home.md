@@ -16,6 +16,11 @@
 * 2. [[EDITS]]
 * 3. [[TIE (MaxEntClassificationEDA) | MaxEntClassificationEDA]]
 
+### Lexical Resources:
+* 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
+* 2. [[Doc for the German knowledge resources | GermanLexicalResources]]
+* 3. [[Doc for the Italian knowledge resources | ItalianLexicalResources]]
+
 ### Quick Links:
 * [[TODO list for the first major distribution release (EOP v1.0.0) | TODO list for the first distribution release]]
 * [[TODO list for the second major distribution release (EOP v1.x.x--v2.0.0) | TODO list for the second distribution release]]
