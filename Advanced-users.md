@@ -22,14 +22,12 @@ Please note that if you are not already familiar with this system, then you are 
 An Entailment Decision Algorithm is a Component which takes a Text-Hypothesis pair in input and returns one of a small set of answers. A complete entailment recognition system is trivially an EDA. However, in the interest of re-usability, generic parts of the system should be made into individual Components. Entailment Decision Algorithms communicate with Components through generic specified interfaces.
 
 ### Which EDAs are already implemented in the EOP?
-ClassificationEDA the current implementation of the classifier is like kMeans. The training calculates the average scores for all the features, and store them in the model. The testing calculates the distance between the input instance and the model scores and select the closest label.
+ClassificationEDA the current implementation of the classifier is like kMeans.
+The training calculates the average scores for all the features, and store them in the model. The testing calculates the distance between the input instance and the model scores and select the closest label.
 
-EditDistanceEDA implements the Edit Distance algorithm to classify Entailment T-H pairs.
+EditDistanceEDA implements edit distance algorithms. In the training phase it calculates a distance threshold that is applied during the test phase so that pairs resulting in a distance below the threshold are classiﬁed as ENTAILMENT, while pairs above the threshold are classiﬁed as NONENTAILMENT.
 
-MaxEntClassificationEDA uses the OpenNLP MaxEnt package to train a GISModel in order to classify Entailment T-H pairs from Non-Entailment ones. 
-
-
-
+MaxEntClassificationEDA is an EDA based on a prototype system called TIE (Textual Inference Engine). It uses the OpenNLP MaxEnt package to train a GIS Model in order to classify Entailment T-H pairs from Non-Entailment ones. Currently, it works for both English and German. The compatible components are: 1) distance components 2) scoring components 3) lexical knowledge components.
 
 ### How to modify or extend EDAs?
 @TODO
