@@ -4,7 +4,7 @@ The following table lists the items and the responsible ones for that:
 
 @TODO: Currently, this is so wide and general. Let us break it down soon!
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |
 |<. Form a group of 2-3 bug triagers to manage the issue tracking system |<. DFKI and FBK |<. July 2013 | open |
 |<. Upload the EOP Maven artifacts to the Maven central repository too |<. DFKI and FBK |<. July 2013 | open |
 |<. [[The automated release creation process | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/How-do-we-make-a-new-release%3F]] |<. DFKI and FBK |<. July 2013 | open |
