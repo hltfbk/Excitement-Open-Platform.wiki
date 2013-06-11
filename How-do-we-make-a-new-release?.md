@@ -42,6 +42,9 @@ The following figures depict the main git operations of the reported procedure:
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
 
+Finally, one could find the automatically generated artifacts in the FBk artifactory:
+[[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
+
 # How to Upgrade the EOP Website
 
 For each new release, after following the above mentioned procedure the release managers should also upgrade the EOP website. To this aim, they should:
