@@ -1,0 +1,161 @@
+@TODO: This manual should be revised in accordance to the [[Platform-license | platform license]], i.e. GPL v3. For example, the download URL for non-compatible additional resources like GermaNet will be mentioned in the tutorial, instead of including them in the eop-resources archive for download.
+
+If you need a '''quick user manual''', please read the [[Quick manual for novice users | Quick (15-minutes) manual]]. If you are already familiar with this system, i.e., you are an advanced user, please refer to [[Advanced-users | this manual]].
+
+== Introduction ==
+
+=== Supported Platforms ===
+The following instructions are for Debian and Ubuntu GNU/Linux distributions on the x86-64
+/ amd64 hardware. However, it might be possible to adapt them to a number of other platforms
+as well. Especially, because the majority of the EOP code is written in Java and therefore it is
+platform independent.
+
+=== Prerequisites ===
+The software mentioned below should be already installed on your machine:
+* [[Java Development Kit (JDK) 1.7 | http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (Please note that JDK 1.6 might not work).
+* [[Apache Maven 3.0.x | http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz]] (Please note that Apache Maven 2.x might not work).
+
+=== Hardware Requirements ===
+
+The most hardware resource intensive part of the EOP is BIUTEE. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/BIUTEE#system-requirements]].
+
+== How to Donwload and Build the EOP ==
+
+=== Download the EOP Source Code ===
+Please either use a Git client to check the latest revision of the code out of the EOP distribution repository:
+
+git clone https://github.com/hltfbk/Excitement-Open-Platform-Distribution.git
+
+or visit the [[EOP website | http://hltfbk.github.com/Excitement-Open-Platform-Distribution/]] and download the Maven users' tar or ZIP archive. Alternatively, you may use the following direct links:
+
+[[https://github.com/hltfbk/Excitement-Open-Platform-Distribution/tarball/master]]
+
+or
+
+[[https://github.com/hltfbk/Excitement-Open-Platform-Distribution/zipball/master]]
+
+=== Build the EOP Source Code ===
+After extracting the downloaded archive, open a terminal (command line) and change
+directory to the root of the archive using the cd command. Then, install the system easily
+using Maven:
+
+mvn package assembly:assembly
+
+== How to Add the Additional Resources ==
+
+Note: This section is currently under development. Please do not rely on its information.
+
+=== The GPL-v3-compatible Resources ===
+1. Please download the required data resources from the FBK’s website at this URL:
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/0.1/eop-resources.tar-0.1.gz
+2. Put the downloaded tar archive in the target directory (next to the directory of the
+snapshot of the EOP) and extract it there. A new directory called eop-resources should
+be created.
+
+@TODO: Remove the incompatible eop-resources with GPL-v3 based on the tables on [[Platform-license | this page]] from this archive and instruct how to download and install them in this manual:
+
+=== The GPL-v3-Incompatible Resources ===
+* TextPro: @TODO: by FBK
+* TreeTagger: @TODO: by Gil 
+
+==== Installing GermaNet for German lexical relations ==== 
+[[ GermaNet | http://www.sfs.uni-tuebingen.de/GermaNet/]] is lexical semantic network for German language. It is quite similar to English WordNet, and can provide various important relations for textual inference in German. However, GermaNet is not a open resource. You have to get a [[license from University of Tuebingen| http://www.sfs.uni-tuebingen.de/GermaNet/licenses.shtml]]. For academic institutes, this can be free. For other purposes, this is not free. 
+
+Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check please check the test class "GermaNetWrapperTest".    
+
+== How to Run the System ==
+
+=== How to Configure the Environment (only for BIUTEE) ===
+@TODO: By Amir
+
+=== Run it Using Java on the Command Line ===
+
+Change directory (cd) to the directory called target and extract the created ZIP archive of the EOP. A new directory with the same name will
+be created there. It should contain many JAR files.
+
+Now, run the Demo class of the EOP with a number of command line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
+
+<source lang="java">
+java -Djava.ext.dirs=EOP-0.8/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./
+</source>
+
+An XML file called result.xml is created, which contains the Entailment / Non-Entailment
+information.
+
+Moreover, you may use a pair of training and testing files instead of the command line options
+for text and hypothesis, like this:
+
+<source lang="java">
+java -Djava.ext.dirs=EOP-0.8/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -train eop-resources/data-set/English_dev.xml -test eop-resources/data-set/English_test.xml -output ./
+</source>
+
+An XML file called result.xml is created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
+information.
+
+=== Run it Using the Maven exec Plugin ===
+You can also call the application class with the help of Maven. This is a more appropriate way of calling the code if you are expecting to modifiy and recompile the code in the future. 
+
+Exec plugin lets you call any class in the project (if it has Main), with all classpath properly set according to the POM by Maven. Once the project is built (e.g. by "mvn package" command) you can invoke Exec. The usage is like followings:  
+
+<source lang="java">
+mvn -f [path]/pom.xml exec:java -Dexec.mainClass=[Main class name] -Dexec.args="[arguments to Main()]". 
+</source> 
+
+* JVM options: Note that "exec:java" uses the same JVM of Maven. That is, it does not invoke additional JVM, but runs within Maven's invocation of JVM. Thus, if you want to pass any JVM argument, you have to pass the argument to Maven, directly. This is done by setting environment variable MAVEN_OPTS (E.g. >export MAVEN_OPTS="-Xmx5G"). Check [[Maven download & setup hints| http://maven.apache.org/download.cgi]] from the official Maven site, about this MAVEN_OPTS variable and setting it in your OS/environment. 
+* Working Dir: Working directory (user.dir) is set as current directory, and not POM directory. Thus, you can simply chdir to the target directory and invoke Maven exec:java there to set your own working dir. 
+
+As an example, the previous demo class example ("Hubble as instrument") can be called identically by the following command: 
+<source lang="java"> 
+mvn -f [project path]/gui/pom.xml exec:java -Dexec.mainClass=eu.excitementproject.eop.gui.Demo -Dexec.args="-dir eop-resources/config-and-results/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -text \"Hubble is a telescope\" -hypothesis \"Hubble is an instrument\" -output ./" 
+</source> 
+(Notice that the \" to espace quote mark within -Dargs). 
+
+The main difference of the two commandline invocation methods is that EXEC plugin does not export the project and its depending Jars to file system. Thus, EXEC method is more suited for calling/testing when you are working with Maven. 
+
+=== The Possible Command-Line Options ===
+@GIL: Question 1. How can we pass the configuration XML file to the APP? 
+@GIL: Question 2. is this Command line App is already accepted as the EOP main command line APP? 
+
+* -language
+
+Specifies the language of the dataset. Currently, three languages are supported: DE for German, EN for English and IT for Italian.
+
+* -resource
+
+Specifies the resource to be used: WordNet, Wikipedia, VerbOcean, AllLexRes, etc.
+
+* -activatedEDA
+
+The Entailment Decision Algorithm (EDA) to be used, e.g., MaxEntClassificationEDA, EditDistanceEDA, etc.
+
+* -distance
+
+The distance algorithm to be used.
+
+* -text
+
+The text of a Text/Hypothesis (T/H) pair for Recognizing Textual Entailment (RTE).
+
+* -hypothesis
+
+The hypothesis of a Text/Hypothesis (T/H) pair for Recognizing Textual Entailment (RTE).
+
+* -train
+
+Input file with T/H pairs for training. Use this option if you are using the -test command line option as well.
+
+* -test
+
+Input file with T/H pairs for testing. Use this option if you are using the -train command line option as well.
+
+* -model
+
+Input model file, which is already obtained through training.
+
+* -output
+
+Directory for the output of the system execution. Could be . for the current directory.
+
+* -dir
+
+Directory for the configuration files. The default configurations are available under the eop-resources/config-and-results/ directory. However, you may similarly define your own user-defined configuration files.
