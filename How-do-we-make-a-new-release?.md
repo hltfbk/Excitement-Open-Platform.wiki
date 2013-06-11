@@ -3,11 +3,7 @@ As shown in the picture below, the EOP repository contains two main branches, na
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/EOP_Repository.jpg?login=amirhmoin&token=4f88de5aad351a42e2faee9081705f46)
 
-WP8.3 is documenting the procedure of making a new release on this page in order to:
-
-1. Ease the creation of future EOP releases.
-
-2. See how far one could automate this process.
+For each new distribution release, release managers should first follow the procedure mentioned below and then upgrade the EOP website as explained below on page.
 
 # The Procedure
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually) . At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
@@ -46,6 +42,12 @@ The following figures depict the main git operations of the reported procedure:
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
 
+# How to Upgrade the EOP Website
+
+For each new release, after following the above mentioned procedure the release managers should also upgrade the EOP website. To this aim, they should:
+
+@TODO: by Amir
+
 # Release Numbering Policy 
 
 _(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
@@ -64,7 +66,3 @@ Most projects have rules about what kinds of changes are allowed into a release 
 Some projects like the Linux Kernel Project, use the parity of the minor number component to indicate the stability of the software: even means stable, odd means unstable. This applies only to the minor number, not the major and micro numbers. Increments in the micro number still indicate bug fixes (no new features), and increments in the major number still indicate big changes, new feature sets, etc.
 
 In the EOP, we are also going to follow the same policies which are mentioned for the ARP and the Linux Kernel projects for our distribution release numbering.
-
-# How to Generate the EOP Website
-
-@TODO: By Amir
