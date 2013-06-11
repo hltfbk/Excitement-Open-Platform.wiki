@@ -11,7 +11,7 @@ This procedure allows for preparing and deploying the EOP maven artifacts in an 
 1. First create a tmp branch from master and go there:
 git checkout -b tmp/v0.1 master
 
-2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version) and commit:
+2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version, please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]) and commit:
 mvn release:prepare 
 
 3. Get the tagged version, compile and deploy:
