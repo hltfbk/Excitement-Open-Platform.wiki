@@ -9,32 +9,7 @@ WP8.3 is documenting the procedure of making a new release on this page in order
 
 2. See how far one could automate this process.
 
-# The Manual/Semi-Automated Procedure
-
-1. Download the latest source code from the [[WP4's EOP repository | https://github.com/hltfbk/Excitement-Open-Platform]]. If you are not familiar with the Git revision control system, here is the manual:
-https://www.kernel.org/pub/software/scm/git/docs/user-manual.html
-
-2. Remove the suffix SNAPSHOT and increment the version. Both of these tasks are easily doable using the Maven release plugin. If you are not familiar with that, here is the documentation:
-http://maven.apache.org/maven-release/maven-release-plugin/
-
-3. Make an annotated tag for that release in the EOP distribution repository. If you do not know how to do it, please refer to this guide on Github: http://learn.github.com/p/tagging.html
-
-4. Build the EOP using Maven, e.g. by this command:
-mvn package assembly:assembly
-
-5. Generate the Javadoc.jar and the Sources.jar files for each of the EOP modules and for the entire EOP using the Maven Javadoc plugin and the Maven Source plugin. Here are the corresponding Maven commands:
-mvn javadoc:aggregate-jar     and      mvn source:aggregate
-
-6. Generate the EOP webiste using this command:
-mvn site:site
-and then commit it to branch gh-pages of the distribution repository.
-
-7. (This step won't be done until EOP release v1.0) Manually upload these 4 artifacts for each of the EOP sub-modules and for the entire EOP to the Maven Central repository: pom, bin.jar, sources.jar, javadoc.jar
-Here is the documentation for uploading the project to the Maven Central repository: https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
-
-8. Commit the above mentioned artifacts to branch release of the distribution repository, so that the EOP website visitors could download them from the website.
-
-# The Automated Procedure
+# The Procedure
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually) . At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
 1. First create a tmp branch from master and go there:
@@ -70,6 +45,20 @@ The following figures depict the main git operations of the reported procedure:
 ![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/git_automatic_procedure_1.jpg?login=amirhmoin&token=3f53f700b012e91e63a319e4b72f14eb)
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform-Distribution/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
+
+# Release Numbering Policy 
+_(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
+In each new release of a software project a number of previously reported bugs are fixed and on the other hand, a number of new bugs are introduced! Furthermore, new features and configuration options might be added. The purpose of release numbering is two-fold: the numbers should unambiguously communicate the ordering of releases (i.e. by looking at any two releases’ numbers, one can know which came later), but also they should indicate as compactly as possible the degree and nature of the changes in the release.
+Release numbers are groups of digits separated by dots: e.g. 5.0.1. While the dots are merely separators and not decimal points, some projects like the Linux Kernel Project have exceptionally treated them as decimals, leading to the sequence of releases like: 0.95, 0.96, ..., 0.99, 1.0, etc. However, the convention that the dots are not decimals is now firmly established and should be considered a standard. There is no limit to the number of components (digit portions containing no dots), but most projects do not go beyond three or four.
+Most projects have rules about what kinds of changes are allowed into a release if one is only incrementing the micro number, different rules for the minor number, and still different ones for the major number. While there is no set standard for these rules yet, here is one policy which has been followed by a number of successful open source projects. This policy is adapted from the numbering system used by the APR project:
+1. Changes to the micro number only (that is, changes within the same minor line) must be both forward- and backward-compatible. That is, the changes should be bug fixes only, or very small enhancements to existing features. New features should not be introduced in a micro release.
+2. Changes to the minor number (that is, within the same major line) must be backward-compatible, but not necessarily forward-compatible. It’s normal to introduce new features in a minor release, but usually not too many new features at once.
+3. Changes to the major number mark compatibility boundaries. A new major release can be forward- and backward-incompatible. A major release is expected to have new features, and may even have entire new feature sets.
+Some projects like the Linux Kernel Project, use the parity of the minor number component to indicate
+ the stability of the software: even means stable, odd means unstable. This applies only to the minor number,
+ not the major and micro numbers. Increments in the micro number still indicate bug fixes (no new features),
+ and increments in the major number still indicate big changes, new feature sets, etc.
+In the EOP, we are also going to follow the same policies which are mentioned for the ARP and the Linux Kernel projects for our distribution release numbering.
 
 # How to Generate the EOP Website
 
