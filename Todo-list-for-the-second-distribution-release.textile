@@ -7,8 +7,8 @@ The following table lists the items and the responsible ones for that:
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |
 |<. Form a group of 2-3 bug triagers to manage the issue tracking system |<. DFKI and FBK |<. July 2013 | open |
 |<. Upload the EOP Maven artifacts to the Maven central repository too |<. DFKI and FBK |<. July 2013 | open |
-|<. [[The automated release creation process | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/How-do-we-make-a-new-release%3F]] |<. DFKI and FBK |<. July 2013 | open |
+|<. [[The automated release creation process | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F]] |<. DFKI and FBK |<. July 2013 | open |
 |<. Extend the limited functionality of EDITS in the first distribution for the 2nd one |<. FBK |<. Month 19 (i.e. July 2013) to Month 27 | open |
 |<. Try to automate and ease the installation process or e.g. provide virtual machine images, SAAS (cloud), etc. |<. DFKI and FBK |<. Month 19 (i.e. July 2013) to Month 27 | open |
 |<. Make the pre-run configuration and running of the BIUTEE EDA and LAP, more uniform with the rest of the platform (i.e. EDITS and TIE), as far as possible  |<. BIU and FBK |<. Month 19 (i.e. July 2013) to Month 27 | open |
-|<. [[Doc: How to add a new linguistic analysis pipeline | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/Developers]] |<. HEI (Gil) |<. Month 19 (i.e. July 2013) to Month 27 | open |
+|<. [[Doc: How to add a new linguistic analysis pipeline | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Developers]] |<. HEI (Gil) |<. Month 19 (i.e. July 2013) to Month 27 | open |
