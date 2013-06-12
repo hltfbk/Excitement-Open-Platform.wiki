@@ -58,9 +58,9 @@ In both cases, contacting an administrator as soon as possible and declare your 
 - Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
 - If you code uses 3rd-party codes, please make sure you code is not breaking the license compatibility. (For example, linking a proprietary library in main release (GPL v3), can be done on your computer, but such code cannot be re-distributed to EOP main upstream). See [Platform license] for more detail. 
 
-### How to add a new Linguistic Analysis Pipeline (LAP)? 
+## How to add a new Linguistic Analysis Pipeline (LAP)? 
 [[HowToAddANewLAP]] outlines the basic knowledge needed for this. It first introduces UIMA CAS, the adopted data representation for preprocessing (linguistic analyiss) result. And then the document describes how to add a new LAP module to the platform, by introducing _LAPAccess_ interface and _LAP_ImplBase_ class. 
 @TODO: By Tae-Gil Noh, (ETA) 
 
-### Entailment Decision Algorithms (EDAs)
+##  How to add a new Entailment Decision Algorithm (EDA)?
 @TODO: How to add new algorithms to the existing ones
