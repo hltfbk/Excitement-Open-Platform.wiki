@@ -14,7 +14,7 @@ BIUTEE requires the items specified as EOP's [[Detailed-manual-for-novice-users#
 * '''Disk Space:''' At least 20 GB free
 
 == How to Download and Build BIUTEE ==
-# Follow the corresponding steps in EOP's [[detailed manual (How to Donwload and Build the EOP) | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/Detailed-manual-for-novice-users#wiki-How_to_Donwload_and_Build_the_EOP]]. In this guide, the local folder where the EOP source code was extracted to will be referred to as <tt>$EOP</tt>.
+# Follow the corresponding steps in EOP's [[detailed manual (How to Donwload and Build the EOP) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#wiki-How_to_Donwload_and_Build_the_EOP]]. In this guide, the local folder where the EOP source code was extracted to will be referred to as <tt>$EOP</tt>.
 # Download the BIUTEE environment from the link below, and extract it to a folder in your local system. In this guide, this folder will be referred to as <tt>$BIUTEE</tt>.
 #: [[http://hlt-services4.fbk.eu:8080/artifactory/private-internal/eu/excitementproject/distributions/biutee/1.0.0/biutee_env.zip]]
 # ''Linux only:'' Make sure the file <tt>$BIUTEE/third-party/nagel_sentence_splitter/linux_64/tokenizer</tt> is in your system's path. For example, by copying it to <tt>/usr/bin</tt>.
