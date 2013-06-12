@@ -1,4 +1,4 @@
-TODOs for the 2nd version of the EOP distribution:
+TODOs for the 2nd version of the EOP distribution (All other TODOs all over the Wiki are planned for the next major distribution releases)
 
 The following table lists the items and the responsible ones for that:
 
