@@ -45,7 +45,7 @@ The following figures depict the main git operations of the reported procedure:
 Finally, one could find the automatically generated artifacts in the FBk artifactory:
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
 
-# How to Upgrade the EOP Website
+# How to Upgrade the EOP Website for a New Release
 
 For each new release, after following the above mentioned procedure the release managers should also upgrade the EOP website. To this aim, they should:
 
@@ -55,7 +55,7 @@ For each new release, after following the above mentioned procedure the release 
 
 3. Copy the content of the target/site directory into a backup directory, then switch the branch to gh-pages (via "git checkout gh-pages") and put the content of the backup folder there in the gh-pages branch. This branch should always store the content of the EOP website which is hosted on Github.
 
-
+4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
 
 # Release Numbering Policy 
 
