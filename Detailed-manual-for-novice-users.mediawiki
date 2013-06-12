@@ -41,11 +41,11 @@ git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 
 or visit the [[EOP website | http://hltfbk.github.com/Excitement-Open-Platform/]] and download the Maven users' tar or ZIP archive. Alternatively, you may use the following direct links:
 
-[[https://github.com/hltfbk/Excitement-Open-Platform-Distribution/tarball/master]]
+[[https://github.com/hltfbk/Excitement-Open-Platform/tarball/master]]
 
 or
 
-[[https://github.com/hltfbk/Excitement-Open-Platform-Distribution/zipball/master]]
+[[https://github.com/hltfbk/Excitement-Open-Platform/zipball/master]]
 
 === Build the EOP Source Code ===
 After extracting the downloaded archive, open a terminal (command line) and change
