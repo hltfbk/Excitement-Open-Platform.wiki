@@ -18,4 +18,4 @@ The following table lists the items and the responsible ones for that:
 |<. Upgrade the EOP website + provide the config files via the website |<. DFKI |<. June 12, 2013 | closed |
 |<. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]  |<. BIU |<. June 2013 | closed |
 |<. Put the latest EOP distribution release in the release branch of the Git repository as well as the FBK artifactory |<. DFKI |<. June 12, 2013 | closed |
-|<. [[Doc: How to generate the EOP website for a new release | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#how-to-generate-the-eop-website]] |<. DFKI |<. June 15, 2013 | closed |
+|<. [[Doc: How to generate the EOP website for a new release | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#how-to-upgrade-the-eop-website-for-a-new-release]] |<. DFKI |<. June 15, 2013 | closed |
