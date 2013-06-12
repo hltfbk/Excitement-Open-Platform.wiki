@@ -8,8 +8,8 @@ The following table lists the items and the responsible ones for that:
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |
 |<. [[Brief documentation of EDITS similar to BIUTEE and TIE | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/EDITS]] |<. FBK |<. June 15, 2013 | open |
 |<. [[TreeTagger: remove tree tagger binaries and provide a script that installs them instead.| https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/Detailed-manual-for-novice-users]] |<. HEI (Gil) |<. June 15, 2013 | open |
-|<. Transfer the WP8 Github repository to the one of WP4 (wiki, etc.) |<. DFKI |<. June 11, 2013 | in progress |
-|<. Upgrade the EOP website + provide the config files via the website |<. DFKI |<. June 12, 2013 | open |
+|<. Transfer the WP8 Github repository to the one of WP4 (wiki, etc.) |<. DFKI |<. June 11, 2013 | closed |
+|<. Upgrade the EOP website + provide the config files via the website |<. DFKI |<. June 12, 2013 | closed |
 |<. Provide a shell script for BIUTEE env. config. |<. DFKI |<. June 12, 2013 | open |
 |<. Polish the doc. of BIUTEE, (EDITS) and TIE |<. DFKI |<. June 12, 2013 | open |
 |<. Put the EOP distribution release version 0.9 in the release branch of the Git repository (after the Wiki transition from WP8 to WP4) |<. DFKI |<. June 12, 2013 | open |
