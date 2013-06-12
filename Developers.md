@@ -1,18 +1,7 @@
-# Code Administration Policy
-This document holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
+## Code Administration Policy
+This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
-***
-
-1. [[Layout of EOP project sub-modules|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#layout-of-eop-project-sub-modules]]
-2. [[What kind of code can be part of EXCITEMENT open platform?|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#what-kind-of-code-can-be-part-of-excitement-open-platform]]
-3. [[CLC (Core, LAP and Common): the core sub-modules|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#clc-core-lap-and-common-the-core-sub-modules]]
-4. [[Administrators|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#administrators]]
-5. [[Improving existing codes: To whom should I discuss?|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#improving-existing-codes-to-whom-should-i-discuss]]
-6. [[Issue of License|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#issue-of-license]]
-
-*** 
-
-## Layout of EOP project sub-modules 
+### Layout of EOP project sub-modules 
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.0 sub-modules for example. 
 
 * EOP 
@@ -25,12 +14,12 @@ Excitement open platform has various sub projects (sub-modules of Maven). For ex
 
 You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _LAP_, and _common_ (CLC). 
 
-## What kind of code can be part of EXCITEMENT open platform? 
+### What kind of code can be part of EXCITEMENT open platform? 
 Excitement Open Platform has a clear goal policy on inclusion of a code in the EOP project space. EOP project will include codes that implement the EXCITEMENT open specification: codes that are directly and indirectly used by components that implements EXCITEMENT specification. This means that generic NLP tools, as long as they are not related/used by a component, should not be included in the platform. 
 
 Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
 
-## CLC (Core, LAP and Common): the core sub-modules  
+### CLC (Core, LAP and Common): the core sub-modules  
 CLC is the heart of EOP. Classes in CLC can be utilized by any code within Excitement open platform. 
 
 - Common: interfaces and common data types
@@ -41,7 +30,7 @@ For a code to be included in CLC, it has to be _general_. This can be further br
 
 This might sound complicated :-) But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
 
-## Administrators 
+### Administrators 
 Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
 
 - Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
@@ -58,20 +47,20 @@ Note that administrators are responsible for the following two issues.
 
 It is recommended that a developer should contact the administrator before starting the actual development of a new code module. By doing so, the appropriateness of the contribution can be checked with the intention and goal of the contribution, even before the actual development. 
 
-## Improving existing codes: To whom should I discuss?  
+### Improving existing codes: To whom should I discuss?  
 - If you are improving something in CLC: coordinate this with one of the administrator. If the issue is not simple, the administrator will discuss the issue with other administrators, to make a concrete decision. 
 - If you are improving something not in CLC, but in a module provided by EOP code base: you have to discuss this with the module owner. Each of the module has one or more owners, basically noted in the JavaDoc. Module owners can decline your propose. If module owner is unclear, simply contact one of the administrators. 
 
 In both cases, contacting an administrator as soon as possible and declare your intention and goal is a sound idea. This will make things much clearer for your contribution to be included in EOP. 
 
-## Issue of License 
+### Issue of License 
 - Note that the Excitement Open Platform has "dual license" policy. Its main license is GPL v3, but all EOP contributions (codes that are stored in EXCITEMENT GitHub) can be released as LGPL. This dual license policy is to support industrial use cases where EOP has to be used with proprietary licensed code modules. 
 - Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
 - If you code uses 3rd-party codes, please make sure you code is not breaking the license compatibility. (For example, linking a proprietary library in main release (GPL v3), can be done on your computer, but such code cannot be re-distributed to EOP main upstream). See [Platform license] for more detail. 
 
-## How to add a new Linguistic Analysis Pipeline (LAP)? 
+### How to add a new Linguistic Analysis Pipeline (LAP)? 
 [[HowToAddANewLAP]] outlines the basic knowledge needed for this. It first introduces UIMA CAS, the adopted data representation for preprocessing (linguistic analyiss) result. And then the document describes how to add a new LAP module to the platform, by introducing _LAPAccess_ interface and _LAP_ImplBase_ class. 
 @TODO: By Tae-Gil Noh, (ETA) 
 
-## Entailment Decision Algorithms (EDAs)
+### Entailment Decision Algorithms (EDAs)
 @TODO: How to add new algorithms to the existing ones
