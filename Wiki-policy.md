@@ -4,5 +4,5 @@ Using Wiki for Open Source Software (OSS) development is still controversial. Al
 2. Please only use English for the documentation.
 3. Try to use proper page titles and avoid creating duplicate pages. Please first check out the previously created pages.
 4. Please do not edit pages without carefully reading them. Do not add your content somewhere in the middle of other irrelevant contents.
-5. Annotate those parts which still need clarification and/or explanation and/or verification with @TODO annotation marks.
+5. Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks. Please note that not all of such cases are for the upcoming release.
 6. The idea behind using a Wiki, is to be able to quickly develop a large number of inter-linked web-pages in a collaborative manner. Therefore, try to use relevant internal and external links as much as possible. However, please avoid using irrelevant and/or advertising links.
