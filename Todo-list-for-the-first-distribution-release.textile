@@ -11,7 +11,6 @@ The following table lists the items and the responsible ones for that:
 |<. Provide a shell script for BIUTEE env. config. |<. DFKI |<. June 12, 2013 | open |
 |<. Polish the doc. of BIUTEE, (EDITS) and TIE |<. DFKI |<. June 12, 2013 | open |
 |<. Update and polish the detailed user manual for novice users for the first distribution, mention the config files, how to config the environment (script for BIUTEE) |<. DFKI |<. June 15, 2013 | open |
-|<. Document the commit policy for future contributors (in the developers' doc) |<. DFKI |<. June 15, 2013 | open |
 |<. [[Doc for the German knowledge resources | GermanLexicalResources]] |<. HEI |<. June 2013 | in progress |
 |<. [[Doc for the Italian knowledge resources | ItalianLexicalResources]] |<. FBK |<. June 2013 | open |
 |<. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]  |<. BIU |<. June 2013 | closed |
