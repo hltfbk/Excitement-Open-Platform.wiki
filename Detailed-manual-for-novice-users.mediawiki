@@ -30,7 +30,7 @@ The software mentioned below should be already installed on your machine:
 
 === Hardware Requirements ===
 
-The most hardware resource intensive part of the EOP is BIUTEE. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/BIUTEE#system-requirements]].
+The most hardware resource intensive part of the EOP is BIUTEE. Therefore, please consider [[its hardware requirements mentioned here | BIUTEE#system-requirements]].
 
 == How to Donwload and Build the EOP ==
 
