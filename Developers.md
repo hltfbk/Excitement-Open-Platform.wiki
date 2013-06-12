@@ -1,4 +1,4 @@
-## Code Administration Policy
+# Code Administration Policy
 This document holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
 ***
