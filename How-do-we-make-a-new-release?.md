@@ -49,7 +49,13 @@ Finally, one could find the automatically generated artifacts in the FBk artifac
 
 For each new release, after following the above mentioned procedure the release managers should also upgrade the EOP website. To this aim, they should:
 
-@TODO: by Amir
+1. Switch to the release branch: "git checkout release".
+
+2. Run "mvn clean" and "mvn package assembly:assembly".
+
+3. Edit the site descriptor XML file (src/site/site.xml) and update the release number mentioned in one or several locations in the file.
+
+
 
 # Release Numbering Policy 
 
