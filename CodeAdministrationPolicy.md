@@ -3,12 +3,12 @@ This document holds project code administration policy of EXCITEMENT open platfo
 
 ***
 
-1. [[Layout of EOP project sub-modules|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#layout-of-eop-project-sub-modules]]
-2. [[What kind of code can be part of EXCITEMENT open platform?|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#what-kind-of-code-can-be-part-of-excitement-open-platform]]
-3. [[CLC (Core, LAP and Common): the core sub-modules|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#clc-core-lap-and-common-the-core-sub-modules]]
-4. [[Administrators|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#administrators]]
-5. [[Improving existing codes: To whom should I discuss?|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#improving-existing-codes-to-whom-should-i-discuss]]
-6. [[Issue of License|https://github.com/hltfbk/Excitement-Open-Platform-Distribution/wiki/GuideOnCodeContribution#issue-of-license]]
+1. [[Layout of EOP project sub-modules|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#layout-of-eop-project-sub-modules]]
+2. [[What kind of code can be part of EXCITEMENT open platform?|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#what-kind-of-code-can-be-part-of-excitement-open-platform]]
+3. [[CLC (Core, LAP and Common): the core sub-modules|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#clc-core-lap-and-common-the-core-sub-modules]]
+4. [[Administrators|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#administrators]]
+5. [[Improving existing codes: To whom should I discuss?|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#improving-existing-codes-to-whom-should-i-discuss]]
+6. [[Issue of License|https://github.com/hltfbk/Excitement-Open-Platform/wiki/GuideOnCodeContribution#issue-of-license]]
 
 *** 
 
