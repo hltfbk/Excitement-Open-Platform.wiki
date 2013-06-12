@@ -51,9 +51,9 @@ For each new release, after following the above mentioned procedure the release 
 
 1. Switch to the release branch: "git checkout release".
 
-2. Run "mvn clean" and "mvn package assembly:assembly".
+2. Run "mvn clean", then "mvn package assembly:assembly", and finally "mvn site:site" to generate the website for the new release.
 
-3. Edit the site descriptor XML file (src/site/site.xml) and update the release number mentioned in one or several locations in the file.
+3. Copy the content of the target/site directory into a backup directory, then switch the branch to gh-pages (via "git checkout gh-pages") and put the content of the backup folder there in the gh-pages branch. This branch should always store the content of the EOP website which is hosted on Github.
 
 
 
