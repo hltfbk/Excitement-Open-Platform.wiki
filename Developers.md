@@ -1,4 +1,4 @@
-## What this document is about 
+## Code Administration Policy
 This document holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
 ***
@@ -42,12 +42,13 @@ For a code to be included in CLC, it has to be _general_. This can be further br
 This might sound complicated :-) But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
 
 ## Administrators 
-Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are four EOP administrators. Here's the list and their main role for the first release. 
+Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
 
 - Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
 - Roberto Zanoli (FBK, EDITS EDA and EOP development environment (Mvn, GitHub, etc)) 
 - Rui Wang (DFKI, TIE EDA and German TE) 
-- Tae-Gil Noh (Heidelberg University, German resources, LAP and UIMA type system) 
+- Tae-Gil Noh (Heidelberg University, German resources, LAP and UIMA type system)
+- Amir H. Moin (DFKI, distribution release management)
 
 If you are a developer who belongs to one of the institutions, the person of your institute is your administrator. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrator based on the topics of the administrators.  
 
@@ -67,8 +68,6 @@ In both cases, contacting an administrator as soon as possible and declare your 
 - Note that the Excitement Open Platform has "dual license" policy. Its main license is GPL v3, but all EOP contributions (codes that are stored in EXCITEMENT GitHub) can be released as LGPL. This dual license policy is to support industrial use cases where EOP has to be used with proprietary licensed code modules. 
 - Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
 - If you code uses 3rd-party codes, please make sure you code is not breaking the license compatibility. (For example, linking a proprietary library in main release (GPL v3), can be done on your computer, but such code cannot be re-distributed to EOP main upstream). See [Platform license] for more detail. 
-
-
 
 ## How to add a new Linguistic Analysis Pipeline (LAP)? 
 [[HowToAddANewLAP]] outlines the basic knowledge needed for this. It first introduces UIMA CAS, the adopted data representation for preprocessing (linguistic analyiss) result. And then the document describes how to add a new LAP module to the platform, by introducing _LAPAccess_ interface and _LAP_ImplBase_ class. 
