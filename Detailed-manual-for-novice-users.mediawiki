@@ -24,7 +24,7 @@ The [[BIUTEE]] EDA is the most hardware resource intensive part of the [[EOP]]. 
 Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]  (MaxEntClassification) EDA require [[standard PC hardware]].
 (@TODO: WP4, please verify this.)
 
-== How to Donwload and Build the EOP ==
+== How to Download and Build the EOP ==
 
 === Download the EOP Source Code ===
 Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
