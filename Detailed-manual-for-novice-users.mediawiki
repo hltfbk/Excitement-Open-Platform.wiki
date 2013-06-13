@@ -27,13 +27,19 @@ Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/h
 == How to Download and Build the EOP ==
 
 === Download the EOP Source Code ===
-Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
+In order to download the full source code of the latest [[EOP]] release, Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/tarball/release (tar Archive) | https://github.com/hltfbk/Excitement-Open-Platform/tarball/release]]
 
 or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
+
+Alternatively, you may download the Maven artifacts of the EOP releases from the [[FBK Maven repository | http://hlt-services4.fbk.eu:8080/artifactory]]:
+
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
+
+@TODO: Upload each major distribution release artifacts to the Maven Central repository as well.
 
 === Build the EOP Source Code ===
 After extracting the downloaded archive, open a terminal (command line) and change
