@@ -2,28 +2,27 @@ If you need a '''quick user manual''', please read the [[Quick manual for novice
 
 == Introduction ==
 As regards the EOP system architecture the most important top-level distinction is between the Linguistic Analysis Pipeline ([[LAP]]) and the [[Entailment Core]]. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the [[Entailment Core]] only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the [[LAP]] and the [[Entailment Core]] can be run independently of one another (e.g.,to preprocess all data beforehand).
+
 Since it has been shown that deciding [[entailment]] on the basis of unprocessed text is a very difficult
 endeavor, the Linguistic Analysis Pipeline ([[LAP]]) is essentially a series of annotation modules that provide linguistic annotation on various layers for the input. The [[Entailment Core]] then performs the actual [[entailment]] computation on the basis of the processed text.
+
 The [[Entailment Core]] itself can be further decomposed into exactly one Entailment Decision Algorithm
-([[EDA]]) and zero or more [[Components]]. An Entailment Decision Algorithm ([[EDA]]) is a special Component which computes an [[entailment]] decision for a given [[Text/Hypothesis pair]]. Trivially, each complete Entailment Core is an [[EDA]]. However, the goal of EXCITEMENT is exactly to identify functionality within [[Entailment Cores]] that can be re-used and, for example, combined with other EDAs. Examples of functionality that
-are strong candidates for Components are WordNet (on the knowledge side) and distance computations
-between text and hypothesis (on the algorithmic side). Both of these can be combined with EDAs of
-different natures, and should therefore be encapsulated in Components.
+([[EDA]]) and zero or more [[Components]]. An Entailment Decision Algorithm ([[EDA]]) is a special Component which computes an [[entailment]] decision for a given [[Text/Hypothesis pair]]. Trivially, each complete Entailment Core is an [[EDA]]. However, the goal of EXCITEMENT is exactly to identify functionality within [[Entailment Cores]] that can be re-used and, for example, combined with other [[EDA]]s. Examples of functionality that are strong candidates for [[Components]] are [[WordNet]] (on the [[knowledge]] side) and [[distance]] computations between text and hypothesis (on the [[algorithmic]] side). Both of these can be combined with [[EDA]]s of different natures, and should therefore be encapsulated in [[Components]].
 
 === Supported Platforms ===
-The following instructions are for Debian and Ubuntu GNU/Linux distributions on the x86-64
-/ amd64 hardware. However, it might be possible to adapt them to a number of other platforms
-as well. Especially, because the majority of the EOP code is written in Java and therefore it is
-platform independent.
+The following instructions are for [[Debian]] (6.0) and [[Ubuntu]] (13.04) [[GNU/Linux]] distributions on the [[x86-64 / amd64]] hardware architectures. However, it might be possible to adapt them to a number of other platforms as well. Especially, because the majority of the [[EOP]] code is written in [[Java]] and therefore it is [[platform independent]].
 
 === Prerequisites ===
 The software mentioned below should be already installed on your machine:
+
 * [[Java Development Kit (JDK) 1.7 | http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (Please note that JDK 1.6 might not work).
 * [[Apache Maven 3.0.x | http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz]] (Please note that Apache Maven 2.x might not work).
 
 === Hardware Requirements ===
+The [[BIUTEE]] EDA is the most hardware resource intensive part of the [[EOP]]. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#system-requirements]].
 
-The most hardware resource intensive part of the EOP is BIUTEE. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#system-requirements]].
+Moreover, the [[EDITS]] EDA and the [[TIE | MaxEntClassificationEDA]] EDA require [[standard PC hardware]].
+(@TODO: WP4, Please verify this.)
 
 == How to Donwload and Build the EOP ==
 
