@@ -1,4 +1,4 @@
-BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP).
+BIUTEE is a [[transformation-based EDA]], provided now as part of the Excitement Open Platform (EOP).
 This EDA requires a specific LAP, provided as part of the EOP as well.
 This page describes how to run these LAP and EDA.
 An older (and now obsolete) stand-alone version of these components can be found here:
