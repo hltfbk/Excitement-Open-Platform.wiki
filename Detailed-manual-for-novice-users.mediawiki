@@ -35,16 +35,14 @@ or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
 
-Alternatively, you may download the Maven artifacts of the EOP releases from the [[FBK Maven repository | http://hlt-services4.fbk.eu:8080/artifactory]]:
+Alternatively, if you need the Maven artifacts of the [[EOP]] releases, you may download them from the [[FBK Maven repository | http://hlt-services4.fbk.eu:8080/artifactory]]:
 
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
 
-@TODO: Upload each major distribution release artifacts to the Maven Central repository as well.
+@TODO: Upload each major distribution release artifacts to the [[Maven Central repository | http://mvnrepository.com/]] as well.
 
 === Build the EOP Source Code ===
-After extracting the downloaded archive, open a terminal (command line) and change
-directory to the root of the archive using the cd command. Then, install the system easily
-using Maven:
+After downloading the latest [[EOP]] release from the [[EOP]] website, unpack the downloaded archive in a directory (let's assume the path of that directory as $EOP), open a terminal (i.e. shell or command line) and change directory to $EOP using the cd command. Then, build the [[EOP]] easily using the Maven command below:
 
 mvn package assembly:assembly
 
