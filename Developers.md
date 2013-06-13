@@ -1,6 +1,6 @@
 ## The Revision Control System (Source Code Repository)
 
-The [[EOP]] source code is hosted on [[Github | https://github.com]] and managed using the [[Git]] [[revision control system]]. To download the source code please use a Git client and clone the repository:
+The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the [[Git]] [[revision control system]]. To download the source code, please use a Git client and clone the repository using the command below:
 
 git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 
