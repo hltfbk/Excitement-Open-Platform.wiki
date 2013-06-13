@@ -48,9 +48,9 @@ mvn package assembly:assembly
 
 == How to Add the Additional Resources ==
 
-The [[additional resources]] include the [[knowledge resources]], the [[configuration files]], the [[models]], etc. As a novice user, you should not care about them. You may easily download all of them in one package and follow the instructions below.
+The [[additional resources]] include the [[knowledge resources]], the [[configuration files]], the [[models]], etc. As a novice user, you should not care about them. You may easily download all of them in one package (called eop-resources) and follow the instructions below.
 
-However, please note that from the license agreements point of view, the [[EOP]] has two kind of [[knowledge resources]]: the [[GPL-v3-compatible]] ones and the [[GPL-v3-incompatible]] ones. The former is already included in that all-in-one package, while the latter should be downloaded and installed (as instructed below) by the end user after reading and accepting the corresponding end-user license agreements.
+However, please note that from the license agreements point of view, the [[EOP]] has two kinds of [[knowledge resources]]: the [[GPL-v3-compatible]] ones and the [[GPL-v3-incompatible]] ones. The former is already included in that all-in-one package (called eop-resources), while the latter should be downloaded and installed (as instructed below) by the end user after reading and accepting the corresponding end-user license agreements.
 
 === The GPL-v3-compatible Resources ===
 1. Please download the required data resources from the FBK’s website at this URL:
