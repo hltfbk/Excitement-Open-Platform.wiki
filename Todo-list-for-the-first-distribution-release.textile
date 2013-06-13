@@ -8,8 +8,8 @@ The following table lists the items and the responsible ones for that:
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |
 |<. [[Brief documentation of EDITS similar to BIUTEE and TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EDITS]] |<. FBK |<. June 15, 2013 | open |
 |<. [[TreeTagger: remove tree tagger binaries and provide a script that installs them instead.| https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users]] |<. HEI (Gil) |<. June 15, 2013 | open |
-|<. Provide a shell script for BIUTEE env. config. |<. DFKI |<. June 12, 2013 | open |
-|<. Polish the doc. of BIUTEE, (EDITS) and TIE |<. DFKI |<. June 12, 2013 | open |
+|<. Provide a shell script for BIUTEE env. config. |<. DFKI |<. June 15, 2013 | open |
+|<. Polish the doc. of BIUTEE, (EDITS) and TIE |<. DFKI |<. June 15, 2013 | open |
 |<. Update and polish the detailed user manual for novice users for the first distribution, mention the config files, how to config the environment (script for BIUTEE) |<. DFKI |<. June 15, 2013 | open |
 |<. [[Doc for the German knowledge resources | GermanLexicalResources]] |<. HEI |<. June 2013 | in progress |
 |<. [[Doc for the Italian knowledge resources | ItalianLexicalResources]] |<. FBK |<. June 2013 | open |
