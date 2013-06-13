@@ -8,4 +8,4 @@ http://hlt-services4.fbk.eu/eop/index.php
 However, please note that you will get a very basic functionality by using this web-based demo.
 
 ## Quick (15-Minutes) Installation
-@TODO: Try to see how far we could ease and automate the process of download and installation for the end user, e.g. using [[virtualization]], [[SAAS]], etc.
+(@TODO: WP8, try to see how far we could ease and automate the process of download and installation for the end user, e.g. using [[virtualization]], [[SAAS]], etc.)
