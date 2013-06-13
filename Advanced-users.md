@@ -1,4 +1,4 @@
-Please note that if you are not already familiar with this system, then you are definitely at the wrong place! If you need a quick user manual, please read the [[Quick (15-minutes) manual | Quick manual for novice users]]. If you need a detailed user manual please read the [[detailed manual | Detailed-manual-for-novice-users]]. 
+Please note that if you are not already familiar with the [[EOP]], then you are definitely at the wrong place! If you need a quick user manual, please read the [[Quick (15-minutes) manual | Quick manual for novice users]]. If you need a detailed user manual please read the [[detailed manual | Detailed-manual-for-novice-users]]. 
 
 ***
 
