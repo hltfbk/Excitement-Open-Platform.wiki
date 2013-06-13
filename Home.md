@@ -1,5 +1,7 @@
 ## Welcome to the EOP Wiki!
-### This Wiki provides the official documentation of the EXCITEMENT Open Platform (EOP).
+### This Wiki provides the official documentation of the [[EXCITEMENT Open Platform (EOP) | http://hltfbk.github.io/Excitement-Open-Platform/]].
+
+Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]] 
 
 ***
 
