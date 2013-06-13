@@ -1,5 +1,3 @@
-@TODO: This manual should be revised in accordance to the [[Platform-license | platform license]], i.e. GPL v3. For example, the download URL for non-compatible additional resources like GermaNet will be mentioned in the tutorial, instead of including them in the eop-resources archive for download.
-
 If you need a '''quick user manual''', please read the [[Quick manual for novice users | Quick (15-minutes) manual]]. If you are already familiar with this system, i.e., you are an advanced user, please refer to [[Advanced-users | this manual]].
 
 == Introduction ==
