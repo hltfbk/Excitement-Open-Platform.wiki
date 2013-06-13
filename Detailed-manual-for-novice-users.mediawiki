@@ -27,13 +27,13 @@ Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/h
 == How to Donwload and Build the EOP ==
 
 === Download the EOP Source Code ===
-visit the [[EOP website | http://hltfbk.github.com/Excitement-Open-Platform/]] and download the Maven users' tar or ZIP archive. Alternatively, you may use the following direct links:
+Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
 
-[[https://github.com/hltfbk/Excitement-Open-Platform/tarball/master]]
+[[https://github.com/hltfbk/Excitement-Open-Platform/tarball/release (tar Archive) | https://github.com/hltfbk/Excitement-Open-Platform/tarball/release]]
 
 or
 
-[[https://github.com/hltfbk/Excitement-Open-Platform/zipball/master]]
+[[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
 
 === Build the EOP Source Code ===
 After extracting the downloaded archive, open a terminal (command line) and change
