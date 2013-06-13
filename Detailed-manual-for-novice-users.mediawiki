@@ -70,12 +70,14 @@ be created.
 
 Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check please check the test class "GermaNetWrapperTest".    
 
-== How to Run the System ==
+== How to Run the EOP ==
 
-=== How to Configure the Environment (only for BIUTEE) ===
-@TODO: By Amir
+In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions here:
+[[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
 
-=== Run it Using Java on the Command Line ===
+To run the EOP with [[the EDITS (Edit Distance) EDA | EDITS]] and [[the TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]], please follow the instructions below.
+
+=== Run the EOP Using Java on the Command Line ===
 
 Change directory (cd) to the directory called target and extract the created ZIP archive of the EOP. A new directory with the same name will
 be created there. It should contain many JAR files.
@@ -99,7 +101,8 @@ java -Djava.ext.dirs=EOP-0.8/ eu.excitementproject.eop.gui.Demo -dir eop-resourc
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
 information.
 
-=== Run it Using the Maven exec Plugin ===
+=== Run the EOP Using the Maven Exec Plugin ===
+
 You can also call the application class with the help of Maven. This is a more appropriate way of calling the code if you are expecting to modifiy and recompile the code in the future. 
 
 Exec plugin lets you call any class in the project (if it has Main), with all classpath properly set according to the POM by Maven. Once the project is built (e.g. by "mvn package" command) you can invoke Exec. The usage is like followings:  
@@ -117,52 +120,4 @@ mvn -f [project path]/gui/pom.xml exec:java -Dexec.mainClass=eu.excitementprojec
 </source> 
 (Notice that the \" to espace quote mark within -Dargs). 
 
-The main difference of the two commandline invocation methods is that EXEC plugin does not export the project and its depending Jars to file system. Thus, EXEC method is more suited for calling/testing when you are working with Maven. 
-
-=== The Possible Command-Line Options ===
-@GIL: Question 1. How can we pass the configuration XML file to the APP? 
-@GIL: Question 2. is this Command line App is already accepted as the EOP main command line APP? 
-
-* -language
-
-Specifies the language of the dataset. Currently, three languages are supported: DE for German, EN for English and IT for Italian.
-
-* -resource
-
-Specifies the resource to be used: WordNet, Wikipedia, VerbOcean, AllLexRes, etc.
-
-* -activatedEDA
-
-The Entailment Decision Algorithm (EDA) to be used, e.g., MaxEntClassificationEDA, EditDistanceEDA, etc.
-
-* -distance
-
-The distance algorithm to be used.
-
-* -text
-
-The text of a Text/Hypothesis (T/H) pair for Recognizing Textual Entailment (RTE).
-
-* -hypothesis
-
-The hypothesis of a Text/Hypothesis (T/H) pair for Recognizing Textual Entailment (RTE).
-
-* -train
-
-Input file with T/H pairs for training. Use this option if you are using the -test command line option as well.
-
-* -test
-
-Input file with T/H pairs for testing. Use this option if you are using the -train command line option as well.
-
-* -model
-
-Input model file, which is already obtained through training.
-
-* -output
-
-Directory for the output of the system execution. Could be . for the current directory.
-
-* -dir
-
-Directory for the configuration files. The default configurations are available under the eop-resources/config-and-results/ directory. However, you may similarly define your own user-defined configuration files.
+The main difference of the two commandline invocation methods is that EXEC plugin does not export the project and its depending Jars to file system. Thus, EXEC method is more suited for calling/testing when you are working with Maven.
