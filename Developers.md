@@ -7,6 +7,7 @@ git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 The master branch contains the latest development code. 
 
 In order to commit to the repository, you should request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
+Then, you should follow the policy mentioned below.
 
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
