@@ -42,13 +42,15 @@ Alternatively, if you need the Maven artifacts of the [[EOP]] releases, you may 
 @TODO: Upload each major distribution release artifacts to the [[Maven Central repository | http://mvnrepository.com/]] as well.
 
 === Build the EOP Source Code ===
-After downloading the latest [[EOP]] release from the [[EOP]] website, unpack the downloaded archive in a directory (let's assume the path of that directory as $EOP), open a terminal (i.e. shell or command line) and change directory to $EOP using the cd command. Then, build the [[EOP]] easily using the Maven command below:
+After downloading the latest [[EOP]] release from the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]], unpack the downloaded archive in a directory (let's assume the path of that directory as $EOP), open a terminal (i.e. shell or command line) and change directory to $EOP using the cd command. Then, build the [[EOP]] easily using the Maven command below:
 
 mvn package assembly:assembly
 
 == How to Add the Additional Resources ==
 
-Note: This section is currently under development. Please do not rely on its information.
+The [[additional resources]] include the [[knowledge resources]], the [[configuration files]], the [[models]], etc. As a novice user, you should not care about them. You may easily download all of them in one package and follow the instructions below.
+
+However, please note that from the license agreements point of view, the [[EOP]] has two kind of [[knowledge resources]]: the [[GPL-v3-compatible]] ones and the [[GPL-v3-incompatible]] ones. The former is already included in that all-in-one package, while the latter should be downloaded and installed (as instructed below) by the end user after reading and accepting the corresponding end-user license agreements.
 
 === The GPL-v3-compatible Resources ===
 1. Please download the required data resources from the FBK’s website at this URL:
