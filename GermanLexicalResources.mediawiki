@@ -57,42 +57,41 @@ The GermaNet resource has a few configurable values. Basically, it needs path to
 | Path to the GermaNet resource, which has to be installed by the user on his own computer.
 | N/A
 
-
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>causesConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'causes' relation is considered. 0 <= value <= 1. Causes are only used for rules LHS -> RHS.
+| Indicates a confidence score on how reliable the GermaNet 'causes' relation is considered. Value between 0 and 1. Causes are only used for rules LHS - RHS.
 | N/A
 
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>entailsConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'entails' relation is considered. 0 <= value <= 1. Entails are only used for rules LHS -> RHS.
+| Indicates a confidence score on how reliable the GermaNet 'entails' relation is considered. Value between 0 and 1. Entails are only used for rules LHS - RHS.
 | N/A
 
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>hypernymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'hypernym' relation is considered. 0 <= value <= 1. Hypernyms are only used for rules LHS -> RHS.
+| Indicates a confidence score on how reliable the GermaNet 'hypernym' relation is considered. Value between 0 and 1. Hypernyms are only used for rules LHS - RHS.
 | N/A
 
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>synonymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'snonym' relation is considered. 0 <= value <= 1.  
-Synonyms are used for both rules RHS -> LHS and LHS -> RHS.
+| Indicates a confidence score on how reliable the GermaNet 'snonym' relation is considered. Value between 0 and 1.  
+Synonyms are used for both rules RHS - LHS and LHS - RHS.
 | N/A
 
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>hypoymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'hyponym' relation is considered. 0 <= value <= 1. Hyponyms are only used for rules RHS -> LHS.
+| Indicates a confidence score on how reliable the GermaNet 'hyponym' relation is considered. Value between 0 and 1. Hyponyms are only used for rules RHS - LHS.
 | N/A
 
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>antonymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. 0 <= value <= 1. Note: This relation is deprecated, do not use it.
+| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. Value between 0 and 1. Note: This relation is deprecated, do not use it.
 | N/A
 |}
 
