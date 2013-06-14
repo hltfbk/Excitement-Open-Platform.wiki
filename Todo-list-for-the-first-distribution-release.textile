@@ -6,6 +6,7 @@ TODOs for the first version of the EOP distribution (All other TODOs all over th
 The following table lists the items and the responsible ones for that:
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |
+|<. Resolve the issue of the Edit Distance EDA |<. FBK |<. June 15, 2013 | open |
 |<. [[Brief documentation of EDITS similar to BIUTEE and TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EDITS]] |<. FBK |<. June 15, 2013 | open |
 |<. [[TreeTagger: remove tree tagger binaries and provide a script that installs them instead.| https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users]] |<. HEI (Gil) |<. June 15, 2013 | open |
 |<. Provide a shell script for BIUTEE env. config. |<. DFKI |<. June 15, 2013 | open |
