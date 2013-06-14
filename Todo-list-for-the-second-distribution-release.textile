@@ -1,5 +1,3 @@
-TODOs for the 2nd version of the EOP distribution (All other TODOs all over the Wiki are planned for the next major distribution releases)
-
 ## EOP Distribution Release v2.0.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
@@ -20,7 +18,7 @@ TODOs for the 2nd version of the EOP distribution (All other TODOs all over the 
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
-@TODO: Make the TODO list more fine grained, by separating the tasks in the tables above.
+@TODO: Make the TODO list more fine-grained, by separating the tasks in the tables above.
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
 |<. Form a group of 2-3 bug triagers to manage the issue tracking system |<. DFKI and FBK |<. July 2013 | open | |
