@@ -20,7 +20,7 @@
 
 @TODO: Make the TODO list more fine-grained, by separating the tasks in the tables above.
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 |<. Form a group of 2-3 bug triagers to manage the issue tracking system |<. DFKI and FBK |<. July 2013 | open | |
 |<. Upload the EOP Maven artifacts to the Maven central repository too |<. DFKI and FBK |<. July 2013 | open |  |
 |<. [[The automated release creation process | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F]] |<. DFKI and FBK |<. July 2013 | open |  |
