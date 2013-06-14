@@ -2,23 +2,23 @@ TODOs for the 2nd version of the EOP distribution (All other TODOs all over the 
 
 ## EOP Distribution Release v2.0.x
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
 ## EOP Distribution Release v2.2.x
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
 ## EOP Distribution Release v2.4.x
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
 ## EOP Distribution Release v2.6.x
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
 ## EOP Distribution Release v2.8.x
 
-{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) | Overtime |
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
 @TODO: Make the TODO list more fine grained, by separating the tasks in the tables above.
 
