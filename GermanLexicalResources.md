@@ -21,7 +21,6 @@ The DEWakDistributional is a simple LexicalResource and does not support Lexical
 No values to configure.
 
 
-
 ## DerivBase (core.component.lexicalknowledge.derivbase.DerivBaseResource) 
 ### Introduction 
 @TODO 
@@ -31,13 +30,69 @@ No values to configure.
 @TODO 
 [ List all configurable values that are exposed in the Constructor, and on the CommonConfig. Show the configuration parameter names and possible values. (match style with Rui's document)  ] 
 
+
 ## GermaNetWrapper (core.component.lexicalknowledge.germanet.GermaNetWrapper) 
 ### Introduction 
-@TODO 
-[Some information about this resource. How it is generated, and if it supports relation, list relations. Also, if it supports confidence, describe how it is calculated briefly.] 
-[Also, describe that GermaNet itself is not provided] 
-[Describe that this resource also supports OwnRelation query]
+
+This class implements a German Lexical Resource based on GermaNet 7.0, which is the German WordNet. The implementation accesses GermaNet via GermaNet API. The implementation supports both LexicalResource and LexicalResourceWithRelation. 
+For the relations, it supports both OwnRelationSpecifier (with GermaNetRelation; possible relation types: synonym, hypernym, hyponym, antonym, causes, entails) and CanonicalRelationSpecifier (possible relation types: TERuleRelation.Entailment or .Nonentailment).
+For each OwnRelation, a confidence score can be set. They can be set in the configuration. If a configuration is used, but the scores are not defined, the confidences for all relations are all set to 0.0 by default. If no configuration is used, the confidences for all relations are all set to 1.0 by default.
+
+Note: The EXCITEMENT project cannot and do not redistribute GermaNet, and the user of this component must get it with a proper license agreement from Tuebingen University. The GermaNet API, however, is provided with the project.
 
 ### Configurable values 
-@TODO 
-[ List all configurable values that are exposed in the Constructor, and on the CommonConfig. Show the configuration parameter names and possible values. (match style with Rui's document)  ] 
+
+The GermaNet resource has a few configurable values. Basically, it needs path to GermaNet data itself, and a set of double values that indicates "confidence" for each own relation when they are treated as "entailment". 
+
+{|
+|-
+! Section
+! Property
+! Value
+! Requirement
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>germaNetFilesPath</tt>
+| Path to the GermaNet resource, which has to be installed by the user on his own computer.
+| N/A
+
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>causesConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'causes' relation is considered. 0 <= value <= 1. Causes are only used for rules LHS -> RHS.
+| N/A
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>entailsConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'entails' relation is considered. 0 <= value <= 1. Entails are only used for rules LHS -> RHS.
+| N/A
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>hypernymConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'hypernym' relation is considered. 0 <= value <= 1. Hypernyms are only used for rules LHS -> RHS.
+| N/A
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>synonymConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'snonym' relation is considered. 0 <= value <= 1.  
+Synonyms are used for both rules RHS -> LHS and LHS -> RHS.
+| N/A
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>hypoymConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'hyponym' relation is considered. 0 <= value <= 1. Hyponyms are only used for rules RHS -> LHS.
+| N/A
+
+|-
+| <tt>GermaNetWrapper</tt>
+| <tt>antonymConfidence</tt>
+| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. 0 <= value <= 1. Note: This relation is deprecated, do not use it.
+| N/A
+|}
+
