@@ -122,7 +122,7 @@ information.
 
 === Run the EOP Using the Maven Exec Plugin ===
 
-You can also call the application class with the help of Maven. This is a more appropriate way of calling the code if you are expecting to modifiy and recompile the code in the future. 
+You can also call the application class with the help of Maven. This could be a proper option if you are expecting to modify and recompile the code in the future. 
 
 Exec plugin lets you call any class in the project (if it has Main), with all classpath properly set according to the POM by Maven. Once the project is built (e.g. by "mvn package" command) you can invoke Exec. The usage is like followings:  
 
@@ -137,6 +137,6 @@ As an example, the previous demo class example ("Hubble as instrument") can be c
 <source lang="java"> 
 mvn -f [project path]/gui/pom.xml exec:java -Dexec.mainClass=eu.excitementproject.eop.gui.Demo -Dexec.args="-dir eop-resources/config-and-results/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -text \"Hubble is a telescope\" -hypothesis \"Hubble is an instrument\" -output ./" 
 </source> 
-(Notice that the \" to espace quote mark within -Dargs). 
+(Notice that the \" to escape quote mark within -Dargs). 
 
-The main difference of the two commandline invocation methods is that EXEC plugin does not export the project and its depending Jars to file system. Thus, EXEC method is more suited for calling/testing when you are working with Maven.
+The main difference of the two command-line invocation methods is that EXEC plugin does not export the project and its depending Jars to file system. Thus, EXEC method is more suited for calling/testing when you are working with Maven.
