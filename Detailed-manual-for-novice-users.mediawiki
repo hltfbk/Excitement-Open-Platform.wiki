@@ -85,6 +85,12 @@ Once you got the license and GermaNet files, you can install them anywhere you l
 
 == How to Run the EOP ==
 
+In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms [[EDA]]s:
+
+ * The [[BIUTEE]] EDA
+ * [[The EDITS (Edit Distance) EDA | EDITS]]  
+ * [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
+
 In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions here:
 [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
 
