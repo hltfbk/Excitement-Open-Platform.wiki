@@ -66,13 +66,7 @@ However, please note that from the license agreements point of view, the [[EOP]]
 
 === The GPL-v3-compatible Resources ===
 
-
-
-2. Put the downloaded tar archive in the target directory (next to the directory of the
-snapshot of the EOP) and extract it there. A new directory called eop-resources should
-be created.
-
-@TODO: Remove the incompatible eop-resources with GPL-v3 based on the tables on [[Platform-license | this page]] from this archive and instruct how to download and install them in this manual:
+The knowledge resources which have got GPL-v3-compatible license agreements are already included in the above mentioned EOP resources package. Therefore, the user should not do anything for them.
 
 === The GPL-v3-Incompatible Resources ===
 * TextPro: @TODO: by FBK
