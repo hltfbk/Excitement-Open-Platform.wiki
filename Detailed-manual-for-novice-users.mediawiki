@@ -28,14 +28,14 @@ Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/h
 
 === Download the EOP Binary Release (No build required) ===
 
-If you do not want to build the [[EOP]] on your own system, you may easily download the binary release either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the latest Binary release or by using the following direct link. Then, [[unpack the tar.gz archive]] in a directory. 
+If you do not want to build the [[EOP]] on your own system, you may easily download the binary release either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the latest Binary release (go to the Try it menu and choose Latest Release (Binaries)) or by using the following direct link. Then, [[unpack the tar.gz archive]] in a directory. 
 
 Because you have not downloaded the source code, but instead the binary release, you do not need [[Maven]] to build the [[EOP]]. Hence, you could jump to [[the next part | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#how-to-add-the-additional-resources]].
 
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/0.8.3.tar/EOP-release-0.8.3.tar.gz]]
 
 === Download the EOP Source Code ===
-In order to download the full source code of the latest [[EOP]] release, Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
+In order to download the full source code of the latest [[EOP]] release, please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] (go to the Try it menu and choose Latest Release (Source)) and download the latest release or use the direct links below:
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/tarball/release (tar Archive) | https://github.com/hltfbk/Excitement-Open-Platform/tarball/release]]
 
