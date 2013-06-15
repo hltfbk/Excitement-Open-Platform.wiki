@@ -65,8 +65,9 @@ The [[EOP Resources package]] include the [[knowledge resources]], the [[configu
 However, please note that from the license agreements point of view, the [[EOP]] has two kinds of [[knowledge resources]]: the [[GPL-v3-compatible]] ones and the [[GPL-v3-incompatible]] ones. The former is already included in that all-in-one package (called eop-resources), while the latter should be downloaded and installed (as instructed below) by the end user after reading and accepting the corresponding end-user license agreements.
 
 === The GPL-v3-compatible Resources ===
-1. Please download the required data resources from the FBK’s website at this URL:
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/0.1/eop-resources.tar-0.1.gz
+
+
+
 2. Put the downloaded tar archive in the target directory (next to the directory of the
 snapshot of the EOP) and extract it there. A new directory called eop-resources should
 be created.
