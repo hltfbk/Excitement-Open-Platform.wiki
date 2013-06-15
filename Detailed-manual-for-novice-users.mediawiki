@@ -94,7 +94,7 @@ In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms 
 In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions here:
 [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
 
-To run the EOP with [[the EDITS (Edit Distance) EDA | EDITS]] and [[the TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]], please follow the instructions below.
+To run the EOP with [[the EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edits]] and [[the TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]], please follow the instructions below.
 
 === Run the EOP Using Java on the Command Line ===
 
