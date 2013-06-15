@@ -69,10 +69,16 @@ However, please note that from the license agreements point of view, the [[EOP]]
 The knowledge resources which have got GPL-v3-compatible license agreements are already included in the above mentioned EOP resources package. Therefore, the user should not do anything for them.
 
 === The GPL-v3-Incompatible Resources ===
-* TextPro: @TODO: by FBK
-* TreeTagger: @TODO: by Gil 
 
-==== Installing GermaNet for German lexical relations ==== 
+There exist few knowledge resources which their license agreements do not allow us to distribute them in the EOP resources package. The end user must download and install them after reading and accepting their license agreements. In what follows, we will instruct how to do this.
+
+==== TextPro ====
+@TODO: by FBK
+
+==== TreeTagger ====
+@TODO: by Gil 
+
+==== Installing GermaNet for German Lexical Relations ==== 
 [[ GermaNet | http://www.sfs.uni-tuebingen.de/GermaNet/]] is lexical semantic network for German language. It is quite similar to English WordNet, and can provide various important relations for textual inference in German. However, GermaNet is not a open resource. You have to get a [[license from University of Tuebingen| http://www.sfs.uni-tuebingen.de/GermaNet/licenses.shtml]]. For academic institutes, this can be free. For other purposes, this is not free. 
 
 Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check please check the test class "GermaNetWrapperTest".    
