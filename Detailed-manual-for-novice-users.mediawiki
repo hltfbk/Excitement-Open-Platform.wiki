@@ -26,6 +26,11 @@ Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/h
 
 == How to Download and Build the EOP ==
 
+=== Download the EOP Binary Release ===
+If you do not want to build the EOP on your own system, you may easily download the binary release using the following link. In this case, you do not need Maven to build the EOP. Instead, you could jump to the next part, i.e. How to Add the Additional Resources.
+
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/0.8.3.tar/EOP-release-0.8.3.tar.gz
+
 === Download the EOP Source Code ===
 In order to download the full source code of the latest [[EOP]] release, Please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and download the latest release or use the direct links below:
 
