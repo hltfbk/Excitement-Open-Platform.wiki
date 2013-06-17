@@ -13,15 +13,18 @@ The release branch contains the source code of the latest release (the latest de
 ## How to Run the System from another program ##
 @TODO: What if one wants to call/use an entailment engine from one's own Java program?
 
-## Configuration Files
+## The EOP-Resources Package
+The [[EOP Resources package]] includes the [[knowledge resources]], the [[configuration files]], the [[models]], the [[datasets]], the [[databases]], etc. As an advanced user, you should have some basic knowledge about them.
 
-### [Overview of the common configuration (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Overview-of-the-common-configuration)
+### Configuration Files
+
+#### [Overview of the common configuration (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Overview-of-the-common-configuration)
 @TODO
 
-### [Configuration file format and syntax (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Configuration_files_format)
+#### [Configuration file format and syntax (first draft)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Configuration_files_format)
 @TODO
 
-### Sample configurations? How to customize or develop users' own config?
+#### Sample configurations? How to customize or develop users' own config?
 @TODO
 
 ## Entailment Decision Algorithms (EDAs)
