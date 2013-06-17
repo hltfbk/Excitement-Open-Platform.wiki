@@ -2,6 +2,14 @@ Please note that if you are not already familiar with the [[EOP]], then you are 
 
 ***
 
+## The Revision Control System (Source Code Repository)
+
+The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the [[Git]] [[revision control system]]. To download the source code, please use a Git client and clone the repository using the command below:
+
+git clone https://github.com/hltfbk/Excitement-Open-Platform.git
+
+The release branch contains the source code of the latest release (the latest development source code is in the master branch).
+
 ## How to Run the System from another program ##
 @TODO: What if one wants to call/use an entailment engine from one's own Java program?
 
