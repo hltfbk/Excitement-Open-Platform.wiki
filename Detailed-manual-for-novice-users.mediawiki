@@ -100,7 +100,7 @@ In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions 
 To run the EOP with [[the EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edits]] and [[the TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]], please follow the instructions below.
 
 === Run the EOP Using Java on the Command Line ===
-If in the previous steps, you have downloaded the full source code of the [[EOP]] and have built it using Maven, then you should change directory (using the cd command) to the generated directory called target and unpack the created ZIP archive of the EOP binaries there. A new directory with the same name will be created there, which contains a number of JAR files.
+If in the previous steps, you have downloaded the full source code of the [[EOP]] and have built it using Maven, then you should change directory (using the cd command) to the generated directory called target and unpack the created ZIP archive of the EOP binaries there. A new directory with the same name as the release name will be created there, which contains a number of JAR files.
 
 However, if you have downloaded the binary release of the [[EOP]], you should just simply unpack that archive. Similarly, a new directory with the same name will be created there, which contains a number of JAR files.
 
