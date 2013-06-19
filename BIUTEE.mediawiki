@@ -29,6 +29,10 @@ Please create an environment variable called DATA and set it to the path of the 
 
 export DATA="your-path"
 
+From now on, you should see this path when you enter the following command in that terminal:
+
+echo $DATA
+
 You may use these external tutorials for defining environment variables [[in Windows|http://www.javux.com/JavuxDocs/Tutorials/SetEnvVars_JT16.html]] and [[in Linux|http://manuals.its.virginia.edu/unixtut/unix8.html]].
 
 === Running Scenarios ===
