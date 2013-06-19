@@ -79,7 +79,7 @@ There exist few knowledge resources which their license agreements do not allow 
 @TODO: (Critical for the first release): by FBK
 
 ==== TreeTagger ====
-@TODO: (Critical for the first release): by Gil (Remove the binaries and provide a script for it)
+Some Lexical linguistic pipelines (LAPs) are utilizing TreeTagger; notably German pipelines. Due to license issue, we cannot re-distribute TreeTagger binaries or models with EXCITEMENT open platform. Installing TreeTagger for EXCITEMENT is actually simple. Follow the instructions in [[TreeTagger Installation]].  
 
 ==== GermaNet ==== 
 [[ GermaNet | http://www.sfs.uni-tuebingen.de/GermaNet/]] is lexical semantic network for German language. It is quite similar to English WordNet, and can provide various important relations for textual inference in German. However, GermaNet is not a open resource. You have to get a [[license from University of Tuebingen| http://www.sfs.uni-tuebingen.de/GermaNet/licenses.shtml]]. For academic institutes, this can be free. For other purposes, this is not free. 
