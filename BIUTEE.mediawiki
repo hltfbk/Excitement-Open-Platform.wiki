@@ -1,10 +1,10 @@
-BIUTEE is a [[transformation-based EDA]], provided now as part of the Excitement Open Platform (EOP).
-This EDA requires a specific LAP, provided as part of the EOP as well.
+BIUTEE is a [[transformation-based EDA]], provided now as part of the Excitement Open Platform ([[EOP]]).
+This [[EDA]] requires a specific [[LAP]], provided as part of the [[EOP]] as well.
 This page describes how to run these LAP and EDA.
 An older (and now obsolete) stand-alone version of these components can be found here:
 [[http://cs.biu.ac.il/~nlp/downloads/biutee]].
 
-BIUTEE is provided with a folder called the ''BIUTEE Environment'', containing its configuration, proprietary working folder, file-based resources, and more. It is also provided with very large [[BIUTEE#db-based-knowledge-resources|DB-based]] resources, downloaded and handled separately.
+BIUTEE is provided with a folder called the [[BIUTEE Environment]], containing its configuration, proprietary working folder, file-based resources, and more. It is also provided with very large [[BIUTEE#db-based-knowledge-resources|DB-based]] resources, downloaded and handled separately.
 
 This guide explains how to download and run BIUTEE. All steps mentioned here are an expansion of the [[Detailed-manual-for-novice-users|general EOP detailed manual]]
 
@@ -23,6 +23,9 @@ BIUTEE requires the items specified as EOP's [[Detailed-manual-for-novice-users#
 Downloading and installing DB-based resources is specified [[BIUTEE#db-based-knowledge-resources|here]].
 
 == How to Run BIUTEE ==
+
+=== Setting the Environment Variable ===
+Please [[create an environment variable]] DATA and set it to the path of the data directory in the [[BIUTEE Environment]].
 
 === Running Scenarios ===
 BIUTEE can be run via two interfaces:
