@@ -24,8 +24,12 @@ Downloading and installing DB-based resources is specified [[BIUTEE#db-based-kno
 
 == How to Run BIUTEE ==
 
-=== Setting the Environment Variables ===
-Please [[create an environment variable | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#defining-environment-variables]] DATA and set it to the path of the data directory in the [[BIUTEE Environment]].
+=== Defining Environment Variables ===
+Please create an environment variable called DATA and set it to the path of the data directory in the [[BIUTEE Environment]]. On Debian and Ubuntu GNU/Linux you could do it using the command below (your-path is the path of the data directory in the [[BIUTEE Environment]]):
+
+export DATA="your-path"
+
+You may use these external tutorials for defining environment variables [[in Windows|http://www.javux.com/JavuxDocs/Tutorials/SetEnvVars_JT16.html]] and [[in Linux|http://manuals.its.virginia.edu/unixtut/unix8.html]].
 
 === Running Scenarios ===
 BIUTEE can be run via two interfaces:
@@ -367,8 +371,3 @@ Some knowledge resources are stored as MySQL tables, provided as compressed <tt>
 The system uses the log4j platform for logging. A log4j properties file is automatically created under <tt>$BIUTEE/workdir/log4j.properties</tt> with recommended values. If a file under that name already exists, the system uses it instead of creating a new one. There is no need to change any of the definitions in the file, but you may do so if you wish to change logging behavior. You may be assisted by the [[log4j Manual|http://logging.apache.org/log4j/2.x/manual/index.html]].
 
 Under the recommended values, a new log file is created for every run of the system in <tt>$BIUTEE/workdir/logfile.log</tt>. If this file already exists from a previous run, it is renamed to <tt>logfile.log_''date''_''time''.log</tt>.
-
-
-
-==Defining Environment Variables==
-You may use these external tutorials for defining environment variables [[in Windows|http://www.javux.com/JavuxDocs/Tutorials/SetEnvVars_JT16.html]] and [[in Linux|http://manuals.its.virginia.edu/unixtut/unix8.html]].
