@@ -24,8 +24,8 @@ Downloading and installing DB-based resources is specified [[BIUTEE#db-based-kno
 
 == How to Run BIUTEE ==
 
-=== Setting the Environment Variable ===
-Please [[create an environment variable]] DATA and set it to the path of the data directory in the [[BIUTEE Environment]].
+=== Setting the Environment Variables ===
+Please [[create an environment variable | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#defining-environment-variables]] DATA and set it to the path of the data directory in the [[BIUTEE Environment]].
 
 === Running Scenarios ===
 BIUTEE can be run via two interfaces:
