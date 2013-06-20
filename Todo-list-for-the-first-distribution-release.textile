@@ -10,8 +10,8 @@ The following table lists the items and the responsible ones for that:
 |<. [[Brief documentation of EDITS similar to BIUTEE and TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EDITS]] |<. FBK |<. June 15, 2013 | open | YES! |
 |<. [[TreeTagger: remove tree tagger binaries and provide a script that installs them instead.| https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users]] |<. HEI (Gil) |<. June 15, 2013 | in progress | YES! |
 |<. [[Doc for the Italian knowledge resources | ItalianLexicalResources]] |<. FBK |<. June 21, 2013 | open |  |
-|<. Create the eop-resources.tar archive for all the config files, models, knowledge resources, etc. and change the EOP resources link on the website from 0.1 to 0.8.3 |<. FBK and DFKI |<. June 21, 2013 | in progress |  |
-|<. Copy the configuration file of the BIUTEE EDA as well as the configuration files of the EDITS and TIE EDAs to the config directory as well as the eop-resources package |<. DFKI |<. June 28, 2013 | open |  |
+|<. Create the eop-resources.tar archive for all the config files, models, knowledge resources, etc. and change the EOP resources link on the website from 0.1 to 0.8.3 |<. FBK and DFKI |<. June 25, 2013 | in progress |  |
+|<. Copy the configuration file of the BIUTEE EDA as well as the configuration files of the EDITS and TIE EDAs to the config directory as well as the eop-resources package |<. DFKI |<. June 25, 2013 | open |  |
 |<. Test the latest EDITS and TIE config files and update developers + add set $DATA env. variable to the BIUTEE manual |<. DFKI |<. June 15, 2013 | in progress | YES! |
 |<. Add the binary release to the artifactory with link on the EOP website for non-Maven users |<. DFKI |<. June 15, 2013 | closed |  |
 |<. Update and polish the detailed user manual for novice users for the first distribution, mention the config files, how to config the environment (script for BIUTEE) |<. DFKI |<. June 15, 2013 | closed |  |
