@@ -107,17 +107,20 @@ However, if you have downloaded the binary release of the [[EOP]], you should ju
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./eop-resources/output/
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ 
+ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml 
+ -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" 
+ -output eop-resources/output/
 </source>
 
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment
 information.
 
 You can choose to do:
- *''training'' -- include the options '''-train''' (no argument) and '''-trainFile file''', where ''file'' is a training file in RTE3 data format;
- *''single pair testing'' -- include the options '''-test''' (no argument) and '''-text "your text between double quotes here" ''' and '''-hypothesis "your hypothesis text between double quotes here" ''';
- *''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where ''file'' is a test file in RTE3 data format;
- *combination of training and testing (either on a single pair or a file)
+*''training'' -- include the options '''-train''' (no argument) and '''-trainFile file''', where ''file'' is a training file in RTE3 data format;
+*''single pair testing'' -- include the options '''-test''' (no argument) and '''-text "your text between double quotes here" ''' and '''-hypothesis "your hypothesis text between double quotes here" ''';
+*''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where ''file'' is a test file in RTE3 data format;
+*combination of training and testing (either on a single pair or a file)
 
 Sample command for training & testing on a single pair:
 
