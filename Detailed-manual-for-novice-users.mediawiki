@@ -107,7 +107,7 @@ However, if you have downloaded the binary release of the [[EOP]], you should ju
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/demo_config_test_maxent_DE.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./eop-resources/output/
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./eop-resources/output/
 </source>
 
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment
@@ -117,7 +117,7 @@ Alternatively, you may use a pair of training and testing files instead of the c
 for text and hypothesis, like this:
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/demo_config_test_maxent_DE.xml -test -train eop-resources/data-set/English_dev.xml -test eop-resources/data-set/English_test.xml -output ./eop-resources/output/
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml -test -train eop-resources/data-set/English_dev.xml -test eop-resources/data-set/English_test.xml -output ./eop-resources/output/
 </source>
 
 An XML file called result.xml will be created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
