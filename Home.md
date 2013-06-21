@@ -20,7 +20,7 @@ Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]]
 
 ### Lexical Resources:
 * 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
-* 2. [[Doc for the Italian knowledge resources | ItalianLexicalResources]]
+* 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
 
 ### Quick Links:
