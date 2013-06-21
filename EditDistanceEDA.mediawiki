@@ -38,7 +38,7 @@ In principle, the EDA is language-independent.
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core. 
+| <tt>eu.excitementproject.eop.core.<br /> 
 EditDistanceEDA</tt>
 | <tt>modelFile</tt>
 | The location where the trained model is stored. The default location 
@@ -49,7 +49,7 @@ regarding the settings used.
 | For training, the model file should <b>NOT</b> exist.
 
 |-
-| <tt>eu.excitementproject.eop.core. 
+| <tt>eu.excitementproject.eop.core.<br />
 EditDistanceEDA</tt>
 | <tt>trainDir</tt>
 | The directory containing the training data, as produced by the LAP 
@@ -57,7 +57,7 @@ EditDistanceEDA</tt>
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
+| <tt>eu.excitementproject.eop.core.<br />
 EditDistanceEDA</tt>
 | <tt>testDir</tt>
 | The directory containing the test data, as produced by the LAP 
@@ -65,7 +65,7 @@ EditDistanceEDA</tt>
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
+| <tt>eu.excitementproject.eop.core.<br />
 EditDistanceEDA</tt>
 | <tt>components</tt>
 | The components used by the EditDistanceEDA for distance computations, 
@@ -76,7 +76,8 @@ as value through this XML tag.
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.component.distance.
+| <tt>eu.excitementproject.eop.core.<br />
+component.distance.<br />
 FixedWeightTokenEditDistance</tt>
 | <tt>instances</tt>
 | The token-based edit distance component using fixed weights. 
