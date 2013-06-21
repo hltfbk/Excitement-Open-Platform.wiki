@@ -3,11 +3,14 @@
 Running <tt>EditDistanceEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt>.
 
 ==Configuration File==
+
 We provide several configuration files located under <tt>/core/src/main/resources/configuration-file/</tt>. The structure and values in these configuration files are explained below.
+
 
 ===Common settings===
 
 {|
+
 |-
 ! Section
 ! Property
