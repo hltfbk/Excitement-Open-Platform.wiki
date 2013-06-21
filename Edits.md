@@ -23,79 +23,45 @@ We provide several configuration files located under <tt>/core/src/main/resource
 |-
 | <tt>PlatformConfiguration</tt>
 | <tt>language</tt>
-| For the moment, <tt>EditDistanceEDA</tt> supports English (<tt>EN</tt>), German (<tt>DE</tt>), and Italian (<tt>IT</tt>). In principle, the EDA is language-independent. The default value is <tt>EN</tt>.
+| For the moment, <tt>EditDistanceEDA</tt> supports English (<tt>EN</tt>), German (<tt>DE</tt>), and Italian (<tt>IT</tt>). In principle, the EDA is language-independent.
 | N/A
 
 |-
 | <tt>PlatformConfiguration</tt>
 | <tt>activatedLAP</tt>
-| The linguistic analysis pipeline needed for the EDA. The default value is <tt>eu.excitementproject.eop.lap.dkpro.MaltParserEN</tt>. Notice that the <tt>EN</tt> indicates the language flag.
+| The linguistic analysis pipeline needed to produce input for the EDA. 
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.
-MaxEntClassificationEDA</tt>
+| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
 | <tt>modelFile</tt>
-| The location where the trained model is stored. The default location is under <tt>./src/main/resources/model/</tt>. The conventional name for a model consists of the EDA name, the settings, and the language flag. For instance, MaxEntClassificationEDAModel_Base+TS_DE means a German model using the bag-of-words similarity, the bag-of-lemmas similarity and the tree skeleton similarity. The default value is usually the same as the configuration file name.
+| The location where the trained model is stored. The default location is under <tt>./src/main/resources/model/</tt>. We use a convention that gives informative names to the models -- it includes the name of the EDA used to produce it, the language, and additional information regarding the settings used to produce it.
 | For training, the model file should <b>NOT</b> exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
-MaxEntClassificationEDA</tt>
+| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
 | <tt>trainDir</tt>
-| The directory contains the training data. The data should be (linguistically) preprocessed and serialized into <tt>xmi</tt> files. The default value is <tt>./target/EN/dev/</tt>. Notice that the <tt>EN</tt> indicates the language flag.
+| The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format).
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
-MaxEntClassificationEDA</tt>
+| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
 | <tt>testDir</tt>
-| The directory contains the testing data. The data should be (linguistically) preprocessed and serialized into <tt>xmi</tt> files. The default value is <tt>./target/EN/test/</tt>. Notice that the <tt>EN</tt> indicates the language flag.
+| The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format).
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
-MaxEntClassificationEDA</tt>
-| <tt>classifier</tt>
-| The setting for the maximum entropy classifier. For the moment, there are two parameters supported, maximum iteration number and the cutoff threshold, which are separated by comma. The default value is <tt>10000,1</tt>.
+| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
+| <tt>components</tt>
+| The components used by the EditDistanceEDA for distance computations, separated by commas. The components may require themselves additional parameters, which are specified in sections specific to each of them. These sections are identified through the name of the component provided as value through this XML tag.
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.
-MaxEntClassificationEDA</tt>
-| <tt>Components</tt>
-| The list of components used in the EDA, which are separated by comma. Notice that each of the components needs to have a separate section in the configuration file. Otherwise, there will be a <tt>ConfigurationException</tt>.
-| N/A
+| <tt>eu.excitementproject.eop.core.component.distance.FixedWeightTokenEditDistance</tt>
+| <tt>instances</tt>
+| The token-based edit distance component using fixed weights. The instance specifies the value of a subsection, which contains the parameters needed to use this component.
+| To be able to use this components, the LAP should provide token and lemma annotations.
 
-|-
-| <tt>BagOfWordsScoring</tt>
-| N/A
-| The bag-of-words scoring component. There is no further settings supported.
-| The LAP should include a tokenizer.
-
-|-
-| <tt>BagOfLemmasScoring</tt>
-| N/A
-| The bag-of-lemmas scoring component. There is no further settings supported.
-| The LAP should include a tokenizer and a lemmatizer.
-
-|-
-| <tt> BagOfDepsScoring </tt>
-| N/A
-| The bag-of-dependencies (without POS tags) scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
-
-|-
-| <tt> BagOfDepsPosScoring </tt>
-| N/A
-| The bag-of-dependencies (with POS tags) scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
-
-|-
-| <tt> TreeSkeletonScoring </tt>
-| N/A
-| The tree skeleton scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
 
 |}
 
