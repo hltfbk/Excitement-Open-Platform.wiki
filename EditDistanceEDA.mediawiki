@@ -38,8 +38,7 @@ In principle, the EDA is language-independent.
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.
-
+| <tt>eu.excitementproject.eop.core. 
 EditDistanceEDA</tt>
 | <tt>modelFile</tt>
 | The location where the trained model is stored. The default location 
@@ -50,7 +49,7 @@ regarding the settings used.
 | For training, the model file should <b>NOT</b> exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.
+| <tt>eu.excitementproject.eop.core. 
 EditDistanceEDA</tt>
 | <tt>trainDir</tt>
 | The directory containing the training data, as produced by the LAP 
