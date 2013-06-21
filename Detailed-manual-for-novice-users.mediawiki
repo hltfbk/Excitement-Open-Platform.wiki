@@ -114,11 +114,10 @@ An XML file called result.xml is created, which contains the Entailment / Non-En
 information.
 
 You can choose to do:
-*''training'' -- include the options '''-train''' (no argument) and '''-trainFile file''', where ''file'' is a training file in RTE3 data format;
-*''single pair testing'' -- include the options '''-test''' (no argument) and '''-text "your text between double quotes here" ''' and '''-hypothesis "your hypothesis text between double quotes here" ''';
-*''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where
-''file'' is a test file in RTE3 data format;
-*combination of training and testing (either on a single pair or a file)
+ *''training'' -- include the options '''-train''' (no argument) and '''-trainFile file''', where ''file'' is a training file in RTE3 data format;
+ *''single pair testing'' -- include the options '''-test''' (no argument) and '''-text "your text between double quotes here" ''' and '''-hypothesis "your hypothesis text between double quotes here" ''';
+ *''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where ''file'' is a test file in RTE3 data format;
+ *combination of training and testing (either on a single pair or a file)
 
 Sample command for training & testing on a single pair:
 
