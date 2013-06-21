@@ -39,6 +39,7 @@ In principle, the EDA is language-independent.
 
 |-
 | <tt>eu.excitementproject.eop.core.
+
 EditDistanceEDA</tt>
 | <tt>modelFile</tt>
 | The location where the trained model is stored. The default location 
