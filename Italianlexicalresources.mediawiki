@@ -1,4 +1,4 @@
-This page provides information about the resources available for Italian language processing.
+ This page provides information about the resources available for Italian language processing.
 
  ==Italian WordNet==
 
