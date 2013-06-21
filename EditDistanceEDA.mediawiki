@@ -84,8 +84,19 @@ FixedWeightTokenEditDistance</tt>
 The instance specifies the value of a subsection, which contains 
 the parameters needed to use this component.
 | To be able to use this components, the LAP should 
-provide token and lemma annotations.
+provide token and lemma annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
 
+|-
+| basic / wordnet
+| stopWordRemoval
+| Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not
+| 
+
+|-
+| wordnet
+| path
+| The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[ItalianLexicalResources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]]
+|
 
 |}
 
