@@ -114,18 +114,30 @@ An XML file called result.xml is created, which contains the Entailment / Non-En
 information.
 
 You can choose to do:
-*''training'' -- include the options '''-train''' (no argument) and '''-trainFile <file>''', where ''<file>'' is a training file in RTE3 data format;
-*''single pair testing'' -- include the options '''-test''' (no argument) and '''-text <your text between quotes here>''' and '''-hypothesis ,your hypothesis text between quotes here>''';
-*''file testing'' -- include the options '''-test''' (no argument) and '''-testFile <file>''', where
-''<file>'' is a test file in RTE3 data format;
+*''training'' -- include the options '''-train''' (no argument) and '''-trainFile file''', where ''file'' is a training file in RTE3 data format;
+*''single pair testing'' -- include the options '''-test''' (no argument) and '''-text "your text between double quotes here" ''' and '''-hypothesis "your hypothesis text between double quotes here" ''';
+*''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where
+''file'' is a test file in RTE3 data format;
 *combination of training and testing (either on a single pair or a file)
 
 Sample command for training & testing on a single pair:
 
+<source lang="java>
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/
+ -config eop-resources/config-and-results/EditDistanceEDA_Wordnet_EN.xml 
+ -train -trainFile eop-resources/data-set/en_demo_dev.xml
+ -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument."
+ -output eop-resources/results/
+</source>
+
 Sample command for training & testing on a file:
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml -train -trainFile eop-resources/data-set/English_dev.xml -test -testFile eop-resources/data-set/English_test.xml -output ./eop-resources/output/
+ java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/   
+ -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml 
+ -train -trainFile eop-resources/data-set/English_dev.xml 
+ -test -testFile eop-resources/data-set/English_test.xml 
+ -output eop-resources/output/
 </source>
 
 An XML file called result.xml will be created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
