@@ -26,7 +26,9 @@ We provide several configuration files located under <tt>/core/src/main/resource
 |-
 | <tt>PlatformConfiguration</tt>
 | <tt>language</tt>
-| For the moment, <tt>EditDistanceEDA</tt> supports English (<tt>EN</tt>), German (<tt>DE</tt>), and Italian (<tt>IT</tt>). In principle, the EDA is language-independent.
+| For the moment, <tt>EditDistanceEDA</tt> supports English (<tt>EN</tt>), 
+German (<tt>DE</tt>), and Italian (<tt>IT</tt>). 
+In principle, the EDA is language-independent.
 | N/A
 
 |-
@@ -36,34 +38,52 @@ We provide several configuration files located under <tt>/core/src/main/resource
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
+| <tt>eu.excitementproject.eop.core.
+EditDistanceEDA</tt>
 | <tt>modelFile</tt>
-| The location where the trained model is stored. The default location is under <tt>./src/main/resources/model/</tt>. We use a convention that gives informative names to the models -- it includes the name of the EDA used to produce it, the language, and additional information regarding the settings used to produce it.
+| The location where the trained model is stored. The default location 
+is under <tt>core/src/main/resources/model/</tt>. We use a convention 
+that gives informative names to the models -- they include the name of 
+the EDA used to produce them, the language, and additional information 
+regarding the settings used.
 | For training, the model file should <b>NOT</b> exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
+| <tt>eu.excitementproject.eop.core.
+EditDistanceEDA</tt>
 | <tt>trainDir</tt>
-| The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format).
+| The directory containing the training data, as produced by the LAP 
+(in <tt>xmi</tt> format).
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
+| <tt>eu.excitementproject.eop.core.
+EditDistanceEDA</tt>
 | <tt>testDir</tt>
-| The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format).
+| The directory containing the test data, as produced by the LAP 
+(in <tt>xmi</tt> format).
 | The directory should exist.
 
 |-
-| <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>
+| <tt>eu.excitementproject.eop.core.
+EditDistanceEDA</tt>
 | <tt>components</tt>
-| The components used by the EditDistanceEDA for distance computations, separated by commas. The components may require themselves additional parameters, which are specified in sections specific to each of them. These sections are identified through the name of the component provided as value through this XML tag.
+| The components used by the EditDistanceEDA for distance computations, 
+separated by commas. The components may require themselves additional 
+parameters, which are specified in sections specific to each of them. 
+These sections are identified through the name of the component provided 
+as value through this XML tag.
 | N/A
 
 |-
-| <tt>eu.excitementproject.eop.core.component.distance.FixedWeightTokenEditDistance</tt>
+| <tt>eu.excitementproject.eop.core.component.distance.
+FixedWeightTokenEditDistance</tt>
 | <tt>instances</tt>
-| The token-based edit distance component using fixed weights. The instance specifies the value of a subsection, which contains the parameters needed to use this component.
-| To be able to use this components, the LAP should provide token and lemma annotations.
+| The token-based edit distance component using fixed weights. 
+The instance specifies the value of a subsection, which contains 
+the parameters needed to use this component.
+| To be able to use this components, the LAP should 
+provide token and lemma annotations.
 
 
 |}
