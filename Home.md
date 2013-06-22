@@ -15,7 +15,7 @@ Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]]
 
 ### Supported Entailment Decision Algorithms (EDAs):
 * 1. [[The BIUTEE EDA | BIUTEE]]
-* 2. [[The EDITS (Edit Distance) EDA | EditDistanceEDA]]
+* 2. [[EditDistance EDA | EditDistanceEDA]]
 * 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ### Lexical Resources:
