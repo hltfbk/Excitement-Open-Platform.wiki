@@ -69,6 +69,16 @@ In both cases, contacting an administrator as soon as possible and declare your 
 - Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
 - If you code uses 3rd-party codes, please make sure you code is not breaking the license compatibility. (For example, linking a proprietary library in main release (GPL v3), can be done on your computer, but such code cannot be re-distributed to EOP main upstream). See [Platform license] for more detail. 
 
+## Supported Entailment Decision Algorithms (EDAs):
+* 1. [[The BIUTEE EDA | BIUTEE]]
+* 2. [[EditDistance EDA | EditDistanceEDA]]
+* 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
+
+## Lexical Resources:
+* 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
+* 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
+* 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
+
 ## How to add a new Linguistic Analysis Pipeline (LAP)? 
 [[HowToAddANewLAP]] outlines the basic knowledge needed for this. It first introduces UIMA CAS, the adopted data representation for preprocessing (linguistic analyiss) result. And then the document describes how to add a new LAP module to the platform, by introducing _LAPAccess_ interface and _LAP_ImplBase_ class. 
 @TODO: By Tae-Gil Noh, (ETA) 
