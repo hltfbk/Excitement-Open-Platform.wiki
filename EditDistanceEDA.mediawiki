@@ -4,7 +4,9 @@ operations (i.e. insertion, deletion, substitution of text portions) needed to t
 into H, where each edit operation has a cost associated with it. EditDistanceEDA uses the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. In the current release of the platform these distance components are available:
 
 • Token Edit Distance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of tokens of T and H.
+
 • Lemma Edit Distance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
+
 
 Running <tt>EditDistanceEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt>.
 
