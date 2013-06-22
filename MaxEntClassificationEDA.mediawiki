@@ -1,6 +1,8 @@
 <tt>MaxEntClassificationEDA</tt> is an Entailment Decision Algorithm (EDA) based on a prototype system called TIE (Textual Inference Engine), which is developed and maintained by [[Rui Wang|http://www.coli.uni-saarland.de/~rwang/]] and his colleagues in the Language Technology group of [[DFKI GmbH|http://www.dfki.de/lt/]].
 
-Notice that running <tt>MaxEntClassificationEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. Therefore, here is only about the configurations you could setup for <tt>MaxEntClassificationEDA</tt>.
+Notice that technically running <tt>MaxEntClassificationEDA</tt> does not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. However, we highly recommend the users to [[Treetagger-installation | install TreeTagger]] in order to use most of the components described below.
+
+Here are the configurations you could setup for <tt>MaxEntClassificationEDA</tt>.
 
 ==Configuration File==
 There is a list of pre-defined configuration files which can be found at <tt>/core/src/main/resources/configuration-file/</tt>. Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
