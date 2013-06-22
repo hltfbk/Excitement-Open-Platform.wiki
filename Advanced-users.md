@@ -2,6 +2,18 @@ Please note that if you are not already familiar with the [[EOP]], then you are 
 
 ***
 
+### Supported Entailment Decision Algorithms (EDAs):
+* 1. [[The BIUTEE EDA | BIUTEE]]
+* 2. [[EditDistance EDA | EditDistanceEDA]]
+* 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
+
+### Lexical Resources:
+* 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
+* 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
+* 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
+
+***
+
 ## The Revision Control System (Source Code Repository)
 
 The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the [[Git]] [[revision control system]]. To download the source code, please use a Git client and clone the repository using the command below:
