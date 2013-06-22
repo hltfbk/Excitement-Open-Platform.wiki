@@ -12,7 +12,13 @@ Running <tt>EditDistanceEDA</tt> should not require additional installation or b
 
 ==Configuration File==
 
-We provide several configuration files located under <tt>/core/src/main/resources/configuration-file/</tt>. The structure and values in these configuration files are explained below.
+We provide 3 configuration files located under <tt>/core/src/main/resources/configuration-file/</tt>:
+
+• EditDistanceEDA_DE.xml (German language)
+• EditDistanceEDA_EN.xml (English language)
+• EditDistanceEDA_IT.xml (Italian language)
+
+Each of the files contains different instances of the algorithm that can be tested. The structure and values in these configuration files are explained below.
 
 
 ===Common settings===
