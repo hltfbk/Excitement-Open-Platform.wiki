@@ -94,6 +94,8 @@ In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms 
  * [[The EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edits]]  
  * [[The TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]
 
+The EOP needs an XML configuration file, which specifies the chosen [[EDA]], the [[LAP]], the settings, etc. A number of sample configuration files are provided in the [[config]] directory of the EOP source code and release as well as in the [[config-and-results]] directory of the [[eop-resources archive]]. As a novice user, you should not care about the config files. You may use a simple one like the one shown in the commands below. Once you learned the basics, please read [[the advanced users' manual (ment Decision Algorithms (EDAs)) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#supported-entailment-decision-algorithms-edas]] to obtain more information about the configuration files.
+
 In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions here:
 [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
 
