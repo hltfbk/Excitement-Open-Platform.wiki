@@ -10,7 +10,7 @@ The [[Entailment Core]] itself can be further decomposed into exactly one Entail
 ([[EDA]]) and zero or more [[Components]]. An Entailment Decision Algorithm ([[EDA]]) is a special Component which computes an [[entailment]] decision for a given [[Text/Hypothesis pair]]. Trivially, each complete Entailment Core is an [[EDA]]. However, the goal of EXCITEMENT is exactly to identify functionality within [[Entailment Cores]] that can be re-used and, for example, combined with other [[EDA]]s. Examples of functionality that are strong candidates for [[Components]] are [[WordNet]] (on the [[knowledge]] side) and [[distance]] computations between text and hypothesis (on the [[algorithmic]] side). Both of these can be combined with [[EDA]]s of different natures, and should therefore be encapsulated in [[Components]].
 
 === Supported Platforms ===
-The following instructions are for Debian (6.0) and Ubuntu (13.04) GNU/Linux distributions on the x86-64 / amd64 hardware architectures. However, it might be possible to adapt them to a number of other platforms as well. Especially, because the majority of the [[EOP]] code is written in Java and therefore it is platform-independent.
+The following instructions are for Debian (6.0) and Ubuntu (13.04) GNU/Linux distributions on the Intel x86 - 64 bits / amd64 hardware architectures. However, it might be possible to adapt them to a number of other platforms as well. Especially, because the majority of the [[EOP]] code is written in Java and therefore it is platform-independent.
 
 === Prerequisites ===
 The software mentioned below should be already installed on your machine:
