@@ -6,11 +6,11 @@ TODOs for the first version of the EOP distribution (All other TODOs all over th
 The following table lists the items and the responsible ones for that:
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |_. Overtime |
-|<. Create the eop-resources.tar archive for all the config files, models, knowledge resources, etc. and change the EOP resources link on the website from 0.1 to 0.8.3 |<. FBK and DFKI |<. June 24, 2013 | in progress |  |
-|<. Copy the configuration file of the BIUTEE EDA as well as the configuration files of the EDITS and TIE EDAs to the config directory as well as the eop-resources package + copy the BIUTEE environment to the eop-resources package |<. DFKI |<. June 24, 2013 | open |  |
-|<. Produce the EOP release candidate for the EOP distribution release v1.0.0 |<. DFKI |<. June 25, 2013 | open |  |
-|<. Test the EOP Release Candidate (RC) v1.0.0 |<. DFKI |<. June 26, 2013 | open |  |
-|<. Produce the EOP release candidate for the EOP distribution release v1.0.0 |<. DFKI |<. June 28, 2013 | open |  |
+|<. Test the EOP Release Candidate (RC), i.e. v0.8.4 |<. DFKI |<. June 26, 2013 | open |  |
+|<. Produce the first major EOP distribution release (v1.0.0) |<. DFKI |<. June 28, 2013 | open |  |
+|<. Create the eop-resources.tar archive for all the config files, models, knowledge resources, etc. and change the EOP resources link on the website from 0.1 to 0.8.3 |<. FBK and DFKI |<. June 24, 2013 | closed |  |
+|<. Copy the configuration file of the BIUTEE EDA as well as the configuration files of the EDITS and TIE EDAs to the config directory as well as the eop-resources package + copy the BIUTEE environment to the eop-resources package |<. DFKI |<. June 24, 2013 | closed |  |
+|<. Produce the EOP release candidate for the first major EOP distribution release (v0.8.4) |<. DFKI |<. June 24, 2013 | closed |  |
 |<. Resolve the issues of the configuration files (etc.) of the Edit Distance EDA and the TIE EDA, so that they works with the demo class and the config files |<. FBK and DFKI |<. June 21, 2013 | closed |  |
 |<. [[Brief documentation of EDITS similar to BIUTEE and TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]] |<. FBK |<. June 15, 2013 | closed | |
 |<. [[TreeTagger: remove tree tagger binaries and provide a script that installs them instead.| https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users]] |<. HEI (Gil) |<. June 15, 2013 | closed | |
