@@ -49,7 +49,7 @@ Finally, please manually upload the binary release and the eop-resources archive
 
 # How to Upgrade the EOP Website for a New Release
 
-For each new release, after following the above mentioned procedure the release managers should also upgrade the EOP website. To this aim, they should:
+For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
 
 1. Switch to the release branch: "git checkout release".
 
