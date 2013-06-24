@@ -12,6 +12,7 @@ Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]]
 * [[Advanced users]]
 * [[Developers]]
 * [[Release Managers | How do we Make a New Release?]]
+* [[Bug Triagers, Mailing List Moderators and Website Admins | triagers-moderators-admins]]
 
 ### Quick Links:
 * [[TODO list for the first major distribution release (EOP v1.0.0) | TODO list for the first distribution release]]
