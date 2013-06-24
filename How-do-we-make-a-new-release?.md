@@ -42,8 +42,18 @@ The following figures depict the main git operations of the reported procedure:
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
 
-Finally, one could find the automatically generated artifacts in the FBk artifactory:
+Furthermore, one could find the automatically generated artifacts in the FBk artifactory:
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
+
+Finally, please manually upload the binary release and the eop-resources archive to the FBK artifactory, at:
+
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/
+
+and
+
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/
+
+, respectively.
 
 # How to Upgrade the EOP Website for a New Release
 
