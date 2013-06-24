@@ -6,6 +6,7 @@ TODOs for the first version of the EOP distribution (All other TODOs all over th
 The following table lists the items and the responsible ones for that:
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |_. Overtime |
+|<. Subscribe addesses to the eop-users and eop-dev mailing lists + specify the bug triagers and assignees |<. DFKI |<. June 26, 2013 | open |  |
 |<. Test the EOP Release Candidate (RC), i.e. v0.8.4 |<. DFKI |<. June 26, 2013 | open |  |
 |<. Produce the first major EOP distribution release (v1.0.0) |<. DFKI |<. June 28, 2013 | open |  |
 |<. Create the eop-resources.tar archive for all the config files, models, knowledge resources, etc. and change the EOP resources link on the website from 0.1 to 0.8.3 |<. FBK and DFKI |<. June 24, 2013 | closed |  |
