@@ -85,9 +85,7 @@ EditDistanceEDA</tt>
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistanceEDA</tt>
 | <tt>components</tt>
-| The components used by the EditDistanceEDA for distance computations, 
-separated by commas. The components may require themselves additional 
-parameters, which are specified in sections specific to each of them. 
+| The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them. 
 These sections are identified through the name of the component provided 
 as value through this XML tag.
 | N/A
