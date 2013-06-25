@@ -102,7 +102,7 @@ excitement.BiuteeMain'''
 -Dexec.args="biutee.xml lap_train,train"</tt></poem>
 | * In order to just preprocess, instead of <tt>lap_train,train</tt> provide only <tt>lap_train</tt>.
 * Similarly, in order to just train, provide only <tt>train</tt>.
-* <a name="preprocess_output">[1]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_pairs_preprocess/serialization_filename</tt>.
+* <a name="preprocess_output">[1]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_pairs_preprocess/ serialization_filename</tt>.
 * <a name="training_output">[2]</a> The training output is several java-serialized files named <tt>labeled_samplesX.ser</tt> and <tt>serialized_resultsX.ser</tt>, and some XML files named <tt>model_search_X.xml</tt> and <tt>model_predictions_X.xml</tt>.
 
 |-
@@ -139,7 +139,7 @@ RTEPairsMultiThreadTrainer'''
 biutee.rteflow.systems.rtesum.
 preprocess.RTESumPreProcessor''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
-| <a name="preprocess_output_sum">[3]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_sum_preprocess/serialization_filename</tt>.
+| <a name="preprocess_output_sum">[3]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_sum_preprocess/ serialization_filename</tt>.
 
 |-
 ! scope="row" | 9
