@@ -96,8 +96,9 @@ For further details regarding running EOP in general via command line, see [[Det
 | Preprocess training data + Train
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.excitement.BiuteeMain''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+excitement.BiuteeMain''' 
 -Dexec.args="biutee.xml lap_train,train"</tt></poem>
 | * In order to just preprocess, instead of <tt>lap_train,train</tt> provide only <tt>lap_train</tt>.
 * Similarly, in order to just train, provide only <tt>train</tt>.
@@ -110,8 +111,9 @@ systems.excitement.BiuteeMain'''
 | Preprocess training data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtepairs.RTEPairsPreProcessor''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtepairs.RTEPairsPreProcessor''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#preprocess_output">[1]</a>
 
@@ -121,8 +123,9 @@ systems.rtepairs.RTEPairsPreProcessor'''
 | Train
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtepairs.RTEPairsMultiThreadTrainer''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtepairs.
+RTEPairsMultiThreadTrainer''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#training_output">[2]</a>
 
@@ -132,8 +135,9 @@ systems.rtepairs.RTEPairsMultiThreadTrainer'''
 | Preprocess training data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtesum.preprocess.RTESumPreProcessor''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtesum.
+preprocess.RTESumPreProcessor''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a name="preprocess_output_sum">[3]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_sum_preprocess/serialization_filename</tt>.
 
@@ -143,8 +147,9 @@ systems.rtesum.preprocess.RTESumPreProcessor'''
 | Train
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtesum.RTESumTrainer''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtesum.RTESumTrainer''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#training_output">[2]</a>
 
@@ -161,8 +166,9 @@ systems.rtesum.RTESumTrainer'''
 | Preprocess testing data + Test
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.excitement.BiuteeMain''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+excitement.BiuteeMain''' 
 -Dexec.args="biutee.xml lap_test,test"</tt></poem>
 | * In order to just preprocess, instead of <tt>lap_test,test</tt> provide only <tt>lap_test</tt>.
 * Similarly, in order to just test, provide only <tt>test</tt>.
@@ -175,8 +181,9 @@ systems.excitement.BiuteeMain'''
 | Preprocess testing data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtepairs.RTEPairsPreProcessor''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtepairs.RTEPairsPreProcessor''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#preprocess_output">[1]</a>
 
@@ -186,8 +193,9 @@ systems.rtepairs.RTEPairsPreProcessor'''
 | Test
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtepairs.RTEPairsMultiThreadTester''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtepairs.
+RTEPairsMultiThreadTester''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#test_output">[4]</a>
 
@@ -197,8 +205,9 @@ systems.rtepairs.RTEPairsMultiThreadTester'''
 | Preprocess testing data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtesum.preprocess.RTESumPreProcessor''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtesum.
+preprocess.RTESumPreProcessor''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#preprocess_output_sum">[3]</a>
 
@@ -208,8 +217,9 @@ systems.rtesum.preprocess.RTESumPreProcessor'''
 | Test
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
-'''eu.excitementproject.eop.biutee.rteflow.
-systems.rtesum.RTESumTrainer''' 
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtesum.RTESumTrainer''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#test_output">[4]</a>
 
