@@ -21,7 +21,7 @@ We provide 3 configuration files located under <tt>/core/src/main/resources/conf
 • EditDistanceEDA_IT.xml (Italian language)
 
 
-Each of the files contains different instances of the algorithm that can be tested. The structure and values in these configuration files are explained below.
+Each of the files (a file for each of the 3 different supported languages: English, German and Italian) contains different instances of the algorithm that can be tested. The structure and values in these configuration files are explained in the table below.
 
 
 ===Common settings===
