@@ -86,8 +86,15 @@ EditDistanceEDA</tt>
 EditDistanceEDA</tt>
 | <tt>components</tt>
 | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them. 
-These sections are identified through the name of the component provided 
-as value through this XML tag. The available components are: <tt>FixedWeightTokenEditDistance</tt>, <tt>FixedWeightLemmaEditDistance</tt>
+These sections are identified through the name of the component provided as value through this XML tag. 
+At present these components are available:
+
+<ol>
+    <li>FixedWeightTokenEditDistance</li>
+    <li>Green</li>
+    <li>FixedWeightLemmaEditDistance</li>
+</ol>
+
 | N/A
 
 |-
