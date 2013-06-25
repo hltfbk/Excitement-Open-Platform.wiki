@@ -9,6 +9,9 @@ The master branch contains the latest development code.
 In order to commit to the repository, you should request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
 Then, you should follow the policy mentioned below.
 
+## How to Import the Code to the Eclipse IDE and Use it for Development, Building and Running
+@TODO: by WP4
+
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
