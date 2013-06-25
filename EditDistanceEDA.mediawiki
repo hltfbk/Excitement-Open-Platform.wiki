@@ -102,7 +102,13 @@ component.distance.<br />
 FixedWeightTokenEditDistance</tt>
 | <tt>instances</tt>
 | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
-the parameters needed to use this component.
+the parameters needed to use this component. The instances that cab be selected from are:
+
+<ol>
+    <li>token_basic</li>
+    <li>token_wordnet</li>
+</ol>
+
 | 
 
 
@@ -112,7 +118,13 @@ component.distance.<br />
 FixedWeightLemmaEditDistance</tt>
 | <tt>instances</tt>
 | The component computes the distance between two strings using the lemmas and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
-the parameters needed to use this component.
+the parameters needed to use this component. The instances that cab be selected from are:
+
+<ol>
+    <li>lemma_basic</li>
+    <li>lemma_wordnet</li>
+</ol>
+
 | To be able to use this components, the LAP should 
 provide token and lemma annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
 
