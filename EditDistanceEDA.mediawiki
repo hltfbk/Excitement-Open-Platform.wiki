@@ -102,7 +102,7 @@ component.distance.<br />
 FixedWeightTokenEditDistance</tt>
 | <tt>instances</tt>
 | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
-the parameters needed to use this component. The instances that cab be selected from are:
+the parameters needed to use this component. The instance to be used can be one of these two:
 
 <ol>
     <li>token_basic</li>
@@ -118,7 +118,7 @@ component.distance.<br />
 FixedWeightLemmaEditDistance</tt>
 | <tt>instances</tt>
 | The component computes the distance between two strings using the lemmas and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
-the parameters needed to use this component. The instances that cab be selected from are:
+the parameters needed to use this component. The instance to be used can be one of these two:
 
 <ol>
     <li>lemma_basic</li>
