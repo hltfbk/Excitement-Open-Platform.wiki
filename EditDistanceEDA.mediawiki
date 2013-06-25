@@ -91,7 +91,6 @@ At present these components are available:
 
 <ol>
     <li>FixedWeightTokenEditDistance</li>
-    <li>Green</li>
     <li>FixedWeightLemmaEditDistance</li>
 </ol>
 
