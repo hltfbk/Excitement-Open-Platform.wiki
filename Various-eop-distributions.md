@@ -1,1 +1,2 @@
-todo
+{background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |_. Overtime |
+|<. Subscribe email addresses to the eop-users and eop-dev mailing lists + specify the bug triagers and assignees |<. DFKI and FBK |<. June 28, 2013 | in progress |  |
