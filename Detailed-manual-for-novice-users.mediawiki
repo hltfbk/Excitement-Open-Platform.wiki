@@ -61,7 +61,7 @@ mvn package assembly:assembly
 
 == How to Add the Additional Resources ==
 Please download the additional resources either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the EOP resources package (go to the Try it menu and choose EOP Resources) or by using the following direct link:
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/0.8.4/eop-resources.tar-0.8.4.gz
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/0.8.5/eop-resources.tar-0.8.5.gz
 
 The [[EOP Resources package]] includes the [[knowledge resources]], the [[configuration files]], the [[models]], the [[datasets]], the [[databases]], etc. As a novice user, you should not care about them. You may easily download all of them in one package (called eop-resources) and follow the instructions below.
 
