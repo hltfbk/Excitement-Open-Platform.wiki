@@ -153,5 +153,5 @@ provide token and lemma annotations (Currently only TreeTagger provides this for
 
 ===Limitation of the current version===
 
-The current version of the algorithm can use WordNet when English and Italian languages are selected only. For German one should not select wordnet as an instance value.  
+The current version of the algorithm can use WordNet when English and Italian languages are selected only. For German one should not select WordNet as an instance value even thought the instance is available with the German configuration file.  
 
