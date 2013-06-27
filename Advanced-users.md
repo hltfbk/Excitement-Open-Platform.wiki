@@ -20,7 +20,9 @@ The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excite
 
 git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 
-The release branch contains the source code of the latest release (the latest development source code is in the master branch).
+The release branch contains the source code of the latest release (the latest development source code is in the master branch). Then, build the [[EOP]] using the Maven command below:
+
+mvn package assembly:assembly 
 
 In order to get more information about the various EOP distribution types and their intended audience, please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]. 
 
