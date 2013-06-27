@@ -26,7 +26,7 @@ Moreover, the [[Edit Distance | https://github.com/hltfbk/Excitement-Open-Platfo
 == How to Download and Build the EOP ==
 Please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]] in order to obtain more information about the various EOP distribution types and their intended audience: [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]
 
-Actually, we provide three types of the EOP distribution release. The first type of the EOP release is for those users who are not aiming at building the EOP from its source code, but instead directly downloading the binary release. The second one is for those users who are going to build the EOP source code on their own system using Maven. Finally, the third kind of the EOP release is for those users who will only use the Maven artifacts of the EOP available via the FBK artifactory and in future, also from the Maven Central repository.
+One type of the [[EOP]] distribution releases is for those users who are not aiming at building the [[EOP]] from its source code, but instead directly downloading the binary release. Another type is for those users who are going to build the EOP source code on their own system using Maven. Moreover, there's another kind of the EOP release, which is for those users who will only use the Maven artifacts of the EOP available via the FBK artifactory and in future, also from the Maven Central repository.
 
 === Download the EOP Binary Release (No build required) ===
 
@@ -44,6 +44,9 @@ In order to download the full source code of the latest [[EOP]] release, please 
 or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
+
+
+=== Download the Maven Artifacts of the EOP ===
 
 Alternatively, if you need the Maven artifacts of the [[EOP]] releases, you may download them from the [[FBK Maven repository | http://hlt-services4.fbk.eu:8080/artifactory]]:
 
