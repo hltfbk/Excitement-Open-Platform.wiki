@@ -8,3 +8,9 @@ Mailing list moderators are responsible for accepting new subscription requests,
 
 ## Website Admins
 Currently, the website admins are the [[release managers | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F]], who are responsible for generating a new revision of the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] using Maven for each new [[EOP]] release.
+
+## Managing the Other Technical Infrastructure
+
+FBK is currently responsible for managing the Git repositories on Github, the Maven internal repository (i.e. artifactory), Jenkins, and also uploading the artifacts of each major distribution release to the Maven Central repository. 
+
+The person in charge of it will answer the questions like how "I'm not able to clone the repository", "I'm not able to do a pull request", "I can't see the EOP github repository", "How can I add a new resource into Artifactory", "Artifactory seems down and I'm not able to build the EOP project", "maven provides this error when I try to build the project".  "I would change the pom file as ...".  "According to Jenkins my build is unsuccessful and I don't know the reason".
