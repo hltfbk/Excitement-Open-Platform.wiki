@@ -45,7 +45,9 @@ The following figures depict the main git operations of the reported procedure:
 Furthermore, one could find the automatically generated artifacts in the FBK artifactory:
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
 
-Finally, please manually upload the binary release and the eop-resources archive to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/, respectively, and upgrade the website as explained below.
+Finally, please manually upload the binary release and the eop-resources archive to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/, respectively, and upgrade the website as explained below. Also, please update the link in the user manual:
+
+https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-binary-release-no-build-required
 
 # How to Upgrade the EOP Website for a New Release
 
