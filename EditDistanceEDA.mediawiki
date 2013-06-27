@@ -58,8 +58,8 @@ In principle, the EDA is language-independent.
 | <tt>eu.excitementproject.eop.core.<br /> 
 EditDistanceEDA</tt>
 | <tt>modelFile</tt>
-| The name of the model that the EDA learnt from the training data. The model will be used by the EDA to annotate the data of the test data.
-We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
+| The name of the model learnt by the EDA during the training phase. The model will be used by the EDA to annotate the data of the test data.
+We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. if EditDistanceEDA_IT_Model is the name of the model as specified in the configuration file and FixedWeightTokenEditDistance is the component to be used with its basic instance then the saved model will be called: EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
 
 | For training, the model file should <b>NOT</b> exist.
 
