@@ -22,6 +22,8 @@ git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 
 The release branch contains the source code of the latest release (the latest development source code is in the master branch).
 
+In order to get more information about the various EOP distribution types and their intended audience, please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]. 
+
 ## How to Run the System from another program ##
 @TODO: What if one wants to call/use an entailment engine from one's own Java program?
 
