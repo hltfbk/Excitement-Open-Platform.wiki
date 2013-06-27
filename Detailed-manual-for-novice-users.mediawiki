@@ -21,7 +21,7 @@ The software mentioned below should be already installed on your machine:
 === Hardware Requirements ===
 The [[BIUTEE]] EDA is the most hardware resource intensive part of the [[EOP]]. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#system-requirements]].
 
-Moreover, the [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]] (Edit Distance) EDA and the [[TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]  (MaxEntClassification) EDA require [[standard PC hardware]].
+Moreover, the [[Edit Distance | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]] EDA and the [[TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]  (MaxEntClassification) EDA require [[standard PC hardware]].
 
 == How to Download and Build the EOP ==
 Please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]] in order to obtain more information about the various EOP distribution types and their intended audience: [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]
