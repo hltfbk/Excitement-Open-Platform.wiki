@@ -1,3 +1,3 @@
 {background:#ddd}. |_.  |_. [[Users]] |_. [[Developers | https://github.com/hltfbk/Excitement-Open-Platform/wiki/DeveloperUsers]]  |
-|_<. By Using [[Maven | http://maven.apache.org/]] |<. [[Download the EOP Source Code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-source-code]] |<. - |
+|_<. By Using [[Maven | http://maven.apache.org/]] |<. [[Download the EOP Source Code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-source-code]] and [[Build it | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#build-the-eop-source-code]] |<. - |
 |_<. Without Using [[Maven | http://maven.apache.org/]] |<. [[Download the Binary Release | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-binary-release-no-build-required]] |<. - |
