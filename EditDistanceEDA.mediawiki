@@ -107,7 +107,7 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordnet</li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as external resources to compute the edit distance between T and H. 
+<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. 
 
 | 
 
@@ -125,7 +125,7 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordnet</li>
 </ol>
 
-<tt>basic</tt> means that only the lemmas will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as external resources to compute the edit distance between T and H. 
+<tt>basic</tt> means that only the lemmas will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource in conjunction to the lemmas to compute the edit distance between T and H. 
 
 
 | To be able to use this components, the LAP should 
