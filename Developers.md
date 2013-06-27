@@ -11,6 +11,9 @@ In order to get more information about the various EOP distribution types and th
 In order to commit to the repository, you should request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
 Then, you should follow the policy mentioned below.
 
+## Forking the Repository In Order to Commit Your Code
+@TODO: by WP4
+
 ## How to Import the Code to the Eclipse IDE and Use it for Development, Building and Running
 @TODO: by WP4
 
