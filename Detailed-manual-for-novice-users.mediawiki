@@ -21,7 +21,7 @@ The software mentioned below should be already installed on your machine:
 === Hardware Requirements ===
 The [[BIUTEE]] EDA is the most hardware resource intensive part of the [[EOP]]. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#system-requirements]].
 
-Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]  (MaxEntClassification) EDA require [[standard PC hardware]].
+Moreover, the [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]] (Edit Distance) EDA and the [[TIE | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]  (MaxEntClassification) EDA require [[standard PC hardware]].
 
 == How to Download and Build the EOP ==
 Please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]] in order to obtain more information about the various EOP distribution types and their intended audience: [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]
@@ -89,7 +89,7 @@ Once you got the license and GermaNet files, you can install them anywhere you l
 In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms ([[EDA]]s):
 
  * The [[BIUTEE]] EDA
- * [[The EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edits]]  
+ * [[The EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]]  
  * [[The TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]
 
 The EOP needs an XML configuration file, which specifies the chosen [[EDA]], the [[LAP]], the settings, etc. A number of sample configuration files are provided in the [[config]] directory of the EOP source code and release as well as in the [[config-and-results]] directory of the [[eop-resources archive]]. As a novice user, you should not care about the config files. You may use a simple one like the one shown in the commands below. Once you learned the basics, please read [[the advanced users' manual (Supported Entailment Decision Algorithms (EDAs)) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#supported-entailment-decision-algorithms-edas]] to obtain more information about the configuration files.
