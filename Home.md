@@ -17,7 +17,7 @@ Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]]
 ### Quick Links:
 * [[TODO list for the first major distribution release (EOP v1.0.0) | TODO list for the first distribution release]]
 * [[TODO list for the second major distribution release (EOP v1.x.x--v2.0.0) | TODO list for the second distribution release]]
-* [[Various EOP Distributions: Which one Best Suits Me? | Various EOP Distributions]]
+* [[Various EOP Distribution Types: Which one Best Suits Me? | Various EOP Distributions]]
 * [[Frequently Asked Questions]]
 * [[Platform license & license Policy | Platform license]]
 * [[Specifications & Deliverable | Specifications]]
