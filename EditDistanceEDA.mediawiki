@@ -105,9 +105,11 @@ FixedWeightTokenEditDistance</tt>
 the parameters needed to use this component. The instance to be used can be one of these two:
 
 <ol>
-    <li>token_basic</li>
-    <li>token_wordnet</li>
+    <li>basic</li>
+    <li>wordnet</li>
 </ol>
+
+<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as external resources to compute the edit distance between T and H. 
 
 | 
 
@@ -121,9 +123,12 @@ FixedWeightLemmaEditDistance</tt>
 the parameters needed to use this component. The instance to be used can be one of these two:
 
 <ol>
-    <li>lemma_basic</li>
-    <li>lemma_wordnet</li>
+    <li>basic</li>
+    <li>wordnet</li>
 </ol>
+
+<tt>basic</tt> means that only the lemmas will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as external resources to compute the edit distance between T and H. 
+
 
 | To be able to use this components, the LAP should 
 provide token and lemma annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
