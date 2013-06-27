@@ -6,6 +6,8 @@ git clone https://github.com/hltfbk/Excitement-Open-Platform.git
 
 The master branch contains the latest development code. 
 
+In order to get more information about the various EOP distribution types and their intended audience, please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]. 
+
 In order to commit to the repository, you should request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
 Then, you should follow the policy mentioned below.
 
