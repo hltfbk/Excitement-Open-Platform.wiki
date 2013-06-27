@@ -58,11 +58,9 @@ In principle, the EDA is language-independent.
 | <tt>eu.excitementproject.eop.core.<br /> 
 EditDistanceEDA</tt>
 | <tt>modelFile</tt>
-| The location where the trained model is stored. The default location 
-is under <tt>core/src/main/resources/model/</tt>. We use a convention 
-that gives informative names to the models -- they include the name of 
-the EDA used to produce them, the language, and additional information 
-regarding the settings used.
+| The name of the model that the EDA learnt from the training data. The model will be used by the EDA to annotate the data of the test data.
+We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
+
 | For training, the model file should <b>NOT</b> exist.
 
 |-
