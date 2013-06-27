@@ -151,7 +151,7 @@ provide token and lemma annotations (Currently only TreeTagger provides this for
 
 |}
 
-===Specific language settings===
+===Limitation of the current version===
 
-Do adjust the distance computation for a specific language, the user should use the ''wordnet'' value for the ''instances'' property of the distance computation component, and give the path to the desired resource in the corresponding subsection of the configuration file, as described above.
+The current version of the algorithm can use WordNet when the English and Italian languages are selected only. For German one should not select wordnet as an instance value.  
 
