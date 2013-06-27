@@ -25,6 +25,7 @@ Moreover, the [[EDITS]] (Edit Distance) EDA and the [[TIE | https://github.com/h
 
 == How to Download and Build the EOP ==
 Please read this page in order to obtain more information about the various EOP distribution types and their intended audience: [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]
+
 Actually, we provide three types of the EOP distribution release. The first type of the EOP release is for those users who are not aiming at building the EOP from its source code, but instead directly downloading the binary release. The second one is for those users who are going to build the EOP source code on their own system using Maven. Finally, the third kind of the EOP release is for those users who will only use the Maven artifacts of the EOP available via the FBK artifactory and in future, also from the Maven Central repository.
 
 === Download the EOP Binary Release (No build required) ===
