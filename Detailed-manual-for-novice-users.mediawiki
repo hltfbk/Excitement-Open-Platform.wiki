@@ -97,7 +97,7 @@ In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms 
  * [[The EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EditDistanceEDA]]  
  * [[The TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]]
 
-The EOP needs an XML configuration file, which specifies the chosen [[EDA]], the [[LAP]], the settings, etc. A number of sample configuration files are provided in the [[config]] directory of the EOP source code and release as well as in the [[config-and-results]] directory of the [[eop-resources archive]]. As a novice user, you should not care about the config files. You may use a simple one like the one shown in the commands below. Once you learned the basics, please read [[the advanced users' manual (Supported Entailment Decision Algorithms (EDAs)) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#supported-entailment-decision-algorithms-edas]] to obtain more information about the configuration files.
+The EOP needs an XML configuration file, which specifies the chosen [[EDA]], the [[LAP]], the settings, etc. A number of sample configuration files are provided in the [[config]] directory of the EOP source code and release as well as in the [[configuration-files]] directory of the [[eop-resources archive]]. As a novice user, you should not care about the config files. You may use a simple one like the one shown in the commands below. Once you learned the basics, please read [[the advanced users' manual (Supported Entailment Decision Algorithms (EDAs)) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#supported-entailment-decision-algorithms-edas]] to obtain more information about the configuration files.
 
 In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions here:
 [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
@@ -112,10 +112,10 @@ However, if you have downloaded the binary release of the [[EOP]], you should ju
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/ 
- -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml 
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/ 
+ -config eop-resources/configuration-files/EditDistanceEDA_NonLexRes_EN.xml 
  -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" 
- -output eop-resources/output/
+ -output eop-resources/results/
 </source>
 
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment
@@ -132,8 +132,8 @@ NOTE: If you choose to perform only testing, you must ensure that the model spec
 Sample command for training & testing on a single pair:
 
 <source lang="java>
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/
- -config eop-resources/config-and-results/EditDistanceEDA_Wordnet_EN.xml 
+java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/
+ -config eop-resources/configuration-files/EditDistanceEDA_Wordnet_EN.xml 
  -train -trainFile eop-resources/data-set/en_demo_dev.xml
  -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument."
  -output eop-resources/results/
@@ -142,11 +142,11 @@ java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resou
 Sample command for training & testing on a file:
 
 <source lang="java">
- java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/config-and-results/   
- -config eop-resources/config-and-results/EditDistanceEDA_NonLexRes_EN.xml 
+ java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/   
+ -config eop-resources/configuration-files/EditDistanceEDA_NonLexRes_EN.xml 
  -train -trainFile eop-resources/data-set/English_dev.xml 
  -test -testFile eop-resources/data-set/English_test.xml 
- -output eop-resources/output/
+ -output eop-resources/results/
 </source>
 
 An XML file called result.xml will be created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
@@ -167,7 +167,7 @@ mvn -f [path]/pom.xml exec:java -Dexec.mainClass=[Main class name] -Dexec.args="
 
 As an example, the previous demo class example ("Hubble as instrument") can be called identically by the following command: 
 <source lang="java"> 
-mvn -f [project path]/gui/pom.xml exec:java -Dexec.mainClass=eu.excitementproject.eop.gui.Demo -Dexec.args="-dir eop-resources/config-and-results/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -text \"Hubble is a telescope\" -hypothesis \"Hubble is an instrument\" -output ./" 
+mvn -f [project path]/gui/pom.xml exec:java -Dexec.mainClass=eu.excitementproject.eop.gui.Demo -Dexec.args="-dir eop-resources/configuration-files/ -language EN -activatedEDA MaxEntClassificationEDA -resource AllLexRes -text \"Hubble is a telescope\" -hypothesis \"Hubble is an instrument\" -output ./" 
 </source> 
 (Notice that the \" to escape quote mark within -Dargs). 
 
