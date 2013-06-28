@@ -12,7 +12,7 @@ Running <tt>EditDistanceEDA</tt> should not require additional installation or b
 
 ==Configuration File==
 
-We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that you need to set is the path of the models that are always provided with the <tt>eop-resources package</tt>. 
+We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that you need to set is the path of the models that are always provided with the <tt>eop-resources package</tt>. These files are available from the <tt>eop-resources package</tt>:
 
 • EditDistanceEDA_DE.xml (German language)
 
