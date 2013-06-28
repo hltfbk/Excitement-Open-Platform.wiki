@@ -63,6 +63,8 @@ mvn package assembly:assembly
 Please download the additional resources either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the EOP resources package (go to the Try it menu and choose EOP Resources) or by using the following direct link:
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eop-resources/eop-resources.tar/0.8.5/eop-resources.tar-0.8.5.gz
 
+In the next section, you will see where you should put this package in order to run the [[EOP]] properly.
+
 The [[EOP Resources package]] includes the [[knowledge resources]], the [[configuration files]], the [[models]], the [[datasets]], the [[databases]], etc. As a novice user, you should not care about them. You may easily download all of them in one package (called eop-resources) and follow the instructions below.
 
 However, please note that from the license agreements point of view, the [[EOP]] has two kinds of [[knowledge resources]]: the [[GPL-v3-compatible]] ones and the [[GPL-v3-incompatible]] ones. The former is already included in that all-in-one package (called eop-resources), while the latter should be downloaded and installed (as instructed below) by the end user after reading and accepting the corresponding end-user license agreements. More details about the platform license and the license agreements of the knowledge resources is available here:
@@ -103,9 +105,9 @@ In order to run the EOP with the [[BIUTEE]] EDA, please follow the instructions 
 To run the EOP with [[the EDITS (Edit Distance) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edits]] and [[the TIE (MaxEntClassification) EDA | https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA]], please follow the instructions below.
 
 === Run the EOP Using Java on the Command Line ===
-If in the previous steps, you have downloaded the full source code of the [[EOP]] and have built it using Maven, then you should change directory (using the cd command) to the generated directory called target and unpack the created ZIP archive of the EOP binaries there. A new directory with the same name as the release name will be created there, which contains a number of JAR files.
+If in the previous steps, you have downloaded the full source code of the [[EOP]] and have built it using Maven, then you should change directory (using the cd command) to the generated directory called target and unpack the created ZIP archive of the EOP binaries there. A new directory with the same name as the release name will be created there, which contains a number of JAR files. Moreover, put the unpacked eop-resources archive that you have downloaded in the previous section, in the target directory.
 
-However, if you have downloaded the binary release of the [[EOP]], you should just simply unpack that archive. Similarly, a new directory with the same name will be created there, which contains a number of JAR files.
+However, if you have downloaded the binary release of the [[EOP]], you should just simply unpack that archive. Similarly, a new directory with the same name will be created there, which contains a number of JAR files. Moreover, put the unpacked eop-resources archive that you have downloaded in the previous section, next to the release directory.
 
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
