@@ -5,7 +5,7 @@ Notice that technically running <tt>MaxEntClassificationEDA</tt> does not requir
 Here are the configurations you could setup for <tt>MaxEntClassificationEDA</tt>.
 
 ==Configuration File==
-There is a list of pre-defined configuration files which can be found at <tt>/core/src/main/resources/configuration-file/</tt>. Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
+There is a list of pre-defined configuration files which can be found at <tt>/config</tt> and also in the eop-resources archive at <tt>eop-resources/configuration-file/</tt>. Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
 
 ===Common settings===
 
