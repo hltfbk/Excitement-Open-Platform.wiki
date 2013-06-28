@@ -127,7 +127,11 @@ You can choose to do:
 *''file testing'' -- include the options '''-test''' (no argument) and '''-testFile file''', where ''file'' is a test file in RTE3 data format;
 *combination of training and testing (either on a single pair or a file)
 
-NOTE: If you choose to perform only testing, you must ensure that the model specified in the configuration file exists. Alternatively, if you do training, there should be no model with the same name as the one specified in the configuration file, the system will not rewrite existing models.
+NOTE 1: If you choose to perform only testing, you must ensure that the model specified in the configuration file exists. Alternatively, if you do training, there should be no model with the same name as the one specified in the configuration file, the system will not rewrite existing models.
+
+NOTE 2: For the system to find the model files, you should either:
+* run the command from the parent directory of eop-resources
+* replace the (currently relative) path of the model in the configuration file with an absolute path (according to your set-up)
 
 Sample command for training & testing on a single pair:
 
