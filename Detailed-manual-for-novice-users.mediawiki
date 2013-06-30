@@ -116,10 +116,7 @@ However, if you have downloaded the binary release of the [[EOP]], you should ju
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/ 
- -config eop-resources/configuration-files/EditDistanceEDA_NonLexRes_EN.xml 
- -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" 
- -output eop-resources/results/
+java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output eop-resources-1.0.0/results/
 </source>
 
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment
