@@ -74,31 +74,31 @@ MaxEntClassificationEDA</tt>
 | <tt>BagOfWordsScoring</tt>
 | N/A
 | The bag-of-words scoring component. There is no further settings supported.
-| The LAP should include a tokenizer.
+| The LAP should include a tokenizer, e.g., OpenNLPTagger.
 
 |-
 | <tt>BagOfLemmasScoring</tt>
 | N/A
 | The bag-of-lemmas scoring component. There is no further settings supported.
-| The LAP should include a tokenizer and a lemmatizer.
+| The LAP should include a tokenizer and a lemmatizer, e.g., TreeTagger.
 
 |-
 | <tt> BagOfDepsScoring </tt>
 | N/A
 | The bag-of-dependencies (without POS tags) scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
+| The LAP should include syntactic analysis, e.g., MaltParser.
 
 |-
 | <tt> BagOfDepsPosScoring </tt>
 | N/A
 | The bag-of-dependencies (with POS tags) scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
+| The LAP should include syntactic analysis, e.g., MaltParser.
 
 |-
 | <tt> TreeSkeletonScoring </tt>
 | N/A
 | The tree skeleton scoring component. There is no further settings supported.
-| The LAP should include syntactic analysis, i.e., a parser.
+| The LAP should include syntactic analysis, e.g., MaltParser.
 
 |}
 
