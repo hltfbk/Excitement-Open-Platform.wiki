@@ -39,7 +39,7 @@ MaxEntClassificationEDA</tt>.
 | <tt>eu.excitementproject.eop.core.
 MaxEntClassificationEDA</tt>
 | <tt>modelFile</tt>
-| The location where the trained model is stored. The default location is under <tt>./src/main/resources/model/</tt>. The conventional name for a model consists of the EDA name, the settings, and the language flag. For instance, MaxEntClassificationEDAModel_Base+TS_DE means a German model using the bag-of-words similarity, the bag-of-lemmas similarity and the tree skeleton similarity. The default value is usually the same as the configuration file name.
+| The location where the trained model is stored. The default location is under <tt>./src/test/resources/model/</tt>. The conventional name for a model consists of the EDA name, the settings, and the language flag. For instance, MaxEntClassificationEDAModel_Base+TS_DE means a German model using the bag-of-words similarity, the bag-of-lemmas similarity and the tree skeleton similarity. The default value is usually the same as the configuration file name. Note that the path needs to be updated.
 | For training, the model file should <b>NOT</b> exist.
 
 |-
@@ -121,8 +121,8 @@ Notice that the English lexical resources, [[Detailed-manual-for-novice-users#wi
 
 |-
 | <tt>WordnetLexicalResource</tt>
-| <tt>wordNetFilesPath</tt> (deprecated)
-| The path to the location of WordNet. The default value is <tt>./src/main/resources/ontologies/EnglishWordNet-dict/</tt>.
+| <tt>wordNetFilesPath</tt>
+| The path to the location of WordNet. The default value is <tt>/ontologies/EnglishWordNet-dict/</tt>. Note that the path needs to be updated.
 | N/A
 
 |-
@@ -151,8 +151,8 @@ Notice that the English lexical resources, [[Detailed-manual-for-novice-users#wi
 
 |-
 | <tt>VerbOceanLexicalResource</tt>
-| <tt>verbOceanFilePath</tt> (deprecated)
-| The path to the location of WordNet. The default value is <tt>./src/main/resources/VerbOcean/verbocean.unrefined.2004-05-20.txt</tt>.
+| <tt>verbOceanFilePath</tt>
+| The path to the location of WordNet. The default value is <tt>/VerbOcean/verbocean.unrefined.2004-05-20.txt</tt>. Note that the path needs to be updated.
 | N/A
 
 |-
@@ -165,7 +165,7 @@ Notice that the English lexical resources, [[Detailed-manual-for-novice-users#wi
 
 ===Specific settings for German===
 
-Notice that the German lexical resources, [[Detailed-manual-for-novice-users#wiki-How_to_Add_the_Additional_Resources|GermaNet, DistSim, and DerivBase]], need to be properly installed in order to run the following configurations respectively.
+Notice that the German lexical resources, [[Detailed-manual-for-novice-users#wiki-How_to_Add_the_Additional_Resources|GermaNet, DistSim, and DerivBase]], need to be properly installed in order to run the following configurations respectively. In particular, [[Detailed-manual-for-novice-users#wiki-GermaNet|GermaNet]] is not delivered with the EOP resources package. Further settings of the lexical resources can be found [[GermanLexicalResources|here]].
 
 {|
 |-
@@ -183,19 +183,19 @@ Notice that the German lexical resources, [[Detailed-manual-for-novice-users#wik
 |-
 | <tt>BagOfLexesScoring</tt>
 | <tt>GermanDistSim</tt>
-| It indicates the usage of the German distributional similarity resource. There is a separate section for further settings.
+| It indicates the usage of the German distributional similarity resource. Further settings can be found [[GermanLexicalResources#wiki-DEWakDistributional_corecomponentlexicalknowledgedewakdistributionalGermanDistSim|here]].
 | N/A
 
 |-
 | <tt>BagOfLexesScoring</tt>
 | <tt>GermaNetWrapper</tt>
-| It indicates the usage of the GermaNet. The value indicates the relations used, separated by comma. The default value is the relations related to entailment, i.e., <tt>Causes,Entails,Has_Hypernym,Has_Synonym</tt>. There is a separate section for further settings.
-| GermaNet should be properly installed and the path should be correctly specified.
+| It indicates the usage of the GermaNet. The value indicates the relations used, separated by comma. The default value is the relations related to entailment, i.e., <tt>Causes,Entails,Has_Hypernym,Has_Synonym</tt>. Further settings can be found [[GermanLexicalResources#wiki-GermaNetWrapper_corecomponentlexicalknowledgegermanetGermaNetWrapper|here]].
+| [[Detailed-manual-for-novice-users#wiki-GermaNet|GermaNet]] should be properly installed and the path should be correctly specified.
 
 |-
 | <tt>BagOfLexesScoring</tt>
 | <tt>DerivBaseResource</tt>
-| It indicates the usage of the German derivational resource. There is a separate section for further settings.
+| It indicates the usage of the German derivational resource. Further settings can be found [[GermanLexicalResources#wiki-DerivBase_corecomponentlexicalknowledgederivbaseDerivBaseResource|here]].
 | It is only triggered when <tt>withPOS</tt> is turned on.
 
 |}
