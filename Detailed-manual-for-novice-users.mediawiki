@@ -137,21 +137,13 @@ NOTE 2: For the system to find the model files, you should either:
 Sample command for training & testing on a single pair:
 
 <source lang="java>
-java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/
- -config eop-resources/configuration-files/EditDistanceEDA_Wordnet_EN.xml 
- -train -trainFile eop-resources/data-set/en_demo_dev.xml
- -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument."
- -output eop-resources/results/
+java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.0/data-set/English_dev.xml -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument." -output eop-resources-1.0.0/results/
 </source>
 
 Sample command for training & testing on a file:
 
 <source lang="java">
- java -Djava.ext.dirs=EOP-0.8.3/ eu.excitementproject.eop.gui.Demo -dir eop-resources/configuration-files/   
- -config eop-resources/configuration-files/EditDistanceEDA_NonLexRes_EN.xml 
- -train -trainFile eop-resources/data-set/English_dev.xml 
- -test -testFile eop-resources/data-set/English_test.xml 
- -output eop-resources/results/
+ java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.0/data-set/English_dev.xml -test -testFile eop-resources-1.0.0/data-set/English_test.xml -output eop-resources-1.0.0/results/
 </source>
 
 An XML file called result.xml will be created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
