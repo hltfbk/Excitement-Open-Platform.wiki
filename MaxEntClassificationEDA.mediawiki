@@ -39,8 +39,8 @@ MaxEntClassificationEDA</tt>.
 | <tt>eu.excitementproject.eop.core.
 MaxEntClassificationEDA</tt>
 | <tt>modelFile</tt>
-| The location where the trained model is stored. The default location is under <tt>./src/test/resources/model/</tt>. The conventional name for a model consists of the EDA name, the settings, and the language flag. For instance, MaxEntClassificationEDAModel_Base+TS_DE means a German model using the bag-of-words similarity, the bag-of-lemmas similarity and the tree skeleton similarity. The default value is usually the same as the configuration file name. Note that the path needs to be updated.
-| For training, the model file should <b>NOT</b> exist.
+| The location where the trained model is stored. The default location is under <tt>./src/test/resources/model/</tt>. The conventional name for a model consists of the EDA name, the settings, and the language flag. For instance, MaxEntClassificationEDAModel_Base+TS_DE means a German model using the bag-of-words similarity, the bag-of-lemmas similarity and the tree skeleton similarity. The default value is usually the same as the configuration file name.
+| For training, the model file should <b>NOT</b> exist; for testing, the path to the model file should be <b>updated</b> correctly.
 
 |-
 | <tt>eu.excitementproject.eop.core.
@@ -122,8 +122,8 @@ Notice that the English lexical resources, [[Detailed-manual-for-novice-users#wi
 |-
 | <tt>WordnetLexicalResource</tt>
 | <tt>wordNetFilesPath</tt>
-| The path to the location of WordNet. The default value is <tt>/ontologies/EnglishWordNet-dict/</tt>. Note that the path needs to be updated.
-| N/A
+| The path to the location of WordNet. The default value is <tt>/ontologies/EnglishWordNet-dict/</tt>.
+| The path needs to be <b>updated</b>.
 
 |-
 | <tt>WordnetLexicalResource</tt>
@@ -152,8 +152,8 @@ Notice that the English lexical resources, [[Detailed-manual-for-novice-users#wi
 |-
 | <tt>VerbOceanLexicalResource</tt>
 | <tt>verbOceanFilePath</tt>
-| The path to the location of WordNet. The default value is <tt>/VerbOcean/verbocean.unrefined.2004-05-20.txt</tt>. Note that the path needs to be updated.
-| N/A
+| The path to the location of WordNet. The default value is <tt>/VerbOcean/verbocean.unrefined.2004-05-20.txt</tt>.
+| The path needs to be <b>updated</b>.
 
 |-
 | <tt>VerbOceanLexicalResource</tt>
