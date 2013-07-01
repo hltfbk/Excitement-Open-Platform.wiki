@@ -2,7 +2,7 @@ Latest Release: EOP v1.0.0, release on Monday 01.07.2013
 Next Release: EOP v1.0.1, release date: Monday 08.07.2013
 
 
-## EOP Distribution Release v1.0.x
+## EOP Distribution Release v1.0.1
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
