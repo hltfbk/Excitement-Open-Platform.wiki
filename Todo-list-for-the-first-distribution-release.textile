@@ -6,7 +6,7 @@ TODOs for the first version of the EOP distribution (All other TODOs all over th
 The following table lists the items and the responsible ones for that:
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline  |_. Status (open/in progress/closed) |_. Overtime |
-|<. Produce the first major EOP distribution release (v1.0.0) |<. DFKI and FBK |<. June 30, 2013 | in progress |  |
+|<. Produce the first major EOP distribution release (v1.0.0) |<. DFKI and FBK |<. June 30, 2013 | closed |  |
 |<. Update sample commands in the user manual to v1.0.0 |<. DFKI |<. June 30, 2013 | closed |  |
 |<. Test the BIUTEE EDA of the EOP Release Candidate (RC), i.e. v0.8.5, this won't be functional and performance testing, but just to see how the documentation could help install and run from the end-users' perspective |<. Gil, Roberto (and Vivi) |<. June 28, 2013 | in progress | YES |
 |<. Test the EDITS EDA of the EOP Release Candidate (RC), i.e. v0.8.5, this won't be functional and performance testing, but just to see how the documentation could help install and run from the end-users' perspective |<. Rui |<. June 28, 2013 | closed |  |
