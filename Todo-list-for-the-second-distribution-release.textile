@@ -1,20 +1,20 @@
-## EOP Distribution Release v2.0.x
+## EOP Distribution Release v1.0.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
-## EOP Distribution Release v2.2.x
+## EOP Distribution Release v1.2.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
-## EOP Distribution Release v2.4.x
+## EOP Distribution Release v1.4.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
-## EOP Distribution Release v2.6.x
+## EOP Distribution Release v1.6.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
-## EOP Distribution Release v2.8.x
+## EOP Distribution Release v1.8.x
 
 {background:#ddd}. |_. Item |_. Responsibility |_. Deadline |_. Status (open/in progress/done) |_. Overtime |
 
