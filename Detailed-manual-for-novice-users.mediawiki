@@ -1,6 +1,6 @@
 If you need a '''quick user manual''', please read the [[Quick manual for novice users | Quick (15-minutes) manual]]. If you are already familiar with this system, i.e., you are an advanced user, please refer to [[Advanced-users | the advanced users' manual]].
 
-NOTE: As soon as you face any issue, which might be a bug, i.e. a software defect, a feature which is not yet supported or any other problem that is caused due to the lack of clarity in the documentation, etc. please do not hesitate to report the issue by creating a new issue in the [[issue tracking system | https://github.com/hltfbk/Excitement-Open-Platform/issues]].
+'''NOTE: As soon as you face any issue, which might be a bug, i.e. a software defect, a feature which is not yet supported or any other problem that is caused due to the lack of clarity in the documentation, etc. please do not hesitate to report the issue by creating a new issue in the [[issue tracking system | https://github.com/hltfbk/Excitement-Open-Platform/issues]].'''
 
 == Introduction ==
 As regards the EOP system architecture the most important top-level distinction is between the Linguistic Analysis Pipeline ([[LAP]]) and the [[Entailment Core]]. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the [[Entailment Core]] only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the [[LAP]] and the [[Entailment Core]] can be run independently of one another (e.g.,to preprocess all data beforehand).
