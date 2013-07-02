@@ -1,5 +1,7 @@
 Please note that if you are not already familiar with the [[EOP]], then you are definitely at the wrong place! If you need a quick user manual, please read the [[Quick (15-minutes) manual | Quick manual for novice users]]. If you need a detailed user manual please read the [[detailed manual | Detailed-manual-for-novice-users]]. 
 
+'''NOTE: As soon as you face any issue, which might be a bug, i.e. a software defect, a feature which is not yet supported or any other problem that is caused due to the lack of clarity in the documentation, etc. please do not hesitate to report the issue by creating a new issue in the [[issue tracking system | https://github.com/hltfbk/Excitement-Open-Platform/issues]].'''
+
 ***
 
 ## Supported Entailment Decision Algorithms (EDAs):
