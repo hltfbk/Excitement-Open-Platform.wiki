@@ -25,7 +25,7 @@ Table 1: GPL-v3-incompatible ones:
 |<. 5 |<. Lingpipe |<. lib |<. [[http://alias-i.com/lingpipe/web/licensing.html]] <br> "It is not considered to be GPL-v3 compatible but we will very likely adopt the AGPL in the near future. If there is a good reason to move more quickly let me know. I expect within the next 60 days." (Breck Baldwin) |<. - |
 |<. 6 |<. JUnit |<. lib |<. Common Public License |<. - |
 |<. 7 |<. jni-svmlight |<. lib |<. [[http://morphix-nlp.berlios.de/manual/node48.html]] <br>"the code is not GPL. But it is free for research and teaching" (Thorsten Yoachim)" |<. - |
-
+|<. 8 |<. CatVar |<. Resource  |<. According to Mr. Nizar Habash's reply, the license is going to soon change to GPLv-3 compatible. Previous (and current) license: Open Software License version 1.1 (Mutual Termination for Patent Action: This License shall terminate automatically and You may no longer exercise any of the rights granted to You by this License if You file a lawsuit in any court alleging that any OSI Certified open source software that is licensed under any license containing this “Mutual Termination for Patent Action” clause infringes any patent claims that are essential to use that software.) |<. Uninflected words (lemmas) and their categorical (i.e., part-of-speech) variants |
 ----------------------------------------
 
 Table 2: GPL-v3-compatible ones:
@@ -67,5 +67,4 @@ I will certainly not complain if you use JWI in your project, whatever it is, as
 |<. 34 |<. Morph-Adorner |<. lib |<. [[http://morphadorner.northwestern.edu/morphadorner/licenses/]] <br> The principal license for MorphAdorner is the NCSA license. This license is based on the terms of the Expat and modified BSD licenses. It is a lax, permissive non-copyleft free software license, compatible with the GNU GPL. On the other hand, many of the libraries used by MorphAdorner have their own licenses as noted on that page as well: http://morphadorner.northwestern.edu/morphadorner/licenses/#thirdpartylicenses|<. - |
 |<. 35 |<. German DEWac 1k/10k dist sim |<. Resource |<. - |<. Data kept internally in JAR |
 |<. 36 |<. German Derivational Lexical resource |<. Resource |<. - |<. Data kept internally in JAR |
-|<. 37 |<. CatVar |<. Resource  |<. According to Mr. Nizar Habash's reply, the license is going to soon change to GPLv-3 compatible. Previous (and current) license: Open Software License version 1.1 (Mutual Termination for Patent Action: This License shall terminate automatically and You may no longer exercise any of the rights granted to You by this License if You file a lawsuit in any court alleging that any OSI Certified open source software that is licensed under any license containing this “Mutual Termination for Patent Action” clause infringes any patent claims that are essential to use that software.) |<. Uninflected words (lemmas) and their categorical (i.e., part-of-speech) variants |
 ----------------------------------------
