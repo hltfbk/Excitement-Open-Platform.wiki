@@ -47,12 +47,6 @@ or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
 
-Note (Optional): Please note that after downloading either of the above mentioned archives (tar or zip), you will see a long name that is generated automatically by Github. The name is similar to the following, but may be different:
-
-* hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.tar.gz
-* hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.zip
-
-You may simply rename the archives to a more proper and shorter name such as "Excitement-Open-Platform". However, even if you do that, after unpacking the archive you will still get a directory with that long name. You may do the same again, i.e. rename it to "Excitement-Open-Platform".
 
 === Download the Maven Artifacts of the EOP ===
 
@@ -99,7 +93,7 @@ NOTE: If you are using the binary distribution release of the [[EOP]] (i.e. you 
 ==== GermaNet ==== 
 [[ GermaNet | http://www.sfs.uni-tuebingen.de/GermaNet/]] is lexical semantic network for German language. It is quite similar to English WordNet, and can provide various important relations for textual inference in German. However, GermaNet is not a open resource. You have to get a [[license from University of Tuebingen| http://www.sfs.uni-tuebingen.de/GermaNet/licenses.shtml]]. For academic institutes, this can be free. For other purposes, this is not free. 
 
-Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check please check the test class "GermaNetWrapperTest".    
+Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check the test class "GermaNetWrapperTest".    
 
 ==== CatVar ====
 @TODO by BIU
