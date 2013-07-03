@@ -47,6 +47,12 @@ or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
 
+Note (Optional): Please note that after downloading either of the above mentioned archived (tar or zip), you will see a long name that is generated automatically by Github. The name is similar to the following, but may be different:
+
+* hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.tar.gz
+* hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.zip
+
+You may simply rename the archives to a more proper and shorter name such as "Excitement-Open-Platform". However, even if you do that, after unpacking the archive you will still get a directory with that long name. You may do the same again, i.e. rename it to "Excitement-Open-Platform".
 
 === Download the Maven Artifacts of the EOP ===
 
