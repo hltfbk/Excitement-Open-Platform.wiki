@@ -47,7 +47,7 @@ or
 
 [[https://github.com/hltfbk/Excitement-Open-Platform/zipball/release (zip archive) | https://github.com/hltfbk/Excitement-Open-Platform/zipball/release]]
 
-Note (Optional): Please note that after downloading either of the above mentioned archived (tar or zip), you will see a long name that is generated automatically by Github. The name is similar to the following, but may be different:
+Note (Optional): Please note that after downloading either of the above mentioned archives (tar or zip), you will see a long name that is generated automatically by Github. The name is similar to the following, but may be different:
 
 * hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.tar.gz
 * hltfbk-Excitement-Open-Platform-v1.0.0-10-gc99dab01a8bb1b1e7161af7ad9dd3f35e5901044.zip
