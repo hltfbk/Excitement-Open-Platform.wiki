@@ -95,6 +95,9 @@ NOTE: If you are using the binary distribution release of the [[EOP]] (i.e. you 
 
 Once you got the license and GermaNet files, you can install them anywhere you like. The only information needed by EOP GermaNet access is the path to this installation. GermaNet is accessed from EOP by the class GermaNetWrapper. It needs the path to Germanet XML files (e.g. [path]/GN_V70_XML/). The path can be passed to the class via its constructor, or via a configuration. To see those two examples, please check please check the test class "GermaNetWrapperTest".    
 
+==== CatVar ====
+@TODO by BIU
+
 == How to Run the EOP ==
 
 In its current situation, the [[EOP]] supports 3 Entailment Decision Algorithms ([[EDA]]s):
