@@ -2,12 +2,12 @@
 content of H into the content of T. Mappings are performed as sequences of editing
 operations (i.e. insertion, deletion, substitution of text portions) needed to transform T
 into H, where each edit operation has a cost associated with it. Different costs mean different distance functions. These are the most commonly used:
- 
-Levenshtein or edit distance [Levenshtein 1965]: allows insertions, deletions and substitutions. In the simplified definition, all the operations cost 1. This can be rephrased as the minimal number of insertions, deletions and substitutions to make two strings equal. The distance is symmetric.
 
-Hamming distance[Sankoff and Kruskal 1983]: allows only substitutions, which cost 1. The distance is symmetric.
+• Levenshtein or edit distance [Levenshtein 1965]: allows insertions, deletions and substitutions. In the simplified definition, all the operations cost 1. This can be rephrased as the minimal number of insertions, deletions and substitutions to make two strings equal. The distance is symmetric.
 
-Episode distance[Das et al. 1997]: allows only insertions which cost 1. This distance is not symmetric.
+• Hamming distance[Sankoff and Kruskal 1983]: allows only substitutions, which cost 1. The distance is symmetric.
+
+• Episode distance[Das et al. 1997]: allows only insertions which cost 1. This distance is not symmetric.
 
 
 EditDistanceEDA uses the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. In the current release of the platform these distance components are available:
