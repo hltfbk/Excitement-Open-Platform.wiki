@@ -105,6 +105,7 @@ the parameters needed to use this component. The instance to be used can be one 
 <ol>
     <li>basic</li>
     <li>wordnet</li>
+    <li>wikipedia</li>
 </ol>
 
 <tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. 
