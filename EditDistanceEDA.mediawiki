@@ -108,7 +108,7 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wikipedia</li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. 
+<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. Use <tt>wordnet</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
 
 | 
 
@@ -124,9 +124,10 @@ the parameters needed to use this component. The instance to be used can be one 
 <ol>
     <li>basic</li>
     <li>wordnet</li>
+    <li>wikipedia</li>
 </ol>
 
-<tt>basic</tt> means that only the lemmas will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource in conjunction to the lemmas to compute the edit distance between T and H. 
+<tt>basic</tt> means that only the lemmas will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource in conjunction to the lemmas to compute the edit distance between T and H. Use <tt>wordnet</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia.
 
 
 | To be able to use this components, the LAP should 
