@@ -2,7 +2,7 @@
 
 There are several Linguistic annotation pipelines (LAPs) that runs TreeTagger to get annotations. However, due to the license incompatibility, TreeTagger cannot be shipped with EXCITEMENT platform. TreeTagger has its [[own licence|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence]] that only permits research and evaluation uses. It requires its users to agree the TreeTagger license, and download the needed files from [[TreeTagger homepage|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/]]. Also, it has to be installed in a specific manner, to be used by the EXCITEMENT platform. 
 
-It sounds like a dounting task, but it is really easy to install TreeTagger; once you agree and follow the TreeTagger license. This document explains how this can be easily done by end-users with a helper script. 
+It sounds like a daunting task, but it is really easy to install TreeTagger; once you agree and follow the TreeTagger license. This document explains how this can be easily done by end-users with a helper script. 
 
 # Installation steps 
 
