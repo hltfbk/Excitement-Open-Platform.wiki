@@ -1,19 +1,12 @@
 # About using the TreeTagger 
 
-There are several Linguistic annotation pipelines (LAPs) that runs TreeTagger to get annotations. However, due to the license incompatibility, TreeTagger is not shipped with EXCITEMENT project. 
+There are several Linguistic annotation pipelines (LAPs) that runs TreeTagger to get annotations. However, due to the license incompatibility, TreeTagger cannot be shipped with EXCITEMENT platform. TreeTagger has its [[own licence|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence]] that only permits research and evaluation uses. It requires its users to agree the TreeTagger license, and download the needed files from [[TreeTagger homepage|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/]]. Also, it has to be installed in a specific manner, to be used by the EXCITEMENT platform. 
 
-To use TreeTagger binaries and models, each user should do the following.  
-
-1. Read and agree on the TreeTagger license. 
-
-2. Download and install TreeTagger binariy and models. 
-
-This document explains how this can be done easily for the end users. 
+This document explains how this can be easily done by end-users.
 
 # Installation steps 
 
-Here we provide the script for the users who wants to install Tree Tagger. The script will help you to do step 2) of the above. Since EXCITEMENT access TreeTagger with DKPro library, you have to install
-it in a specific way. 
+EOP provides a script for the users who wants to install Tree Tagger. The script will help you to visit TreeTagger license, download TreeTagger files and install them as Maven modules. 
 
 ### Prerequisite: You need "Ant" make tool. 
 If it is not installed in your system (try > "ant" in your command line), you can get it from Ant homepage. (http://ant.apache.org/)   
