@@ -37,7 +37,7 @@ You may use these external tutorials for defining environment variables [[in Win
 === Running Scenarios ===
 BIUTEE can be run via two interfaces:
 # <a name="interface_eop">EOP Interface</a>, accessing LAP and EDA. Currently this entire interface is provided via the class <tt>'''eu.excitementproject.eop.biutee.rteflow.systems.excitement.BiuteeMain'''</tt>, and uses the configuration file <tt>$BIUTEE/workdir/biutee.xml</tt>.
-# <a name="interface_legacy">Legacy Interface</a>, accessing proprietary classes for preprocessing, training and testing. These use the configuration file <tt>$BIUTEE/workdir/biutee_legacy.xml</tt> (which has the same content as <tt>$BIUTEE/workdir/biutee.xml</tt>, only with a slightly different structure, mroe details [[BIUTEE#configuration-file|here]]).
+# <a name="interface_legacy">Legacy Interface</a>, accessing proprietary classes for preprocessing, training and testing. These use the configuration file <tt>$BIUTEE/workdir/biutee_legacy.xml</tt> (which has the same content as <tt>$BIUTEE/workdir/biutee.xml</tt>, only with a slightly different structure, more details [[BIUTEE#configuration-file|here]]).
 	
 BIUTEE can be run on these kinds of input:
 # <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the most kind of input, if you are not sure what to use - use this kind.
