@@ -59,6 +59,10 @@ Alternatively, if you need the Maven artifacts of the [[EOP]] releases, you may 
 === Build the EOP Source Code ===
 After downloading the source code of the latest [[EOP]] release from the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]], [[unpack the tar.gz archive]] in a directory (let's assume the path of that directory is $EOP), open a terminal (i.e. shell or command line) and change directory to $EOP using the cd command. Then, build the [[EOP]] using the Maven command below:
 
+mvn -Dmaven.test.skip=true package assembly:assembly
+
+NOTE: Building the EOP with the above mentioned command skips the tests to reduce the build-time. However, if you would like to avoid this, please run the following command instead:
+
 mvn package assembly:assembly
 
 == How to Add the Additional Resources ==
