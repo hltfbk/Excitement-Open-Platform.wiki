@@ -1,8 +1,7 @@
 # About using the TreeTagger 
+There are several Linguistic annotation pipelines (LAPs) that runs TreeTagger to get annotations. However, due to the license incompatibility, TreeTagger cannot be shipped with EXCITEMENT platform. TreeTagger has its [[own licence|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence]]. It requires its users to agree the TreeTagger license, and download the needed files from [[TreeTagger homepage|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/]]. Also, it has to be installed in a specific manner, to be used by the EXCITEMENT platform. 
 
-There are several Linguistic annotation pipelines (LAPs) that runs TreeTagger to get annotations. However, due to the license incompatibility, TreeTagger cannot be shipped with EXCITEMENT platform. TreeTagger has its [[own licence|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence]] that only permits research and evaluation uses. It requires its users to agree the TreeTagger license, and download the needed files from [[TreeTagger homepage|http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/]]. Also, it has to be installed in a specific manner, to be used by the EXCITEMENT platform. 
-
-It sounds like a daunting task, but it is really easy to install TreeTagger for EXCITEMENT; that is, once you agree and follow the TreeTagger license. 
+It sounds like a daunting task, but it is rather easy to install TreeTagger for EXCITEMENT; that is, once you agree and follow the TreeTagger license. 
 
 # Installation steps 
 
@@ -15,12 +14,16 @@ If it is not installed in your system (try > "ant" in your command line), you ca
 Within the source trunk, move to `/lap/src/scripts/treetagger/`. It has a README (this document) and an Ant build script (`build.xml`). The script is provided by DKPro. (Thanks! DKPro project members!) 
 
 ### Run ant script in the directory
-Run the ant maker like followings:  
+Run Ant like followings:  
 `> ant local-maven`
-This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (on your computer, only). It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
+The script will first opens and let user to visit and read the TreeTagger license. The script will not proceed, unless you read and agree to TreeTagger license. 
+
+Once the user confirms the agreement, the script will download and wrap the binary files and models as Maven modules, and install it on your local Maven repository. It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
+
+Once the script finishes successfuly, maven modules are now installed in the users local computer. The script will show you one more warning, after the successful installation. As the warning suggests, you cannot redistribute any of the generated Maven modules --- since it contains TreeTagger binaries and modules. They are strictly for your personal uses.  
 
 ### Edit `/lap/pom.xml` 
-Finally, we need to tell Maven where to find the binaries and models. This can be done by adding Maven dependencies. The pom file already have the dependency written, but they are commented out on the upstream code. Find 
+Finally, we need to tell Maven where to find TreeTagger binaries and models. This can be done by adding Maven dependencies. The pom file already have the dependency written, but they are commented out on the upstream code. Find 
 `<!-- Tree tagger related dependencies -->` 
 and un-comment the affected artifacts. They are four maven artifacts. Tree tagger binary itself, German, English and Italian models. It would look like the followings: 
 
