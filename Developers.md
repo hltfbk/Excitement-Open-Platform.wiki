@@ -93,3 +93,6 @@ In both cases, contacting an administrator as soon as possible and declare your 
 
 ##  How to add a new Entailment Decision Algorithm (EDA)?
 @TODO: How to add new algorithms to the existing ones
+
+##  How to use EOP as a library and make my code to use the EDAs
+@TODO
