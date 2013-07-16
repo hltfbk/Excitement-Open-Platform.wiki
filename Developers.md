@@ -40,7 +40,7 @@ Step 5: Pushes commits to your remote repository stored on GitHub:
      <li> git push origin master </li>
    </ul>
 
-Step 6: If you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
+Step 6: When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
 ## Jenkins, the continuous integration tool
