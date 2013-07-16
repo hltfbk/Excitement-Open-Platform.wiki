@@ -27,21 +27,21 @@ These are the steps that a developer has to follow to gives their contribution:
 Step 1: Fork the "Excitement Open Platform" repository; that will create a copy (your own copy) of the EOP repository. From the EOP web page: https://github.com/hltfbk/Excitement-Open-Platform, click the fork button.
 
 Step 2: Clone your fork (i.e. making a copy of your fork and downloading the code)
-   mkdir excitement_open_platform-git
-   cd excitement_open_platform-git
-   git clone git@github.com:user_name/Excitement-Open-Platform.git
+   <li> mkdir excitement_open_platform-git </li>
+   <li> cd excitement_open_platform-git </li>
+   <li> git clone git@github.com:user_name/Excitement-Open-Platform.git </li>
 
 where user_name is developer's user name on GitHub.
 
 Step 3: Configure remotes (When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream):
-   git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git
+   <li> git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git </li>
 
 Step 4: If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
-   git fetch upstream (Getting changes from the original repo)
-   git merge upstream/master (Merges changes fetched into your working files)
+   <li> git fetch upstream (Getting changes from the original repo) </li>
+   <li> git merge upstream/master (Merges changes fetched into your working files) </li>
 
 Step 5: Pushes commits to your remote repository stored on GitHub:
-   git push origin master
+   <li> git push origin master </li>
 
 Step 6: If you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
