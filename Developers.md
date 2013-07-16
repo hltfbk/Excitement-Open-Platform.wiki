@@ -49,9 +49,9 @@ In the previous section we have seen that, after a pull request made by a develo
 
 
 
-## How to Import the Code to the Eclipse IDE and Use it for Development, Building and Running
+## Using Eclipse IDE with the EOP code
 
-The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that m2e eclipse is already installed.
+The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that both Eclipse and the m2e plugin are already installed. The platform has been tested with Eclipse Juno (http://www.eclipse.org/juno/) whereas these are the steps to follow to import the EOP project into Eclipse:
 
    <ul>
       <li> From the File menu in Eclipse select import </li>
@@ -60,6 +60,9 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
       <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
       <li> Click the finish button </li>
    </ul>
+
+
+
 
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
