@@ -1,23 +1,12 @@
 ## EOP repository structure
 
-EOP GitHub repository has got three branches: the release branch is the branch containing the code that is supposed to be in a production-ready state whereas the master branch is the main branch containing the code to be incorporated into the next release.
+The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the [[Git]] [[revision control system]]. The EOP GitHub repository consists of two main branches: the release branch is the branch containing the code that is supposed to be in a production-ready state whereas the master branch is the main branch containing the code to be incorporated into the next release.
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/EOP_Repository.jpg?login=amirhmoin&token=4f88de5aad351a42e2faee9081705f46)
 
-When the source code in the master branch reaches a stable point and is ready to be released, all of the changes are merged back into release.
+When the source code in the master branch reaches a stable point and is ready to be released, all of the changes are merged back into release. Developers, to commit to the repository, have to request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
+Then, they can start working with the EOP code following the steps reported below and following the policy always mentioned in the rest of this document.
 
-## The Revision Control System (Source Code Repository)
-
-The [[EOP]] source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the [[Git]] [[revision control system]]. To download the source code, please use a Git client and clone the repository using the command below:
-
-git clone https://github.com/hltfbk/Excitement-Open-Platform.git
-
-The master branch contains the latest development code. 
-
-In order to get more information about the various EOP distribution types and their intended audience, please read [[this page | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Various-eop-distributions]]. 
-
-In order to commit to the repository, you should request write access permission by contacting the [[EOP]] developers via this mailing list: eop-dev@googlegroups.com
-Then, you should follow the policy mentioned below.
 
 ## How to contribute to the EOP code
 
