@@ -123,7 +123,7 @@ In both cases, contacting an administrator as soon as possible and declare your 
 
 ## Supported Entailment Decision Algorithms (EDAs):
 * 1. [[The BIUTEE EDA | BIUTEE]]
-* 2. [[EditDistance EDA | EditDistanceEDA]]
+* 2. [[Edit Distance EDA | EditDistanceEDA]]
 * 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ## Lexical Resources:
