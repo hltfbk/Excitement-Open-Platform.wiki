@@ -55,7 +55,16 @@ Step 6: If you want to contribute to the original fork (i.e. EOP repository), yo
 
 
 ## How to Import the Code to the Eclipse IDE and Use it for Development, Building and Running
-@TODO: by WP4
+
+The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that m2e eclipse is already installed.
+
+   <ul>
+      <li> From the File menu in Eclipse select import </li>
+      <li> Select Maven and then Exiting Maven Project </li>
+      <li> Click the next button </li>
+      <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
+      <li> Click the finish button </li>
+   <ul>
 
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
