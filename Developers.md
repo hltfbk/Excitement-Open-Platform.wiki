@@ -23,6 +23,18 @@ Excitement open platform has various sub projects (sub-modules of Maven). For ex
 You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _LAP_, and _common_ (CLC). 
 
 
+### CLC (Core, LAP and Common): the core sub-modules  
+CLC is the heart of EOP. Classes in CLC can be utilized by any code within Excitement open platform. 
+
+- Common: interfaces and common data types
+- Core: Excitement components 
+- LAP: LAP (linguistic annotation pipeline) codes 
+
+For a code to be included in CLC, it has to be _general_. This can be further broken into _naturally general_ and _practically general_. By "naturally general", it means that we need the code, and the platform will not work without the code (e.g. operating system utilities, common data structures). By "practically general", it means that the code is actually used by some components (components + EDAs), and can be used by other components, too. For example, the policy does not permit codes that "might be" useful in the future to be included in CLC (it is not practically general).  
+
+This might sound complicated :-) But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
+
+
 ## How to contribute to the EOP code
 
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). The developers work on their local copy of the software and then push their local commit to their own repository on GitHub. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
@@ -88,16 +100,6 @@ Excitement Open Platform has a clear goal policy on inclusion of a code in the E
 
 Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
 
-### CLC (Core, LAP and Common): the core sub-modules  
-CLC is the heart of EOP. Classes in CLC can be utilized by any code within Excitement open platform. 
-
-- Common: interfaces and common data types
-- Core: Excitement components 
-- LAP: LAP (linguistic annotation pipeline) codes 
-
-For a code to be included in CLC, it has to be _general_. This can be further broken into _naturally general_ and _practically general_. By "naturally general", it means that we need the code, and the platform will not work without the code (e.g. operating system utilities, common data structures). By "practically general", it means that the code is actually used by some components (components + EDAs), and can be used by other components, too. For example, the policy does not permit codes that "might be" useful in the future to be included in CLC (it is not practically general).  
-
-This might sound complicated :-) But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
 
 ### Administrators 
 Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
