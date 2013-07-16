@@ -54,6 +54,12 @@ Step 5: Pushes commits to your remote repository stored on GitHub:
 Step 6: If you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
+## Jenkins, the continuous integration tool
+
+In the previous section we have seen that, after a pull request made by a developer, the maintainer has to check  the request before merging it. Jenkins, the continuous integration tool we have adopted, monitors both the master branch in the official repository as well as the server-side copy of the developers. As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure Jenkins notifies the maintainer and the developers’ team. A developer before doing a pull request should check the report prepared by Jenkins for they server-side copies. Jenkins is available at this address: http://hlt-services4.fbk.eu:8080/jenkins/.
+
+
+
 ## How to Import the Code to the Eclipse IDE and Use it for Development, Building and Running
 
 The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that m2e eclipse is already installed.
