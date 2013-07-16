@@ -64,7 +64,7 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
       <li> Click the next button </li>
       <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
       <li> Click the finish button </li>
-   <ul>
+   </ul>
 
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
