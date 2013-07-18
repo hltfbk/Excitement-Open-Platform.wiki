@@ -5,6 +5,8 @@ As shown in the picture below, the EOP repository contains two main branches, na
 
 For each new distribution release, release managers should first follow the procedure mentioned below and then upgrade the EOP website as explained on this page.
 
+Also, please note that the paths in the config files (available in the config dirctory) should be updated to the new release version.
+
 # The Procedure
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually) . At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
@@ -45,7 +47,7 @@ The following figures depict the main git operations of the reported procedure:
 Furthermore, one could find the automatically generated artifacts in the FBK artifactory:
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
 
-Finally, please manually upload the binary release and the eop-resources archive to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
+Finally, please manually upload the binary release and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
 
 Also, please update the links in the user manual:
 
