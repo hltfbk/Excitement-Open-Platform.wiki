@@ -6,7 +6,7 @@ Please note that if you are not already familiar with the [[EOP]], then you are 
 
 ## Supported Entailment Decision Algorithms (EDAs):
 * 1. [[The BIUTEE EDA | BIUTEE]]
-* 2. [[EditDistance EDA | EditDistanceEDA]]
+* 2. [[EditDistance EDA | Edit Distance EDA]]
 * 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ## Lexical Resources:
