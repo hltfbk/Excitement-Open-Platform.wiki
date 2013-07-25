@@ -1,10 +1,9 @@
 # Documentation
 * Every class / interface / enum should include a main comment in its beginning, describing:
-
-1. the purpose of the class
-2. its contents
-3. its usage
-4. and how it is related to other classes.
+   1. the purpose of the class
+   2. its contents
+   3. its usage
+   4. and how it is related to other classes.
 
 * The main comment should include also the author name and the date when the class was created first.
 
