@@ -113,7 +113,7 @@ excitement.BiuteeMain'''
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.
 rtepairs.RTEPairsPreProcessor''' 
--Dexec.args="biutee_legacy.xml"</tt></poem>
+-Dexec.args="biutee_legacy.xml train"</tt></poem>
 | <a href="#preprocess_output">[1]</a>
 
 |-
@@ -124,7 +124,7 @@ rtepairs.RTEPairsPreProcessor'''
 -Dexec.mainClass=
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.rtepairs.
-RTEPairsMultiThreadTrainer''' 
+RTEPairsETETrainer''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#training_output">[2]</a>
 
@@ -148,7 +148,7 @@ preprocess.RTESumPreProcessor'''
 -Dexec.mainClass=
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.
-rtesum.RTESumTrainer''' 
+rtesum.RTESumETETrainer''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#training_output">[2]</a>
 
@@ -183,7 +183,7 @@ excitement.BiuteeMain'''
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.
 rtepairs.RTEPairsPreProcessor''' 
--Dexec.args="biutee_legacy.xml"</tt></poem>
+-Dexec.args="biutee_legacy.xml test"</tt></poem>
 | <a href="#preprocess_output">[1]</a>
 
 |-
@@ -194,7 +194,7 @@ rtepairs.RTEPairsPreProcessor'''
 -Dexec.mainClass=
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.rtepairs.
-RTEPairsMultiThreadTester''' 
+RTEPairsETETester''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#test_output">[4]</a>
 
@@ -218,7 +218,7 @@ preprocess.RTESumPreProcessor'''
 -Dexec.mainClass=
 '''eu.excitementproject.eop.
 biutee.rteflow.systems.
-rtesum.RTESumTrainer''' 
+rtesum.RteSumETETester''' 
 -Dexec.args="biutee_legacy.xml"</tt></poem>
 | <a href="#test_output">[4]</a>
 
