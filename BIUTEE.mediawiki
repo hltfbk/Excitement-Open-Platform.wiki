@@ -253,26 +253,56 @@ Most values in the configuration file can stay exactly as provided. We bring her
 
 |-
 | <tt>rte_pairs_preprocess</tt>
-| <tt>dataset</tt>
-| Path to a <a href="#input_pairs">pairs</a> dataset XML.
-* Note that this value is used both for training and testing: for training, preprocess the training data, and for testing, preprocess the test data.
+| <tt>training_data</tt>
+| Path to a <a href="#input_pairs">pairs</a> dataset XML, for training data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>training_data_annotated</tt>
+| true/false - indicates whether the training dataset is annotated (has gold-standard annotations).<BR>
+Must be true for training.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>training_serialization_filename</tt>
+| Path to a file where preprocessing output will be written to, for training data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_data</tt>
+| Path to a <a href="#input_pairs">pairs</a> dataset XML, for test data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_data_annotated</tt>
+| true/false - indicates whether the training dataset is annotated (has gold-standard annotations).<BR>
+If the dataset is annotated, the system will output the test accuracy at the end of the test.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_serialization_filename</tt>
+| Path to a file where preprocessing output will be written to, for test data.
 
 |-
 | <tt>rte_sum_preprocess</tt>
-| <tt>dataset</tt>
-| Path to a <a href="#input_sum">sum</a> dataset folder.
-* Note that this value is used both for training and testing: for training, preprocess the training data, and for testing, preprocess the test data.
+| <tt>training_data</tt>
+| Path to a training <a href="#input_sum">sum</a> dataset folder.
 
 |-
-| <tt>rte_pairs_preprocess</tt>, <tt>rte_sum_preprocess</tt>
-| <tt>serialization_filename</tt>
-| Path to a file where preprocessing output will be written to.
+| <tt>rte_sum_preprocess</tt>
+| <tt>serialized_training_data</tt>
+| Path to a file where preprocessing output (of the training data) will be written to.
 
 |-
-| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
-| <tt>serialization_filename</tt>
-| Path to a preprocessed file.
-* This file may hold either preprocessed training data or preprocessed test data. After preprocessing training data, a training class must be called over this file. And after preprocessing test data, a test class must be called over this file.
+| <tt>rte_sum_preprocess</tt>
+| <tt>test_data</tt>
+| Path to a test <a href="#input_sum">sum</a> dataset folder.
+
+|-
+| <tt>rte_sum_preprocess</tt>
+| <tt>serialized_test_data</tt>
+| Path to a file where preprocessing output (of the test data) will be written to.
+
 
 |-
 | <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
