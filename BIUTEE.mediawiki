@@ -24,7 +24,7 @@ Downloading and installing DB-based resources is specified [[BIUTEE#db-based-kno
 == How to Run BIUTEE ==
 
 === Defining Environment Variables ===
-Please create an environment variable called DATA and set it to the path of the data directory in the [[BIUTEE Environment]]. On Debian and Ubuntu GNU/Linux you could do it using the command below (your-path is the path of the data directory in the [[BIUTEE Environment]]):
+Please create an environment variable called DATA and set it to the path of the data directory in the [[BIUTEE Environment]]. On UNIX system using ''bash'' shell, you could do it using the command below (your-path is the path of the data directory in the [[BIUTEE Environment]]):
 
 export DATA="your-path"
 
