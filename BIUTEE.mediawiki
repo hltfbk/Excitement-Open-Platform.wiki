@@ -296,6 +296,16 @@ If the dataset is annotated, the system will output the test accuracy at the end
 * Note that this parameter is used for both training and test.
 
 |-
+| <tt>rte_pairs_train_and_test</tt>
+| <tt>serialized_training_data</tt>
+| Path to the file where preprocessing output (of the training data) was written to.
+
+|-
+| <tt>rte_pairs_train_and_test</tt>
+| <tt>serialized_test_data</tt>
+| Path to the file where preprocessing output (of the test data) was written to.
+
+|-
 | <tt>rte_sum_train_and_test</tt>
 | <tt>training_data</tt>
 | Path to the training <a href="#input_sum">sum</a> dataset folder.
@@ -303,7 +313,7 @@ If the dataset is annotated, the system will output the test accuracy at the end
 |-
 | <tt>rte_sum_train_and_test</tt>
 | <tt>serialized_training_data</tt>
-| Path to the file where preprocessing output (of the training data) was be written to.
+| Path to the file where preprocessing output (of the training data) was written to.
 
 |-
 | <tt>rte_sum_train_and_test</tt>
@@ -313,7 +323,7 @@ If the dataset is annotated, the system will output the test accuracy at the end
 |-
 | <tt>rte_sum_train_and_test</tt>
 | <tt>serialized_test_data</tt>
-| Path to the file where preprocessing output (of the test data) was be written to.
+| Path to the file where preprocessing output (of the test data) was written to.
 
 
 |-
