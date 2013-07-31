@@ -7,7 +7,7 @@ This page describes the general coding standard for EXCITEMENT open platform cod
    3. its usage
    4. and how it is related to other classes.
 
-* The main comment should include also the author name and the date when the class was created first.
+* The main comment should include also the author name (first name and surname, with no abbreviations) and the date when the class was created first.
 
 * Each method must be paired with a comment describing its purpose, usage, parameters, return value. In particular, the comment must make explicit as any policies on its use beyond its type signature.
 
