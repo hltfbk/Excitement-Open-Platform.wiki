@@ -145,7 +145,7 @@ To be able to use this components, the LAP should provide token,lemma and part-o
 
 
 |-
-| <tt>basic / wordnet</tt>
+| <tt>basic / wordnet / wikipedia</tt>
 | <tt>stopWordRemoval</tt>
 | Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not
 | 
@@ -155,6 +155,14 @@ To be able to use this components, the LAP should provide token,lemma and part-o
 | <tt>path</tt>
 | The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[Italian Lexical Resources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]]
 |
+
+
+|-
+| <tt>wikipedia</tt>
+| <tt>path</tt>
+| The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used.
+|
+
 
 |-
 | <tt>weights</tt>
