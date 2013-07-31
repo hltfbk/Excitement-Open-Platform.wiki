@@ -10,7 +10,7 @@ into H, where each edit operation has a cost associated with it. Different costs
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
 
-Two different EDAs are available with the current release of the software: EditDistanceEDA and EditDistancePOSEDA. Basically EditDistanceEDA uses the weight of the edit distace operations as specified in its configuration file. In contrast EditDistancePSOEDA calculates the weights automatically by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948.
+Two different EDAs are available with the current release of the software: EditDistanceEDA and EditDistancePOSEDA. Basically EditDistanceEDA uses the weights of the edit distace operations as specified in its configuration file. In contrast EditDistancePSOEDA calculates the weights automatically by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948.
 
 Both EditDistanceEDA and EditDistancePSOEDA uses the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. The available components are:
 
@@ -18,7 +18,7 @@ Both EditDistanceEDA and EditDistancePSOEDA uses the calculation made by the dis
 
 • FixedWeightLemmaEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
-Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt>.
+Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance the lemma of the tokens is required too. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> .
 
 ==Configuration File==
 
@@ -53,8 +53,7 @@ Each of the files (a file for each of the 3 different supported languages: Engli
 |-
 | <tt>PlatformConfiguration</tt>
 | <tt>language</tt>
-| For the moment, <tt>EditDistanceEDA</tt> supports English (<tt>EN</tt>), 
-German (<tt>DE</tt>), and Italian (<tt>IT</tt>). 
+| For the moment, <tt>EditDistanceEDA</tt> as well as <tt>EditDistancePSOEDA</tt> support English (<tt>EN</tt>), German (<tt>DE</tt>), and Italian (<tt>IT</tt>). 
 In principle, the EDA is language-independent.
 | N/A
 
@@ -94,7 +93,7 @@ We use a convention that gives informative names to the models -- they include t
 [EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>measure</tt>
 | The measure to be optimized: accuracy, f1
-| 
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
@@ -117,64 +116,64 @@ These components are available:
 EditDistanceEDA</tt>
 | <tt>weights</tt>
 | These are real valued weights for each string edit operation, used by the distance computation component.
-| 
+| N/A
 
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>maxIteration</tt>
-| max number of iteration of PSO.
-|
+| The max number of iteration of PSO. 
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>errorTolerance</tt>
 | When the error tollerance is satisfied, PSO stops.
-|
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>maxIterationWithoutChanges</tt>
-| PSO stops when the max number of iteration without any changes in the result is reached. 
-|
+| PSO stops when the max number of iteration is reached that is without any changes in the results.
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>swarmSize</tt>
-| The swarm number of particles.
-|
+| The swarm size (i.e. the number of particles).
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>processors</tt>
 | The number of processors to be used to run PSO.
-|
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>deleteValuesRange</tt>
-| range of values of the delete edit distance operation that PSO can select a value from.
-|
+| The range of values of the delete edit distance operation that PSO has to select a value from.
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>insertValuesRange</tt>
-| range of values of the insert edit distance operation that PSO can select a value from.
-|
+| range of values of the insert edit distance operation that PSO has to select a value from.
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>substituteValuesRange</tt>
-| range of values of the substitute edit distance operation that PSO can select a value from 
-|
+| range of values of the substitute edit distance operation that PSO has to select a value from 
+| N/A
 
 
 |-
@@ -192,10 +191,10 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordnet,wikipedia</li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> has been used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
+<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
 
 To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
-
+| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
@@ -212,10 +211,10 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordent,wikipedia></li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> has been used to combine the information provided by the two resources.
+<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources.
 
 To be able to use this components, the LAP should provide token,lemma and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
-
+| N/A
 
 |-
 | <tt>basic / wordnet / wikipedia</tt>
@@ -227,14 +226,14 @@ To be able to use this components, the LAP should provide token,lemma and part-o
 | <tt>wordnet</tt>
 | <tt>path</tt>
 | The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[Italian Lexical Resources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]]
-|
+| WordNet has to been installed.
 
 
 |-
 | <tt>wikipedia</tt>
 | <tt>path</tt>
 | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used.
-|
+| Wikipedia has to been installed.
 
 
 
