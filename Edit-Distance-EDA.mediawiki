@@ -66,7 +66,7 @@ In principle, the EDA is language-independent.
 
 |-
 | <tt>eu.excitementproject.eop.core.<br /> 
-EditDistanceEDA/EditDistancePSOEDA</tt>
+[EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>modelFile</tt>
 | The name of the model learnt by the EDA during the training phase. The model will be used by the EDA to annotate the data of the test data.
 We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. if EditDistanceEDA_IT_Model is the name of the model as specified in the configuration file and FixedWeightTokenEditDistance is the component to be used with its basic instance then the saved model will be called: EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
@@ -75,7 +75,7 @@ We use a convention that gives informative names to the models -- they include t
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA/EditDistancePSOEDA</tt>
+[EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>trainDir</tt>
 | The directory containing the training data, as produced by the LAP 
 (in <tt>xmi</tt> format).
@@ -83,7 +83,7 @@ EditDistanceEDA/EditDistancePSOEDA</tt>
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA/EditDistancePSOEDA</tt>
+[EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>testDir</tt>
 | The directory containing the test data, as produced by the LAP 
 (in <tt>xmi</tt> format).
@@ -91,7 +91,7 @@ EditDistanceEDA/EditDistancePSOEDA</tt>
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA/EditDistancePSOEDA</tt>
+[EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>measure</tt>
 | measure to be optimized: accuracy, f1
 | 
