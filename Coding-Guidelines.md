@@ -90,7 +90,7 @@ Put all the constants together at the beginning of the class, and make them "fin
    1. @LanguageDependent: Every class that is language dependent (e.g. only for English, only for Spanish, etc) should be annotated by @LanguageDependent.
    2. @ThreadSafe, @NotThreadSafe: These two annotations are for explicitly marking thread safety of a class.
    3. @ParserSpecific: Classes **and** methods which contain code that fits only a specific parser should be annotated with this annotation, where the value is the parse name. For example @ParserSpecific("easyfirst")
-   3. @StandardSpecific: Classes **and** methods which contain code that fits only a specific standard (e.g., stanford-dependency standard of dependency relations of parse trees) should be annotated with this annotation, where the value is the standard name. For example @StandardSpecific("stanford-dependencies")
+   4. @StandardSpecific: Classes **and** methods which contain code that fits only a specific standard (e.g., stanford-dependency standard of dependency relations of parse trees) should be annotated with this annotation, where the value is the standard name. For example @StandardSpecific("stanford-dependencies")
 
 * Actual definitions of the Java annotations and their usage will be provided by the implementation team
 (WP4). Also, the list of the annotations will be expanded along with the implementation effort.
