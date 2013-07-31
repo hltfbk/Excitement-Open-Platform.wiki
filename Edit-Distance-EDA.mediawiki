@@ -121,8 +121,7 @@ the parameters needed to use this component. The instance to be used can be one 
 
 <tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> has been used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
 
-| To be able to use this components, the LAP should 
-provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
+To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
 
 
 |-
@@ -142,8 +141,8 @@ the parameters needed to use this component. The instance to be used can be one 
 
 <tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet in conjunction to the tokens as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> has been used to combine the information provided by the two resources.
 
-| To be able to use this components, the LAP should 
-provide token,lemma and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
+To be able to use this components, the LAP should provide token,lemma and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
+
 
 |-
 | <tt>basic / wordnet</tt>
