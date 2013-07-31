@@ -122,6 +122,7 @@ These components are available:
 EditDistanceEDA</tt>
 | <tt>weights</tt>
 | These are real valued weights for each string edit operation, used by the distance computation component.
+| Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000).
 | N/A
 
 
