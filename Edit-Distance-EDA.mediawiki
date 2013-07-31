@@ -23,7 +23,7 @@ Both EditDistanceEDA and EditDistancePSOEDA use the calculation made by the dist
 
 • FixedWeightLemmaEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
-Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance the lemma of the tokens is required too. In addition given that the edit distance componets can use external resources like WordNet and Wikipedia to make their calculation, these resources may be neded to be installed.
+Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance the lemma of the tokens is required too. In addition given that the edit distance components can use external resources like WordNet and Wikipedia to make their calculation, these resources may be needed to be installed.
 The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> .
 
 ==Configuration File==
