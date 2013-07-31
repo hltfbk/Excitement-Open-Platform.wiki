@@ -10,18 +10,19 @@ into H, where each edit operation has a cost associated with it. Different costs
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
 
-EditDistanceEDA uses the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. In the current release of the platform these distance components are available:
+Two different EDAs are available with the current release of the software: EditDistanceEDA and EditDistancePOSEDA. Basically EditDistanceEDA uses the weight of the edit distace operations as specified in its configuration file. In contrast EditDistancePSOEDA calculates the weights automatically by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948.
+
+Both EditDistanceEDA and EditDistancePSOEDA uses the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. The available components are:
 
 • FixedWeightTokenEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of tokens of T and H.
 
 • FixedWeightLemmaEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
-
-Running <tt>EditDistanceEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt>.
+Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> should not require additional installation or building steps apart from [[Detailed-manual-for-novice-users|setting up the EOP]]. The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt>.
 
 ==Configuration File==
 
-We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that you need to set is the path of the models that are always provided with the <tt>eop-resources package</tt>. These files are available from the <tt>eop-resources package</tt>:
+We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that one needs to set is the path of the models that are always provided with the <tt>eop-resources package</tt>. These files are available from the <tt>eop-resources package</tt>:
 
 • EditDistanceEDA_DE.xml (German language)
 
