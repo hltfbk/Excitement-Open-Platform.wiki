@@ -66,7 +66,7 @@ In principle, the EDA is language-independent.
 
 |-
 | <tt>eu.excitementproject.eop.core.<br /> 
-EditDistanceEDA</tt>
+EditDistanceEDA/EditDistancePSOEDA</tt>
 | <tt>modelFile</tt>
 | The name of the model learnt by the EDA during the training phase. The model will be used by the EDA to annotate the data of the test data.
 We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. if EditDistanceEDA_IT_Model is the name of the model as specified in the configuration file and FixedWeightTokenEditDistance is the component to be used with its basic instance then the saved model will be called: EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
@@ -75,7 +75,7 @@ We use a convention that gives informative names to the models -- they include t
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA</tt>
+EditDistanceEDA/EditDistancePSOEDA</tt>
 | <tt>trainDir</tt>
 | The directory containing the training data, as produced by the LAP 
 (in <tt>xmi</tt> format).
@@ -83,11 +83,84 @@ EditDistanceEDA</tt>
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA</tt>
+EditDistanceEDA/EditDistancePSOEDA</tt>
 | <tt>testDir</tt>
 | The directory containing the test data, as produced by the LAP 
 (in <tt>xmi</tt> format).
 | The directory should exist.
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistanceEDA/EditDistancePSOEDA</tt>
+| <tt>measure</tt>
+| measure to be optimized: accuracy, f1
+| 
+
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistanceEDA</tt>
+| <tt>weights</tt>
+| These are real valued weights for each string edit operation, used by the distance computation component.
+| 
+
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>maxIteration</tt>
+| max number of iteration of PSO.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>errorTolerance</tt>
+| When the error tollerance is satisfied, PSO stops.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>maxIterationWithoutChanges</tt>
+| PSO stops when the max number of iteration without any changes in the result is reached. 
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>swarmSize</tt>
+| The swarm number of particles.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>processors</tt>
+| The number of processors to be used to run PSO.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>deleteValuesRange</tt>
+| range of values of the delete edit distance operation that PSO can select a value from.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>insertValuesRange</tt>
+| range of values of the insert edit distance operation that PSO can select a value from.
+|
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+EditDistancePSOEDA</tt>
+| <tt>substituteValuesRange</tt>
+| range of values of the substitute edit distance operation that PSO can select a value from 
+|
+
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
@@ -164,11 +237,6 @@ To be able to use this components, the LAP should provide token,lemma and part-o
 |
 
 
-|-
-| <tt>weights</tt>
-| <tt>match/delete/insert/substitute</tt>
-| These are real valued weights for each string edit operation, used by the distance computation component.
-| 
 
 |}
 
