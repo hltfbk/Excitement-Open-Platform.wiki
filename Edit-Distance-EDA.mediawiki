@@ -93,8 +93,23 @@ We use a convention that gives informative names to the models -- they include t
 | <tt>eu.excitementproject.eop.core.<br />
 [EditDistanceEDA|EditDistancePSOEDA]</tt>
 | <tt>measure</tt>
-| measure to be optimized: accuracy, f1
+| The measure to be optimized: accuracy, f1
 | 
+
+|-
+| <tt>eu.excitementproject.eop.core.<br />
+[EditDistanceEDA|EditDistancePSOEDA]</tt>
+| <tt>components</tt>
+| The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them. 
+These sections are identified through the name of the component provided as value through this XML tag. 
+These components are available:
+
+<ol>
+    <li>FixedWeightTokenEditDistance</li>
+    <li>FixedWeightLemmaEditDistance</li>
+</ol>
+
+| N/A
 
 
 |-
@@ -161,21 +176,6 @@ EditDistancePSOEDA</tt>
 | range of values of the substitute edit distance operation that PSO can select a value from 
 |
 
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA</tt>
-| <tt>components</tt>
-| The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them. 
-These sections are identified through the name of the component provided as value through this XML tag. 
-These components are available:
-
-<ol>
-    <li>FixedWeightTokenEditDistance</li>
-    <li>FixedWeightLemmaEditDistance</li>
-</ol>
-
-| N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
