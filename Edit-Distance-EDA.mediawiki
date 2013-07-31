@@ -171,14 +171,14 @@ EditDistancePSOEDA</tt>
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>insertValuesRange</tt>
-| range of values of the insert edit distance operation that PSO has to select a value from.
+| The range of values of the insert edit distance operation that PSO has to select a value from.
 | N/A
 
 |-
 | <tt>eu.excitementproject.eop.core.<br />
 EditDistancePSOEDA</tt>
 | <tt>substituteValuesRange</tt>
-| range of values of the substitute edit distance operation that PSO has to select a value from 
+| The range of values of the substitute edit distance operation that PSO has to select a value from 
 | N/A
 
 
