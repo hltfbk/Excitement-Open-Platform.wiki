@@ -337,8 +337,9 @@ Most values in the configuration file can stay exactly as provided. We bring her
 | <tt>transformations</tt>
 | <tt>knowledge_resources</tt>
 | A comma-separated list of knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, GEO, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, ORIG_DIRT, REVERB, BINARY_LIN, FRAMENET, SYNTACTIC''
-* These are all values from the enum: <poem><tt>'''eu.excitementproject.eop.transformations.
-builtin_knowledge.KnowledgeResource'''</tt></poem>
+* These are all values from the enum: <poem><tt>'''eu.excitementproject.eop.
+transformations.builtin_knowledge.
+KnowledgeResource'''</tt></poem>
 
 |-
 | <tt>transformations</tt>
