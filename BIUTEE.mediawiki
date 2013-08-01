@@ -308,7 +308,11 @@ Most values in the configuration file can stay exactly as provided. We bring her
 |-
 | <tt>rte_sum_train_and_test</tt>
 | <tt>training_data</tt>
-| Path to the training <a href="#input_sum">sum</a> dataset folder.
+| An indication to the <a href="#input_sum">sum</a> training data, as 3 values connected with <tt>#</tt>:
+* Dataset name: <tt>RTE6</tt> or <tt>RTE7</tt>
+* Type: <tt>DEV</tt> or <tt>TEST</tt>
+* Relative path to the dataset folder
+For example: <tt>RTE6#DEV#RTE6_DEVSET</tt>
 
 |-
 | <tt>rte_sum_train_and_test</tt>
@@ -318,7 +322,11 @@ Most values in the configuration file can stay exactly as provided. We bring her
 |-
 | <tt>rte_sum_train_and_test</tt>
 | <tt>test_data</tt>
-| Path to the test <a href="#input_sum">sum</a> dataset folder.
+| An indication to the <a href="#input_sum">sum</a> test data, as 3 values connected with <tt>#</tt>:
+* Dataset name: <tt>RTE6</tt> or <tt>RTE7</tt>
+* Type: <tt>DEV</tt> or <tt>TEST</tt>
+* Relative path to the dataset folder
+For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
 
 |-
 | <tt>rte_sum_train_and_test</tt>
