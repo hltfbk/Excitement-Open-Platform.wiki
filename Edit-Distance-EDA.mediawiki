@@ -23,18 +23,18 @@ Both EditDistanceEDA and EditDistancePSOEDA use the calculation made by the dist
 
 • FixedWeightLemmaEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
-Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance the lemma of the tokens is required too. In addition given that the edit distance components can use external resources like WordNet and Wikipedia to make their calculation, these resources may be needed to be installed.
+Running <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance is used lemmas of tokens are required too. In addition given that the edit distance components can use external resources like WordNet and Wikipedia to make their calculation, these resources may be needed to be installed.
 The remainder of this document describes the possible configurations for <tt>EditDistanceEDA</tt> and <tt>EditDistancePSOEDA</tt> .
 
 ==Configuration File==
 
-We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that one needs to set is the path of the models that are always provided with the <tt>eop-resources package</tt>. These files are available from the <tt>eop-resources package</tt>:
+We provide 3 configuration files that are distributed with the <tt>eop-resources package</tt>. The files are ready to be used. The only thing that one needs to set is the path of the models that are provided with the <tt>eop-resources package</tt>. These are the available models:
 
-• EditDistanceEDA_DE.xml (German language)
+• EditDistanceEDA_DE.xml (model for German language)
 
-• EditDistanceEDA_EN.xml (English language)
+• EditDistanceEDA_EN.xml (model for English language)
 
-• EditDistanceEDA_IT.xml (Italian language)
+• EditDistanceEDA_IT.xml (model for Italian language)
 
 
 Each of the files (a file for each of the 3 different supported languages: English, German and Italian) contains different instances of the algorithm that can be tested. The structure and values in these configuration files are explained in the table below.
