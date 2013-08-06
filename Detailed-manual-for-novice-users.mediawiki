@@ -36,7 +36,7 @@ If you do not want to build the [[EOP]] on your own system, you may easily downl
 
 Because you have not downloaded the source code, but instead the binary release, you do not need [[Maven]] to build the [[EOP]]. Hence, you could jump to [[the next part | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#how-to-add-the-additional-resources]].
 
-[[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/1.0.0/EOP-release-1.0.0-bin.zip]]
+[[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/1.0.2/EOP-release-1.0.2-bin.zip]]
 
 === Download the EOP Source Code ===
 In order to download the full source code of the latest [[EOP]] release, please either visit the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] (go to the Try it menu and choose Latest Release (Source)) and download the latest release or use the direct links below:
