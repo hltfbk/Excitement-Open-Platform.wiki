@@ -67,7 +67,7 @@ mvn package assembly:assembly
 
 == How to Add the Additional Resources ==
 Please download the additional resources either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the EOP resources package (go to the Try it menu and choose EOP Resources) or by using the following direct link:
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.0.tar/eop-resources-1.0.0.tar.gz
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
 
 In the next section, you will see where you should put this package in order to run the [[EOP]] properly.
 
@@ -122,7 +122,7 @@ However, if you have downloaded the binary release of the [[EOP]], you should ju
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
 <source lang="java">
-java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output eop-resources-1.0.0/results/
+java -Djava.ext.dirs=EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output eop-resources-1.0.2/results/
 </source>
 
 An XML file called result.xml is created, which contains the Entailment / Non-Entailment
@@ -143,13 +143,13 @@ NOTE 2: For the system to find the model files, you should either:
 Sample command for training & testing on a single pair:
 
 <source lang="java>
-java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.0/data-set/English_dev.xml -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument." -output eop-resources-1.0.0/results/
+java -Djava.ext.dirs=EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.2/data-set/English_dev.xml -test -text "Hubble is a telescope." -hypothesis "Hubble is an instrument." -output eop-resources-1.0.2/results/
 </source>
 
 Sample command for training & testing on a file:
 
 <source lang="java">
- java -Djava.ext.dirs=EOP-1.0.0/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.0/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.0/data-set/English_dev.xml -test -testFile eop-resources-1.0.0/data-set/English_test.xml -output eop-resources-1.0.0/results/
+ java -Djava.ext.dirs=EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base_EN.xml -train -trainFile eop-resources-1.0.2/data-set/English_dev.xml -test -testFile eop-resources-1.0.2/data-set/English_test.xml -output eop-resources-1.0.2/results/
 </source>
 
 An XML file called result.xml will be created, which contains the Entailment / Non-Entailment information and another XML file named report.xml is also created, which contains the evaluation
