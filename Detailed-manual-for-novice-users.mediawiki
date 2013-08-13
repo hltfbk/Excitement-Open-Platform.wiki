@@ -69,7 +69,7 @@ mvn package assembly:assembly
 Please download the additional resources either by visiting the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]] and downloading the EOP resources package (go to the Try it menu and choose EOP Resources) or by using the following direct link:
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
 
-In the next section, you will see where you should put this package in order to run the [[EOP]] properly.
+In the [[next section, you will see | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#run-the-eop-using-java-on-the-command-line]] where you should put this package in order to run the [[EOP]] properly.
 
 The [[EOP Resources package]] includes the [[knowledge resources]], the [[configuration files]], the [[models]], the [[datasets]], the [[databases]], etc. As a novice user, you should not care about them. You may easily download all of them in one package (called eop-resources) and follow the instructions below.
 
