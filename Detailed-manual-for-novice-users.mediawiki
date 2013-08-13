@@ -117,7 +117,7 @@ To run the EOP with [[the EDITS (Edit Distance) EDA | https://github.com/hltfbk/
 === Run the EOP Using Java on the Command Line ===
 If in the previous steps, you have downloaded the full source code of the [[EOP]] and have built it using Maven, then you should change directory (using the cd command) to the generated directory called target and unpack the created ZIP archive of the EOP binaries there. A new directory with the same name as the release name will be created there, which contains a number of JAR files. Moreover, put the unpacked eop-resources archive that you have downloaded in the previous section, in the target directory.
 
-However, if you have downloaded the binary release of the [[EOP]], you should just simply unpack that archive. Similarly, a new directory with the same name will be created there, which contains a number of JAR files. Moreover, put the unpacked eop-resources archive that you have downloaded in the previous section, next to the release directory.
+However, if you have downloaded the binary release of the [[EOP]], you should just simply unpack that archive. Similarly, a new directory with the same name will be created there, which contains a number of JAR files. Moreover, '''put the unpacked eop-resources archive that you have downloaded in the previous section, next to the release directory'''.
 
 The easiest way to run the [[EOP]] is using its main class called Demo in the GUI package. You should run the Demo class of the [[EOP]] with a number of command-line options like below. Feel free to change the text and hypothesis to the ones you would like to have.
 
