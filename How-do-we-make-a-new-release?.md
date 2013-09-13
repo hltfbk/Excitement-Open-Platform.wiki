@@ -8,35 +8,45 @@ For each new distribution release, release managers should first follow the proc
 Also, please note that the paths in the config files (available in the config dirctory) should be updated to the new release version.
 
 # The Procedure
-This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually) . At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
+This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
-1. First create a tmp branch from master and go there:
-git checkout -b tmp/v0.1 master
+Before starting the procedure, the following checks need to be performed:
 
-2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version, please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]) and commit:
-mvn release:prepare 
+* Make sure the clone of the repository is update-to-date: `git clone https://github.com/hltfbk/Excitement-Open-Platform`;
 
-3. Get the tagged version, compile and deploy:
-mvn release:perform     
+* Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
 
-4. Get back to the master branch:
-git checkout master   
+`
+<servers>
+  <server>
+    <username>...</username>
+    <password>...</password>
+    <id>hlt-services4.fbk.eu</id>
+  </server>
+</servers>
+`
 
-5. Merge the version back into master:
-git merge --no-ff tmp/v0.1. Merge the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
+* Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
-6. Go to the release branch:
-git checkout release
+The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
-7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:
-git merge --no-ff tmp/v0.1~1.
-This will merge into release the commit before the HEAD of the branch tmp/v0.1.
+1. Create a tmp branch from master and switch to it: `git checkout -b tmp/v0.1 master`;
 
-8. Removing the tmp branch:
-git branch -D tmp/v0.1        
+2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit: `mvn release:prepare`; Note that during this step, the correct release version number and the development version number need to be entered.
 
-9. Push everything, branches and tags:
-git push --all && git push --tags
+3. Get the tagged version, compile and deploy: `mvn release:perform`;
+
+4. Switch back to the master branch: `git checkout master`;
+
+5. Merge the version back into master: `git merge --no-ff tmp/v0.1`; Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
+
+6. Switch to the release branch: `git checkout release`;
+
+7. Merge the version back into release but the tagged version instead of the `tmp/v0.1` HEAD: `git merge --no-ff tmp/v0.1~1`; This means merging into release the commit **before** the HEAD of the branch `tmp/v0.1`.
+
+8. Removing the tmp branch: `git branch -D tmp/v0.1`;
+
+9. Push everything, branches and tags: `git push --all && git push --tags`.
 
 The following figures depict the main git operations of the reported procedure:
 
@@ -47,7 +57,7 @@ The following figures depict the main git operations of the reported procedure:
 Furthermore, one could find the automatically generated artifacts in the FBK artifactory:
 [[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
 
-Finally, please manually upload the binary release and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
+Finally, please manually create and upload the binary release (create it by `mvn package assembly:assembly`) and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
 
 Also, please update the links in the user manual:
 
