@@ -75,7 +75,7 @@ Step 6: When you want to contribute to the original fork (i.e. EOP repository), 
 In the previous section we have seen that, after a pull request made by a developer, the maintainer has to check  the request before merging it. Jenkins, the continuous integration tool we have adopted, monitors both the master branch in the official repository as well as the server-side copy of the developers. As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure Jenkins notifies the maintainer and the developers’ team. Jenkins is available at this address: http://hlt-services4.fbk.eu:8080/jenkins/.
 
 ![EOP_Jenkins](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg)
-<p><img src="https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg" alt="altTitle" title="" height="100" width="100"/></p>
+<p><img src="https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg" alt="altTitle" title="" style="width: 100px; height: 100px;/></p>
 
 
 ## Using Eclipse IDE with the EOP code
