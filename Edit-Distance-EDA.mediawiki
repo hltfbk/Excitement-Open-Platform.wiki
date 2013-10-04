@@ -39,6 +39,8 @@ We provide 3 configuration files that are distributed with the <tt>eop-resources
 
 Each of the files (a file for each of the 3 different supported languages: English, German and Italian) contains different instances of the algorithm that can be tested. The structure and values in these configuration files are explained in the table below.
 
+<tt>Issues using the configuration files available as part of EOP resources v1.0.2</tt>
+The configuration files of edit distance contained in the resources package v1.0.2 (i.e. eop-resources-1.0.2.tar.gz) are not compatible with the code of the release v1.0.2 and as a result they can not be used. As a temporary solution we made them available from http://hlt-services4:8080/artifactory/tmp/edits_resources.tgz. This file contains both the configuration files and the models that users have to use with release v1.0.2. It is sufficient to substitute the files contained in the resources package v1.0.2 with them: the configuration files have to be put in the configuration-files in eop-resources-1.0.2/ whereas the model files in the model directory of eop-resources-1.0.2/.
 
 ===Common settings===
 
