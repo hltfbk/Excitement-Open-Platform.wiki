@@ -1,5 +1,5 @@
 ## Deliverable and Architectural Specifications
-* [LATEST version of the specification] EXCITEMENT open specification - Architecture and Interfaces - v1.1.4: [[PDF | http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.pdf]], [[HTML version| http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.html]] 
+* [LATEST version of the specification] EXCITEMENT open specification - Architecture and Interfaces - v1.1.4: [[PDF | http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.pdf]], [[HTML | http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.html]] 
 
 * Project EXCITEMENT - Deliverable 4.1: Textual Entailment Open Platform, cycle I: [[PDF | http://www.excitement-project.eu/attachments/article/92/EXCITEMENT-Deliverable-4.1-Final.pdf]]
 
