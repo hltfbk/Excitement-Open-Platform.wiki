@@ -14,6 +14,14 @@ Please note that if you are not already familiar with the [[EOP]], then you are 
 * 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
 
+## Lexical Acquisition tools
+
+### Distributional similarity tool
+* 1. [[User guide | distsim user guide]]
+* 2. [[Resource generation guide | resource generation guide]]
+
+### Wikipedia lexical miner tool
+
 ***
 
 ## The Revision Control System (Source Code Repository)
