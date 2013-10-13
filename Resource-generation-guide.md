@@ -1,0 +1,278 @@
+The ''distsim'' project implements a distributional similarity tool. The input of the process is a parsed corpus, defined in files. The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
+
+A demonstration of the tool, with an executable jar, can be downloaded from the git repository: [http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
+
+For details on distributional similarity methods and a guide to the tool and its options see doc/distsim-user-guide.docx. The rest of this section, describes the steps for generating the basic and common models for the EOP – Lin (proximity and dependency, balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
+
+Note: 
+
+The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
+
+==Building distributional similarity model files==
+
+
+
+A set of running configurations with applicative scripts is provided. You can use these configurations in order to build your own distributional models, by applying the following the build-model script, for each of the four model types:
+
+'''&gt;configurations/lin/build-model configurations/lin/proximity/'''
+
+'''''''''&gt;configurations/lin/build-model configurations/lin/dependency/'''
+
+'''&gt;configurations/bap/build-model configurations/bap/'''
+
+'''&gt;configurations/dirt/build-model configurations/dirt/'''
+
+The generated model files will be stored at the 'models' directory.
+
+
+
+===1.1.1 Main configuration parameters===
+
+
+
+====Input corpus====
+
+The demo contains a tiny corpus for English and German. You can/should define your own corpus
+
+'''Models: lin, bap, dirt'''
+
+'''File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l'''
+
+'''Module: cooccurence-extractor'''
+
+'''Parameter: corpus'''
+
+'''Value: the path to your corpus dir/file'''
+
+
+
+====Sentence reader====
+
+The SentenceReader defines the method for reading the next sentences from the corpus, and the representation of the read sentence. 
+
+
+
+'''Models: lin, bap, dirt'''
+
+'''File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l'''
+
+'''Module: cooccurence-extractor'''
+
+'''Parameter: sentence-reader-class'''
+
+'''Value: the name of the SentenceReader class'''
+
+
+
+There are various kinds of implementations for this interface, among them the following may be relevant for your corpus:
+
+* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.SerializedNodeSentenceReader'''
+
+Returns a BasicNode represention of the next parsed sentence, by deserializating the next line of the stream.
+
+* '''<nowiki>eu.excitementproject.eop.distsim.reader.co</nowiki>occurrence.CollNodeSentenceReader'''
+
+Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation to a BasicNode.
+
+Required property:
+
+* part-of-speech-class: a class which extends the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.CanonicalPosTag enum type.
+** '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UIMANodeSentenceReader'''
+
+Returns a BasicNode representation of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
+
+Required property:
+
+* ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UKwacNodeSentenceReader'''
+
+Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
+
+Required property:
+
+* is-corpus-index: true – for a case of index UkWac representation 
+* ''' <nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.XMLNodeSentenceReader'''
+
+Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the <nowiki>eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xm</nowiki>ldom.XmlTreePartOfSpeechFactory class).
+
+Required property:
+
+:* ignore-saved-canonical-pos-tag: does the representation ignore saved canonical pos tag (default, true).
+
+
+
+The given configuration files, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germna one.
+
+
+
+In case none of the above fits your corpus representation, you should implement your own FileBasedSentenceReader&lt;BasicNode&gt; class. For any kind of a question/clarification please contact me.
+
+
+
+====Stop words====
+
+In order to filter stop words from the model, a file with a list of stop words (one per line) should be provided. 
+
+'''Models: lin, bap, dirt'''
+
+'''File: element-feature-counting-memory*.xml'''
+
+'''Module: lemma-pos-extraction'''
+
+'''Parameter: stop-words-file'''
+
+'''Value: a path to the srop-words file'''
+
+
+
+The current demo is provided with stop words files for lexical and dirt resources, for English and German.
+
+
+
+====Minimal count of words====
+
+Infrequent words are usually filtered from the model.
+
+
+
+'''Models: lin, bap, dirt'''
+
+'''File: element-feature-counting-memory*.xml'''
+
+'''Module: lemma-pos-extraction'''
+
+'''Parameter: min-count'''
+
+'''Value: the minimal required count for element words'''
+
+
+
+The current setting defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
+
+
+
+===1.2 Storing the model files in Redis DB===
+
+
+
+In order to use the generated models, they should first be imported into a Redis db. 
+
+Each of the lexical models is stored in two Redis dbs, one for left-to-right similarities, and the other right-to-left similarities. 
+
+For each lexical model, run two redis processes (for the required l2r and r2l databases), with the corresponding configuration files, and run the File-to-redis script for this model
+
+'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;configurations/lexical-model-to-redis configurations/lin/proximity/'''
+
+
+
+'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;configurations/lexical-model-to-redis configurations/lin/dependency/'''
+
+
+
+'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;configurations/lexical-model-to-redis configurations/bap/'''
+
+
+
+Syntactic models are represented by one Redis DB, for left-2-right similarities. 
+
+For each syntactic model, run the redis processes (for the required l2r database), with the corresponding configuration file, and run the File-to-redis script for this model
+
+'''&gt;redis/redis-server redis/configurations/dirt<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;configurations/syntactic-model-to-redis configurations/dirt/'''
+
+
+
+For each model, two Redis databases are now generated, one for left-to-right similarities and one for right-to-left similarities. The two databases for each model, are the rdb files, located at the model directory under redis/db  (redis/db/bap, redis/db/dirt, redis/db/lin/proximity, redis/db/dependency). 
+
+Note: 
+
+The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
+
+
+
+===1.3 Usage of the models===
+
+
+
+====Running the Redis server====
+
+In order to access the generated models, you should first run a Redis server for each database of each model.
+
+The redis-server program gets a configuration file, which defines various properties of the server. The database-specific properties are the path to the database (db-filename), the listening port of the server (port), the pid file (pid-file), the working directory (dir), and the swap file (vm-swap-file). 
+
+The demo is provided with a set of Redis configurations for each database (rdb file) of each model. We intend to provide later, a tool which compose automatically generate unique configuration files for each model that is plugged-in to an EDA.
+
+====Running a resource access program====
+
+
+
+The lexical models (e.g., lin and bap) can be accessed by the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
+
+You can test your lexical models by applying the <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
+
+The configuration file of the TestLemmaPosSimilarity  program, defines the host and the port of the model's Redis databases (l2r-redis-host, l2r-redis-port, r2l-redis-host, r2l-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
+
+'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/lin/proximity<nowiki>/knowledge-resource.xm</nowiki>l'''
+
+
+
+'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/dependency<nowiki>/knowledge-resource.xm</nowiki>l'''
+
+
+
+'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-r2l.co</nowiki>nf &'''
+
+'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/bap<nowiki>/knowledge-resource.xm</nowiki>l'''
+
+
+
+The dirt model can be accessed by the <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.SimilarityStorageBasedDIRTSyntacticResource class, which implements the SyntacticResource interface.
+
+You can test your dirt model by applying the <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file (the relevant Redis dbs should be first run, as described above).
+
+The configuration file of the TestDIRTSimilarity program, defines the host and the port of the model's Redis database (l2r-redis-host, l2r-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
+
+
+
+
+
+'''&gt;redis/redis-server redis/configurations/dirt<nowiki>/similarity-l2r.co</nowiki>nf &'''
+
+'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.TestDIRTSimilarity configurations/dirt<nowiki>/knowledge-resource.xm</nowiki>l'''
+
+
+
+===1.4 Scaling to larger corpus===
+
+
+
+The current version is based on memory. For the case of English, lexical models based on the huge UkWAC corpus, and DIRT model based on the two CDs of Reuters, were generated with 64G RAM. For the case of German and Italian, 32G RAM seems to be sufficient.
+
+When moving to larger corpus, the memory for the Java programs (in the build-model scripts) should be increased accordingly. 
+
+In addition, the number of threads should be set according to the system hardware abilities.
+
+In case, you have a memory problem, there is an option to apply a memory-free map reduce program, by commenting the first two command lines in each build-model (GeneralCooccurrenceExtractor, GeneralElementFeatureExtractor) and uncommenting the third command line (ExtractAndCountBasicNodeBasedElementsFeatures/ExtractAndCountBasicNodeBasedDirtElementsFeatures). Contact me for more details.
