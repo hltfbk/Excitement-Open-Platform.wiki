@@ -20,7 +20,7 @@ A set of running configurations with applicative scripts is provided. You can us
 
 '''&gt;configurations/lin/build-model configurations/lin/proximity/'''
 
-'''''''''&gt;configurations/lin/build-model configurations/lin/dependency/'''
+'''&gt;configurations/lin/build-model configurations/lin/dependency/'''
 
 '''&gt;configurations/bap/build-model configurations/bap/'''
 
