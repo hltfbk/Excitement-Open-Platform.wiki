@@ -406,16 +406,17 @@ The similarity measurement between elements is usually determined by the similar
 
 Features are Externalizable, Identifiable, Countable, and have an AggregatedContext.
 
-'''public''' '''interface''' Feature  
+<code>
+public interface Feature  
 
-''' extends''' Identifiable, Countable, Externalizable {
+extends Identifiable, Countable, Externalizable {
 
     AggregatedContext getContext() 
 
-           '''throws''' NoContextFoundException;
+           throws NoContextFoundException;
 
 }
-
+</code>
 
 
 '''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.ElementsFeaturesExtractor'''
@@ -2312,5 +2313,4 @@ Julia Weeds and David Weir, Co-occurrence Retrieval: A Flexible Framework for Le
 
 
 Hila Weisman, Jonathan Berant, Idan Szpektor and Ido Dagan,&nbsp;Learning Verb Inference Rules from Linguistically-Motivated Evidence,&nbsp;EMNMLP, 2012.
-
 
