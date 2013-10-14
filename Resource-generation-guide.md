@@ -8,7 +8,7 @@ Note:
 
 The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
 
-==Building distributional similarity model files==
+##Building distributional similarity model files
 
 
 
