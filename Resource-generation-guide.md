@@ -1,6 +1,7 @@
 The ''distsim'' project implements a distributional similarity tool. The input of the process is a parsed corpus, defined in files. The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
-A demonstration of the tool, with an executable jar, can be downloaded from the git repository: [http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
+A demonstration of the tool, with an executable jar, can be downloaded from the [[http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar|git repository]]
+[ http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
 
 For details on distributional similarity methods and a guide to the tool and its options see doc/distsim-user-guide.docx. The rest of this section, describes the steps for generating the basic and common models for the EOP – Lin (proximity and dependency, balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
 
