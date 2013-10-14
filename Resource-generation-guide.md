@@ -1,7 +1,6 @@
 The ''distsim'' project implements a distributional similarity tool. The input of the process is a parsed corpus, defined in files. The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[git repository|http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]]
-[ http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
 
 For details on distributional similarity methods and a guide to the tool and its options see doc/distsim-user-guide.docx. The rest of this section, describes the steps for generating the basic and common models for the EOP – Lin (proximity and dependency, balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
 
@@ -9,7 +8,7 @@ Note:
 
 The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
 
-##Building distributional similarity model files
+#Building distributional similarity model files
 
 
 
@@ -27,11 +26,11 @@ The generated model files will be stored at the 'models' directory.
 
 
 
-===1.1.1 Main configuration parameters===
+## Main configuration parameters
 
 
 
-====Input corpus====
+###Input corpus
 
 The demo contains a tiny corpus for English and German. You can/should define your own corpus
 
@@ -47,7 +46,7 @@ The demo contains a tiny corpus for English and German. You can/should define yo
 
 
 
-====Sentence reader====
+###Sentence reader
 
 The SentenceReader defines the method for reading the next sentences from the corpus, and the representation of the read sentence. 
 
@@ -110,7 +109,7 @@ In case none of the above fits your corpus representation, you should implement 
 
 
 
-====Stop words====
+###Stop words
 
 In order to filter stop words from the model, a file with a list of stop words (one per line) should be provided. 
 
@@ -130,7 +129,7 @@ The current demo is provided with stop words files for lexical and dirt resource
 
 
 
-====Minimal count of words====
+###Minimal count of words
 
 Infrequent words are usually filtered from the model.
 
@@ -152,7 +151,7 @@ The current setting defines min-count 10 for lexical models (lin, bap) and 100 f
 
 
 
-===1.2 Storing the model files in Redis DB===
+## Storing the model files in Redis DB
 
 
 
@@ -204,11 +203,11 @@ The process makes use of a sort option which in not available in Windows. In add
 
 
 
-===1.3 Usage of the models===
+## Usage of the models
 
 
 
-====Running the Redis server====
+###Running the Redis server
 
 In order to access the generated models, you should first run a Redis server for each database of each model.
 
@@ -216,7 +215,7 @@ The redis-server program gets a configuration file, which defines various proper
 
 The demo is provided with a set of Redis configurations for each database (rdb file) of each model. We intend to provide later, a tool which compose automatically generate unique configuration files for each model that is plugged-in to an EDA.
 
-====Running a resource access program====
+###Running a resource access program
 
 
 
@@ -266,7 +265,7 @@ The configuration file of the TestDIRTSimilarity program, defines the host and t
 
 
 
-===1.4 Scaling to larger corpus===
+## Scaling to larger corpus
 
 
 
