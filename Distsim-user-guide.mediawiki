@@ -153,7 +153,7 @@ The process of co-occurrence extraction is based on decisions about the definiti
 The ''TextUnit'' interface defines the text units of the corpus'', e.g.,'' words, dependency paths. Text units are context-free, where various instances of a text unit type are represented by one TextUnit object. Text units are identifiable, countable, and externalizable.
 
 
-<syntaxhighlight lang="java">
+<code lang="java">
 public interface TextUnit 
 
 extends Identifiable, Countable&lt;Long&gt;,Externalizable {
@@ -161,7 +161,7 @@ extends Identifiable, Countable&lt;Long&gt;,Externalizable {
 
 
 } 
-</syntaxhighlight>
+</code>
 
 
 
