@@ -1,6 +1,5 @@
 This page keeps information about German Lexical Resource modules (that implements LexicalResource interface) within EXCITEMENT open platform. 
 
-@TODO (update the document, Britta & Gil) 
 
 == List of German Lexical Resources ==
 For the moment (release 1.0) there are three lexical resources within CORE of EOP. They are:
@@ -75,7 +74,7 @@ For each OwnRelation, a confidence score can be set. They can be set in the conf
 
 Note 1: The EXCITEMENT project cannot and do not redistribute GermaNet, and the user of this component must get it with a proper license agreement from Tuebingen University. The GermaNet API, however, is provided with the project.
 
-Note 2: In the current version, GermaNet's antonymy relation is not supported properly. Please do not use it.
+Note 2: In the current version, GermaNet's antonymy relation is not supported. It will be integrated in a later version.
 
 === Configurable values ===
 
@@ -129,7 +128,7 @@ Synonyms are used for both rules RHS - LHS and LHS - RHS.
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>antonymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. Value between 0 and 1. ATTENTION: This relation is not working properly, do not use it.
-| N/A
+| Not integrated yet.
+| 
 |}
 
