@@ -70,14 +70,17 @@ DerivBaseResource has a two configurable values, indicating if confidence scores
 === Introduction ===
 
 This class implements a German Lexical Resource based on GermaNet 7.0, which is the German WordNet. The implementation accesses GermaNet via GermaNet API. The implementation supports both LexicalResource and LexicalResourceWithRelation. 
-For the relations, it supports both OwnRelationSpecifier (with GermaNetRelation; possible relation types: synonym, hypernym, hyponym, antonym, causes, entails) and CanonicalRelationSpecifier (possible relation types: TERuleRelation.Entailment or .Nonentailment).
+For the relations, it supports both OwnRelationSpecifier (with GermaNetRelation; possible relation types: synonym, hypernym, hyponym, causes, entails) and CanonicalRelationSpecifier (possible relation types: TERuleRelation.Entailment or .Nonentailment).
 For each OwnRelation, a confidence score can be set. They can be set in the configuration. If a configuration is used, but the scores are not defined, the confidences for all relations are all set to 0.0 by default. If no configuration is used, the confidences for all relations are all set to 1.0 by default.
 
-Note: The EXCITEMENT project cannot and do not redistribute GermaNet, and the user of this component must get it with a proper license agreement from Tuebingen University. The GermaNet API, however, is provided with the project.
+Note 1: The EXCITEMENT project cannot and do not redistribute GermaNet, and the user of this component must get it with a proper license agreement from Tuebingen University. The GermaNet API, however, is provided with the project.
+
+Note 2: In the current version, GermaNet's antonymy relation is not supported properly. Please do not use it.
 
 === Configurable values ===
 
 The GermaNet resource has a few configurable values. Basically, it needs path to GermaNet data itself, and a set of double values that indicates "confidence" for each own relation when they are treated as "entailment". 
+For an example of a configuration file, please see [https://github.com/hltfbk/Excitement-Open-Platform/blob/master/core/src/test/resources/german_resource_test_configuration.xml].
 
 {|
 |-
@@ -126,7 +129,7 @@ Synonyms are used for both rules RHS - LHS and LHS - RHS.
 |-
 | <tt>GermaNetWrapper</tt>
 | <tt>antonymConfidence</tt>
-| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. Value between 0 and 1. DEPRECATED: This relation is deprecated, do not use it.
+| Indicates a confidence score on how reliable the GermaNet 'antonym' relation is considered. Value between 0 and 1. ATTENTION: This relation is not working properly, do not use it.
 | N/A
 |}
 
