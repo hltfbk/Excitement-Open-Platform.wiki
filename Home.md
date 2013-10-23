@@ -18,9 +18,13 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 
 ### Download
 * Users
- * option1
- * option2
-* Developers
+ * [[Download the EOP Source Code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-source-code]]
+ * [[Clone the Git repository | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#the-revision-control-system-source-code-repository]]
+ * [[Use the Maven artifacts of the EOP | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-maven-artifacts-of-the-eop]]
+* [[Fork the Git Repository | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Developers#forking-the-repository-in-order-to-commit-your-code]]
+
+Common to all types of distribution: download the EOP resources package from the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]]!
+
 
 ### Documentation
 * [[Quick Start (by use cases) | quick start]]
