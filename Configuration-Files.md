@@ -4,8 +4,6 @@ Let's first see an example file that follows the proposed file format. It has a 
 within it. Each name-values are represented with a property element. The element has one attribute
 (name), and actual value is written as element value within the property element.
 
-<configuration>
-
         <section name="PlatformConfiguration">
                 <property name="activatedEDA">eu.excitementproject.eop.core.MaxEntClassificationEDA</property>
                 <property name="language">DE</property>
@@ -35,7 +33,6 @@ within it. Each name-values are represented with a property element. The element
                 <property name="Components">BagOfWordsScoring,BagOfLemmasScoring,BagOfLexesScoring</property>
         </section>
 
-</configuration>
 
 Note that,
 * All section names must be unique (globally).
