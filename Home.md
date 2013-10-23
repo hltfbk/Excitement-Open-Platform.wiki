@@ -18,7 +18,7 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Description of the available components | component description]]
 * [[Configuration files | configuration files]]
 
-### [[FAQ | faq]]
+### [[FAQ | Frequently asked questions]]
 
 ### Mailing List
 * Users List: [Subscribe](mailto:eop-users+subscribe@googlegroups.com) [Unsubscribe](mailto:eop-users+unsubscribe@googlegroups.com) [Post](mailto:eop-users@googlegroups.com)
