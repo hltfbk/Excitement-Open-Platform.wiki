@@ -12,7 +12,7 @@ The Excitement Open Platform (EOP), has created a generic architecture and a com
 
 ### Demos
 * Link to the EOP demo: [[http://hlt-services4.fbk.eu/eop/index.php]] 
-* Link to our commercial partners demos
+* Link to our commercial partner demos
 
 ### Licence
 GNU GENERAL PUBLIC LICENSE (GPL) Version 3
