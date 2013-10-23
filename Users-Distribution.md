@@ -14,5 +14,5 @@ The following procedure lists the steps you would need to do supposing you are i
 
 Simply changing the release version (i.e. v1.0.2) it is possible to accede to the other versions of EOP.
 
-## Downloading the maven artifacts
-This section is for users who wants to use EOP as a dependency of their projects. The maven artifacts are available from the releases repository in the maven artifacts repository: http://hlt-services4:8080/artifactory/
+### Downloading the maven artifacts
+This section is for users who wants to use EOP as a dependency of their projects. The maven artifacts are available from the releases repository in the maven artifacts repository: http://hlt-services4.fbk.eu:8080/artifactory/
