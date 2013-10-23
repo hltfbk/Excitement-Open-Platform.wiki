@@ -3,7 +3,7 @@ The EOP entailment core can be decomposed into exactly one Entailment Decision A
 
 ## Supported Entailment Decision Algorithms (EDAs):
 * 1. [[The BIUTEE EDA | BIUTEE]]
-* 2. [[Edit Distance EDA | EditDistanceEDA]]
+* 2. [[Edit Distance EDA | Edit Distance EDA]]
 * 3. [[The TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ## Lexical Resources:
