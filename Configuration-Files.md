@@ -4,13 +4,6 @@ Let's first see an example file that follows the proposed file format. It has a 
 within it. Each name-values are represented with a property element. The element has one attribute
 (name), and actual value is written as element value within the property element.
 
-
-<?xml version="1.0" encoding="utf-8"?>
-
-<!DOCTYPE configuration [
-<!ENTITY myVar "Some common #PCDATA that can be reused... ">
-]>
-
 <configuration>
 
         <section name="PlatformConfiguration">
@@ -44,22 +37,21 @@ within it. Each name-values are represented with a property element. The element
 
 </configuration>
 
-
-
 Note that,
-• All section names must be unique (globally).
-• All subsection names must be unique within the section.
-• All property names are unique in each table (section/subsection)
-If any violation is observed (including those and possible others), CommonConfig must raise an exception
-while loading the file.
+* All section names must be unique (globally).
+* All subsection names must be unique within the section.
+* All property names are unique in each table (section/subsection)
+
 A small note on configuration value names and PlatformConfiguration (Global) region:
-• PlatformConfiguration section: This global section of the common configuration holds some
+* PlatformConfiguration section: This global section of the common configuration holds some
 configuration data that will be shared among all components and EDAs. For the first prototypes,
 we will only adopt two values. activatedEDA holds the name of the EDA that is selected in this
 configuration. language holds the language of the current configuration.
-• Default configuration: Each EDA implementer must provide a suitable default configuration, so the
+* Default configuration: Each EDA implementer must provide a suitable default configuration, so the
 user can start using the EDA with relative ease.
-• Names within a section (component): Each name within each component configuration section is
+* Names within a section (component): Each name within each component configuration section is
 independent. The component implementer can use the name that is suitable for the module. In the
 future, we might iterate over configuration names, and we will try to normalize common names, if
 such need arises.
+
+The EDAs in the current release of the code use the configuration files in different ways: some EDAs have a few number of configuration files each of them containing different instances of the EDA whereas others have a configuration file for each of their instances.
