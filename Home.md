@@ -5,6 +5,30 @@ Visit the EOP website: [[http://hltfbk.github.io/Excitement-Open-Platform/]]
 
 ***
 
+### Introduction
+
+### Demos
+
+### Licence
+
+### Download
+
+### Documentation
+
+### FAQ
+
+### Mailing List
+
+### Issues
+
+### Development
+
+### Project Team
+
+### Contact
+
+
+
 ### Reader Profiles:
 * Novice users:
   * [[Quick (15-minutes) manual | Quick manual for novice users]]
