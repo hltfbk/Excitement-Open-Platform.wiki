@@ -1,4 +1,3 @@
-
 As shown in the picture below, the EOP repository contains two main branches, namely master and release. The release branch is the branch containing the code that is supposed to be in a production-ready state whereas the master branch is the main branch containing the code to be incorporated into the next release. Developers commit the work done in their private forks into this branch. When the source code in the master branch reaches a stable point and is ready to be released, all of the changes have to be merged back into release and tagged with a release number. The releases are then downloaded from the EOP repository and distributed as zip files and/or maven artifacts. At the end of the procedure the created artifacts will be available from the EOP maven repository (i.e. this operation is done automatically by the maven release plugin) whereas the zip file will be available form the EOP web site.
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/releases.jpg)
@@ -7,7 +6,12 @@ For each new distribution release, release managers should first follow the proc
 
 Also, please note that the paths in the config files (available in the config dirctory) should be updated to the new release version.
 
-# The Procedure
+In the rest of this section we will see how to create a new release of the code, its documentation and finally we report the policy that should be used for release numbering.
+
+
+
+## How to create a new release of the code
+
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
 Before starting the procedure, the following checks need to be performed:
@@ -63,7 +67,9 @@ Also, please update the links in the user manual:
 
 https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-binary-release-no-build-required
 
-# How to Upgrade the EOP Website for a New Release
+
+
+## How to create the documentation of the new release
 
 For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
 
@@ -75,7 +81,9 @@ For each new release, after following the above mentioned procedure, the release
 
 4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
 
-# Release Numbering Policy 
+
+
+## Release Numbering Policy 
 
 _(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
 
