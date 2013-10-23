@@ -31,6 +31,21 @@ Step 5: Pushes commits to your remote repository stored on GitHub:
 Step 6: When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
+## Using Eclipse IDE with the EOP code
+
+The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that both Eclipse and the m2e plugin are already installed. The platform has been tested with Eclipse Juno (http://www.eclipse.org/juno/) and maven v1.3 (http://eclipse.org/m2e/) whereas these are the steps to follow to import the EOP project into Eclipse:
+
+   <ul>
+      <li> From the File menu in Eclipse select import </li>
+      <li> Select Maven and then Exiting Maven Project </li>
+      <li> Click the next button </li>
+      <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
+      <li> Click the finish button </li>
+   </ul>
+
+The m2e plugin allows you to run a Maven build within Eclipse. A right click on the pom.xml file available from the eop folder and you can run one of the more common lifecycle phases like clean, install, or package. You can also load up the Run configuration dialog window and configure a Maven build with parameters and more options.
+
+
 ## Code Administration Policy
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
