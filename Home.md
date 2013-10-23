@@ -45,7 +45,6 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 
 ### Contact
 Nir Raz  
-
 NICE Systems Ltd.  
 8 Hapnina Street, P.O.B. 690  
 Raanana 43107, Israel  
