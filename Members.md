@@ -2,6 +2,8 @@ A successful project requires many people to play many roles. Some members write
 
 The team is comprised of Members and Contributors. Members have direct access to the source of a project and actively evolve the code-base. Contributors improve the project through submission of patches and suggestions to the Members. The number of Contributors to the project is unbounded. Get involved today. All contributions to the project are greatly appreciated.
 
+### The current list of members:
+
 | Name | Email | Url | Organization | Organization Url | Roles |
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | Asher&nbsp;Stern | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
