@@ -1,0 +1,1 @@
+This page describes what a configuration file is.
