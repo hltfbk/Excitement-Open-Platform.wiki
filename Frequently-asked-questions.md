@@ -10,25 +10,25 @@
 
 #### Question 3 ####
 
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
+k  
 
 
 
