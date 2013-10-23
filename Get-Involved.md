@@ -1,0 +1,1 @@
+e.g. mailing lists, events, projects proposal to improve EOP
