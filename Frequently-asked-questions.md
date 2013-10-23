@@ -10,42 +10,4 @@
 
 ### <a name="question3"></a>Question 3
 
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-k  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### <a name="question4"></a>Question 4
-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
