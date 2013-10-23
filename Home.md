@@ -16,7 +16,11 @@ The Excitement Open Platform (EOP), has created a generic architecture and a com
 ### Licence
 GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 
-### [[Download | Various EOP Distributions]]
+### Download
+* Users
+ * option1
+ * option2
+* Developers
 
 ### Documentation
 * [[Quick Start (by use cases) | quick start]]
