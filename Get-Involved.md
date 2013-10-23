@@ -1,4 +1,3 @@
-
 ## Mailing List
 The main forum for communication on Moses is the EOP support mailing list. From the EOP Home page (https://github.com/hltfbk/Excitement-Open-Platform/wiki) two are the mailing lists that one can use: the first one (i.e. Users) is thought for users who want to use the open source platform as it is whereas the second one (i.e. Developers) is for people that want to contribute to writing the code.
 
@@ -11,10 +10,12 @@ The main forum for communication on Moses is the EOP support mailing list. From 
 For more information please visit the web site of the project: http://www.excitement-project.eu/index.php/news-and-events
 
 ## Projects
-EOP can be improved in different ways. If you are looking for projects to improve it, please consider the following list: 
+EOP is being developed as a reference implementation of algorithms for textual entailment. Extending its functionalities with new algorithms or fixing bugs may be the subject of undergraduate or graduate theses, or class projects. We identified some areas and some specific projects you could be interested in working on:
 * code implementation
+** implementing a new component based on tree edit distance
 * code distribution
 * documentation
+
 
 
 
