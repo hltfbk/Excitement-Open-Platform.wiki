@@ -6,7 +6,7 @@ When the source code in the master branch reaches a stable point and is ready to
 Then, they can start working with the EOP code following the steps reported below and following the policy always mentioned in the rest of this document.
 
 
-## EOP code structure
+## EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.0 sub-modules for example. 
 
 * eop
