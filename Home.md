@@ -17,17 +17,8 @@ The Excitement Open Platform (EOP), has created a generic architecture and a com
 GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 
 ### Download
-* Users
- 3 options:
- * [[Downloading the EOP Source Code (zip file) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-source-code]]
- * [[Cloning the Git repository | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Advanced-users#the-revision-control-system-source-code-repository]]
- * [[Using the Maven artifacts of the EOP | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-maven-artifacts-of-the-eop]]
-
-* Developers
- * [[Fork the Git Repository | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Developers#forking-the-repository-in-order-to-commit-your-code]]
-
-Common to all types of distribution: download the EOP resources package from the [[EOP website | http://hltfbk.github.io/Excitement-Open-Platform/]]!
-
+* [[Users | Users Distribution]]
+* [[Developers | Developers Distribution]]
 
 ### Documentation
 * [[Quick Start (by use cases) | quick start]]
