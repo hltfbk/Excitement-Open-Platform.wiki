@@ -44,11 +44,12 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 ### [[Project Team | project team]]
 
 ### Contact
-Nir Raz 
-NICE Systems Ltd. 
-8 Hapnina Street, P.O.B. 690 
-Raanana 43107, Israel 
-Email: nir.raz@nice.com 
+Nir Raz  
+
+NICE Systems Ltd.  
+8 Hapnina Street, P.O.B. 690  
+Raanana 43107, Israel  
+Email: nir.raz@nice.com  
 
 
 ### Reader Profiles:
