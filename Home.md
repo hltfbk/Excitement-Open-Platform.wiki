@@ -19,7 +19,7 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 ### [[Download | Various EOP Distributions]]
 
 ### Documentation
-* [[Quick Start (by use cases) | Quick Start]]
+* [[Quick Start (by use cases) | quick start]]
 * [[Step by Step Tutorial | step by step tutorial]]
 * [[Javadoc | javadoc]]
 * [[Description of the available components | component description]]
