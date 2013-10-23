@@ -18,7 +18,7 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 
 ### Download
 * [[Users Distribution | Users Distribution]]
-* [[Developers Distribution | Developers Distribution]]
+* [[Developers Distribution | Code Guide]]
 
 ### Documentation
 * [[Quick Start (by use cases) | quick start]]
