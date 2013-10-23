@@ -1,3 +1,5 @@
+## WEBSITE UNDER CONSTRUCTION 
+
 ## Welcome to the EOP Wiki!
 ### This Wiki provides the official documentation of the [[EXCITEMENT Open Platform (EOP) | http://hltfbk.github.io/Excitement-Open-Platform/]].
 
@@ -23,18 +25,30 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Description of the available components | component description]]
 * [[Configuration files | configuration files]]
 
-### FAQ
+### [[FAQ | faq]]
 
 ### Mailing List
+* Users List
+* Developers List
 
-### Issues
+### [[Issues | issues]]
 
 ### Development
+[[Get Involved | get involved]]
+[[EOP repository and code structure | eop repository]]
+[[Code Guide | code guide]]
+[[Code Style | code style]]
+[[Code Documentation | code documentation]]
+[[Making a release | making a release]]
 
-### Project Team
+### [[Project Team | project team]]
 
 ### Contact
-
+Nir Raz
+NICE Systems Ltd.
+8 Hapnina Street, P.O.B. 690
+Raanana 43107, Israel
+Email: nir.raz@nice.com
 
 
 ### Reader Profiles:
