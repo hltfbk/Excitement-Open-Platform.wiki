@@ -1,5 +1,7 @@
+The best way to contribute to the Excitement Open Platform is to get involved with one of the following ways depending also on your skill set and availability:
+
 ## Mailing List
-The main forum for communication on Moses is the EOP support mailing list. From the EOP Home page (https://github.com/hltfbk/Excitement-Open-Platform/wiki) two are the mailing lists that one can use: the first one (i.e. Users) is thought for users who want to use the open source platform as it is whereas the second one (i.e. Developers) is for people that want to contribute to writing the code.
+To communicate with the people already involved with EOP we provided two different mailing list both available from the Home page of the site (https://github.com/hltfbk/Excitement-Open-Platform/wiki): the first one (i.e. Users) is thought for users who want to use the open source platform as it is whereas the second one (i.e. Developers) is for people that want to contribute to writing the code.
 
 ## Events
 * November 20-22, 2013 - The Joint Symposium on Semantic Processing (JSSP 2013) will take place at FBK in Trento (Italy). 
