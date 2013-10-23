@@ -6,6 +6,14 @@ When the source code in the master branch reaches a stable point and is ready to
 Then, they can start working with the EOP code following the steps reported below and following the policy always mentioned in the rest of this document.
 
 
+## Jenkins, the continuous integration tool
+
+Jenkins, the adopted continuous integration tool, monitors both the master branch in the official repository as well as the server-side copy of the developers. As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure Jenkins notifies the maintainer and the developers’ team. To see the current state of EOP you can follow this link: http://hlt-services4.fbk.eu:8080/jenkins/
+
+![EOP_Jenkins](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg)
+
+
+
 ## EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.0 sub-modules for example. 
 
@@ -31,12 +39,6 @@ CLC is the heart of EOP. Classes in CLC can be utilized by any code within Excit
 For a code to be included in CLC, it has to be _general_. This can be further broken into _naturally general_ and _practically general_. By "naturally general", it means that we need the code, and the platform will not work without the code (e.g. operating system utilities, common data structures). By "practically general", it means that the code is actually used by some components (components + EDAs), and can be used by other components, too. For example, the policy does not permit codes that "might be" useful in the future to be included in CLC (it is not practically general).  
 
 This might sound complicated :-) But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
-
-## Jenkins, the continuous integration tool
-
-In the previous section we have seen that, after a pull request made by a developer, the maintainer has to check  the request before merging it. Jenkins, the continuous integration tool we have adopted, monitors both the master branch in the official repository as well as the server-side copy of the developers. As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure Jenkins notifies the maintainer and the developers’ team. Jenkins is available at this address: http://hlt-services4.fbk.eu:8080/jenkins/.
-
-![EOP_Jenkins](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg)
 
 
 ## Using Eclipse IDE with the EOP code
