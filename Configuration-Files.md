@@ -1,5 +1,4 @@
-This section first outlines the adopted XML configuration format with an example. Then, it iterates a few
-issues around configuration names and GLOBAL section (PlatformConfiguration).
+Configuration files are used to create and use a particular instance of an EDA. With them is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. This section first outlines the adopted XML configuration format with an example. Then, it iterates a few issues around configuration names and GLOBAL section (PlatformConfiguration).
 Let's first see an example file that follows the proposed file format. It has a few sections (components)
 within it. Each name-values are represented with a property element. The element has one attribute
 (name), and actual value is written as element value within the property element.
@@ -51,4 +50,4 @@ independent. The component implementer can use the name that is suitable for the
 future, we might iterate over configuration names, and we will try to normalize common names, if
 such need arises.
 
-The EDAs in the current release of the code use the configuration files in different ways: some EDAs have a few number of configuration files each of them containing different instances of the EDA whereas others have a configuration file for each of their instances.
+The EDAs in the current release of the code use the configuration files in different ways: some EDAs have a few number of configuration files, each of them containing different instances of the EDA, whereas others have a configuration file for each of their instances.
