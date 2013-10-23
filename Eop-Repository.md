@@ -1,5 +1,3 @@
-## EOP repository structure
-
 The EOP source code is hosted on [[Github | https://github.com/hltfbk/Excitement-Open-Platform]] and managed using the Git. The EOP GitHub repository consists of two main branches: the release branch is the branch containing the code that is supposed to be in a production-ready state whereas the master branch is the main branch containing the code to be incorporated into the next release.
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/repository.jpg)
