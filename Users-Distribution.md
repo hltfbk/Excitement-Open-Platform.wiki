@@ -8,25 +8,25 @@ We provide different distributions for users depending on the fact that they wan
 [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
 [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
 
-**Previous Release**:  
+**Previous Releases**:  
 
 
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
-The following procedure lists the steps you would need to do supposing you are interested in v1.0.2 of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
+The following procedure lists the steps you would need to do to download the last release of EOP (v1.0.2); in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
 1. mkdir excitement_open_platform-git (creating a directory called excitement_open_platform-git)
 2. cd excitement_open_platform-git (going into the directory)
 3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v1.0.2 (creating your local copy of the code)
 
-Simply changing the name of the version of the release (i.e. v1.0.2 in the example) it is possible to accede to the other versions of EOP.
-
 
 
 ### <a name="Getting_the_maven_artifacts"></a> Getting the maven artifacts
 
-This section is for users who wants to use the EOP maven artifacts as dependencies of their projects. The maven artifacts are available from the releases repository in the EOP maven repository: http://hlt-services4.fbk.eu:8080/artifactory/.
+This section is for users who wants to use the EOP maven artifacts as dependencies of their projects. The maven artifacts are available from the releases repository in the EOP maven repository: http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/
+
+
 
 
 
