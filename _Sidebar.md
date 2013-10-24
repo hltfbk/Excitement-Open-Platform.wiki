@@ -1,4 +1,4 @@
-* [[__EOP Home__ | Home]]
+* [[EOP Home | Home]]
 
 ***
 
