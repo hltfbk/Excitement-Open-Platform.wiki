@@ -2,7 +2,7 @@ We provide different distributions for users depending on the fact that they wan
 
 
 
-### * Getting the zip file of the code
+### Getting the zip file of the code
 
 The available releases are in https://github.com/hltfbk/Excitement-Open-Platform/releases. After deciding for one of them, the wanted release can be downloaded by clicking on its version number (e.g. v1.0.2). Then from the web page being viewed, click on the **Source code (zip)** button if you would like to download the zip file of the code or on the **Source code (tar.gz)** button in case you want to download the tarball file.
 
