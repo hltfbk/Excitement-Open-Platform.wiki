@@ -33,7 +33,7 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Code Style | code style]]
 * [[Making a release | making a release]]
 
-### Project Team
+### [[Project Team | Project Team]]
 * [[Members | Members]]
 * [[Contributors | Contributors]]
 
