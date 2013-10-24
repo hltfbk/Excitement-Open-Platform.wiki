@@ -13,7 +13,7 @@
 * Documentation
  * [[Quick Start (by use cases) | quick start]]
  * [[Step by Step Tutorial | step by step tutorial]]
- * [[Description of the available components | component description]]
+ * [[Components description | component description]]
  * [[Configuration files | configuration files]]
 
 * [[FAQ | Frequently asked questions]]
