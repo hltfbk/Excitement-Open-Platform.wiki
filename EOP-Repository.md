@@ -6,13 +6,6 @@ When the source code in the master branch reaches a stable point and is ready to
 Then, they can start working with the EOP code following the steps reported below and following the policy always mentioned in the rest of this document.
 
 
-## Jenkins, the continuous integration tool
-
-Jenkins, the adopted continuous integration tool, monitors both the master branch in the official repository as well as the server-side copy of the developers. As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure Jenkins notifies the maintainer and the developers’ team. To see the current state of EOP you can follow this link: http://hlt-services4.fbk.eu:8080/jenkins/
-
-![EOP_Jenkins](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/jenkins.jpg)
-
-
 
 ## EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.0 sub-modules for example. 
