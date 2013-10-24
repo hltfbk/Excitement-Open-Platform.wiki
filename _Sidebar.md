@@ -29,7 +29,7 @@
  * [[EOP repository | eop repository]]
  * [[Code Guide | code guide]]
  * [[Code Style | code style]]
- * [[Specifications | Specifications]]
+ * [[Specifications | Specifications and Deliverables]]
  * [[Making a release | making a release]]
  * [[Continuous Integration | Continuous Integration]]
  * [[Project Team | Project Team]]
