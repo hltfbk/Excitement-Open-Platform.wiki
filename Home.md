@@ -3,7 +3,7 @@ The Excitement Open Platform (EOP) is an open source software platform containin
 #### Supported Operative Systems ####
 The platform has been tested on Ubuntu (12.04) LTS 64 bits. However, it might be possible to port them to a others operative systems as well. Especially, because the majority of the EOP code is written in Java and therefore it is platform-independent.
 
-#### Prerequisites ####
+#### Software Requirements ####
 The software mentioned below should be already installed on your machine:
 
 * [[Java Development Kit (JDK) 1.7 | http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (Please note that JDK 1.6 might not work).
