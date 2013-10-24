@@ -2,13 +2,13 @@ We provide different distributions for users depending on the fact that they wan
 
 
 
-### Getting the zip file of the code ###
+* ### Getting the zip file of the code ###
 
 The available releases are in https://github.com/hltfbk/Excitement-Open-Platform/releases. After deciding for one of them, the wanted release can be downloaded by clicking on its version number (e.g. v1.0.2). Then from the web page being viewed, click on the **Source code (zip)** button if you would like to download the zip file of the code or on the **Source code (tar.gz)** button in case you want to download the tarball file.
 
 
 
-### Cloning the code in the GitHub repository ###
+* ### Cloning the code in the GitHub repository ###
 
 Also in this case it is possible to have a view of the available releases from https://github.com/hltfbk/Excitement-Open-Platform/releases but in contrast to the previous case you will use **git** to create our local copy of the EOP code starting from the code in GitHub. The following procedure lists the steps you would need to do supposing you are interested in v1.0.2 of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
@@ -20,7 +20,7 @@ Simply changing the name of the version of the release (i.e. v1.0.2 in the examp
 
 
 
-### Getting the maven artifacts ###
+* ### Getting the maven artifacts ###
 
 This section is for users who wants to use the EOP maven artifacts as dependencies of their projects. The maven artifacts are available from the releases repository in the EOP maven repository: http://hlt-services4.fbk.eu:8080/artifactory/.
 
