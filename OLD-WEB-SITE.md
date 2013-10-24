@@ -6,7 +6,7 @@
   * [[Detailed manual | Detailed manual for novice users]]
 * [[Advanced users]]
 * [[Developers]]
-* [[Release Managers | How do we Make a New Release?]]
+* [[Release Managers | making a release]]
 * [[Bug Triagers, Mailing List Moderators and Website Admins | triagers-moderators-admins]]
 
 ### Quick Links:
