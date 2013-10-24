@@ -38,13 +38,6 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Members | Members]]
 * [[Contributors | Contributors]]
 
-### Contact
-Nir Raz  
-NICE Systems Ltd.  
-8 Hapnina Street, P.O.B. 690  
-Raanana 43107, Israel  
-Email: nir.raz@nice.com  
-
 
 ### Reader Profiles:
 * Novice users:
