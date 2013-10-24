@@ -18,7 +18,7 @@ The Excitement Open Platform (EOP) is an open source software platform containin
 
 ### Mailing List
 * Users List: [Subscribe](mailto:eop-users+subscribe@googlegroups.com) [Unsubscribe](mailto:eop-users+unsubscribe@googlegroups.com) [Post](mailto:eop-users@googlegroups.com)
- * Developers List: [Subscribe](href="mailto:eop-dev+subscribe@googlegroups.com) [Unsubscribe](href="mailto:eop-dev+unsubscribe@googlegroups.com) [Post](href="mailto:eop-dev@googlegroups.com)
+* Developers List: [Subscribe](href="mailto:eop-dev+subscribe@googlegroups.com) [Unsubscribe](href="mailto:eop-dev+unsubscribe@googlegroups.com) [Post](href="mailto:eop-dev@googlegroups.com)
 
 ### [[Issues | issues]]
 
