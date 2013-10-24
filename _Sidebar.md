@@ -26,7 +26,7 @@
 
 * Development
  * [[Get Involved | get involved]]
- * [[EOP repository and code structure | eop repository]]
+ * [[EOP repository | eop repository]]
  * [[Code Guide | code guide]]
  * [[Code Style | code style]]
  * [[Making a release | making a release]]
