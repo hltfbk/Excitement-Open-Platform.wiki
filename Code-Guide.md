@@ -1,5 +1,5 @@
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). The developers work on their local copy of the software and then push their local commit to their own repository on GitHub. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
-In the rest of this section we will see how to get the code and how to commit the contributions (Section [Getting the source code and committing the contributions](#Getting_the_source_code_and_committing_the_contributions)), how to get the resources, the configuration files and the trained models needed to run the platform (Section [Getting the resources and the configuration files](#Getting_the_resources_and_the_configuration_files)) whereas using Eclipse IDE to develop the EOP code it is another topic that has been discussed (Section [Using Eclipse IDE with EOP](#Using_Eclipse_IDE_with_EOP)). Finally we report some information about the Code Administration Policy (Section [Code Administration Policy](#Code_Administration_Policy)).
+In the rest of this section we will see how to get the code and how to commit the contributions (Section [Getting the source code and committing the contributions](#Getting_the_source_code_and_committing_the_contributions)), how to get the lexical resources (e.g. WordNet), the configuration files and the trained models needed to run the platform (Section [Getting the resources and the configuration files](#Getting_the_resources_and_the_configuration_files)) whereas using Eclipse IDE to develop the EOP code it is another topic that has been discussed (Section [Using Eclipse IDE with EOP](#Using_Eclipse_IDE_with_EOP)). Finally we report some information about the Code Administration Policy (Section [Code Administration Policy](#Code_Administration_Policy)).
 
 
 
@@ -40,7 +40,7 @@ Step 6: When you want to contribute to the original fork (i.e. EOP repository), 
 
 ## <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the resources, the configuration files and the trained models
 
-To run the platform the file containing the resources like WordNet and Wikipedia, the configuration files and the trained models have to be downloaded. 
+To run the platform the file containing the lexical resources like WordNet and Wikipedia, the configuration files and the trained models have to be downloaded. 
 
 [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
