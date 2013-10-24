@@ -10,7 +10,7 @@
  * [[Users Distribution | Users Distribution]]
  * [[Developers Distribution | Code Guide]]
 
-* Documentation
+* _Documentation_
  * [[Quick Start (by use cases) | quick start]]
  * [[Step by Step Tutorial | step by step tutorial]]
  * [[Components description | components description]]
