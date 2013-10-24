@@ -31,7 +31,6 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[EOP repository and code structure | eop repository]]
 * [[Code Guide | code guide]]
 * [[Code Style | code style]]
-* [[Code Documentation | code documentation]]
 * [[Making a release | making a release]]
 
 ### Project Team
