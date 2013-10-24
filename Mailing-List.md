@@ -1,7 +1,7 @@
 ### Users
 This list is the general users mailing list and is for posting most, if not all, relevant questions. If you are trying to decide which list, opennlp-dev or opennlp-users, post here first. Someone will kindly suggest you post to opennlp-dev if it is more appropriate there.
 
-[[Subscribe by sending an e-mail to | (mailto:eop-users+subscribe@googlegroups.com)]]
+[[Subscribe by sending an e-mail to | mailto:eop-users+subscribe@googlegroups.com]]
 [[To un-subscribe send an e-mail to | (mailto:eop-users+unsubscribe@googlegroups.com)]]
 
 ### Developers
