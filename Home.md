@@ -1,6 +1,5 @@
 The Excitement Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing entailment relations between two portions of text: given two text fragments, one named "text" and the other named "hypothesis", the task consists in recognizing whether the hypothesis can be inferred from the text. EOP is a main product of the EXCITEMENT project (http://www.excitement-project.eu/).
 
-## Introduction
 As regards the EOP system architecture the most important top-level distinction is between the Linguistic Analysis Pipeline ([[LAP]]) and the [[Entailment Core]]. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the [[Entailment Core]] only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the [[LAP]] and the [[Entailment Core]] can be run independently of one another (e.g.,to preprocess all data beforehand).
 
 Since it has been shown that deciding [[entailment]] on the basis of unprocessed text is a very difficult
