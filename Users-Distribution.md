@@ -15,5 +15,5 @@ Also in this case it is possible to have a view of the available releases from h
 Simply changing the name of the version of the release (i.e. v1.0.2 in the example) it is possible to accede to the other versions of EOP.
 
 
-### Downloading the maven artifacts
+### Getting the maven artifacts ###
 This section is for users who wants to use the EOP maven artifacts as dependencies of their projects. The maven artifacts are available from the releases repository in the EOP maven repository: http://hlt-services4.fbk.eu:8080/artifactory/
