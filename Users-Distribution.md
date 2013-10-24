@@ -4,7 +4,7 @@ We provide different distributions for users depending on the fact that they wan
 
 ### <a name="Getting_the_zip_file_of_the_code"></a> Getting the zip file of the code
 
-Available releases:  
+**Last Offical Release**:  
 [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
 [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
 
