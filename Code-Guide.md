@@ -38,7 +38,7 @@ Step 6: When you want to contribute to the original fork (i.e. EOP repository), 
 
 
 
-## <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the resources, the configuration files and the trained models
+## <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the lexical resources, the configuration files and the trained models
 
 To run the platform the file containing the lexical resources like WordNet and Wikipedia, the configuration files and the trained models have to be downloaded. 
 
