@@ -2,17 +2,11 @@ The Excitement Open Platform (EOP) is an open source software platform containin
 
 <div id="container">
    <div id="header">
-     
-        <div id="navigation"></div><!--#navigation-->
-         
-    </div><!--#header-->
- 
-        <div id="main"></div><!--#main-->
- 
-        <div id="sidebar"></div><!--#sidebar-->
-     
-    <div id="footer"></div><!--#footer-->
- 
+     <div id="navigation"></div><!--#navigation-->
+   </div><!--#header-->
+   <div id="main"></div><!--#main-->
+   <div id="sidebar"></div><!--#sidebar-->
+   <div id="footer"></div><!--#footer-->
 </div><!--#container-->
 
 
