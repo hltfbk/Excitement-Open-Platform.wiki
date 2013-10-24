@@ -6,7 +6,7 @@
 
 * [[Licence | Platform license]]
 
-* Download
+* __Download__
  * [[Users Distribution | Users Distribution]]
  * [[Developers Distribution | Code Guide]]
 
@@ -24,7 +24,7 @@
 
 ***
 
-* Development
+* __Development__
  * [[Get Involved | get involved]]
  * [[EOP repository | eop repository]]
  * [[Code Guide | code guide]]
