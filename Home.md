@@ -10,6 +10,7 @@ The software mentioned below should be already installed on your machine:
 * [[Apache Maven 3.0.x | http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz]] (Please note that Apache Maven 2.x might not work).
 
 #### Hardware Requirements ####
-The [[BIUTEE]] EDA is the most hardware resource intensive part of the [[EOP]]. Therefore, please consider [[its hardware requirements mentioned here | https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#system-requirements]].
+With EOP, basically two different installation are possible depending on the hardware installed in your computer and the options you choose during the installation process. The first one (i.e. the basic) is for machines with 4GB of RAM whereas the second one (i.e. the more complete one) requires at least 5 GB of RAM.
+
 
 
