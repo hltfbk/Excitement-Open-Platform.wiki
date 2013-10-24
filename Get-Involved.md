@@ -4,7 +4,7 @@ The EOP platform is developed by the members of the Excitement project and by vo
 
 ### Mailing List
 
-To communicate with the people already involved with EOP to report bugs, suggestions or personal interests in contributing to the project we provided two different mailing list both available from the Home page of the site (https://github.com/hltfbk/Excitement-Open-Platform/wiki): the first one (i.e. Users) is thought for users who want to use the open source platform as it is whereas the second one (i.e. Developers) is for people that want to contribute to writing the code.
+To communicate with the people already involved with EOP to report bugs, suggestions or personal interests in contributing to the project we provided two different mailing list both available from the Home page of the site (https://github.com/hltfbk/Excitement-Open-Platform/wiki): the first one (i.e. Users) is thought for users who use the platform as it is whereas the second one (i.e. Developers) is for people who want to give their contributions.
 
 
 
