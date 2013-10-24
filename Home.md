@@ -1,5 +1,21 @@
 The Excitement Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing entailment relations between two portions of text: given two text fragments, one named "text" and the other named "hypothesis", the task consists in recognizing whether the hypothesis can be inferred from the text. EOP is a main product of the EXCITEMENT project (http://www.excitement-project.eu/).
 
+<div id="container">
+   <div id="header">
+     
+        <div id="navigation"></div><!--#navigation-->
+         
+    </div><!--#header-->
+ 
+        <div id="main"></div><!--#main-->
+ 
+        <div id="sidebar"></div><!--#sidebar-->
+     
+    <div id="footer"></div><!--#footer-->
+ 
+</div><!--#container-->
+
+
 ### [[Demo | http://hlt-services4.fbk.eu/eop/index.php]]
 
 ### [[Licence | Platform license]]
