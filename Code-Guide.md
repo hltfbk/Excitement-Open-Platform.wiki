@@ -95,5 +95,3 @@ In both cases, contacting an administrator as soon as possible and declare your 
 ##  How to use EOP as a library and make my code to use the EDAs
 @TODO
 
-## Coding Standards 
-See [[Coding Guidelines]] for the project wide coding standards. 
