@@ -1,8 +1,13 @@
-<div id="container">
-<div id="header">
-<div id="navigation">pippo</div><!--#navigation-->
-</div><!--#header-->
-<div id="main">pippo1</div><!--#main-->
-<div id="sidebar">pippo2</div><!--#sidebar-->
-<div id="footer">pippo3</div><!--#footer-->
-</div><!--#container-->
+
+
+<body>
+    <h1>My blank page</h1>
+
+    <div id='container'></div>
+
+    <script id='myTemplate' type='text/ractive'>
+        <p>{{greeting}}, {{recipient}}!</p>
+    </script>
+
+    <script src='Ractive.js'></script>
+</body>
