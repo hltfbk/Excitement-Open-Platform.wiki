@@ -1,8 +1,8 @@
-We provide different distributions for users depending on the fact that they want to get the code from the GitHub repository as a zip file [Getting the zip file of the code](#Getting_the_zip_file_of_the_code), clone the code in the repository directly  [Cloning the code in the GitHub repository](#Cloning_the_code_in_the_GitHub_repository) or they want to use its maven artifacts inside their projects [Getting the maven artifacts](#Getting_the_maven_artifacts). Basically getting the code from the zip file or cloning the project directly are two ways to obtain the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distribution is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded form the EOP repository as described below in [Getting the resources and the configuration files](#Getting_the_resources_and_the_configuration_files).
+We provide different distributions for users depending on the fact that they want to get the code as a zip file [Downloading the code](#Downloading_the_code), cloning the code from the repository [Cloning the code from the GitHub repository](#Cloning_the_code_from_the_GitHub_repository) or they want to use its maven artifacts inside their projects [Getting the maven artifacts](#Getting_the_maven_artifacts). Basically getting the code from the zip file or cloning the project directly are two ways to obtain the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distribution is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded form the EOP repository as described below in [Getting the resources and the configuration files](#Getting_the_resources_and_the_configuration_files).
 
 
 
-### <a name="Getting_the_zip_file_of_the_code"></a> Getting the zip file of the code
+### <a name="Downloading_the_code"></a> Downloading the code
 
 **Last Offical Release**:  
 [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
@@ -12,9 +12,9 @@ We provide different distributions for users depending on the fact that they wan
 
 
 
-### <a name="Cloning_the_code_in_the_GitHub_repository"></a> Cloning the code in the GitHub repository
+### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
-Also in this case it is possible to have a view of the available releases from https://github.com/hltfbk/Excitement-Open-Platform/releases but in contrast to the previous case you will use **git** to create our local copy of the EOP code starting from the code in GitHub. The following procedure lists the steps you would need to do supposing you are interested in v1.0.2 of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
+The following procedure lists the steps you would need to do supposing you are interested in v1.0.2 of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
 1. mkdir excitement_open_platform-git (creating a directory called excitement_open_platform-git)
 2. cd excitement_open_platform-git (going into the directory)
