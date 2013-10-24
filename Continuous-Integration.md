@@ -1,0 +1,4 @@
+In the previous section we have seen that, after a pull request made by a developer, the maintainer has to check the request before merging it. Jenkins, the continuous integration tool we have adopted, monitors both the master branch in the official repository as well as the server-side copy of the developers. In order to achieve this behaviour, Jenkins has been set to use Maven both for building and testing the code.
+As a result the maintainer can check the report prepared by Jenkins for that contribute, both before merging it and after its integration in the master branch. In case of failure, Jenkins notifies the maintainer and the developers’ team.
+Figure 2 provides an overview of this mechanism, whereas Figure 3 shows an example report produced by Jenkins after testing the code in the master branch.
+
