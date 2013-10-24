@@ -4,8 +4,7 @@ The Excitement Open Platform (EOP) is an open source software platform containin
 * Link to the EOP demo: [[http://hlt-services4.fbk.eu/eop/index.php]] 
 * Link to our commercial partner demos
 
-### Licence
-GNU GENERAL PUBLIC LICENSE (GPL) Version 3
+### [[Licence | Platform license]]
 
 ### Download
 * [[Users Distribution | Users Distribution]]
