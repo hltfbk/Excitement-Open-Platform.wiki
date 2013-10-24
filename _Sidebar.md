@@ -1,37 +1,39 @@
-- [[EOP Home | Home]]
+* [[EOP Home | Home]]
 
 ***
 
-### [[Demo | http://hlt-services4.fbk.eu/eop/index.php]]
+* [[Demo | http://hlt-services4.fbk.eu/eop/index.php]]
 
-### [[Licence | Platform license]]
+* [[Licence | Platform license]]
 
-### Download
-* [[Users Distribution | Users Distribution]]
-* [[Developers Distribution | Code Guide]]
+* Download
+ * [[Users Distribution | Users Distribution]]
+ * [[Developers Distribution | Code Guide]]
 
-### Documentation
-* [[Quick Start (by use cases) | quick start]]
-* [[Step by Step Tutorial | step by step tutorial]]
-* [[Description of the available components | component description]]
-* [[Configuration files | configuration files]]
+* Documentation
+ * [[Quick Start (by use cases) | quick start]]
+ * [[Step by Step Tutorial | step by step tutorial]]
+ * [[Description of the available components | component description]]
+ * [[Configuration files | configuration files]]
 
-### [[FAQ | Frequently asked questions]]
+* [[FAQ | Frequently asked questions]]
 
-### Mailing List
-* Users List: [Subscribe](mailto:eop-users+subscribe@googlegroups.com) [Unsubscribe](mailto:eop-users+unsubscribe@googlegroups.com) [Post](mailto:eop-users@googlegroups.com)
-* Developers List: [Subscribe](href="mailto:eop-dev+subscribe@googlegroups.com) [Unsubscribe](href="mailto:eop-dev+unsubscribe@googlegroups.com) [Post](href="mailto:eop-dev@googlegroups.com)
+* Mailing List
+ * Users List: [Subscribe](mailto:eop-users+subscribe@googlegroups.com) [Unsubscribe](mailto:eop-users+unsubscribe@googlegroups.com) [Post](mailto:eop-users@googlegroups.com)
+ * Developers List: [Subscribe](href="mailto:eop-dev+subscribe@googlegroups.com) [Unsubscribe](href="mailto:eop-dev+unsubscribe@googlegroups.com) [Post](href="mailto:eop-dev@googlegroups.com)
 
-### [[Issues | issues]]
+* [[Issues | issues]]
 
-### Development
-* [[Get Involved | get involved]]
-* [[EOP repository and code structure | eop repository]]
-* [[Code Guide | code guide]]
-* [[Code Style | code style]]
-* [[Making a release | making a release]]
+***
 
-### [[Project Team | Project Team]]
+* Development
+ * [[Get Involved | get involved]]
+ * [[EOP repository and code structure | eop repository]]
+ * [[Code Guide | code guide]]
+ * [[Code Style | code style]]
+ * [[Making a release | making a release]]
+
+* [[Project Team | Project Team]]
 
 ## The old site
 
