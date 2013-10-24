@@ -4,8 +4,8 @@ We provide different distributions for users depending on the fact that they wan
 
 ### <a name="Downloading_the_code"></a> Downloading the code
 
-**Last Offical Release**
-EOP v1.0.2 is now available for download.
+**Last Offical Release**  
+EOP v1.0.2 is now available for download.  
 [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
 [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
 
