@@ -3,7 +3,7 @@ We provide different distributions for users depending on the fact that they wan
 
 
 ### <a name="Zip Files"></a> Zip Files  
-####EOP v1.0.2 is now available for download.  
+EOP v1.0.2 is now available for download.  
  
 [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
 [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
