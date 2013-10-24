@@ -2,8 +2,8 @@ We provide different distributions for users depending on the fact that they wan
 
 
 
-### Last Offical Release**  
-## EOP v1.0.2 is now available for download. 
+### Last Offical Release  
+## EOP v1.0.2 is now available for download.  
 
 
 
