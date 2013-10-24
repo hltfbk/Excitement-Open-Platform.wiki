@@ -39,7 +39,7 @@ Step 6: When you want to contribute to the original fork (i.e. EOP repository), 
 
 ## Getting the external resources and the configuration files
 
-Common to all of the distribution is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform. This file can be downloaded at: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/ and supposing to be interested in the release v1.0.2 of the platform this will be the file to be downloaded: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
+Common to all of the distributions is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform. This file can be downloaded at: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/ and supposing to be interested in the release v1.0.2 of the platform this will be the file to be downloaded: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
 
 
 
