@@ -1,4 +1,4 @@
-### [[Introduction | Home]]
+[[Introduction | Home]]
 
 ### [[Demo | http://hlt-services4.fbk.eu/eop/index.php]]
 
