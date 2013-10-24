@@ -34,9 +34,6 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Making a release | making a release]]
 
 ### [[Project Team | Project Team]]
-* [[Members | Members]]
-* [[Contributors | Contributors]]
-
 
 ## The old site
 
