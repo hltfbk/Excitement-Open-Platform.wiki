@@ -1,14 +1,14 @@
-We provide different distributions for users depending on the fact that they want to get the code from the GitHub repository as a zip file **Getting the zip file**, clone the code in the repository directly **Cloning the GitHub repository** or they want to use its maven artifacts inside their projects **Getting the maven artifacts**. Basically getting the code from the zip file or cloning the project directly are two ways to obtain the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distribution is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded form the EOP repository as described below in **Getting the external resources and the configuration files**.
+We provide different distributions for users depending on the fact that they want to get the code from the GitHub repository as a zip file **Getting the zip file of the code**, clone the code in the repository directly **Cloning the code in the GitHub repository** or they want to use its maven artifacts inside their projects **Getting the maven artifacts**. Basically getting the code from the zip file or cloning the project directly are two ways to obtain the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distribution is the necessity to download an additional file containing both some resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded form the EOP repository as described below in **Getting the external resources and the configuration files**.
 
 
 
-### Getting the zip file ###
+### Getting the zip file of the code ###
 
 The available releases are in https://github.com/hltfbk/Excitement-Open-Platform/releases. After deciding for one of them, the wanted release can be downloaded by clicking on its version number (e.g. v1.0.2). Then from the web page being viewed, click on the **Source code (zip)** button if you would like to download the zip file of the code or on the **Source code (tar.gz)** button in case you want to download the tarball file.
 
 
 
-### Cloning the GitHub repository ###
+### Cloning the code in the GitHub repository ###
 
 Also in this case it is possible to have a view of the available releases from https://github.com/hltfbk/Excitement-Open-Platform/releases but in contrast to the previous case you will use **git** to create our local copy of the EOP code starting from the code in GitHub. The following procedure lists the steps you would need to do supposing you are interested in v1.0.2 of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
