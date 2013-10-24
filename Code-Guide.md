@@ -2,7 +2,7 @@ Differently to other git workflows, like the centralized workflow, in the adopte
 
 
 
-## Getting the source code
+## Getting the source code and committing the contributions
 
 These are the steps that a developer has to follow to gives their contribution:
 
