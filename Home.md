@@ -39,7 +39,7 @@ GNU GENERAL PUBLIC LICENSE (GPL) Version 3
 * [[Contributors | Contributors]]
 
 
-## Here started the old site
+## The old site
 
 
 ### Reader Profiles:
