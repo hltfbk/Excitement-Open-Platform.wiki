@@ -30,6 +30,7 @@
  * [[Code Guide | code guide]]
  * [[Code Style | code style]]
  * [[Making a release | making a release]]
+ * [[Continuous Integration | Continuous Integration]]
 
 * [[Project Team | Project Team]]
 
