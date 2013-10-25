@@ -7,8 +7,10 @@ In the rest of this section we will see how to get the code and how to commit th
 
 These are the steps that a developer has to follow to gives their contribution:
 
+
 1. Forking the Excitement Open Platform repository  
 From the EOP web page: https://github.com/hltfbk/Excitement-Open-Platform, click the fork button. It will create a copy (your own copy) of the EOP repository in GitHub
+
 
 2. Cloning your fork  
 By the following instructions you will make a copy of your fork and download the code on your local computer.
@@ -19,7 +21,8 @@ By the following instructions you will make a copy of your fork and download the
      <li> git clone git@github.com:user_name/Excitement-Open-Platform.git </li>
    </ul>
 
-where user_name is developer's user name on GitHub.
+   where user_name is developer's user name on GitHub.
+
 
 3. Configuring remotes  
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
@@ -37,10 +40,12 @@ If the original repository you forked your project from gets updated, you can ad
      <li> git merge upstream/master (Merges changes fetched into your working files) </li>
    </ul>
 
+
 5. Pushing commits to your remote repository stored on GitHub:
    <ul>
      <li> git push origin master </li>
    </ul>
+
 
 6. Contributing to the project  
 When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
