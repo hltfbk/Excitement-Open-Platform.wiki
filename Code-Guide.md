@@ -37,7 +37,7 @@ If the original repository you forked your project from gets updated, you can ad
      <li> git merge upstream/master (Merges changes fetched into your working files) </li>
    </ul>
 
-Step 5: Pushing commits to your remote repository stored on GitHub:
+5. Pushing commits to your remote repository stored on GitHub:
    <ul>
      <li> git push origin master </li>
    </ul>
