@@ -1,4 +1,4 @@
-With EOP, basically two different installation are possible depending on the hardware installed in the used computer and the options chose during the installation process. The first one (i.e. the basic installation) is for machines with 4GB of RAM whereas the second one (i.e. the more complete one installation) requires at least 5 GB of RAM.
+With EOP two different installation are possible depending on the hardware installed in the used computer and the options chose during the installation process. The first one (i.e. the basic installation) is for machines with 4GB of RAM whereas the second one (i.e. the more complete one installation) requires at least 5 GB of RAM.
 
 
 ## Supported Operative Systems ##
