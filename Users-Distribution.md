@@ -15,7 +15,7 @@ EOP v1.0.2 is now available for download.
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
-The following procedure lists the steps you would need to do to download the last release of EOP (v1.0.2); in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
+The following procedure lists the steps you would need to do to clone the last release of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
 1. mkdir excitement_open_platform-git (creating a directory called excitement_open_platform-git)
 2. cd excitement_open_platform-git (going into the directory)
