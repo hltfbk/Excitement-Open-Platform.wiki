@@ -59,11 +59,13 @@ The following figures depict the main git operations of the reported procedure:
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
 
 
-At the end of the procedure the new release should be available from the release branch whereas the generated maven artifacts from the EOP maven repository:
-[[http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/]]
+At the end of the procedure the new release should be available from the release branch whereas its generated maven artifacts should be available from the EOP maven repository:
+[[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
 
 ## Hot to create the file of the resources
+
+
 
 Finally, please manually create and upload the binary release (create it by `mvn package assembly:assembly`) and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
 
