@@ -5,7 +5,7 @@ EOP's architecture is designed to be efficient and extendable. Highlights includ
 * Separation between Linguistic Analysis Pipeline and Textual Entailment Algorithms
 * Interoperability among Entailments Algorithms and Score/Lexical Components
 * Java API with source code
-* Multi-lingual models (i.e. English, German, Italian)
+* Pretrained multi-lingual models (i.e. English, German, Italian)
 * Trainable with new sample data
     
 #### Latest Release: EOP 1.0.2
