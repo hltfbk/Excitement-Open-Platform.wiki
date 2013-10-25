@@ -54,9 +54,9 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 ## <a name="Getting_the_resources_and_the_configuration_files"></a> Lexical Resources and Configuration Files
 
-To run the platform the file containing the lexical resources like WordNet and Wikipedia, the configuration files and the trained models have to be downloaded. 
+To run the platform the file containing the lexical resources like WordNet and Wikipedia, the configuration files, the pre-trained models and the data sets (e.g. RTE-3 data set) can be downloaded from:
 
-[[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
+* [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
 
 
