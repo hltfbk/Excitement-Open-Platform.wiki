@@ -21,10 +21,13 @@ Step 2: Cloning your fork
 where user_name is developer's user name on GitHub. It will make a copy of your fork and download the code.
 
 
-Step 3: Configure remotes (When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream):
+Step 3: Configuring remotes  
+When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
+
    <ul>
      <li> git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git </li>
    </ul>
+
 
 Step 4: If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
    <ul>
