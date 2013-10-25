@@ -11,6 +11,7 @@ EOP v1.0.2 is now available for download.
 #### Previous releases
 ##### v1.0.0
 * [[Code | ]]
+* [[Resources | ]]
 * [[Doc| ]]  
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
