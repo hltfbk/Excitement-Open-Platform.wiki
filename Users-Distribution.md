@@ -24,9 +24,15 @@ The following procedure lists the steps you would need to do to download the las
 
 ### <a name="Getting_the_maven_artifacts"></a> Getting the maven artifacts
 
-EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in your project
+EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in your project, i.e.
 
-##TODO 
+<dependency>
+  <groupId>..............</groupId>
+  <artifactId>............</artifactId>
+  <version>..............</version>
+</dependency>
+
+##TO BE COMPLETED
 
 
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the lexical resources and the configuration files
