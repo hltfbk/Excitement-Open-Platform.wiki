@@ -3,14 +3,11 @@ The Excitement Open Platform (EOP) is an open source software platform containin
 
 ##### Architecture
 
-EOP's architecture is designed to be efficient and extendable. Highlights include:
+EOPs architecture is designed to be efficient and extendable. Highlights include:
 
     Java API with source code
     multi-lingual models (i.e. English, German, Italian)
     trainable with new sample data
-    n-best output with statistical confidence estimates;
-    online training (learn-a-little, tag-a-little);
-    thread-safe models and decoders for concurrent-read exclusive-write (CREW) synchronization; and
-    character encoding-sensitive I/O.
+    
 
 
