@@ -5,8 +5,8 @@ We provide different distributions for users depending on the fact that they wan
 ### <a name="Zip Files"></a> Zip Files  
 EOP v1.0.2 is now available for download.  
  
-[[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
-[[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
+* [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.zip]]  
+* [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/releases/tag/v1.0.2.tar.gz]]  
 
 #### Previous releases
 ##### v1.0.0
@@ -42,5 +42,5 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the lexical resources and the configuration files
 Common to all of the distributions is the necessity to download the file containing the resources like WordNet and Wikipedia, the configuration files and the trained models needed by the platform. 
 
-[[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
+* [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
