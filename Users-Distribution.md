@@ -40,7 +40,7 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
 
 
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Lexical Resources and Configuration Files
-Common to all of the distributions is the necessity to download the file containing the resources like WordNet and Wikipedia, the configuration files and the trained models needed by the platform. 
+Common to all of the distributions is the necessity to download the file containing the resources like WordNet and Wikipedia, the configuration files, the pre-trained models and the data sets (e.g. RTE-3 data set) needed by the platform. 
 
 * [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
