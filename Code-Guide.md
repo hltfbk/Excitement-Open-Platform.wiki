@@ -5,7 +5,7 @@ In the rest of this section we will see how to get the code and how to commit th
 
 ## <a name="Getting_the_source_code_and_committing_the_contributions"></a> Getting the source code and committing the contributions
 
-These are the steps that a developer has to follow to gives their contribution:
+The following are the steps that developers have to follow to gives their contribution. A prerequisite for this is to have your GitHub account and local git set up previously.
 
 
 1. Forking the Excitement Open Platform repository  
