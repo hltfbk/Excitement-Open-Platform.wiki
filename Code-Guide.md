@@ -7,10 +7,10 @@ In the rest of this section we will see how to get the code and how to commit th
 
 These are the steps that a developer has to follow to gives their contribution:
 
-Step 1: Forking the Excitement Open Platform repository  
+1. Forking the Excitement Open Platform repository  
 From the EOP web page: https://github.com/hltfbk/Excitement-Open-Platform, click the fork button. It will create a copy (your own copy) of the EOP repository in GitHub
 
-Step 2: Cloning your fork  
+2. Cloning your fork  
 By the following instructions you will make a copy of your fork and download the code on your local computer.
 
    <ul>
