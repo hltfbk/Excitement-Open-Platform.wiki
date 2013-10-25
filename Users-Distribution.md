@@ -18,9 +18,9 @@ EOP v1.0.2 is now available for download.
 The following procedure lists the steps you would need to do to clone the last release of EOP; in the example we assume that the git tool (http://git-scm.com/) has been already installed on your machine.
 
 ```
-1. mkdir excitement_open_platform-git //creating a directory called excitement_open_platform-git)
-2. cd excitement_open_platform-git //going into the directory
-3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v1.0.2 //creating your local copy of the code
+1. mkdir excitement_open_platform-git
+2. cd excitement_open_platform-git
+3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v1.0.2
 ```
 
 
