@@ -26,7 +26,7 @@ The following procedure lists the steps you would need to do to download the las
 
 EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in your project, i.e.
 
-`<dependency>  
+`<dependency> <br>
   <groupId>..............</groupId>  
   <artifactId>............</artifactId>  
   <version>..............</version>  
