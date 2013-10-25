@@ -11,7 +11,6 @@ Step 1: Forking the Excitement Open Platform repository
 From the EOP web page: https://github.com/hltfbk/Excitement-Open-Platform, click the fork button. It will create a copy (your own copy) of the EOP repository in GitHub
 
 Step 2: Cloning your fork  
-It will make a copy of your fork and download the code  
 
    <ul>
      <li> mkdir excitement_open_platform-git </li>
@@ -19,7 +18,8 @@ It will make a copy of your fork and download the code
      <li> git clone git@github.com:user_name/Excitement-Open-Platform.git </li>
    </ul>
 
-where user_name is developer's user name on GitHub.
+where user_name is developer's user name on GitHub. It will make a copy of your fork and download the code.
+
 
 Step 3: Configure remotes (When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream):
    <ul>
