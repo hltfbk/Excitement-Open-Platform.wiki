@@ -1,7 +1,6 @@
-
 With EOP, basically two different installation are possible depending on the hardware installed in the used computer and the options chose during the installation process. The first one (i.e. the basic installation) is for machines with 4GB of RAM whereas the second one (i.e. the more complete one installation) requires at least 5 GB of RAM.
 
-#### Operative Systems and Software Requirements ####
+## Operative Systems and Software Requirements ####
 The platform has been tested on Ubuntu (12.04) LTS 64 bits. However, it might be possible to port it to other operative systems given that the majority of the code is written in Java.
 
 To use the platform the following software is supposed to be already installed:
