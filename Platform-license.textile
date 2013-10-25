@@ -1,6 +1,6 @@
 EXCITEMENT Open Platform (EOP) is released under the terms of [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]].
 
-------------------------------
+***
 
 However, from the license agreements point of view there exist two kind of additional resources (i.e. knowledge resources, parsers, etc.) which are needed for using the EOP as an end user:
 
@@ -61,4 +61,3 @@ I will certainly not complain if you use JWI in your project, whatever it is, as
 |<. 34 |<. Morph-Adorner |<. lib |<. [[http://morphadorner.northwestern.edu/morphadorner/licenses/]] <br> The principal license for MorphAdorner is the NCSA license. This license is based on the terms of the Expat and modified BSD licenses. It is a lax, permissive non-copyleft free software license, compatible with the GNU GPL. On the other hand, many of the libraries used by MorphAdorner have their own licenses as noted on that page as well: http://morphadorner.northwestern.edu/morphadorner/licenses/#thirdpartylicenses|<. - |
 |<. 35 |<. German DEWac 1k/10k dist sim |<. Resource |<. - |<. Data kept internally in JAR |
 |<. 36 |<. German Derivational Lexical resource |<. Resource |<. - |<. Data kept internally in JAR |
-----------------------------------------
