@@ -63,7 +63,7 @@ At the end of the procedure the new release should be available from the release
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
 
-## Hot to create the file of the resources
+## How to create the file of the resources
 
 Lexical resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive that have to be created.
 
