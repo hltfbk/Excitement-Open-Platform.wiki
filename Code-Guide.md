@@ -21,8 +21,7 @@ By the following instructions you will make a copy of your fork and download the
 
 where user_name is developer's user name on GitHub.
 
-
-Step 3: Configuring remotes  
+3. Configuring remotes  
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 
    <ul>
@@ -30,7 +29,7 @@ When a repository is cloned, it has a default remote called origin that points t
    </ul>
 
 
-Step 4: Getting changes and merging  
+4. Getting changes and merging  
 If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
 
    <ul>
@@ -43,7 +42,7 @@ Step 5: Pushing commits to your remote repository stored on GitHub:
      <li> git push origin master </li>
    </ul>
 
-Step 6: Contributing to the project  
+6. Contributing to the project  
 When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
