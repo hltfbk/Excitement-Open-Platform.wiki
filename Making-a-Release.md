@@ -20,7 +20,7 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
 
-`
+```
 <servers>
   <server>
     <username>...</username>
@@ -28,7 +28,7 @@ Before starting the procedure, the following checks need to be performed:
     <id>hlt-services4.fbk.eu</id>
   </server>
 </servers>
-`
+```
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
