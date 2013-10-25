@@ -1,12 +1,6 @@
-License Policy:
-
-Please note that if you are going to contribute to the EXCITEMENT Open Platform (EOP) you should accept the license policy:
-
-We reserve the right to redistribute the GPL release with modifications under the terms of another license (either Apache v2.0 or LGPL v3 or any other similar license agreement) at a later time without prior notification and permit from the contributors.
+EXCITEMENT Open Platform (EOP) is released under the terms of [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]].
 
 ------------------------------
-
-The first distribution of the EXCITEMENT Open Platform (EOP) is released under the terms of the [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]].
 
 However, from the license agreements point of view there exist two kind of additional resources (i.e. knowledge resources, parsers, etc.) which are needed for using the EOP as an end user:
 
