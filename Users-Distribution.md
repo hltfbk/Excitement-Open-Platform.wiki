@@ -28,8 +28,8 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
 
 ```<dependency>
   <groupId>..............</groupId>
-  <artifactId>............</artifactId>  
-  <version>..............</version>  
+  <artifactId>............</artifactId>
+  <version>..............</version>
 </dependency>```
 
 ##TO BE COMPLETED
