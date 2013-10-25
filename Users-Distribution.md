@@ -24,10 +24,9 @@ The following procedure lists the steps you would need to do to download the las
 
 ### <a name="Getting_the_maven_artifacts"></a> Getting the maven artifacts
 
-This section is for users who wants to use the EOP maven artifacts as dependencies of their projects. The maven artifacts are available from the releases repository in the EOP maven repository: http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/
+EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in your project
 
-
-
+##TODO 
 
 
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Getting the lexical resources and the configuration files
