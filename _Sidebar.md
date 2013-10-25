@@ -6,6 +6,8 @@
 
 * [[Licence | Platform license]]
 
+* [[Requirements | Hardware Requirements]]
+
 * __Download__
  * [[Users Distribution | Users Distribution]]
  * [[Developers Distribution | Code Guide]]
