@@ -65,7 +65,9 @@ At the end of the procedure the new release should be available from the release
 
 ## Hot to create the file of the resources
 
+Lexical resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive that have to be created.
 
+# TO DO
 
 Finally, please manually create and upload the binary release (create it by `mvn package assembly:assembly`) and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
 
