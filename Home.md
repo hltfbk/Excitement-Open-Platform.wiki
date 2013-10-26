@@ -2,8 +2,8 @@ Excitement Open Platform (EOP) is an open source software platform containing st
 
 EOP's architecture is designed to be efficient and extendable. Highlights include:
 
-* Separation between Linguistic Analysis Pipelines and Entailment Algorithms
-* Interoperability among Entailment Algorithms and Score/Lexical Components
+* Separation between Linguistic Analysis Pipelines and Entailment Components
+* Supporting modularity and interoperability among Components
 * Java API with source code
 * Pretrained multi-lingual models (i.e. English, German, Italian)
 * Trainable with new sample data
