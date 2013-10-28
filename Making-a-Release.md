@@ -2,17 +2,12 @@ As shown in the picture below, the EOP repository contains three main branches, 
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/releases.jpg)
 
-For each new distribution release, release managers should first follow the procedure mentioned below and then upgrade the EOP website as explained on this page.
-
-Also, please note that the paths in the config files (available in the config dirctory) should be updated to the new release version.
-
-In the rest of this section we will see how to create a new release of the code, its documentation and finally we report the policy that should be used for release numbering.
-
-### How to create a new release of the code
+In the rest of this section we will see how to create a new release of the code [How to create a new release of the code](#How_to_create_a new_release_of_the_code), the archive file of the resources [How to create the archive file of the Configuration Files, Models and Resources](#How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources), the documentation 
+## [How_to_create_the_documentation_of_the_new_release](#How to create the documentation of the new release) and finally we report the policy that should be used for release numbering
+## [Release_Numbering_Policy](#Release Numbering Policy).
 
 
-
-## How to create a new release of the code
+### <a name="How_to_create_a new_release_of_the_code"></a> How to create a new release of the code
 
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4.fbk.eu:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
@@ -65,7 +60,7 @@ At the end of the procedure the new release should be available from the release
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
 
-## How to create the archive file of the Configuration Files, Models and Resources  
+### <a name="How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources"></a> How to create the archive file of the Configuration Files, Models and Resources  
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. In contrast, other libraries and resources that have licences that are not compatible with this one will have to be downloaded and installed separately by users.
@@ -73,8 +68,7 @@ However it should be noticed that the archive must contain internal/external lib
 TO BE DESCRIBED
 
 
-
-## How to create the documentation of the new release
+### <a name="How_to_create_the_documentation_of_the_new_release"></a> How to create a new release of the code
 
 For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. It is built by the maven site plugin. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently. It is created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. 
 
@@ -98,8 +92,7 @@ Differently to the previous case to update the GitHub Wiki pages one does not ne
 In fact to edit the web pages GitHub uses the GitHub wikis new editor that is available directly from its web interface.
 
 
-
-## Release Numbering Policy 
+### <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
 
 _(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
 
