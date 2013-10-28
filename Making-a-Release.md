@@ -63,17 +63,12 @@ At the end of the procedure the new release should be available from the release
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
 
-## How to create the file of the resources
+## How to create the archive file of the Configuration Files, Models and Resources
 
-Lexical resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive that have to be created.
+Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
+However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. In contrast, other libraries and resources that have licences that are not compatible with this one will have to be downloaded and installed separately by users.
 
-# TO DO
-
-Finally, please manually create and upload the binary release (create it by `mvn package assembly:assembly`) and the eop-resources archive (note that the paths in the config files should be updated to the new release version) to the FBK artifactory, at http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/EOP-release/ and http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/, respectively, and upgrade the website as explained below. 
-
-Also, please update the links in the user manual:
-
-https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#download-the-eop-binary-release-no-build-required
+TO BE DESCRIBED
 
 
 
