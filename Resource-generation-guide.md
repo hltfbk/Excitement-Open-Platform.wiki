@@ -72,29 +72,34 @@ Returns a BasicNode representation of the next parsed sentence, by deserializati
 
 Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation to a BasicNode.
 
-    Required configuration property: 
+   Required configuration property: 
 
-    **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
+   **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
 
 
 * **eu.excitementproject.eop.distsim.builders.reader.UIMANodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
 
-Required configuration  property: **ae-template-file** - a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+Required configuration  property: 
+
+**ae-template-file** a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
 
 * **eu.excitementproject.eop.distsim.builders.reader.UKwacNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
 
-Required configuration  property: ** is-corpus-index** - _true_ for a case of an index UkWac representation.
+Required configuration  property: 
+
+** is-corpus-index** _true_ for a case of an index UkWac representation.
 
 * **eu.excitementproject.eop.distsim.builders.reader.XMLNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
 
 Required configuration  property: 
-**ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
+
+**ignore-saved-canonical-pos-tag** _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
 
 The given configuration files in the demo, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germnan one.
 
@@ -122,11 +127,11 @@ Required configuration  properties: **relevant-pos-list** - a (comma separated) 
 * **eu.excitementproject.eop.distsim.builders.cooccurrence.RawTextBasedWordCooccurrenceExtraction**
 Extraction of co-occurrences, composed of word pairs in of a given raw text sentence.
 
-Required configuration  configuration properties: 
+Required configuration properties: 
 
-**window-size** - the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
+**window-size** the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
     
-**stop-words-file** - the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
+**stop-words-file** the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
 
 * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**
 Extraction of co-occurrences, composed of predicates and arguments, from a given parsed sentence, represented by a BasicNode (this class is currently defined in the demo configurations for the syntactic model: dirt).
@@ -155,9 +160,9 @@ extracts two element-feature pairs where the element is the one lemma-pos and th
 
 Required configuration properties:
 
-**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+**stop-word-file** the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
 
-**include-dependency-relation** - should the dependency relation be included as part of the feature (as done in lin-dependency model) or not (as done in lin-proximity model).
+**include-dependency-relation** should the dependency relation be included as part of the feature (as done in lin-dependency model) or not (as done in lin-proximity model).
 
 **min-count** the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
@@ -166,20 +171,20 @@ Given a co-occurrence of two items, each composed of a string word, extracts two
 
 Required configuration properties:
 
-**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+**stop-word-file** the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
 
-**min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
+**min-count** the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
 * **eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**
 Given a co-occurrence of predicate and argument and their dependency relation, extracts the predicate as an element, and the dependency relation with the argument as a feature (this option is currently configured in the demo for the syntactic model: dirt).
 
 Required configuration properties:
 
-**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+**stop-word-file** the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
 
-**slot** - is it the first argument of the given binary predicate (X) or the second one (Y).
+**slot** is it the first argument of the given binary predicate (X) or the second one (Y).
 
-**min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
+**min-count** the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
 The current configuration of the demo defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
 
@@ -191,38 +196,32 @@ Each of the lexical models is stored in two Redis dbs, one for left-to-right sim
 
 For each lexical model, run two redis processes (for the required l2r and r2l databases), with the corresponding configuration files, and run the File-to-redis script for this model
 
-'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-l2r.co</nowiki>nf &'''
+```
+>redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
+>redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
+>configurations/lexical-model-to-redis configurations/lin/proximity/
+```
 
-'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-r2l.co</nowiki>nf &'''
+```
+>redis/redis-server redis/configurations/lin/dependency/similarity-l2r.conf &
+>redis/redis-server redis/configurations/lin/dependency/similarity-r2l.conf &
+>configurations/lexical-model-to-redis configurations/lin/dependency/
+```
 
-'''&gt;configurations/lexical-model-to-redis configurations/lin/proximity/'''
-
-
-
-'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-r2l.co</nowiki>nf &'''
-
-'''&gt;configurations/lexical-model-to-redis configurations/lin/dependency/'''
-
-
-
-'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-r2l.co</nowiki>nf &'''
-
-'''&gt;configurations/lexical-model-to-redis configurations/bap/'''
-
-
+```
+>redis/redis-server redis/configurations/bap/similarity-l2r.conf &
+>redis/redis-server redis/configurations/bap/similarity-r2l.conf &
+>configurations/lexical-model-to-redis configurations/bap/
+```
 
 Syntactic models are represented by one Redis DB, for left-2-right similarities. 
 
 For each syntactic model, run the redis processes (for the required l2r database), with the corresponding configuration file, and run the File-to-redis script for this model
 
-'''&gt;redis/redis-server redis/configurations/dirt<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;configurations/syntactic-model-to-redis configurations/dirt/'''
-
+```
+>redis/redis-server redis/configurations/dirt/similarity-l2r.conf &
+>configurations/syntactic-model-to-redis configurations/dirt/
+```
 
 
 For each model, two Redis databases are now generated, one for left-to-right similarities and one for right-to-left similarities. The two databases for each model, are the rdb files, located at the model directory under redis/db  (redis/db/bap, redis/db/dirt, redis/db/lin/proximity, redis/db/dependency). 
@@ -247,56 +246,43 @@ The demo is provided with a set of Redis configurations for each database (rdb f
 
 ####Running a resource access program
 
+The lexical models (e.g., lin and bap) can be accessed by the eu.excitementproject.eop.distsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
 
-
-The lexical models (e.g., lin and bap) can be accessed by the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
-
-You can test your lexical models by applying the <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
+You can test your lexical models by applying the eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
 
 The configuration file of the TestLemmaPosSimilarity  program, defines the host and the port of the model's Redis databases (l2r-redis-host, l2r-redis-port, r2l-redis-host, r2l-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
 
-'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-l2r.co</nowiki>nf &'''
+``
+>redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
+>redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
+>java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/lin/proximity/knowledge-resource.xml
+```
 
-'''&gt;redis/redis-server redis/configurations/lin/proximity<nowiki>/similarity-r2l.co</nowiki>nf &'''
+```
+>redis/redis-server redis/configurations/lin/dependency/similarity-l2r.conf &
+>redis/redis-server redis/configurations/lin/dependency/similarity-r2l.conf &
+>java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/dependency/knowledge-resource.xml
+```
 
-'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/lin/proximity<nowiki>/knowledge-resource.xm</nowiki>l'''
+```
+>redis/redis-server redis/configurations/bap/similarity-l2r.conf &
+>redis/redis-server redis/configurations/bap/similarity-r2l.conf &
+>java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/bap/knowledge-resource.xml
+```
 
+The dirt model can be accessed by the eu.excitementproject.eop.core.component.syntacticknowledge.SimilarityStorageBasedDIRTSyntacticResource class, which implements the SyntacticResource interface.
 
-
-'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;redis/redis-server redis/configurations/lin/dependency<nowiki>/similarity-r2l.co</nowiki>nf &'''
-
-'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/dependency<nowiki>/knowledge-resource.xm</nowiki>l'''
-
-
-
-'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;redis/redis-server redis/configurations/bap<nowiki>/similarity-r2l.co</nowiki>nf &'''
-
-'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.distsim.re</nowiki>source.TestLemmaPosSimilarity configurations/bap<nowiki>/knowledge-resource.xm</nowiki>l'''
-
-
-
-The dirt model can be accessed by the <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.SimilarityStorageBasedDIRTSyntacticResource class, which implements the SyntacticResource interface.
-
-You can test your dirt model by applying the <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file (the relevant Redis dbs should be first run, as described above).
+You can test your dirt model by applying the eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file (the relevant Redis dbs should be first run, as described above).
 
 The configuration file of the TestDIRTSimilarity program, defines the host and the port of the model's Redis database (l2r-redis-host, l2r-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
 
-
-
-
-
-'''&gt;redis/redis-server redis/configurations/dirt<nowiki>/similarity-l2r.co</nowiki>nf &'''
-
-'''&gt;java -cp <nowiki>distsim.ja</nowiki>r <nowiki>eu.excitementproject.eop.core.component.sy</nowiki>ntacticknowledge.TestDIRTSimilarity configurations/dirt<nowiki>/knowledge-resource.xm</nowiki>l'''
-
+```
+>redis/redis-server redis/configurations/dirt/similarity-l2r.conf &
+>java -cp distsim.jar eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml
+```
 
 
 ###Scaling to larger corpus
-
 
 
 The current version is based on memory. For the case of English, lexical models based on the huge UkWAC corpus, and DIRT model based on the two CDs of Reuters, were generated with 64G RAM. For the case of German and Italian, 32G RAM seems to be sufficient.
@@ -305,4 +291,4 @@ When moving to larger corpus, the memory for the Java programs (in the build-mod
 
 In addition, the number of threads should be set according to the system hardware abilities.
 
-In case, you have a memory problem, there is an option to apply a memory-free map reduce program, by commenting the first two command lines in each build-model (GeneralCooccurrenceExtractor, GeneralElementFeatureExtractor) and uncommenting the third command line (ExtractAndCountBasicNodeBasedElementsFeatures/ExtractAndCountBasicNodeBasedDirtElementsFeatures). Contact me for more details.
+In case, you have a memory problem, there is an option to apply a memory-free map reduce program, by commenting the first two command lines in each build-model (GeneralCooccurrenceExtractor, GeneralElementFeatureExtractor) and uncommenting the third command line (ExtractAndCountBasicNodeBasedElementsFeatures/ExtractAndCountBasicNodeBasedDirtElementsFeatures).
