@@ -74,7 +74,7 @@ TO BE DESCRIBED
 
 ## How to create the documentation of the new release
 
-For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently.
+For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. It is built by the maven site plugin. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently. It is created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. 
 
 
 ### Updating the maven web site
@@ -92,7 +92,8 @@ To this aim, after updating the links in the src/site/site.xml file from the pre
 
 ### Updating the GitHub Wiki web site
 
-
+Differently to the previous case to update the GitHub Wiki pages one does not need to know and use git. 
+In fact to edit the web pages GitHub uses the GitHub wikis new editor that is available directly from its web interface.
 
 
 
