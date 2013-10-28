@@ -37,15 +37,18 @@ The generated model files will be stored at the 'models' directory.
 
 The demo contains a tiny corpus for English and German. You can/should define your own corpus
 
-'''Models: lin, bap, dirt'''
+***
+Models: lin, bap, dirt
 
-'''File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l'''
+File: <nowiki>coocuurence-extraction-memory.xml</nowiki>
 
-'''Module: cooccurence-extractor'''
+Module: cooccurence-extractor
 
-'''Parameter: corpus'''
+Parameter: corpus
 
-'''Value: the path to your corpus dir/file'''
+Value: the path to your corpus dir/file
+***
+
 
 
 
