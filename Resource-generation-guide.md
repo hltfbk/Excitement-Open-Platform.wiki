@@ -91,7 +91,8 @@ Required configuration  property: ** is-corpus-index** - _true_ for a case of an
 
 Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
 
-Required configuration  property: **ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
+Required configuration  property: 
+**ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
 
 The given configuration files in the demo, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germnan one.
 
@@ -120,8 +121,10 @@ Required configuration  properties: **relevant-pos-list** - a (comma separated) 
 Extraction of co-occurrences, composed of word pairs in of a given raw text sentence.
 
 Required configuration  configuration properties: 
-    * **window-size** - the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
-    * **stop-words-file** - the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
+
+**window-size** - the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
+    
+**stop-words-file** - the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
 
 * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**
 Extraction of co-occurrences, composed of predicates and arguments, from a given parsed sentence, represented by a BasicNode (this class is currently defined in the demo configurations for the syntactic model: dirt).
@@ -149,24 +152,32 @@ Given a co-occurrence of two items, each composed of lemma and pos, and their de
 extracts two element-feature pairs where the element is the one lemma-pos and the feature is the other lemma-pos, with or without the dependency relation. (this option is currently configured in the demo for the lexical models: lin and bap).
 
 Required configuration properties:
-    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
-    * **include-dependency-relation**: should the dependency relation be included as part of the feature (as done in lin-dependency model) or not (as done in lin-proximity model).
-    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
+
+**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+
+**include-dependency-relation** - should the dependency relation be included as part of the feature (as done in lin-dependency model) or not (as done in lin-proximity model).
+
+**min-count** the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
 * **eu.excitementproject.eop.distsim.builders.elementfeature.WordPairBasedElementFeatureExtraction**
 Given a co-occurrence of two items, each composed of a string word, extracts two element-feature pairs where the element is the element is one of the words and the feature is the other word, with no dependency relation.
 
 Required configuration properties:
-    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
-    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
+
+**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+
+**min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
 * **eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**
 Given a co-occurrence of predicate and argument and their dependency relation, extracts the predicate as an element, and the dependency relation with the argument as a feature (this option is currently configured in the demo for the syntactic model: dirt).
 
 Required configuration properties:
-    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
-    * **slot**: is it the first argument of the given binary predicate (X) or the second one (Y).
-    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
+
+**stop-word-file** - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+
+**slot** - is it the first argument of the given binary predicate (X) or the second one (Y).
+
+**min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
 The current configuration of the demo defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
 
