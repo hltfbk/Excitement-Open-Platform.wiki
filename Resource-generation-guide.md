@@ -252,7 +252,7 @@ You can test your lexical models by applying the eu.excitementproject.eop.distsi
 
 The configuration file of the TestLemmaPosSimilarity  program, defines the host and the port of the model's Redis databases (l2r-redis-host, l2r-redis-port, r2l-redis-host, r2l-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
 
-``
+```
 >redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
 >redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/lin/proximity/knowledge-resource.xml
@@ -291,4 +291,4 @@ When moving to larger corpus, the memory for the Java programs (in the build-mod
 
 In addition, the number of threads should be set according to the system hardware abilities.
 
-In case, you have a memory problem, there is an option to apply a memory-free map reduce program, by commenting the first two command lines in each build-model (GeneralCooccurrenceExtractor, GeneralElementFeatureExtractor) and uncommenting the third command line (ExtractAndCountBasicNodeBasedElementsFeatures/ExtractAndCountBasicNodeBasedDirtElementsFeatures).
+In case, you have a memory problem, there is an option to apply a memory-free map reduce program. Contact us  (meni.adler@gmail.com) for more details.
