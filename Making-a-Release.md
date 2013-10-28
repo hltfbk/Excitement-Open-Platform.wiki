@@ -6,7 +6,7 @@ Making a new release involves these steps:
 
 1. [Creating a new release of the code](#How_to_create_a new_release_of_the_code)
 2. [Creating the archive file of the Configuration Files, Models and Resources](#How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources)
-3. [Creating the documentation of the new release](#How_to_create_the_documentation_of_the_new_release) ([Release_Numbering_Policy](#Release Numbering Policy)).
+3. [Creating the documentation of the new release](#How_to_create_the_documentation_of_the_new_release)
 
 
 ### <a name="How_to_create_a new_release_of_the_code"></a> Creating a new release of the code
@@ -57,9 +57,10 @@ The following figures depict the main git operations of the reported procedure:
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
 
-
 At the end of the procedure the new release should be available from the release branch whereas its generated maven artifacts should be available from the EOP maven repository:
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
+
+Note about the Release Numbering Policy can be found in: ([Release_Numbering_Policy](#Release Numbering Policy)).
 
 
 ### <a name="How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources"></a> Creating the archive file of the Configuration Files, Models and Resources  
