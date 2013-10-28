@@ -37,81 +37,65 @@ The generated model files will be stored at the 'models' directory.
 The demo contains a tiny corpus for English and German. 
 You can/should define your own corpus, by setting the path of the corpus directory/file at the _corpus property_ of the _cooccurence-extractor_ module.
 
-***
+```
 Models: lin, bap, dirt
-
-File: <nowiki>coocuurence-extraction-memory.xml</nowiki>
-
+File: coocuurence-extraction-memory.xml
 Module: cooccurence-extractor
-
 Property: corpus
-
 Value: the path to your corpus dir/file
-***
-
-
-
+```
 
 ####Sentence reader
 
 The SentenceReader interface defines the method for reading the next sentences from the corpus, and the representation of the read sentence, e.g., String (raw text), BasicNode (root of the parsed sentence). 
 
-***
+```
 Models: lin, bap, dirt
-
-File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l
-
+File: coocuurence-extraction-memory.xml
 Module: cooccurence-extractor
-
 Property: sentence-reader-class
-
 Value: the name of the SentenceReader class
-***
+```
 
 
 There are various kinds of implementations for this interface, among them the following may be relevant for your corpus:
 
-* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.SerializedNodeSentenceReader'''
+* **eu.excitementproject.eop.distsim.builders.reader.LineBasedStringSentenceReader**
 
-Returns a BasicNode represention of the next parsed sentence, by deserializating the next line of the stream.
+Returns the next line of the given corpus, as a String.
 
-* '''<nowiki>eu.excitementproject.eop.distsim.reader.co</nowiki>occurrence.CollNodeSentenceReader'''
+* **eu.excitementproject.eop.distsim.builders.reader.SerializedNodeSentenceReader**
+
+Returns a BasicNode representation of the next parsed sentence, by deserializating the next line of the stream.
+
+* **eu.excitementproject.eop.distsim.reader.cooccurrence.CollNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation to a BasicNode.
 
-Required property:
+Required property: **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
 
-** part-of-speech-class: a class which extends the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.CanonicalPosTag enum type.
 
-* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UIMANodeSentenceReader'''
+* **eu.excitementproject.eop.distsim.builders.reader.UIMANodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
 
-Required property:
+Required property: **ae-template-file** - a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
 
-** ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
-
-* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UKwacNodeSentenceReader'''
+* **eu.excitementproject.eop.distsim.builders.reader.UKwacNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
 
-Required property:
+Required property: ** is-corpus-index** - _true_ for a case of an index UkWac representation.
 
-** is-corpus-index: true ג€“ for a case of index UkWac representation 
+* eu.excitementproject.eop.distsim.builders.reader.XMLNodeSentenceReader
 
-* ''' <nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.XMLNodeSentenceReader'''
+Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
 
-Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the <nowiki>eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xm</nowiki>ldom.XmlTreePartOfSpeechFactory class).
+Required property: **ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
 
-Required property:
+The given configuration files in the demo, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germnan one.
 
-** ignore-saved-canonical-pos-tag: does the representation ignore saved canonical pos tag (default, true).
-
-The given configuration files, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germna one.
-
-
-
-In case none of the above fits your corpus representation, you should implement your own FileBasedSentenceReader&lt;BasicNode&gt; class. For any kind of a question/clarification please contact me.
+In case none of the above fits your corpus representation, you should implement your own SentenceReader class.
 
 
 
