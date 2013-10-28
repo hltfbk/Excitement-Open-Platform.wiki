@@ -1,7 +1,7 @@
 ##Distributional similarity models
 
 
-The ''distsim'' project implements a distributional similarity tool. The input of the process is a corpus, defined in files. The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
+The ''distsim'' project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#sentence-reader) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[git repository|http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
 
@@ -17,15 +17,12 @@ The process makes use of a sort option which in not available in Windows. In add
 
 A set of running configurations with applicative scripts is provided. You can use these configurations in order to build your own distributional models, by applying the following the build-model script, for each of the four model types:
 
-``
-&gt;configurations/lin/build-model configurations/lin/proximity/
-
-&gt;configurations/lin/build-model configurations/lin/dependency/
-
-&gt;configurations/bap/build-model configurations/bap/
-
-&gt;configurations/dirt/build-model configurations/dirt/
-``
+```
+>configurations/lin/build-model configurations/lin/proximity/
+>configurations/lin/build-model configurations/lin/dependency/
+>configurations/bap/build-model configurations/bap/
+>configurations/dirt/build-model configurations/dirt/
+```
 
 The generated model files will be stored at the 'models' directory.
 
@@ -37,7 +34,8 @@ The generated model files will be stored at the 'models' directory.
 
 ####Input corpus
 
-The demo contains a tiny corpus for English and German. You can/should define your own corpus
+The demo contains a tiny corpus for English and German. 
+You can/should define your own corpus, by setting the path of the corpus directory/file at the _corpus property_ of the _cooccurence-extractor_ module.
 
 ***
 Models: lin, bap, dirt
@@ -46,7 +44,7 @@ File: <nowiki>coocuurence-extraction-memory.xml</nowiki>
 
 Module: cooccurence-extractor
 
-Parameter: corpus
+Property: corpus
 
 Value: the path to your corpus dir/file
 ***
@@ -56,20 +54,19 @@ Value: the path to your corpus dir/file
 
 ####Sentence reader
 
-The SentenceReader defines the method for reading the next sentences from the corpus, and the representation of the read sentence. 
+The SentenceReader interface defines the method for reading the next sentences from the corpus, and the representation of the read sentence, e.g., String (raw text), BasicNode (root of the parsed sentence). 
 
+***
+Models: lin, bap, dirt
 
+File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l
 
-'''Models: lin, bap, dirt'''
+Module: cooccurence-extractor
 
-'''File: <nowiki>coocuurence-extraction-memory.xm</nowiki>l'''
+Property: sentence-reader-class
 
-'''Module: cooccurence-extractor'''
-
-'''Parameter: sentence-reader-class'''
-
-'''Value: the name of the SentenceReader class'''
-
+Value: the name of the SentenceReader class
+***
 
 
 There are various kinds of implementations for this interface, among them the following may be relevant for your corpus:
