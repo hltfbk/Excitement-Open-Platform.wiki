@@ -74,7 +74,7 @@ However it should be noticed that the archive must contain internal/external lib
 For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. It is built by the maven site plugin. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently. It is created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. 
 
 
-### * Updating the maven web site
+* Updating the maven web site
 
 To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
 
@@ -87,7 +87,7 @@ To this aim, after updating the links in the src/site/site.xml file from the pre
 4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
 
 
-### * Updating the GitHub Wiki web site
+* Updating the GitHub Wiki web site
 
 Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because in that case using git is still necessary.
 
