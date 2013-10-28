@@ -8,6 +8,8 @@ Also, please note that the paths in the config files (available in the config di
 
 In the rest of this section we will see how to create a new release of the code, its documentation and finally we report the policy that should be used for release numbering.
 
+### How to create a new release of the code
+
 
 
 ## How to create a new release of the code
