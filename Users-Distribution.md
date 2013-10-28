@@ -1,4 +1,4 @@
-We provide different distributions for users depending on the fact that they want to get the code as a [Zip File](#Zip_Files), clone the code from the repository [Cloning the code from the GitHub repository](#Cloning_the_code_from_the_GitHub_repository) or they want to use the EOP [Maven Artifacts](#Getting_the_maven_artifacts). Basically the code in the Zip File and that obtained by cloning the project are the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distributions is the necessity to download an additional archive file containing the resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded from the EOP repository as described below in [Lexical Resources and Configuration Files](#Getting_the_resources_and_the_configuration_files). Differently to users who want to use the platform as it is, people who want to contribute to developing the platform must use the distributions dedicated to the developers (i.e. Developers Distribution),
+We provide different distributions for users depending on the fact that they want to get the code as a [Zip File](#Zip_Files), clone the code from the repository [Cloning the code from the GitHub repository](#Cloning_the_code_from_the_GitHub_repository) or they want to use the EOP [Maven Artifacts](#Getting_the_maven_artifacts). Basically the code in the Zip File and that obtained by cloning the project are the same code whereas the maven artifacts are stored in the EOP maven repository and can be downloaded by Maven as dependencies. Common to all of the distributions is the necessity to download an additional archive file containing the resources like WordNet and Wikipedia and the configuration files needed to use the platform; this file can be downloaded from the EOP repository as described below in [Configuration Files and Resources](#Getting_the_resources_and_the_configuration_files). Differently to users who want to use the platform as it is, people who want to contribute to developing the platform must use the distributions dedicated to the developers (i.e. Developers Distribution),
 
 
 
@@ -40,8 +40,8 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
 ##TO BE COMPLETED
 
 
-### <a name="Getting_the_resources_and_the_configuration_files"></a> Lexical Resources and Configuration Files
-Lexical resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be downloaded from:
+### <a name="Getting_the_resources_and_the_configuration_files"></a> Configuration Files and Resources
+Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be downloaded from:
 
 * [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
