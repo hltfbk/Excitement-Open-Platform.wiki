@@ -74,7 +74,12 @@ TO BE DESCRIBED
 
 ## How to create the documentation of the new release
 
-For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
+For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently.
+
+
+### Updating the maven web site
+
+To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
 
 1. Switch to the release branch: "git checkout release".
 
@@ -83,6 +88,11 @@ For each new release, after following the above mentioned procedure, the release
 3. Copy the content of the target/site directory into a backup directory, then switch the branch to gh-pages (via "git checkout gh-pages") and put the content of the backup folder there in the gh-pages branch. This branch should always store the content of the EOP website which is hosted on Github.
 
 4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
+
+
+### Updating the GitHub Wiki web site
+
+
 
 
 
