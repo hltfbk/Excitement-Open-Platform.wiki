@@ -17,8 +17,8 @@ Please note that if you are not already familiar with the [[EOP]], then you are 
 ## Lexical Acquisition tools
 
 ### Distributional similarity tool
-* 1. [[User guide | distsim user guide]]
-* 2. [[Resource generation guide | resource generation guide]]
+* 1. [[Resource generation guide | resource generation guide]]
+* 2. [[User guide | distsim user guide]]
 
 ### Wikipedia lexical miner tool
 
