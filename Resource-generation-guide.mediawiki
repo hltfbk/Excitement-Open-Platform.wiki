@@ -80,30 +80,31 @@ Returns a BasicNode representation of the next parsed sentence, by the convertin
 
 Required property:
 
-* part-of-speech-class: a class which extends the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.CanonicalPosTag enum type.
-** '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UIMANodeSentenceReader'''
+** part-of-speech-class: a class which extends the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.CanonicalPosTag enum type.
+
+* '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UIMANodeSentenceReader'''
 
 Returns a BasicNode representation of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
 
 Required property:
 
-* ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+** ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+
 * '''<nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.UKwacNodeSentenceReader'''
 
 Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
 
 Required property:
 
-* is-corpus-index: true ג€“ for a case of index UkWac representation 
+** is-corpus-index: true ג€“ for a case of index UkWac representation 
+
 * ''' <nowiki>eu.excitementproject.eop.distsim.builders.re</nowiki>ader.XMLNodeSentenceReader'''
 
 Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the <nowiki>eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xm</nowiki>ldom.XmlTreePartOfSpeechFactory class).
 
 Required property:
 
-:* ignore-saved-canonical-pos-tag: does the representation ignore saved canonical pos tag (default, true).
-
-
+** ignore-saved-canonical-pos-tag: does the representation ignore saved canonical pos tag (default, true).
 
 The given configuration files, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germna one.
 
