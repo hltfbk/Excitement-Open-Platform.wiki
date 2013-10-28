@@ -1,7 +1,7 @@
 ##Distributional similarity models
 
 
-The ''distsim'' project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#sentence-reader) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
+The _distsim_ project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#sentence-reader) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[git repository|http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
 
@@ -15,7 +15,9 @@ The process makes use of a sort option which in not available in Windows. In add
 
 
 
-A set of running configurations with applicative scripts is provided. You can use these configurations in order to build your own distributional models, by applying the following the build-model script, for each of the four model types:
+A set of running configurations with applicative scripts is provided with the demo.
+
+As a first step, can use these configurations to be build four distributional models for the given corpus, by applying the build-model script, for each of the four model types:
 
 ```
 >configurations/lin/build-model configurations/lin/proximity/
@@ -26,11 +28,9 @@ A set of running configurations with applicative scripts is provided. You can us
 
 The generated model files will be stored at the 'models' directory.
 
-
+In order to build models, based on your corpus, you may need to modify some of the configurations, as follows.
 
 ###Main configuration parameters
-
-
 
 ####Input corpus
 
@@ -47,7 +47,7 @@ Value: the path to your corpus dir/file
 
 ####Sentence reader
 
-The SentenceReader interface defines the method for reading the next sentences from the corpus, and the representation of the read sentence, e.g., String (raw text), BasicNode (root of the parsed sentence). 
+The eu.excitementproject.eop.distsim.builders.reader.SentenceReader interface defines the method for reading the next sentences from the corpus, and the representation of the read sentence, e.g., String (raw text), BasicNode (root of the parsed sentence). 
 
 ```
 Models: lin, bap, dirt
@@ -72,78 +72,105 @@ Returns a BasicNode representation of the next parsed sentence, by deserializati
 
 Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation to a BasicNode.
 
-Required property: **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
+Required configuration property: **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
 
 
 * **eu.excitementproject.eop.distsim.builders.reader.UIMANodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
 
-Required property: **ae-template-file** - a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+Required configuration  property: **ae-template-file** - a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
 
 * **eu.excitementproject.eop.distsim.builders.reader.UKwacNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
 
-Required property: ** is-corpus-index** - _true_ for a case of an index UkWac representation.
+Required configuration  property: ** is-corpus-index** - _true_ for a case of an index UkWac representation.
 
-* eu.excitementproject.eop.distsim.builders.reader.XMLNodeSentenceReader
+* **eu.excitementproject.eop.distsim.builders.reader.XMLNodeSentenceReader**
 
 Returns a BasicNode representation of the next parsed sentence, given the EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
 
-Required property: **ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
+Required configuration  property: **ignore-saved-canonical-pos-tag** - _true_ if the part-of-speech representation ignores saved canonical tags (default, true).
 
 The given configuration files in the demo, for instance, defines XMLNodeSentenceReader for the English corpus, and CollNodeSentenceReader for the Germnan one.
 
 In case none of the above fits your corpus representation, you should implement your own SentenceReader class.
 
+#### Method for co-occurrence extraction
 
+The eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrenceExtraction interface defines the method for extracting co-occurrences from sentences (see [user guide](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#co-occurrence-extraction)). 
 
-####Stop words
+```
+Models: lin, bap, dirt
+File: coocuurence-extraction-memory.xml
+Module: cooccurence-extractor
+Property: extraction-class
+Value: the name of the CooccurrenceExtraction class
+```
 
-In order to filter stop words from the model, a file with a list of stop words (one per line) should be provided. 
+There are various kinds of implementations for this interface:
 
-'''Models: lin, bap, dirt'''
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction**
+Extraction of co-occurrences, composed of lemma-pos pairs and their dependency relation, from a given parsed sentence, represented by a BasicNode (this class is currently defined in the demo configurations for the lexical models: bap and lin).
 
-'''File: element-feature-counting-memory*.xml'''
+Required configuration  properties: **relevant-pos-list** - a (comma separated) list of part-of-speeches, which defines the relevant words for the model (where only words assigned to one of these part-of-speeches are considered). The part-of-speeches are defined by their canonical form, as defined in eu.excitementproject.eop.common.representation.partofspeech.CanonicalPosTag class.
 
-'''Module: lemma-pos-extraction'''
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.RawTextBasedWordCooccurrenceExtraction**
+Extraction of co-occurrences, composed of word pairs in of a given raw text sentence.
 
-'''Parameter: stop-words-file'''
+Required configuration  configuration properties: 
+    * **window-size** - the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
+    * **stop-words-file** - the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
 
-'''Value: a path to the srop-words file'''
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**
+Extraction of co-occurrences, composed of predicates and arguments, from a given parsed sentence, represented by a BasicNode (this class is currently defined in the demo configurations for the syntactic model: dirt).
 
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.TupleBasedPredArgCooccurrenceExtraction**
+Extraction of co-occurrences, composed of predicates and arguments, based on a given string, composed of a binary predicate and its arguments, in the format: arg1 \t predicate \t arg2
 
+#### Method for element-feature extraction
 
-The current demo is provided with stop words files for lexical and dirt resources, for English and German.
+The eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface defines the method for extracting elements and features from co-occurrences (see [user guide](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#element-feature-counting)). 
 
+The properties of the configured ElementFeatureExtraction  class are defined in a separated module, indicated by the element-feature-extraction-module property.
+```
+Models: lin, bap, dirt
+File: element-feature-counting-memory.xml
+Module: element-feature-extractor
+Property: element-feature-extraction-module
+Value: the name of the configuration module which defines the ElementFeatureExtraction class
+```
 
+The configuration module which defines the ElementFeatureExtraction should include at least one property - 'class' - which define the name of the ElementFeatureExtraction class. There are various kinds of implementations for this interface, some of them may requitre additional configuration properties (beside the 'class' property), as follows:
 
-####Minimal count of words
+* **eu.excitementproject.eop.distsim.builders.elementfeature.LemmaPosBasedElementFeatureExtraction**
+Given a co-occurrence of two items, each composed of lemma and pos, and their dependency relation, 
+extracts two element-feature pairs where the element is the one lemma-pos and the feature is the other lemma-pos, with or without the dependency relation. (this option is currently configured in the demo for the lexical models: lin and bap).
 
-Infrequent words are usually filtered from the model.
+Required configuration properties:
+    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+    * **include-dependency-relation**: should the dependency relation be included as part of the feature (as done in lin-dependency model) or not (as done in lin-proximity model).
+    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
+* **eu.excitementproject.eop.distsim.builders.elementfeature.WordPairBasedElementFeatureExtraction**
+Given a co-occurrence of two items, each composed of a string word, extracts two element-feature pairs where the element is the element is one of the words and the feature is the other word, with no dependency relation.
 
+Required configuration properties:
+    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
-'''Models: lin, bap, dirt'''
+* **eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**
+Given a co-occurrence of predicate and argument and their dependency relation, extracts the predicate as an element, and the dependency relation with the argument as a feature (this option is currently configured in the demo for the syntactic model: dirt).
 
-'''File: element-feature-counting-memory*.xml'''
+Required configuration properties:
+    * **stop-word-file - the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
+    * **slot**: is it the first argument of the given binary predicate (X) or the second one (Y).
+    * **min-count** - the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 
-'''Module: lemma-pos-extraction'''
-
-'''Parameter: min-count'''
-
-'''Value: the minimal required count for element words'''
-
-
-
-The current setting defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
-
-
+The current configuration of the demo defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
 
 ###Storing the model files in Redis DB
-
-
 
 In order to use the generated models, they should first be imported into a Redis db. 
 

@@ -28,7 +28,7 @@
 
 * __Development__
  * [[Get Involved | get involved]]
- * [[EOP repository and code | eop repository]]
+ * [[EOP repository | eop repository]]
  * [[Code Guide | code guide]]
  * [[Code Style | code style]]
  * [[Specifications/Deliverables | Specifications]]
