@@ -2,6 +2,8 @@ The EOP source code is hosted on [[Github | https://github.com/hltfbk/Excitement
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/images/repository.jpg)
 
+![githuboctacat](https://f.cloud.github.com/assets/1913646/1419305/57878cac-3fc8-11e3-96a3-8aad4e0cc691.jpg)
+
 When the source code in the master branch reaches a stable point and is ready to be released, all of the changes are merged back into release. 
 
 
