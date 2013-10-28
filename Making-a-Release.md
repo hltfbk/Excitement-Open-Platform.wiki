@@ -2,8 +2,8 @@ As shown in the picture below, the EOP repository contains three main branches, 
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/releases.jpg)
 
-In the rest of this section we will see how to create a new release of the code [How to create a new release of the code](#How_to_create_a new_release_of_the_code), the archive file of the resources [How to create the archive file of the Configuration Files, Models and Resources](#How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources), the documentation 
-[How_to_create_the_documentation_of_the_new_release](#How to create the documentation of the new release) and finally we report the policy that should be used for release numbering [Release_Numbering_Policy](#Release Numbering Policy).
+In the rest of this section we will see how to create a new release of the code ([How to create a new release of the code](#How_to_create_a new_release_of_the_code)), the archive file of the resources ([How to create the archive file of the Configuration Files, Models and Resources](#How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources)), the documentation 
+([How_to_create_the_documentation_of_the_new_release](#How to create the documentation of the new release)) and finally we report the policy that should be used for release numbering ([Release_Numbering_Policy](#Release Numbering Policy)).
 
 
 ### <a name="How_to_create_a new_release_of_the_code"></a> How to create a new release of the code
