@@ -1,7 +1,6 @@
 ##Distributional similarity models
 
 
-
 The ''distsim'' project implements a distributional similarity tool. The input of the process is a corpus, defined in files. The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[git repository|http://hlt-services4.fbk.eu:8080/artifactory/webapp/browserepo.html?pathId=private-internal:BIU/exci-dist-sim/2/exci-dist-sim-2.rar]
@@ -18,13 +17,13 @@ The process makes use of a sort option which in not available in Windows. In add
 
 A set of running configurations with applicative scripts is provided. You can use these configurations in order to build your own distributional models, by applying the following the build-model script, for each of the four model types:
 
-'''&gt;configurations/lin/build-model configurations/lin/proximity/'''
+**&gt;configurations/lin/build-model configurations/lin/proximity/
 
-'''&gt;configurations/lin/build-model configurations/lin/dependency/'''
+&gt;configurations/lin/build-model configurations/lin/dependency/**
 
-'''&gt;configurations/bap/build-model configurations/bap/'''
+&gt;configurations/bap/build-model configurations/bap/
 
-'''&gt;configurations/dirt/build-model configurations/dirt/'''
+&gt;configurations/dirt/build-model configurations/dirt/**
 
 The generated model files will be stored at the 'models' directory.
 
