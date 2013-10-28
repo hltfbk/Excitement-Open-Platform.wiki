@@ -93,8 +93,7 @@ To this aim, after updating the links in the src/site/site.xml file from the pre
 
 #### Updating the GitHub Wiki web site
 
-Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because in that case using git is still necessary.
-
+Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because GitHub does not allow you to directly upload images in case you would like to insert them in a Wiki page; the next section explain how to do that by git commands. 
 
 ##### How to add new images
 
