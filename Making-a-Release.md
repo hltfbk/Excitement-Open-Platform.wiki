@@ -93,11 +93,9 @@ To this aim, after updating the links in the src/site/site.xml file from the pre
 
 #### Updating the GitHub Wiki web site
 
-Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because GitHub does not allow you to directly upload images in case you would like to insert them in a Wiki page; the next section explain how to do that by git commands or by an alternative method that eludes the issue.
+Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because GitHub does not allow you to directly upload images in case you would like to insert them in a Wiki page; the next section explain how to do that by git commands.
 
 ##### How to add new images
-
-* Using git commands
 
 If you would like to put images in your documentation on the Wiki,
 please commit them to the wiki-images directory that resides in the
@@ -125,14 +123,6 @@ the URL of that image (like below) or switch back to Markdown (this
 requires changing the entire formatting, i.e. syntax for that page):
 
 [https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/Dijkstra.jpg?login=amirhmoin&token=53a992d299b7fab693ddf180853951ca]
-
-* Using the Issue tracker
-
- * go to the Issues section of your repo
- * click on New issue
- * in the Write section click choose an image and select your local image to upload
-    GitHub will show the link to the uploaded image, copy and paste it to your wiki page!
- * close the web pages without submitting the issue
 
 
 ##### Wiki policy
