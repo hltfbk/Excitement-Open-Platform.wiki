@@ -45,5 +45,5 @@ Lexical resources like WordNet and Wikipedia as well as the configuration files 
 
 * [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
 
-This archive contains internal/external libraries and resources whose licence is compatible with ................... In contrast other libraries and resources that have licences that are not compatible with this one have to be downloaded and installed separately from their own web site.  
+This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. In contrast other libraries and resources that have licences that are not compatible with this one have to be downloaded and installed separately from their own web site.  
 
