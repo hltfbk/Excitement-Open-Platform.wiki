@@ -64,7 +64,7 @@ At the end of the procedure the new release should be available from the release
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. In contrast, other libraries and resources that have licences that are not compatible with this one will have to be downloaded and installed separately by users.
 
-TO BE DESCRIBED
+@TODO
 
 
 ### <a name="How_to_create_the_documentation_of_the_new_release"></a> How to create the documentation of the new release
