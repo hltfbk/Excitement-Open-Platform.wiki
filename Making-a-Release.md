@@ -63,7 +63,7 @@ At the end of the procedure the new release should be available from the release
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
 
-## How to create the archive file of the Configuration Files, Models and Resources
+## How to create the archive file of the Configuration Files, Models and Resources  
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. In contrast, other libraries and resources that have licences that are not compatible with this one will have to be downloaded and installed separately by users.
