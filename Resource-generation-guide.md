@@ -17,13 +17,15 @@ The process makes use of a sort option which in not available in Windows. In add
 
 A set of running configurations with applicative scripts is provided. You can use these configurations in order to build your own distributional models, by applying the following the build-model script, for each of the four model types:
 
-**&gt;configurations/lin/build-model configurations/lin/proximity/**
+``
+&gt;configurations/lin/build-model configurations/lin/proximity/
 
-**&gt;configurations/lin/build-model configurations/lin/dependency/**
+&gt;configurations/lin/build-model configurations/lin/dependency/
 
-**&gt;configurations/bap/build-model configurations/bap/**
+&gt;configurations/bap/build-model configurations/bap/
 
-**&gt;configurations/dirt/build-model configurations/dirt/**
+&gt;configurations/dirt/build-model configurations/dirt/
+``
 
 The generated model files will be stored at the 'models' directory.
 
