@@ -74,7 +74,7 @@ However it should be noticed that the archive must contain internal/external lib
 For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. For the time being it consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. It is built by the maven site plugin. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently. It is created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. 
 
 
-#### Updating the maven web site
+* ### Updating the maven web site
 
 To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
 
@@ -87,12 +87,14 @@ To this aim, after updating the links in the src/site/site.xml file from the pre
 4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
 
 
-#### Updating the GitHub Wiki web site
+* ### Updating the GitHub Wiki web site
 
 Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because in that case using git is still necessary.
 
 
-##### How to add new images. ##### If you would like to put images in your documentation on the Wiki,
+### How to add new images
+
+If you would like to put images in your documentation on the Wiki,
 please commit them to the wiki-images directory that resides in the
 EOP distribution's Git repository (in the gh-pages branch):
 
@@ -120,7 +122,7 @@ requires changing the entire formatting, i.e. syntax for that page):
 [https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/Dijkstra.jpg?login=amirhmoin&token=53a992d299b7fab693ddf180853951ca]
 
 
-##### Wiki policy. ##### Using Wiki for Open Source Software (OSS) development is still controversial. Although it is a very useful tool, refusing to follow a unified policy will result in an inconsistent documentation. Therefore, please respect the policy defined here. We reserve the right to change this policy at anytime without notifications. Moreover, violation of this policy might result in deletion of your content and/or revocation of your user rights and/or user account for limited or unlimited time.
+#### Wiki policy. ##### Using Wiki for Open Source Software (OSS) development is still controversial. Although it is a very useful tool, refusing to follow a unified policy will result in an inconsistent documentation. Therefore, please respect the policy defined here. We reserve the right to change this policy at anytime without notifications. Moreover, violation of this policy might result in deletion of your content and/or revocation of your user rights and/or user account for limited or unlimited time.
 
 1. In order to contribute to the content, you should have a user account.
 2. Please only use English for the documentation.
