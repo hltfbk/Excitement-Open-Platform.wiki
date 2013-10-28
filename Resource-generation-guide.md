@@ -72,7 +72,9 @@ Returns a BasicNode representation of the next parsed sentence, by deserializati
 
 Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation to a BasicNode.
 
-Required configuration property: **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
+    Required configuration property: 
+
+    **part-of-speech-class** - the name of a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, mapping a specific set of part-of-speeches into the canonical representation, defined by eu.excitementproject.eop.common.representation.CanonicalPosTag.
 
 
 * **eu.excitementproject.eop.distsim.builders.reader.UIMANodeSentenceReader**
