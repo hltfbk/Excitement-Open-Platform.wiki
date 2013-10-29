@@ -270,6 +270,14 @@ The configuration file of the TestLemmaPosSimilarity  program, defines the host 
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/bap/knowledge-resource.xml
 ```
 
+In case your model is not based on lemm-pos element, but on words (e.g., by configuring LineBasedStringSentenceReader and WordPairBasedElementFeatureExtraction, on a given raw text corpus), you can test it by applying the eu.excitementproject.eop.distsim.application.TestWordSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
+
+```
+>redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
+>redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
+>java -cp distsim.jar eu.excitementproject.eop.distsim.application.TestWordSimilarity configurations/lin/proximity/knowledge-resource.xml
+```
+
 The dirt model can be accessed by the eu.excitementproject.eop.core.component.syntacticknowledge.SimilarityStorageBasedDIRTSyntacticResource class, which implements the SyntacticResource interface.
 
 You can test your dirt model by applying the eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file (the relevant Redis dbs should be first run, as described above).
