@@ -194,32 +194,25 @@ In order to use the generated models, they should first be imported into a Redis
 
 Each of the lexical models is stored in two Redis dbs, one for left-to-right similarities, and the other right-to-left similarities. 
 
-For each lexical model, run two redis processes (for the required l2r and r2l databases), with the corresponding configuration files, and run the File-to-redis script for this model
+For each lexical model, run the File-to-redis script for this model
 
 ```
->redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
->redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
 >configurations/lexical-model-to-redis configurations/lin/proximity/
 ```
 
 ```
->redis/redis-server redis/configurations/lin/dependency/similarity-l2r.conf &
->redis/redis-server redis/configurations/lin/dependency/similarity-r2l.conf &
 >configurations/lexical-model-to-redis configurations/lin/dependency/
 ```
 
 ```
->redis/redis-server redis/configurations/bap/similarity-l2r.conf &
->redis/redis-server redis/configurations/bap/similarity-r2l.conf &
 >configurations/lexical-model-to-redis configurations/bap/
 ```
 
 Syntactic models are represented by one Redis DB, for left-2-right similarities. 
 
-For each syntactic model, run the redis processes (for the required l2r database), with the corresponding configuration file, and run the File-to-redis script for this model
+For each syntactic model, run the File-to-redis script for this model
 
 ```
->redis/redis-server redis/configurations/dirt/similarity-l2r.conf &
 >configurations/syntactic-model-to-redis configurations/dirt/
 ```
 
@@ -236,56 +229,39 @@ The process makes use of a sort option which in not available in Windows. In add
 
 
 
-####Running the Redis server
-
-In order to access the generated models, you should first run a Redis server for each database of each model.
-
-The redis-server program gets a configuration file, which defines various properties of the server. The database-specific properties are the path to the database (db-filename), the listening port of the server (port), the pid file (pid-file), the working directory (dir), and the swap file (vm-swap-file). 
-
-The demo is provided with a set of Redis configurations for each database (rdb file) of each model. We intend to provide later, a tool which compose automatically generate unique configuration files for each model that is plugged-in to an EDA.
-
 ####Running a resource access program
 
 The lexical models (e.g., lin and bap) can be accessed by the eu.excitementproject.eop.distsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
 
-You can test your lexical models by applying the eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
+You can test your lexical models by applying the eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity program, with the appropriate configuration file.
 
-The configuration file of the TestLemmaPosSimilarity  program, defines the host and the port of the model's Redis databases (l2r-redis-host, l2r-redis-port, r2l-redis-host, r2l-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
+The configuration file of the TestLemmaPosSimilarity  program defines the two redis database files (l2r-redis-db-file, r2l-redis-db-file), the number of retrieved rules for each query (top-n-rules), and the name of the resource (resource-name).
 
 ```
->redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
->redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/lin/proximity/knowledge-resource.xml
 ```
 
 ```
->redis/redis-server redis/configurations/lin/dependency/similarity-l2r.conf &
->redis/redis-server redis/configurations/lin/dependency/similarity-r2l.conf &
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/dependency/knowledge-resource.xml
 ```
 
 ```
->redis/redis-server redis/configurations/bap/similarity-l2r.conf &
->redis/redis-server redis/configurations/bap/similarity-r2l.conf &
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/bap/knowledge-resource.xml
 ```
 
-In case your model is not based on lemm-pos element, but on words (e.g., by configuring LineBasedStringSentenceReader and WordPairBasedElementFeatureExtraction, on a given raw text corpus), you can test it by applying the eu.excitementproject.eop.distsim.application.TestWordSimilarity program, with the appropriate configuration file (the relevant Redis dbs should be first run, as described above).
+In case your model is not based on lemm-pos element, but on words (e.g., by configuring LineBasedStringSentenceReader and WordPairBasedElementFeatureExtraction, on a given raw text corpus), you can test it by applying the eu.excitementproject.eop.distsim.application.TestWordSimilarity program, with the appropriate configuration file.
 
 ```
->redis/redis-server redis/configurations/lin/proximity/similarity-l2r.conf &
->redis/redis-server redis/configurations/lin/proximity/similarity-r2l.conf &
 >java -cp distsim.jar eu.excitementproject.eop.distsim.application.TestWordSimilarity configurations/lin/proximity/knowledge-resource.xml
 ```
 
 The dirt model can be accessed by the eu.excitementproject.eop.core.component.syntacticknowledge.SimilarityStorageBasedDIRTSyntacticResource class, which implements the SyntacticResource interface.
 
-You can test your dirt model by applying the eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file (the relevant Redis dbs should be first run, as described above).
+You can test your dirt model by applying the eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity program, with the appropriate  configuration file.
 
-The configuration file of the TestDIRTSimilarity program, defines the host and the port of the model's Redis database (l2r-redis-host, l2r-redis-port), where the host is the host where the redis-server program was run, and the port is the port that was configured for this run (as described above), as well as the number of retrieved rules for each query (top-n-rules), the type of the elements in the database (element-class), and the name of the resource (resource-name).
+The configuration file of the TestDIRTSimilarity program, defines the file of the model's Redis l2r database  file (l2r-redis-db-file), the number of retrieved rules for each query (top-n-rules), and the name of the resource (resource-name).
 
 ```
->redis/redis-server redis/configurations/dirt/similarity-l2r.conf &
 >java -cp distsim.jar eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml
 ```
 
