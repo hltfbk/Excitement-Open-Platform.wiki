@@ -12,8 +12,5 @@ To use the platform the following software is supposed to be already installed:
 
 * [[Java Development Kit (JDK) 1.7 | http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (Please note that JDK 1.6 might not work).
 * [[Apache Maven 3.0.x | http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz]] (Please note that Apache Maven 2.x might not work).
-
-
-
-
-
+* [[tar | http://www.gnu.org/software/tar/]] that saves many files together into a single archive, and can restore individual files from the archive.
+* [[unzip | http://packages.ubuntu.com/lucid/utils/unzip]] that lists, tests, or extracts files from a ZIP archive
