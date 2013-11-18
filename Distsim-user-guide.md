@@ -1,8 +1,6 @@
-The Distributional Similarity Package - A User Guide
+#The Distributional Similarity Package - A User Guide
 
 #Introduction: Underlying concepts and schemes
-
-
 
 Distributional similarity methods follow the classical _distributional hypothesis_ [Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin _et al._[2009] for a comparative study including distributional similarity and other entailment knowledge sources).
 
@@ -33,13 +31,9 @@ Dagan [2000] introduces a unifying scheme, which generalizes various measures of
 The distributional similarity module implements in a generic manner the learning of distributional similarity models. The basic functionality of the module is the construction of a resource, composed of element pairs  and their similarity measure, according to:
 
     Pre-processed corpus
-
     Definition of the element and the feature items
-
     Feature scoring method
-
     Method for vector similarity
-
     Method for integrating various similarity measures.
 
 
