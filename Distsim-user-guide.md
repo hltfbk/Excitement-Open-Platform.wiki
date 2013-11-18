@@ -96,10 +96,7 @@ The ''TextUnit'' interface defines the text units of the corpus'', e.g.,'' words
 ```
 public interface TextUnit 
 
-extends Identifiable, Countable&lt;Long&gt;,Externalizable {
-
-
-
+extends Identifiable, Countable<Long>, Externalizable {
 } 
 ```
 
