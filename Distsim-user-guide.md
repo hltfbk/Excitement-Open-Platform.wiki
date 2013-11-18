@@ -63,7 +63,9 @@ Our framework is general enough to capture a wide range of individual models tha
     Features: argument X, argument Y
     Feature scoring method: PMI
     Vector similarity measures: Lin
-    Similarity integration method: geometric mean of the argument X feature based score and the argument Y feature based score.The tool is implemented in Java.
+    Similarity integration method: geometric mean of the argument X feature based score and the argument Y feature based score.
+
+The tool is implemented in Java.
 
 One of the main contribution of the tool is its language-independent design - there are very few tools around that are genuinely language-independent. 
 
