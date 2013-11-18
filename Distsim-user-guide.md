@@ -110,7 +110,8 @@ Relations are Externalizable.
 ```
 public interface Relation<T extends Enum<?>>  extends Externalizable {
    /**
-   *@return the enum type value of this relation, e.g., RelarionType.TreeDependency.OBJECT,    RelarionType.PredicateArgumentSlots.Y
+   * @return the enum type value of this relation, 
+   * e.g., RelarionType.TreeDependency.OBJECT, RelarionType.PredicateArgumentSlots.Y
    */
    T getValue();
 }
@@ -142,7 +143,7 @@ public interface Cooccurrence<R extends Enum<?>> extends Identifiable, Countabl<
      */    
     Relation<R> getRelation();
 }
-
+```
 
 **eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtractor**
 
@@ -177,8 +178,8 @@ public interface SentenceReader<S,T> {
     /**
      * Reads the next sentence from some source
      * 
-     * @return a pair, composed of the next sentence from the source, represented by the generic type T, 
-     *  and its frequency
+     * @return a pair, composed of the next sentence from the source, 
+     *  represented by the generic type T and its frequency
      */
     Pair<T,Long> nextSentence() throws SentenceReaderException;
 
@@ -203,10 +204,9 @@ public interface CooccurrenceExtraction<T,R> {
 		extractCooccurrences(T data) 
          throws CooccurrenceExtractionException;
 }
+```
 
 ##Element-feature counting
-
-
 
 The element-feature counting step takes as input a database of co-occurrences and builds a database of elements and their features, with their joint and individual distributions.
 
