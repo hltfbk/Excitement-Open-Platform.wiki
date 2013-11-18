@@ -1,4 +1,4 @@
-#Introduction: Underlying concepts and schemes
+##Introduction: Underlying concepts and schemes
 
 Distributional similarity methods follow the classical _distributional hypothesis_ [Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin _et al._[2009] for a comparative study including distributional similarity and other entailment knowledge sources).
 
@@ -24,7 +24,7 @@ Advanced similarity algorithms use to combine various similarity measures into o
 
 Dagan [2000] introduces a unifying scheme, which generalizes various measures of feature value and vector similarity. We follow this scheme by implementing a general and modular tool, which can build various kinds of distributional similarity models according to a given set of compiled methods (_i.e._, interface implementations). These methods define the element and the feature types of the model, their scoring values, the similarity measures, and their integration.
 
-#The distributional similarity module
+##The distributional similarity module
 
 The distributional similarity module implements in a generic manner the learning of distributional similarity models. The basic functionality of the module is the construction of a resource, composed of element pairs  and their similarity measure, according to:
 
@@ -71,22 +71,22 @@ One of the main contribution of the tool is its language-independent design - th
 
 In the following sections we overview the design of the tool, its usage, and the distributed deliverable.
 
-##Design
+###Design
 
 Following the generic scheme of Dagan [2000], we designed the process of building a distributional model from a given corpus as composed of separated modular steps (blue rectangles), each based on a given interface implementation (green rectangles).
 
 
-##Preprocessing
+###Preprocessing
 
 The preprocessing is given by the annotation tool of the Excitement open platform, as defined in the architecture specification.
 
-##Co-occurrence extraction
+###Co-occurrence extraction
 
 The co-occurrence extraction step takes as input a corpus in the format provided by the pre-processing pipeline of the Excitement open platform, and builds a database of _co-occurrences_, each composed of two _text phrases_ (words, in particular) and their _relation_, as follows. 
 
 The process of co-occurrence extraction is based on decisions about the definition of the text phrases and the relations between them. For example, one may define the text phrases to be words, and the co-occurrence relation to be the dependency relation. In this case, two co-occurrences extracted from the sentence "Danny ate an apple" are: {_Danny-subj-eat_, _apple--obj-eat_}. The choice is given by the _CooccurrenceExtraction_ interface.
 
-###Main high level interfaces
+####Main high level interfaces
 
 **eu.excitementproject.eop.distsim.items.TextUnit**
 
@@ -206,13 +206,13 @@ public interface CooccurrenceExtraction<T,R> {
 }
 ```
 
-##Element-feature counting
+###Element-feature counting
 
 The element-feature counting step takes as input a database of co-occurrences and builds a database of elements and their features, with their joint and individual distributions.
 
 The process is based on a decision of what the features and the elements of the given co-occurrences are. For example, we can define each of the two text phrases, of a given co-occurrence, to be an element and a feature of the other text phrases. For this case, the co-occurrences {_Danny-subj-eat, eat-obj-apple_} will provide three elements with their features (in curly brackets): Danny {eat}, eat {Danny, apple}, apple {eat}''. On the other hand, one may define the features as composed of the word and the co-occurrence relation: ''Danny {subj&gt;eat}, eat {Danny&gt;subj, obj&gt;apple}, apple {eat&gt;obj}''. The decision is determined by the ''ElementFeatureExtraction'' interface.
 
-###Main high level interfaces
+####Main high level interfaces
 
 **eu.excitementproject.eop.distsim.items.Element**
 
@@ -296,13 +296,13 @@ public interface ElementFeatureExtraction {
 }
 ```
 
-##Element-feature scoring
+###Element-feature scoring
 
 The element-feature scoring step takes as input a database of element-feature counts and builds a database of element-feature scores.
 
 The scoring is based on a method for feature scoring and element normalization, namely, the _FeatureScoring_ and _ElementScoring_ interfaces.
 
-###Main high level interfaces
+####Main high level interfaces
 
 **eu.excitementproject.eop.distsim.builders.scoring.ElementFeatureScorer**
 
@@ -370,13 +370,13 @@ public interface ElementScoring {
 }
 ```
 
-##Element similarity calculation
+###Element similarity calculation
 
 The element similarity calculation step takes as input a database of element-feature scoring and builds a database of element pairs and their similarity scores. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. 
 
 The similarity scores are based on a method for vector similarity, namely, the _ElementSimilarityScoring_ interface.
 
-###Main high level interface
+####Main high level interface
 
 eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator
 
@@ -430,11 +430,11 @@ public interface ElementSimilarityScoring {
 ```
 
 
-##Similarity scores integration
+###Similarity scores integration
 
 As mention above, there are several methods which combine various similarity measures into one integrated score. The integration step combines a given set of element similarity databases into one integrated element similarity database. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. The combination is based on a method for integrating scores, namely, the _ElementSimilarityCombination_ interface. 
 
-###Main high level interfaces
+####Main high level interfaces
 
 **eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCombiner**
 
@@ -482,11 +482,11 @@ public interface SimilarityCombination {
 }
 ```
 
-#Usage
+##Usage
 
 The provided module can be used in different levels: The user can apply one of the provided suits for generating common distributional similarity models on her data, configure a new type of model construction setting, define new types of co-occurrence/element/feature, or formulate new methods for element-feature scoring, vector similarity or scoring integration.
 
-##Application of provided configured suits
+###Application of provided configured suits
 
 The build-model script builds a distributional similarity for a given directory of configuration files.
 
@@ -531,7 +531,7 @@ The configuration files for this setting, is given at configurations/bap/ direct
 The configuration files for this setting, is given at configurations/dirt/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
 
 
-##Configuration of new model construction settings
+###Configuration of new model construction settings
 
 The user can configure new suits of model construction, by modifying the provided configuration files. The main configurable items are:
 
@@ -545,7 +545,7 @@ The user can configure new suits of model construction, by modifying the provide
 
 A description of the configuration file options is given in the documentation of the package. 
 
-##Definition of new types of co-occurrences, elements, and features
+###Definition of new types of co-occurrences, elements, and features
 
 **Co-occurrences**
 
@@ -581,59 +581,59 @@ For a given co-occurrence of a binary predicate and one of its two arguments, wh
 
 Other element-feature definitions can be flexibly added by implementing the ElementFeatureExtraction interface.
 
-##Definition of new methods for feature scoring, vector similarity, and scoring integration
+###Definition of new methods for feature scoring, vector similarity, and scoring integration
 
-**Feature scoring and Element normalization**
+####Feature scoring and Element normalization
 
 The current module contains implementations of various feature scoring methods:
 
-* Feature scoring methods
+#####Feature scoring methods
 
- * eu.excitementproject.eop.distsim.scoring.feature.Count: The feature value is simply the count of the feature
+* eu.excitementproject.eop.distsim.scoring.feature.Count: The feature value is simply the count of the feature
 
 
- * eu.excitementproject.eop.distsim.scoring.feature.PMI: The PMI value for the feature of the element, according to their joint and individual distributions.
+* eu.excitementproject.eop.distsim.scoring.feature.PMI: The PMI value for the feature of the element, according to their joint and individual distributions.
 
- * eu.excitementproject.eop.distsim.scoring.feature.TFIDF: The TF-IDF value for the feature of the element, according to their joint and individual distributions.
+* eu.excitementproject.eop.distsim.scoring.feature.TFIDF: The TF-IDF value for the feature of the element, according to their joint and individual distributions.
 
- * eu.excitementproject.eop.distsim.scoring.feature.Dice: Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
+* eu.excitementproject.eop.distsim.scoring.feature.Dice: Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
 
- * eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb: The P(feature|element) probability
+* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb: The P(feature|element) probability
 
-* Element normalization methods
+#####Element normalization methods
 
- * eu.excitementproject.eop.distsim.scoring.element.Const: Defines the normalization value of a given element score as the constant number 1
+* eu.excitementproject.eop.distsim.scoring.element.Const: Defines the normalization value of a given element score as the constant number 1
 
- * eu.excitementproject.eop.distsim.scoring.element.L1Norm: Defines the normalization value of a given element, as the sum of its features' scores
+* eu.excitementproject.eop.distsim.scoring.element.L1Norm: Defines the normalization value of a given element, as the sum of its features' scores
 
- * eu.excitementproject.eop.distsim.scoring.element.L2Norm: Defines the normalization value of a given element, as the L2 norm of its features' scores. See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
+* eu.excitementproject.eop.distsim.scoring.element.L2Norm: Defines the normalization value of a given element, as the L2 norm of its features' scores. See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
 
 Other methods can be flexibly added by implementing the FeatureScoring and ElementScoring interfaces.
 
-* Vector similarity methods
+#####Vector similarity methods
 
 The current module contains the following implementations:
 
- * eu.excitementproject.eop.distsim.scoring.similarity.Cosine: Cosine similarity
+* eu.excitementproject.eop.distsim.scoring.similarity.Cosine: Cosine similarity
 
- * eu.excitementproject.eop.distsim.scoring.similarity.Lin: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
+* eu.excitementproject.eop.distsim.scoring.similarity.Lin: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
 
- * eu.excitementproject.eop.distsim.scoring.similarity.Cover: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
+* eu.excitementproject.eop.distsim.scoring.similarity.Cover: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
 
- * eu.excitementproject.eop.distsim.scoring.similarity.APinc: Similarity according to the method of [Kotlerman et al. 2009]. See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
+* eu.excitementproject.eop.distsim.scoring.similarity.APinc: Similarity according to the method of [Kotlerman et al. 2009]. See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
 
 New methods can be flexibly added by implementing the ElementSimilarityScoring interface.
 
-* Scoring Integration methods
+#####Scoring Integration methods
 
 The current module contains an implementation for geometric mean integration:
 
- * eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
+* eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
 
 Other methods can be flexibly added by implementing the SimilarityCombination interface.
 
 
-#Configuration
+##Configuration
 
 
 
@@ -643,7 +643,7 @@ In the following sections we describe the various modules of the configuration.
 
 
 
-##Utils
+###Utils
 
 
 
@@ -707,7 +707,7 @@ Additional required features:
 
 - min-feature-elements-num: the minimal number of assigned elements for a common feature.
 
-##Data structures
+###Data structures
 
 
 
@@ -945,7 +945,7 @@ eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
 
 
 
-##Storages
+###Storages
 
 
 
@@ -1343,7 +1343,7 @@ redis-port: the port of the Redis server, to store the right-to-left elements' s
 
 
 
-##Builders
+###Builders
 
 
 
@@ -1711,7 +1711,7 @@ Converts a given storage device of elements of type eu.excitementproject.eop.dis
 
 
 
-#References
+##References
 
 
 
