@@ -40,7 +40,7 @@ Our framework is general enough to capture a wide range of individual models tha
 
 **Lin dependency-based**
 
-   Pre-processed corpus: newswire corpus, parsed
+    Pre-processed corpus: newswire corpus, parsed
     Elements: lemmas
     Features: dependent lemmas with their dependency relations
     Feature scoring method: PMI
@@ -49,8 +49,7 @@ Our framework is general enough to capture a wide range of individual models tha
 
 **Directional similarity [Kotlerman _et al._ 2010]**
 
-Pre-processed corpus: newswire corpus, parsed
-
+    Pre-processed corpus: newswire corpus, parsed
     Elements: noun and verb lemmas
     Features: dependent lemmas with their dependency relations
     Feature scoring method: PMI
