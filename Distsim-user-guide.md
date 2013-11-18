@@ -4,7 +4,7 @@ Distributional similarity methods follow the classical _distributional hypothesi
 
 Distributional similarity methods typically represent the target language _elements_ whose similarity we want to assess as vectors of context _features_. In the simplest configuration, the target elements would be words, and the context features would be other words with which the target words occur along the corpus. For example, for the target words _book_ and _novel_, the context vector for each word would consist of other words with which the target word occurred, such as _author_, _write_, _read_, and _interesting_. Next, in order to assess the semantic similarity between the two words their context vectors are compared using some vector similarity measure. In our example, we expect the similarity between the two context vectors to be high, since the sets of context words with which book and novel occur are likely to have a substantial overlap.
 
-The language processing literature includes numerous variants of this scheme[Lowe 2001]: 
+The language processing literature includes numerous variants of this scheme [Lowe 2001]: 
 
 **Element and feature items**
 
@@ -38,65 +38,37 @@ The distributional similarity module implements in a generic manner the learning
 
 Our framework is general enough to capture a wide range of individual models that have proposed within distributional semantics, and to support addition of new methods as well. The following settings illustrate the usage of the module for a construction of common distributional similarity models:
 
-'''Lin dependency-based'''
+**Lin dependency-based**
+
+   Pre-processed corpus: newswire corpus, parsed
+   Elements: lemmas
+   Features: dependent lemmas with their dependency relations
+   Feature scoring method: PMI
+   Vector similarity measure: Lin
+   Similarity integration method: none
+
+**Directional similarity [Kotlerman _et al._ 2010]**
 
 Pre-processed corpus: newswire corpus, parsed
 
-Elements: lemmas
+    Elements: noun and verb lemmas
+    Features: dependent lemmas with their dependency relations
+    Feature scoring method: PMI
+    Vector similarity measures: Lin, APinc
+    Similarity integration method: geometric mean of the Lin and the APinc scores.
 
-Features: dependent lemmas with their dependency relations
+**DIRT**
 
-Feature scoring method: PMI
-
-Vector similarity measure: Lin
-
-Integration method: none
-
-
-
-'''<nowiki>Directional similarity [Kotlerman </nowiki>''et al.'' 2010]'''
-
-Pre-processed corpus: newswire corpus, parsed
-
-Elements: noun and verb lemmas
-
-Features: dependent lemmas with their dependency relations
-
-Feature scoring method: PMI
-
-Vector similarity measures: Lin, APinc
-
-Similarity integration method: geometric mean of the Lin and the APinc scores.
-
-
-
-'''DIRT'''
-
-Pre-processed corpus: newswire corpus, parsed
-
-Elements: binary predicates, defined by dependency paths with two variables
-
-Features: argument X, argument Y
-
-Feature scoring method: PMI
-
-Vector similarity measures: Lin
-
-Method for integrating various similarity measures: geometric mean of the argument X feature based score and the argument Y feature based score.The tool is implemented in Java.
+    Pre-processed corpus: newswire corpus, parsed
+    Elements: binary predicates, defined by dependency paths with two variables
+    Features: argument X, argument Y
+    Feature scoring method: PMI
+    Vector similarity measures: Lin
+    Similarity integration method: geometric mean of the argument X feature based score and the argument Y feature based score.The tool is implemented in Java.
 
 One of the main contribution of the tool is its language-independent design - there are very few tools around that are genuinely language-independent. 
 
-
-
 In the following sections we overview the design of the tool, its usage, and the distributed deliverable.
-
-
-
-
-
-
-
-
 
 ##Design
 
