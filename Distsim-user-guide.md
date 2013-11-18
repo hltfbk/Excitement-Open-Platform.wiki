@@ -1,10 +1,10 @@
 The Distributional Similarity Package - A User Guide
 
-=Introduction: Underlying concepts and schemes=
+#Introduction: Underlying concepts and schemes
 
 
 
-Distributional similarity methods follow the classical ''distributional hypothesis''<nowiki> [Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin </nowiki>''et al.''<nowiki> [2009] for a comparative study including distributional similarity and other entailment knowledge sources).</nowiki>
+Distributional similarity methods follow the classical ''distributional hypothesis''[Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin ''et al.''[2009] for a comparative study including distributional similarity and other entailment knowledge sources).
 
 Distributional similarity methods typically represent the target language ''elements'' whose similarity we want to assess as vectors of context ''features''. In the simplest configuration, the target elements would be words, and the context features would be other words with which the target words occur along the corpus. For example, for the target words ''book'' and ''novel'', the context vector for each word would consist of other words with which the target word occurred, such as ''author'', ''write'', ''read'', and ''interesting''. Next, in order to assess the semantic similarity between the two words their context vectors are compared using some vector similarity measure. In our example, we expect the similarity between the two context vectors to be high, since the sets of context words with which book and novel occur are likely to have a substantial overlap.
 
@@ -110,7 +110,7 @@ In the following sections we overview the design of the tool, its usage, and the
 
 
 
-==Design==
+##Design
 
 
 
@@ -124,7 +124,7 @@ In the following sections we overview the design of the tool, its usage, and the
 
 
 
-==Preprocessing==
+##Preprocessing
 
 
 
@@ -132,7 +132,7 @@ The preprocessing is given by the annotation tool of the Excitement open platfor
 
 
 
-==Co-occurrence extraction==
+##Co-occurrence extraction
 
 
 
@@ -140,7 +140,7 @@ The co-occurrence extraction step takes as input a corpus in the format provided
 
 The process of co-occurrence extraction is based on decisions about the definition of the text phrases and the relations between them. For example, one may define the text phrases to be words, and the co-occurrence relation to be the dependency relation. In this case, two co-occurrences extracted from the sentence "Danny ate an apple" are: {''Danny-subj-eat'', ''apple--obj-eat''}. The choice is given by the ''CooccurrenceExtraction'' interface.
 
-===Main high level interfaces===
+###Main high level interfaces
 
 
 
@@ -368,7 +368,7 @@ The ''CooccurrenceExtraction'' interface defines the construction of co-occurren
 
 
 
-==Element-feature counting==
+##Element-feature counting
 
 
 
@@ -378,7 +378,7 @@ The process is based on a decision of what the features and the elements of the 
 
 
 
-===Main high level interfaces===
+###Main high level interfaces
 
 
 
@@ -521,7 +521,7 @@ The ElementFeatureExtraction interface defines the construction of elements and 
 
 
 
-==Element-feature scoring==
+##Element-feature scoring
 
 
 
@@ -529,7 +529,7 @@ The element-feature scoring step takes as input a database of element-feature co
 
 The scoring is based on a method for feature scoring and element normalization, namely, the ''FeatureScoring'' and ''ElementScoring'' interfaces.
 
-===Main high level interfaces===
+###Main high level interfaces
 
 
 
@@ -655,7 +655,7 @@ The ''ElementScoring'' interface gives a score to an element, based on its featu
 
 
 
-==Element similarity calculation==
+##Element similarity calculation
 
 
 
@@ -665,7 +665,7 @@ The similarity scores are based on a method for vector similarity, namely, the '
 
 
 
-===Main high level interface===
+###Main high level interface
 
 
 
@@ -775,13 +775,13 @@ The ''ElementSimilarityScoring'' interface defines the similarity measurement be
 
 
 
-==Similarity scores integration==
+##Similarity scores integration
 
 
 
 As mention above, there are several methods which combine various similarity measures into one integrated score. The integration step combines a given set of element similarity databases into one integrated element similarity database. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. The combination is based on a method for integrating scores, namely, the ''ElementSimilarityCombination'' interface. 
 
-===Main high level interfaces===
+###Main high level interfaces
 
 
 
@@ -875,7 +875,7 @@ For example, in Dirt setting, the elements are predicate templates and the featu
 
 
 
-=Usage=
+#Usage
 
 
 
@@ -883,7 +883,7 @@ The provided module can be used in different levels: The user can apply one of t
 
 
 
-==Application of provided configured suits==
+##Application of provided configured suits
 
 
 
@@ -939,7 +939,7 @@ The configuration files for this setting, is given at configurations/DIRT/ direc
 
 
 
-==Configuration of new model construction settings==
+##Configuration of new model construction settings
 
 
 
@@ -957,7 +957,7 @@ A description of the configuration file options is given in the documentation of
 
 
 
-==Definition of new types of co-occurrences, elements, and features==
+##Definition of new types of co-occurrences, elements, and features
 
 
 
@@ -1004,7 +1004,7 @@ Other element-feature definitions can be flexibly added by implementing the Elem
 
 
 
-==Definition of new methods for feature scorings, vector similarity, and scoring integration==
+##Definition of new methods for feature scorings, vector similarity, and scoring integration
 
 
 
@@ -1128,7 +1128,7 @@ Other methods can be flexibly added by implementing the SimilarityCombination in
 
 
 
-=Configuration=
+#Configuration
 
 
 
@@ -1138,7 +1138,7 @@ In the following sections we describe the various modules of the configuration.
 
 
 
-==Utils==
+##Utils
 
 
 
@@ -1202,9 +1202,7 @@ Additional required features:
 
 - min-feature-elements-num: the minimal number of assigned elements for a common feature.
 
-====
-
-==Data structures==
+##Data structures
 
 
 
@@ -1442,7 +1440,7 @@ Current options
 
 
 
-==Storages==
+##Storages
 
 
 
@@ -1840,7 +1838,7 @@ redis-port: the port of the Redis server, to store the right-to-left elements' s
 
 
 
-==Builders==
+##Builders
 
 
 
@@ -2208,7 +2206,7 @@ Converts a given storage device of elements of type <nowiki>eu.excitementproject
 
 
 
-=References=
+#References
 
 
 
