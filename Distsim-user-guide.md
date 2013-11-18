@@ -114,176 +114,95 @@ public interface Relation<T extends Enum<?>>  extends Externalizable {
    */
    T getValue();
 }
+```
 
+**eu.excitementproject.eop.distsim.items.Cooccurrence**
 
-
-
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.items.Cooccurrence'''
-
-The ''Cooccurrence'' interface defines a co-occurrence of two text units under some relation. Co-occurrences are context-free, in terms of representing various instances of a co-occurrence type by one Cooccurrence object. 
+The _Cooccurrence_ interface defines a co-occurrence of two text units under some relation. Co-occurrences are context-free, in terms of representing various instances of a co-occurrence type by one Cooccurrence object. 
 
 Cooccurrences are identifiable, countable, and Externalizable. 
 
 
-
-'''public''' '''interface''' Cooccurrence&lt;R '''extends''' Enum&lt;?&gt;&gt; '''extends''' Identifiable, Countable&lt;Long&gt;, Externalizable {
-
+```
+public interface Cooccurrence<R extends Enum<?>> extends Identifiable, Countabl<Long>, Externalizable {
     /**
-
-     * '''@return''' the first text item of the co-occurrence
-
+     * @return the first text item of the co-occurrence
      */
-
     TextUnit getTextItem1();
 
-    
-
     /**
-
-     * '''@return''' the second text item of the co-occurrence
-
+     * @return the second text item of the co-occurrence
      */
-
     TextUnit getTextItem2();
 
     
 
     /**
-
-     * '''@return''' the relation between the two text items of the co-
-
-    * occurrence
-
+     * @return the relation between the two text items of the co-occurrence
      */    
-
-    Relation&lt;R&gt; getRelation();
-
-    
-
+    Relation<R> getRelation();
 }
 
 
+**eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtractor**
 
+The _CooccurrencesExtractor _extracts co-occurrence instances, of various types, from a given corpus. The overall outcome is represented by a _CooccurrenceStorage_ object.
 
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtractor'''
-
-The ''CooccurrencesExtractor'' extracts co-occurrence instances, of various types, from a given corpus. The overall outcome is represented by a ''CooccurrenceStorage'' object.
-
-
-
-'''public''' '''interface''' CooccurrencesExtractor&lt;R '''extends''' Enum&lt;?&gt;&gt; 
-
-'''   extends '''Builder {
-
+```
+public interface CooccurrencesExtractor<R> extends Enum<?> extends Builder {
     /**
-
-     * Construct a storage view of co-occurrences, extracted from a   
-
-    * given corpus''' '''
-
-'''    *'''
-
-'''    * @param''' corpus a root directory of some corpus representation
-
-     * '''@return''' a co-occurrence db, which stores all extracted 
-
- * co-occurrence instances 
-
-'''   @throws''' IOException for problems in reading the given corpus
-
+     * Construct a storage view of co-occurrences, extracted from a given corpus 
+     *
+     * @param corpus a root directory of some corpus representation
+     * @return a co-occurrence db, which stores all extracted co-occurrence instances 
+     * @throws IOException for problems in reading the given corpus
      */
-
-    CooccurrenceStorage&lt;R&gt; 
-
-        constructCooccurrenceStorage(File corpus) 
-
-'''           throws''' IOException;
-
+    CooccurrenceStorage<R> constructCooccurrenceStorage(File corpus) throws IOException;
 }
+```
 
+**eu.excitementproject.eop.distsim.builders.reader.SentenceReader**
 
+The _SentenceReader_ interface defines a method for extracting sentences (in a generic type T of representation) from a generic type S of some source, with their frequencies.
 
-
-
-'''<nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader.SentenceReader'''
-
-The ''SentenceReader'' interface defines a method for extracting sentences (in a generic type T of representation) from a generic type S of some source, with their frequencies.
-
-    
-
-'''public''' '''interface''' SentenceReader&lt;S,T&gt; {
-
-       /**
-
-     * Sets a source for sentence reading 
-
-     * 
-
-     * '''@param''' source a given source of sentences
-
-     */
-
-    '''void''' setSource(S source) '''throws''' SentenceReaderException;
-
-    
+```
+public interface SentenceReader<S,T> {
+    /**
+    * Sets a source for sentence reading
+    * 
+    * @param source a given source of sentences
+    */
+    void setSource(S source) throws SentenceReaderException;
 
     /**
-
      * Reads the next sentence from some source
-
      * 
-
-     * '''@return''' a pair, composed of the next sentence 
-
-       *  from the source, represented by the generic type T, 
-
-       *  and its frequency
-
+     * @return a pair, composed of the next sentence from the source, represented by the generic type T, 
+     *  and its frequency
      */
-
-    Pair&lt;T,Long&gt; nextSentence() '''throws''' SentenceReaderException;
+    Pair<T,Long> nextSentence() throws SentenceReaderException;
 
 }
+```
 
 
+**eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtraction**
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtraction'''
+The _CooccurrenceExtraction _interface defines the construction of co-occurrences, based on a given source of a general type T.
 
-The ''CooccurrenceExtraction'' interface defines the construction of co-occurrences, based on a given source of a general type T.
-
-
-
-'''public''' '''interface''' CooccurrenceExtraction&lt;T,R&gt; {
-
+```
+public interface CooccurrenceExtraction<T,R> {
     /**
-
      * Extracts co-occurences from a given data
-
      * 
-
-     * '''@param''' data a source for extracting co-coccurences
-
-     * '''@return''' a pair of extracted text unit list and co-
-
-       * occurence list
-
-     * '''@throws''' CooccurrenceExtractionException
-
+     * @param data a source for extracting co-coccurences
+     * @return a pair of extracted text unit list and co-occurence list
+     * @throws CooccurrenceExtractionException
      */
-
-     Pair&lt;? '''extends''' List&lt;? '''extends''' TextUnit&gt;,
-
-            ? '''extends''' List&lt;? '''extends''' Cooccurrence&lt;R&gt;&gt;&gt; 
-
-        extractCooccurrences(T data) 
-
-'''         throws''' CooccurrenceExtractionException;    
-
+      Pair<? extends List<? extends TextUnit>,? extends List<? extends Cooccurrence<R>>> 
+		extractCooccurrences(T data) 
+         throws CooccurrenceExtractionException;
 }
-
-
 
 ##Element-feature counting
 
