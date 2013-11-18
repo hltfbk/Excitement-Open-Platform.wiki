@@ -14,7 +14,7 @@ When learning entailment rules for predicative templates - propositions comprisi
 
 **Feature values**
 
-The value of a feature for a given element can vary from a simple counting of the joint co-occurrences to the probability of their co-occurrence given their joint distribution and their individual distributions (such as Pointwise Mutual Information<nowiki> (PMI) [Church and Patrick Hanks 1990]), the Term Frequency - Inverse Document Frequency (TF-IDF) [Sparck Jones 1972] measure of their distributions, and so on.
+The value of a feature for a given element can vary from a simple counting of the joint co-occurrences to the probability of their co-occurrence given their joint distribution and their individual distributions (such as Pointwise Mutual Information (PMI) [Church and Patrick Hanks 1990]), the Term Frequency - Inverse Document Frequency (TF-IDF) [Sparck Jones 1972] measure of their distributions, and so on.
 
 **Vector similarities**
 
@@ -88,7 +88,7 @@ The process of co-occurrence extraction is based on decisions about the definiti
 
 ###Main high level interfaces
 
-**eu.excitementproject.eop.di</nowiki>stsim.items.TextUnit**
+**eu.excitementproject.eop.distsim.items.TextUnit**
 
 The ''TextUnit'' interface defines the text units of the corpus'', e.g.,'' words, dependency paths. Text units are context-free, where various instances of a text unit type are represented by one TextUnit object. Text units are identifiable, countable, and externalizable.
 
@@ -98,7 +98,7 @@ public interface TextUnit extends Identifiable, Countable<Long>, Externalizable 
 } 
 ```
 
-**eu.excitementproject.eop.di</nowiki>stsim.items.Relation**
+**eu.excitementproject.eop.distsim.items.Relation**
 
 The _relation_ interface defines a binary relation between two text units. Pairs of words, for instance, can be denoted by _obj_ or _subj _ relations. On the other hand, a predicate template and one of its arguments can be denoted by a _left-arg_ or a _right-arg_ relation.
 
@@ -145,7 +145,7 @@ public interface Cooccurrence<R extends Enum<?>>
 }
 ```
 
-**eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtractor**
+**eu.excitementproject.eop.distsim.builders.CooccurrencesExtractor**
 
 The _CooccurrencesExtractor _extracts co-occurrence instances, of various types, from a given corpus. The overall outcome is represented by a _CooccurrenceStorage_ object.
 
@@ -187,7 +187,7 @@ public interface SentenceReader<S,T> {
 ```
 
 
-**eu.excitementproject.eop.di</nowiki>stsim.builders.CooccurrencesExtraction**
+**eu.excitementproject.eop.distsim.builders.CooccurrencesExtraction**
 
 The _CooccurrenceExtraction _interface defines the construction of co-occurrences, based on a given source of a general type T.
 
@@ -499,48 +499,39 @@ A set of configurations is provided, for the construction of common distribution
  * Feature scoring: PMI
  * Vector similarity: Lin
 
-The configuration files for this setting, is given at configurations/LinProximity/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a  parsed sentence, represented by a base-64 string of serialization of BasicNode object.
+The configuration files for this setting, is given at configurations/lin/proximity/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a  parsed sentence, represented by a base-64 string of serialization of BasicNode object.
 
+* Lin Dependency-based 
+ * Co-occurrences: pair of lexemes with their dependency relations
+ * Elements: nouns, verbs, adjectives and adverbs
+ * Features: nouns, verbs, adjectives and adverbs, with relations
+ * Feature scoring: PMI
+ * Vector similarity: Lin
 
+The configuration files for this setting, is given at configurations/lin/dependency/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
 
-:* Lin Dependency-based 
-*:* Co-occurrences: pair of lexemes with their dependency relations
-*:* Elements: nouns, verbs, adjectives and adverbs
-*:* Features: nouns, verbs, adjectives and adverbs, with relations
-*:* Feature scoring: PMI
-*:* Vector similarity: Lin
+* Directional
+ * Co-occurrences: pair of lexemes with their dependency relations
+ * Elements: nouns, verbs
+ * Features: nouns, verbs, with relations
+ * Feature scoring: PMI
+ * Vector similarities: Lin, APinc
+ * Scoring integration: Geometric mean of Lin and APinc scores
 
-The configuration files for this setting, is given at configurations/LinDependency/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
+The configuration files for this setting, is given at configurations/bap/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
 
+* DIRT
+ * Co-occurrences: dependency paths and their arguments
+ * Elements: dependency paths
+ * Features: X arguments, Y arguments
+ * Feature scoring: PMI
+ * Vector similarities: Lin
+ * Scoring integration: Geometric mean of the X argument based score, and the Y argument based scores.
 
-
-:* Directional
-*:* Co-occurrences: pair of lexemes with their dependency relations
-*:* Elements: nouns, verbs
-*:* Features: nouns, verbs, with relations
-*:* Feature scoring: PMI
-*:* Vector similarities: Lin, APinc
-*:* Scoring integration: Geometric mean of Lin and APinc scores
-
-The configuration files for this setting, is given at configurations/Directional/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
-
-
-
-:* DIRT
-*:* Co-occurrences: dependency paths and their arguments
-*:* Elements: dependency paths
-*:* Features: X arguments, Y arguments
-*:* Feature scoring: PMI
-*:* Vector similarities: Lin
-*:* Scoring integration: Geometric mean of the X argument based score, and the Y argument based scores.
-
-The configuration files for this setting, is given at configurations/DIRT/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
-
+The configuration files for this setting, is given at configurations/dirt/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a serialization of a parsed sentence, represented by a BasicNode object of the open-platform.
 
 
 ##Configuration of new model construction settings
-
-
 
 The user can configure new suits of model construction, by modifying the provided configuration files. The main configurable items are:
 
@@ -549,97 +540,75 @@ The user can configure new suits of model construction, by modifying the provide
 * Co-occurrence, element and feature definitions
 * Scoring methods: feature values, element normalization, similarity
 * Scoring integration method
-* Type of data structures (''e.g.'', in-memory maps, Redis DBs)
-* Type of storage (''e.g.'', files, Redis DBs)
+* Type of data structures (_e.g._, in-memory maps, Redis DBs)
+* Type of storage (_e.g._, files, Redis DBs)
 
 A description of the configuration file options is given in the documentation of the package. 
 
-
-
 ##Definition of new types of co-occurrences, elements, and features
 
-
-
-'''Co-occurrences'''  
-
-
+**Co-occurrences**
 
 The current deliverable contains two implementations for the CooccurrenceExtraction interface, for a given BasicNode of parsed sentence:
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.NodeBasedWordCooccurrenceExtraction 
+* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction 
 
 Extracts co-occurrences composed of pairs of words and their dependency relation.
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.NodeBasedPredArgCooccurrenceExtraction 
+* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction 
 
 Extracts co-occurrences composed of predicates and one of their arguments, where the relations specify the type of the arguments (''e.g.'', X, Y, for binary predicates).
 
-
-
 Other types of co-occurrence extraction and/or other types of input can be flexibly added by implementing the CooccurrenceExtraction interface.
 
-
-
-'''Elements and Features'''
+**Elements and Features**
 
 The current deliverable contains two implementations for the ElementFeatureExtraction interface:
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.LemmaPosBasedElementFeatureExtraction
+* eu.excitementproject.eop.distsim.builders.elementfeature.LemmaPosBasedElementFeatureExtraction
 
 For a given co-occurrence of two words, represented by part-of-speech and lemma and the dependency relation between them, extracts two element-feature pairs:
 
-:* element: word1, feature: word2 with or without the dependency relation.
-:* element: word2, feature: word1 with or without the inversed dependency relation.
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.BidirectionalPredArgElementFeatureExtraction
+ * element: word1, feature: word2 with or without the dependency relation.
+ * element: word2, feature: word1 with or without the inversed dependency relation.
+
+*eu.excitementproject.eop.distsim.nowiki>builders.elementfeature.BidirectionalPredArgElementFeatureExtraction
 
 For a given co-occurrence of a binary predicate and one of its two arguments, where the relation denotes the type of the argument, extracts element and feature, according to a given relevant argument type: 
 
-:* element: in case the argument type is the relevant type - predicate, otherwise ג€“ the inversed predicate. 
-:* feature: in case the argument type is the relevant type ג€“ the argument and the argument type, otherwise ג€“ the argument and the inversed type.
-
-
+ * element: in case the argument type is the relevant type - predicate, otherwise, the inverse predicate. 
+ * feature: in case the argument type is the relevant type ג€“ the argument and the argument type, otherwise , the argument and the inverse type.
 
 Other element-feature definitions can be flexibly added by implementing the ElementFeatureExtraction interface.
 
+##Definition of new methods for feature scoring, vector similarity, and scoring integration
 
-
-##Definition of new methods for feature scorings, vector similarity, and scoring integration
-
-
-
-'''Feature scoring and Element normalization'''
+**Feature scoring and Element normalization**
 
 The current module contains implementations of various feature scoring methods:
 
-
-
 Feature
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.Count
+* eu.excitementproject.eop.distsim.scoring.feature.Count
 
 The feature value is simply the count of the feature
 
 
-
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.PMI
+* eu.excitementproject.eop.distsim.scoring.feature.PMI
 
 The PMI value for the feature of the element, according to their joint and individual distributions.
 
-
-
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.TFIDF
+* eu.excitementproject.eop.distsim.scoring.feature.TFIDF
 
 The TF-IDF value for the feature of the element, according to their joint and individual distributions.
 
+* eu.excitementproject.eop.distsim.scoring.feature.Dice
 
-
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.Dice
-
-Based on based on Dice Coefficie<nowiki>nt [Frakes and Baeza-Yates 1992], see section 4.1  at : </nowiki>[http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
+Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.ElementConditionedFeatureProb
+* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb
 
 The P(feature|element) probability
 
@@ -649,19 +618,19 @@ Normalization
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.Const
+* eu.excitementproject.eop.distsim.scoring.element.Const
 
 Defines the normalization value of a given element score as the constant number 1
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.L1Norm
+* eu.excitementproject.eop.distsim.scoring.element.L1Norm
 
 Defines the normalization value of a given element, as the sum of its features' scores
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.L2Norm
+* eu.excitementproject.eop.distsim.scoring.element.L2Norm
 
 Defines the normalization value of a given element, as the L2 norm of its features' scores
 
@@ -679,31 +648,31 @@ The current module contains the following implementations:
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Cosine
+* eu.excitementproject.eop.distsim.scoring.similarity.Cosine
 
 Cosine similarity
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Lin
+* eu.excitementproject.eop.distsim.scoring.similarity.Lin
 
 Lin similarity of two feature vectors
 
-See: <nowiki>http://acl.ldc.upenn.ed</nowiki>u/J/J05<nowiki>/J05-4002.pd</nowiki>f, Section 4.6
+See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Cover 
+* eu.excitementproject.eop.distsim.scoring.similarity.Cover 
 
-<nowiki>Similarity according to the method of [Szpektor and Dagan 2008]</nowiki>
+Similarity according to the method of [Szpektor and Dagan 2008]
 
  See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
 
 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.APinc 
+eu.excitementproject.eop.distsim.scoring.similarity.APinc 
 
-<nowiki>Similarity according to the method of [Kotlerman et al. 2009]</nowiki>
+Similarity according to the method of [Kotlerman et al. 2009]
 
 See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
 
@@ -719,7 +688,7 @@ New methods can be flexibly added by implementing the ElementSimilarityScoring i
 
 The current module contains an implementation for geometric mean integration:
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.combine.GeometricMean
+eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
 
 
 
@@ -765,19 +734,19 @@ The vector-truncate module defines an implementation of the VectorTruncate inter
 
 Features
 
-* class: the name of a class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.VectorTruncate interface
+* class: the name of a class which implements the eu.excitementproject.eop.distsim.builders.VectorTruncate interface
 
 Current options:
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.BasicVectorTruncate.
+eu.excitementproject.eop.distsim.builders.BasicVectorTruncate.
 
 Additional required features:
 
 - top-n: the truncated vector will be composed of the given top-n features
 
-- min-score<nowiki> [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.</nowiki>
+- min-score [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
 
-- <nowiki>percent [</nowiki>0ג€¦1, default 1]: the truncated vector will be composed of the top percent features.
+- percent [0ג€¦1, default 1]: the truncated vector will be composed of the top percent features.
 
 
 
@@ -791,11 +760,11 @@ The common-feature-criterion module defines an implementation of the CommonFeatu
 
 Features
 
-* class: the name of a class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.sc</nowiki>oring.CommonFeatureCriterion interface
+* class: the name of a class which implements the eu.excitementproject.eop.distsim.builders.scoring.CommonFeatureCriterion interface
 
 Current options:
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.sc</nowiki>oring.JointElementBased CommonFeatureCriterion
+eu.excitementproject.eop.distsim.builders.scoring.JointElementBased CommonFeatureCriterion
 
 Additional required features:
 
@@ -825,7 +794,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.CountableIdentifiableStorage interface.
+eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
 
 
 
@@ -833,11 +802,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.MemoryBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
 
 
 
@@ -855,7 +824,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.CountableIdentifiableStorage interface.
+eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
 
 
 
@@ -863,11 +832,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.MemoryBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
 
 
 
@@ -883,7 +852,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.CountableIdentifiableStorage interface.
+eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
 
 
 
@@ -891,11 +860,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.MemoryBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
 
 
 
@@ -911,7 +880,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.CountableIdentifiableStorage interface.
+eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
 
 
 
@@ -919,11 +888,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.MemoryBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedCountableIdentifiableStorage
+eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
 
 
 
@@ -939,7 +908,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistentBasicMap interface.
+eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
 
 
 
@@ -947,11 +916,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.TroveBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
 
 
 
@@ -967,7 +936,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistentBasicMap interface.
+eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
 
 
 
@@ -975,11 +944,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.TroveBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
 
 
 
@@ -995,7 +964,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistentBasicMap interface.
+eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
 
 
 
@@ -1003,11 +972,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.TroveBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
 
 
 
@@ -1023,7 +992,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistentBasicMap interface.
+eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
 
 
 
@@ -1031,11 +1000,11 @@ Current options
 
 * Memory-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.TroveBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
 
 * File-based
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.RedisBasedIDKeyPersistentBasicMap
+eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
 
 
 
@@ -1059,7 +1028,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1067,7 +1036,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1075,7 +1044,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1096,7 +1065,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1104,7 +1073,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1112,7 +1081,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1133,7 +1102,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1141,7 +1110,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1149,7 +1118,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1178,7 +1147,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1186,7 +1155,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1194,7 +1163,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1225,7 +1194,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1233,7 +1202,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1241,7 +1210,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1262,7 +1231,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1270,7 +1239,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1278,7 +1247,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1299,7 +1268,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1307,7 +1276,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1315,7 +1284,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1336,7 +1305,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1344,7 +1313,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1352,7 +1321,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1373,7 +1342,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1381,7 +1350,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1389,7 +1358,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1411,7 +1380,7 @@ Features
 
 - class: the name of the selected class, which implements the 
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.PersistenceDevice interface.
+eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
 
 
 
@@ -1419,7 +1388,7 @@ Current options
 
 * File
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File
+eu.excitementproject.eop.distsim.storage.File
 
 Requires additional features:
 
@@ -1427,7 +1396,7 @@ Requires additional features:
 :* read-write: 'read' for read-only mode, 'write' for write-only mode
 * Redis
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+eu.excitementproject.eop.distsim.storage.Redis
 
 Requires additional features:
 
@@ -1452,17 +1421,17 @@ Defines the extraction process of co-occurrences from a given corpus.
 Features:
 
 * thread-num: the number of concurrent threads for the extraction process
-* extractor-class: the name of the extractor class, which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.CooccurrencesExtractor interface.
+* extractor-class: the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface.
 
 Current options:
 
-<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.GeneralCooccurrencesExtractor
+eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrencesExtractor
 
-* extraction-class: the name of the extraction class, which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.CooccurrencesExtraction interface.
+* extraction-class: the name of the extraction class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtraction interface.
 
 Current options:
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.NodeBasedWordCooccurrenceExtraction, extracts co-occurrences, each composed of two words with their dependency relation, from a given parsed sentences, represented a BasicNode. 
+:* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction, extracts co-occurrences, each composed of two words with their dependency relation, from a given parsed sentences, represented a BasicNode. 
 
 Configured features:
 
@@ -1470,49 +1439,49 @@ Configured features:
 
 
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.NodeBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given parsed sentences, represented a BasicNode.
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.TupleBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given string representation of a tuple of binary predicate and its two arguments.
+:* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given parsed sentences, represented a BasicNode.
+:* eu.excitementproject.eop.distsim.builders.cooccurrence.TupleBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given string representation of a tuple of binary predicate and its two arguments.
 * corpus: the path of the input corpus
-* sentence-reader-class: the name of the <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. 
+* sentence-reader-class: the name of the eu.excitementproject.eop.distsim.builders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. 
 
 Current options:
 
-* <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. LineBasedStringSentenceReader
+* eu.excitementproject.eop.distsim.builders.reader. LineBasedStringSentenceReader
 
 Returns the next line of the stream as a textual sentence, of frequency 1.
 
-* <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. LineBasedStringCountSentenceReader
+* eu.excitementproject.eop.distsim.builders.reader. LineBasedStringCountSentenceReader
 
 Returns the next line of the stream as a textual sentence, where the last tab-separated string in the line indicates its frequency.
 
-* <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. SerializedNodeSentenceReader
+* eu.excitementproject.eop.distsim.builders.reader. SerializedNodeSentenceReader
 
 Returns a BasicNode representation of the next parsed sentence, by deserializating the next line of the stream.
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.reader.cooccurrence. CollNodeSentenceReader
+* eu.excitementproject.eop.distsim.reader.cooccurrence. CollNodeSentenceReader
 
 Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation of a sentence to a BasicNode.
 
 Required property:
 
-::* part-of-speech-class: a class which extends the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the <nowiki>eu.excitementproject.eop.com</nowiki>mon.representation.CanonicalPosTag enum type.
-:* <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. UIMANodeSentenceReader
+::* part-of-speech-class: a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the eu.excitementproject.eop.common.representation.CanonicalPosTag enum type.
+:* eu.excitementproject.eop.distsim.builders.reader. UIMANodeSentenceReader
 
 Returns a BasicNode represention of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
 
 Required property:
 
 * ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
-* <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. UKwacNodeSentenceReader
+* eu.excitementproject.eop.distsim.builders.reader. UKwacNodeSentenceReader
 
 Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
 
 Required property:
 
 * is-corpus-index: true ג€“ for a case of index UkWac representation 
-*  <nowiki>eu.excitementproject.eop.distsim.bu</nowiki>ilders.reader. XMLNodeSentenceReader
+*  eu.excitementproject.eop.distsim.builders.reader. XMLNodeSentenceReader
 
-Returns a BasicNode representation of the next parsed sentence, given EOP's serialization of parsed corpus (as defined in the <nowiki>eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xm</nowiki>ldom.XmlTreePartOfSpeechFactory class).
+Returns a BasicNode representation of the next parsed sentence, given EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
 
 Required property:
 
@@ -1547,24 +1516,24 @@ Defines the extraction process of elements and features from a given storage of 
 Features:
 
 * thread-num: the number of concurrent threads for the extraction process
-* element-feature-extraction-module: the name of the module which defines the  extraction class, implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.elementfeature.ElementFeatureExtraction interface, and its parameters.
+* element-feature-extraction-module: the name of the module which defines the  extraction class, implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface, and its parameters.
 
 Current option: pred-arg-extraction module
 
 Features:
 
-* class: the name of the class that implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.elementfeature.ElementFeatureExtraction interface.
+* class: the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface.
 
 Current options:
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction
+* eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction
 
 Parameters:
 
 * slot: denotes whether the features are the X ('X') or the Y ('Y') arguments.
 * stop-words-file: an optional parameter which denotes the path to a file, composed of stop words (word per line), which should be excluded from the element and/or feature sets.    
 * min-count: minimal number of counts for extracted element.
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.elementfeature. LemmaPosBasedElementFeatureExtraction
+* eu.excitementproject.eop.distsim.builders.elementfeature. LemmaPosBasedElementFeatureExtraction
 
 Parameters:
 
@@ -1603,22 +1572,22 @@ Defines the scoring process of element and feature scoring from a given storage 
 Features:
 
 * thread-num: the number of concurrent threads for the scoring process
-* feature-scoring-class: the name of the class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.FeatureScoring interface.
+* feature-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring interface.
 
 Current options: 
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.PMI
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.Count
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.Dice
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.ElementConditionedFeatureProb
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.TFIDF
-* element-scoring-class: the name of the class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.ElementScoring interface.
+:* eu.excitementproject.eop.distsim.scoring.feature.PMI
+:* eu.excitementproject.eop.distsim.scoring.feature.Count
+:* eu.excitementproject.eop.distsim.scoring.feature.Dice
+:* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb
+:* eu.excitementproject.eop.distsim.scoring.feature.TFIDF
+* element-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface.
 
 Current options: 
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.Const
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.L1Norm
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.element.L2Norm
+:* eu.excitementproject.eop.distsim.scoring.element.Const
+:* eu.excitementproject.eop.distsim.scoring.element.L1Norm
+:* eu.excitementproject.eop.distsim.scoring.element.L2Norm
 
 Required modules:
 
@@ -1645,19 +1614,19 @@ Defines the scoring process of element similarity calculation from a given stora
 Features:
 
 * thread-num: the number of concurrent threads for the scoring process
-* class: the name of the class which implements the  <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.ElementSimilarityCalculator interface
+* class: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator interface
 
 Current options:
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.GeneralElementSimilarityCalculator
-* similarity-scoring-class: the name of the class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.ElementSimilarityScoring interface.
+:* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator
+* similarity-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface.
 
 Current options: 
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Lin
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.APinc
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Cosine
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.similarity.Cover
+:* eu.excitementproject.eop.distsim.scoring.similarity.Lin
+:* eu.excitementproject.eop.distsim.scoring.similarity.APinc
+:* eu.excitementproject.eop.distsim.scoring.similarity.Cosine
+:* eu.excitementproject.eop.distsim.scoring.similarity.Cover
 
 Required modules:
 
@@ -1682,21 +1651,21 @@ Defines the process of combining several element similarity scorings into one un
 
 Features:
 
-* class: the name of the class which implements the  <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.ElementSimilarityCombiner interface
+* class: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCombiner interface
 
 Current options:
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.OrderedBasedElementSimilarityCombiner
+:* eu.excitementproject.eop.distsim.builders.similarity.OrderedBasedElementSimilarityCombiner
 * in-files: a list files which are persistence devices (of type File) of various similarity storages to be combined.
 * out-combined-file: the name of the output file, composed of the unified scores
-* storage-device-class: the specific type of the storage device for the input and output devices, usually the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File class, or one of its subclasses.
-* similarity-combination-class: a name of a class which implements the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.combine.ElementSimilarityCombination interface.
+* storage-device-class: the specific type of the storage device for the input and output devices, usually the eu.excitementproject.eop.distsim.storage.File class, or one of its subclasses.
+* similarity-combination-class: a name of a class which implements the eu.excitementproject.eop.distsim.scoring.combine.ElementSimilarityCombination interface.
 
 Current options:
 
-:* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.scoring.combine.GeometricMean 
-* <nowiki>is-sorted: are the given in-files sorted (by the id of the elements)? [default ג€“ no]</nowiki>
-* tmp-dir<nowiki>: in case the files are not sorted, the path of the tmp directory for the Linux 'sort' system call [default ג€“ the tmp directory of Linux, usually /tmp/]</nowiki>
+:* eu.excitementproject.eop.distsim.scoring.combine.GeometricMean 
+* is-sorted: are the given in-files sorted (by the id of the elements)? [default ג€“ no]
+* tmp-dir: in case the files are not sorted, the path of the tmp directory for the Linux 'sort' system call [default ג€“ the tmp directory of Linux, usually /tmp/]
 
 
 
@@ -1706,13 +1675,13 @@ Current options:
 
 
 
-Defines the process of converting a general <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File device to <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+Defines the process of converting a general eu.excitementproject.eop.distsim.storage.File device to eu.excitementproject.eop.distsim.storage.Redis
 
 
 
 Features:
 
-* class: the specific type of the <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File input (can be one of its subclasses).
+* class: the specific type of the eu.excitementproject.eop.distsim.storage.File input (can be one of its subclasses).
 * file: the path of the similarity input file
 * elements-file: the path to the elements file
 * redis-host: the host of the output redis server
@@ -1755,19 +1724,19 @@ The script includes following main programs:
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.co</nowiki>occurrence.GeneralCooccurrenceExtractor &lt;configuration file&gt; 
+* eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrenceExtractor &lt;configuration file&gt; 
 
 Gets a corpus and generates co-occurrences database, composed of a text-units storage, where each text-unit has a unique id and count, and a co-occurrence storage, composed of two text-unit ids and their relations.
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.GeneralElementFeatureExtractor &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.builders.elementfeature.GeneralElementFeatureExtractor &lt;configuration file&gt;
 
 Gets a database of co-occurrences, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
 
 
-* <nowiki>eu.excitementproject.eop.distsim.builders.el</nowiki>ementfeature. ExtractAndCountBasicNodeBasedElementsFeatures &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.builders.elementfeature. ExtractAndCountBasicNodeBasedElementsFeatures &lt;configuration file&gt;
 
 Gets a corpus, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
@@ -1775,33 +1744,33 @@ This program can be used, instead of the two above programs. In contrast to the 
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.sc</nowiki>oring.GeneralElementFeatureScorer &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.builders.scoring.GeneralElementFeatureScorer &lt;configuration file&gt;
 
 Gets a database of elements and features with their counts, and generates a database of elements and features with their scores, composed of storage of element-feature scores, and storage of element scores.
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.GeneralElementSimilarityCalculator &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator &lt;configuration file&gt;
 
 Gets a database of elements and features scores, and generates a database of element similarities, where each element id is assigned to a list of entailing element ids with their similarity scores.
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.GeneralElementSimilarityCombiner &lt;configuration file&gt; 
+* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCombiner &lt;configuration file&gt; 
 
 Gets a list of similarity databases, and generates a combined similarity database.
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File2Redis &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.storage.File2Redis &lt;configuration file&gt;
 
-Converts a given general storage device of type <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File to <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+Converts a given general storage device of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
 
 
-* <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.ElementFile2Redis &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.storage.ElementFile2Redis &lt;configuration file&gt;
 
-Converts a given storage device of elements of type <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.File to <nowiki>eu.excitementproject.eop.di</nowiki>stsim.storage.Redis
+Converts a given storage device of elements of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
 
 
@@ -1904,9 +1873,7 @@ Proceedings of COLING, 2008
 Julia Weeds and David Weir, A general framework for distributional similarity, In Proceedings of EMNLP , 2003.
 
 
-
 Julia Weeds and David Weir, Co-occurrence Retrieval: A Flexible Framework for Lexical Distributional Similarity, ''Computational Linguistics'', 31(4): 439-475, 2005.
-
 
 
 Hila Weisman, Jonathan Berant, Idan Szpektor and Ido Dagan,&nbsp;Learning Verb Inference Rules from Linguistically-Motivated Evidence,&nbsp;EMNMLP, 2012.
