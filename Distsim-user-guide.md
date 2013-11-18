@@ -98,7 +98,6 @@ public interface TextUnit extends Identifiable, Countable<Long>, Externalizable 
 } 
 ```
 
-
 **eu.excitementproject.eop.di</nowiki>stsim.items.Relation**
 
 The _relation_ interface defines a binary relation between two text units. Pairs of words, for instance, can be denoted by _obj_ or _subj _ relations. On the other hand, a predicate template and one of its arguments can be denoted by a _left-arg_ or a _right-arg_ relation.
@@ -211,206 +210,122 @@ public interface CooccurrenceExtraction<T,R> {
 
 The element-feature counting step takes as input a database of co-occurrences and builds a database of elements and their features, with their joint and individual distributions.
 
-The process is based on a decision of what the features and the elements of the given co-occurrences are. For example, we can define each of the two text phrases, of a given co-occurrence, to be an element and a feature of the other text phrases. For this case, the co-occurrences {''Danny-subj-eat, eat-obj-apple''} will provide three elements with their features (in curly brackets): ''Danny {eat}, eat {Danny, apple}, apple {eat}''. On the other hand, one may define the features as composed of the word and the co-occurrence relation: ''Danny {subj&gt;eat}, eat {Danny&gt;subj, obj&gt;apple}, apple {eat&gt;obj}''. The decision is determined by the ''ElementFeatureExtraction'' interface.
-
-
+The process is based on a decision of what the features and the elements of the given co-occurrences are. For example, we can define each of the two text phrases, of a given co-occurrence, to be an element and a feature of the other text phrases. For this case, the co-occurrences {_Danny-subj-eat, eat-obj-apple_} will provide three elements with their features (in curly brackets): Danny {eat}, eat {Danny, apple}, apple {eat}''. On the other hand, one may define the features as composed of the word and the co-occurrence relation: ''Danny {subj&gt;eat}, eat {Danny&gt;subj, obj&gt;apple}, apple {eat&gt;obj}''. The decision is determined by the ''ElementFeatureExtraction'' interface.
 
 ###Main high level interfaces
 
+**eu.excitementproject.eop.distsim.items.Element**
 
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.items.Element'''
-
-The ''Element'' interface defines the objects of the similarity measurement. 
+The _Element_ interface defines the objects of the similarity measurement. 
 
 Common types of elements are words and predicate templates.
 
-Elements are Externalizable, Identifiable, Countable, and have an ''AggregatedContext''.
+Elements are Externalizable, Identifiable, Countable, and have an _AggregatedContext_.
 
-'''public''' '''interface''' Element 
-
-'''  extends''' Identifiable, Countable, Externalizable {
-
-    AggregatedContext getContext() '''throws''' NoContextFoundException;
-
+```
+public interface Element 
+  extends Identifiable, Countable, Externalizable {
+    AggregatedContext getContext() throws NoContextFoundException;
 }
+```
 
 
+**eu.excitementproject.eop.distsim.items.Feature**
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.items.Feature'''
-
-The similarity measurement between elements is usually determined by the similarity between their features. The ''Feature'' interface defines a feature of such elements.
+The similarity measurement between elements is usually determined by the similarity between their features. The _Feature_ interface defines a feature of such elements.
 
 Features are Externalizable, Identifiable, Countable, and have an AggregatedContext.
 
-<code>
+```
 public interface Feature  
-
-extends Identifiable, Countable, Externalizable {
+  extends Identifiable, Countable, Externalizable {
 
     AggregatedContext getContext() 
-
            throws NoContextFoundException;
-
 }
-</code>
+```
 
+**eu.excitementproject.eop.distsim.builders.elementfeature.ElementsFeaturesExtractor**
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.ElementsFeaturesExtractor'''
+The _ElementsFeaturesExtractor_ builds a database, composed of elements and features, from a given CooccurrenceStorage. The overall outcome is an _ElementFeatureCountStorage_ object, composed of all extracted elements, features and their joint counts. 
 
-The ''ElementsFeaturesExtractor'' builds a database, composed of elements and features, from a given CooccurrenceStorage. The overall outcome is an ''ElementFeatureCountStorage'' object, composed of all extracted elements, features and their joint counts. 
+```
+public interface ElementsFeaturesExtractor <R extends Enum<?>>
+   extends Builder {
 
-
-
-
-
-'''public''' '''interface''' ElementsFeaturesExtractor
-
-'''    '''&lt;R '''extends''' Enum&lt;?&gt;&gt;'''   extends '''Builder {
-
-
-
-    /**
-
-     * Extracts elements and features from a given corpus, 
-
-      * represented by co-occurrence instances DB.
-
-     * 
-
-     * '''@param''' cooccurrenceStorage a data base of co-occurrences
-
-     * '''@return''' An ElementFeatureCountStorage composed of the 
-
-    * extracted elements and features 
-
-     */
-
-    ElementFeatureCountStorage 
-
-         constructElementFeatureStorage
-
-     (CooccurrenceStorage&lt;R&gt; cooccurrenceStorage);
-
+	/**
+	 * Extracts elements and features from a given corpus, 
+ 	 * represented by co-occurrence instances DB.
+	 * 
+	 * @param cooccurrenceStorage a data base of co-occurrences
+	 * @return An ElementFeatureCountStorage composed of the 
+         * extracted elements and features 
+	 */
+	ElementFeatureCountStorage 
+         constructElementFeatureStorage(CooccurrenceStorage<R> cooccurrenceStorage);
 }  
+```
 
 
+eu.excitementproject.eop.distsim.builders.elementfeature.ElementsFeaturesExtraction
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.el</nowiki>ementfeature.ElementsFeaturesExtraction'''
+The ElementFeatureExtraction interface defines the construction of elements and features, based on a given co-occurrence.
 
-The ElementFeatureExtraction interface defines the construction of elements and features, based on a given co-occurrence
-
-'''public''' '''interface''' ElementFeatureExtraction {
-
-    /**
-
-     * Extracts pairs of element and feature from a given co-
-
-       * occurrence
-
-     * 
-
-     * '''@param''' cooccurrence a co-occurrence, composed of two 
-
-       * text units and their relation
-
-     * '''@return''' an extracted pair of element and feature
-
-     * '''@throws''' ElementFeatureExtractionException 
-
-     */
-
-    List&lt;Pair&lt;Element,Feature&gt;&gt; 
-
-       extractElementsFeature(Cooccurrence&lt;?&gt; cooccurrence) 
-
-'''         throws''' ElementFeatureExtractionException;
-
-    
-
-    /**
-
-     * Decides whether a given element is relevant for 
-
-       * similarity calculation.
-
-     * For example, the reversed predicates of Dirt can be 
-
-       * omitted at the final similarity calculation
-
-     * 
-
-     * '''@param''' elementId id of element to be determined 
-
-       * whether it is relevant or not
-
-     * '''@return''' true if the given element is relevant for 
-
-       * similarity calculation
-
-     */
-
-    '''boolean''' isRelevantElementForCalculation('''int''' elementId);
-
+```
+public interface ElementFeatureExtraction {
+	/**
+	 * Extracts pairs of element and feature from a given co-occurrence
+	 * 
+	 * @param cooccurrence a co-occurrence, composed of two 
+         * text units and their relation
+	 * @return an extracted pair of element and feature
+	 * @throws ElementFeatureExtractionException 
+	 */
+	List<Pair<Element,Feature>> extractElementsFeature(Cooccurrence<?> cooccurrence) 
+         throws ElementFeatureExtractionException;
+	
+	/**
+	 * Decides whether a given element is relevant for similarity calculation.
+	 * For example, the reversed predicates of Dirt can be 
+         * omitted at the final similarity calculation
+	 * 
+	 * @param elementId id of element to be determined whether it is relevant or not
+	 * @return true if the given element is relevant for similarity calculation
+	 */
+	boolean isRelevantElementForCalculation(int elementId);
 }
-
-
-
-
+```
 
 ##Element-feature scoring
 
-
-
 The element-feature scoring step takes as input a database of element-feature counts and builds a database of element-feature scores.
 
-The scoring is based on a method for feature scoring and element normalization, namely, the ''FeatureScoring'' and ''ElementScoring'' interfaces.
+The scoring is based on a method for feature scoring and element normalization, namely, the _FeatureScoring_ and _ElementScoring_ interfaces.
 
 ###Main high level interfaces
 
-
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.sc</nowiki>oring.ElementFeatureScorer'''
-
-
+**eu.excitementproject.eop.distsim.builders.scoring.ElementFeatureScorer**
 
 Building of a storage, composed of all elements and features with their scores, based on element and feature counts.
 
-
-
-'''public''' '''interface''' ElementFeatureScorer '''extends''' Builder {
-
-    /**
-
-     * 
-
-     * Builds an element-feature score DB, based on given 
-
+```
+public interface ElementFeatureScorer extends Builder {
+	/**
+	 * 
+	 * Builds an element-feature score DB, based on given 
        * countings 
-
        * of elements and features
-
-     * '''@param''' counts general, total and joint countings of  
-
+	 * @param counts general, total and joint countings of  
        * elements and features
-
-     * '''@param''' featureScoring a method for determining the 
-
+	 * @param featureScoring a method for determining the 
        * score of features, based on their counts
-
-     * '''@param''' elementScoring a method for determining the 
-
+	 * @param elementScoring a method for determining the 
        * score of elements, based on their feature vector
-
-     * '''@return''' a database of feature scores
-
-     */
-
-    ElementFeatureScoreStorage scoreElementsFeatures(
-
-       ElementFeatureCountStorage counts);    
-
+	 * @return a database of feature scores
+	 */
+	ElementFeatureScoreStorage scoreElementsFeatures(ElementFeatureCountStorage counts);	
 }
+```
 
 
 
