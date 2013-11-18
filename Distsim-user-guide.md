@@ -201,8 +201,8 @@ public interface CooccurrenceExtraction<T,R> {
      * @return a pair of extracted text unit list and co-occurence list
      * @throws CooccurrenceExtractionException
      */
-      Pair<? extends List<? extends TextUnit>,? extends List<? extends Cooccurrence<R>>> 
-		extractCooccurrences(T data) 
+      Pair<? extends List<? extends TextUnit>,? extends List<? extends Cooccurrence<R>>>
+	extractCooccurrences(T data) 
          throws CooccurrenceExtractionException;
 }
 ```
