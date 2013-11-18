@@ -4,47 +4,43 @@ The Distributional Similarity Package - A User Guide
 
 
 
-Distributional similarity methods follow the classical ''distributional hypothesis''[Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin ''et al.''[2009] for a comparative study including distributional similarity and other entailment knowledge sources).
+Distributional similarity methods follow the classical _distributional hypothesis_ [Harris 1954], which generally suggests that words that tend to occur in similar contexts have similar meanings. Accordingly, these methods gather information about the contexts in which two words (or other language expressions) occur and assess the degree of similarity between their context representations, in order to determine the degree of semantic 'similarity' between the two words. While the notion of semantic similarity that can be identified by this approach is somewhat loose, distributional similarity often coincides with semantic equivalence or entailment relations, and was therefore incorporated in several entailment systems and studies (see Mirkin _et al._[2009] for a comparative study including distributional similarity and other entailment knowledge sources).
 
-Distributional similarity methods typically represent the target language ''elements'' whose similarity we want to assess as vectors of context ''features''. In the simplest configuration, the target elements would be words, and the context features would be other words with which the target words occur along the corpus. For example, for the target words ''book'' and ''novel'', the context vector for each word would consist of other words with which the target word occurred, such as ''author'', ''write'', ''read'', and ''interesting''. Next, in order to assess the semantic similarity between the two words their context vectors are compared using some vector similarity measure. In our example, we expect the similarity between the two context vectors to be high, since the sets of context words with which book and novel occur are likely to have a substantial overlap.
+Distributional similarity methods typically represent the target language _elements_ whose similarity we want to assess as vectors of context _features_. In the simplest configuration, the target elements would be words, and the context features would be other words with which the target words occur along the corpus. For example, for the target words _book_ and _novel_, the context vector for each word would consist of other words with which the target word occurred, such as _author_, _write_, _read_, and _interesting_. Next, in order to assess the semantic similarity between the two words their context vectors are compared using some vector similarity measure. In our example, we expect the similarity between the two context vectors to be high, since the sets of context words with which book and novel occur are likely to have a substantial overlap.
 
-The language processing literature includes numerous variants of this scheme<nowiki> [Lowe 2001]</nowiki>: 
+The language processing literature includes numerous variants of this scheme[Lowe 2001]: 
 
-'''Element and feature items '''
+**Element and feature items**
 
-Rather than considering context features to be words in a surrounding window, many works defined them to be words that are syntactically <nowiki>related to the target word via a dependency relation in a parsed corpus, in which case the feature consists of the combination of the word and the connecting dependency relation [Lin 1998]. </nowiki>
+Rather than considering context features to be words in a surrounding window, many works defined them to be words that are syntactically related to the target word via a dependency relation in a parsed corpus, in which case the feature consists of the combination of the word and the connecting dependency relation [Lin 1998].
 
-When learning entailment rules for predicative templates - propositions comprising a predicate and arguments, possibly replaced by variables, such as ''X buy Y'' -, the elements correspond to these templates, often containing some syntactic structure<nowiki>, while the features are the arguments that instantiate the template's variable slots along the corpus [Lin and Pantel 2001]. Under this representation, one would expect to yield high </nowiki>distributional similarity between entailing templates, which tend to take the same sets of arguments. For example, we expect that ''buy X'' and ''own X'' would have similar sets of arguments along the corpus, since the same objects can be either bought or owned.
+When learning entailment rules for predicative templates - propositions comprising a predicate and arguments, possibly replaced by variables, such as _X buy Y_ -, the elements correspond to these templates, often containing some syntactic structure, while the features are the arguments that instantiate the template's variable slots along the corpus [Lin and Pantel 2001]. Under this representation, one would expect to yield high distributional similarity between entailing templates, which tend to take the same sets of arguments. For example, we expect that _buy X_ and _own X_ would have similar sets of arguments along the corpus, since the same objects can be either bought or owned.
 
-'''Feature values'''
+**Feature values**
 
-The value of a feature for a given element can vary from a simple counting of the joint co-occurrences to the probability of their co-occurrence given their joint distribution and their individual distributions (such as Pointwise Mutual Information<nowiki> (PMI) [Church and</nowiki> Patrick Hanks 1990]), the Term Frequencyג€“Inverse Document Frequency (TF-IDF<nowiki>) [Sparck Jones 1972]</nowiki> measure of their distributions, and so on.
+The value of a feature for a given element can vary from a simple counting of the joint co-occurrences to the probability of their co-occurrence given their joint distribution and their individual distributions (such as Pointwise Mutual Information<nowiki> (PMI) [Church and Patrick Hanks 1990]), the Term Frequency - Inverse Document Frequency (TF-IDF) [Sparck Jones 1972] measure of their distributions, and so on.
 
-'''Vector similarities'''
+**Vector similarities**
 
 Various vector similarity measures were employed for comparing feature vectors, such as cosine similarity (following the Information Retrieval tradition), Weighted Jaccard, Cover, information theoretic measures and others.
 
+Advanced similarity algorithms use to combine various similarity measures into one integrated score. Szpektor  and Dagan [2008], for instance, combine Lin [Lin 1998]  and Cover [Weeds and Weir 2003] similarities in order to formalize their ''balanced inclusion'' measure, where Kotlerman _et al._ [2009] combine Lin and APinc [Kotlerman _et al._ 2009] similarities in order to construct one _balanced average precision_ score. Berant _et al._[2010] used a local classifier for combining various kinds of similarity scores.
 
+Dagan [2000] introduces a unifying scheme, which generalizes various measures of feature value and vector similarity. We follow this scheme by implementing a general and modular tool, which can build various kinds of distributional similarity models according to a given set of compiled methods (_i.e._, interface implementations). These methods define the element and the feature types of the model, their scoring values, the similarity measures, and their integration.
 
-<nowiki>Advanced similarity algorithms use to combine various similarity measures into one integrated score. Szpektor  and Dagan [2008], for instance, combine Lin</nowiki> <nowiki>[Lin 1998]  and Cover</nowiki> <nowiki>[</nowiki>Weeds and Weir 2003] similarities in order to formalize their ''balanced inclusion'' measure, where Kotlerman ''et al.''<nowiki> [2009] combine Lin and </nowiki>APinc <nowiki>[Kotlerman </nowiki>''et al.'' 2009] similarities in order to construct one ''balanced average precision'' score. Berant ''et al.''<nowiki> [2010] used a local classifier for combining various kinds of similarity scores.</nowiki>
-
-<nowiki>Dagan [2000] introduces a unifying scheme, which generalizes various measures of feature value and vector similarity. We follow this scheme by implementing a general and modular tool, which can build various kinds of distributional similarity models according to a given set of compiled methods (</nowiki>''i.e.'', interface implementations). These methods define the element and the feature types of the model, their scoring values, the similarity measures, and their integration.
-
-=The distributional similarity module=
-
-
+#The distributional similarity module
 
 The distributional similarity module implements in a generic manner the learning of distributional similarity models. The basic functionality of the module is the construction of a resource, composed of element pairs  and their similarity measure, according to:
 
-Pre-processed corpus
+    Pre-processed corpus
 
-Definition of the element and the feature items
+    Definition of the element and the feature items
 
-Feature scoring method
+    Feature scoring method
 
-Method for vector similarity
+    Method for vector similarity
 
-Method for integrating various similarity measures.
+    Method for integrating various similarity measures.
 
 
 
