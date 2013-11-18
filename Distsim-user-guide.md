@@ -94,45 +94,25 @@ The ''TextUnit'' interface defines the text units of the corpus'', e.g.,'' words
 
 
 ```
-public interface TextUnit 
-
-extends Identifiable, Countable<Long>, Externalizable {
+public interface TextUnit extends Identifiable, Countable<Long>, Externalizable {
 } 
 ```
 
 
+**eu.excitementproject.eop.di</nowiki>stsim.items.Relation**
 
+The _relation_ interface defines a binary relation between two text units. Pairs of words, for instance, can be denoted by _obj_ or _subj _ relations. On the other hand, a predicate template and one of its arguments can be denoted by a _left-arg_ or a _right-arg_ relation.
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.items.Relation'''
-
-The ''relation'' interface defines a binary relation between two text units. Pairs of words, for instance, can be denoted by ''obj'' or ''subj ''relations. On the other hand, a predicate template and one of its arguments can be denoted by a ''left-arg'' or a ''right-arg'' relation.
-
-In order to tightly support various kinds of concrete relation value domains (such as syntactic dependencies for words, or predicate argument slots for predicate templates), a generic type of <nowiki>java.la</nowiki>ng.Enum is defined for this interface. 
+In order to tightly support various kinds of concrete relation value domains (such as syntactic dependencies for words, or predicate argument slots for predicate templates), a generic type of java.lang.Enum is defined for this interface. 
 
 Relations are Externalizable.
 
-
-
-'''public''' '''interface''' Relation&lt;T '''extends''' Enum&lt;?&gt;&gt; 
-
-'''extends''' Externalizable {
-
-
-
-/**
-
-<nowiki>* </nowiki>'''@return''' the enum type value of this   
-
-  relation, ''e.g.'',RelarionType.TreeDependency.OBJECT,     
-
-  RelarionType.PredicateArgumentSlots.Y
-
-     */
-
-    T getValue();
-
-
-
+```
+public interface Relation<T extends Enum<?>>  extends Externalizable {
+   /**
+   *@return the enum type value of this relation, e.g., RelarionType.TreeDependency.OBJECT,    RelarionType.PredicateArgumentSlots.Y
+   */
+   T getValue();
 }
 
 
