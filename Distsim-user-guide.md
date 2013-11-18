@@ -587,113 +587,50 @@ Other element-feature definitions can be flexibly added by implementing the Elem
 
 The current module contains implementations of various feature scoring methods:
 
-Feature
+* Feature scoring methods
 
-* eu.excitementproject.eop.distsim.scoring.feature.Count
-
-The feature value is simply the count of the feature
+ * eu.excitementproject.eop.distsim.scoring.feature.Count: The feature value is simply the count of the feature
 
 
-* eu.excitementproject.eop.distsim.scoring.feature.PMI
+ * eu.excitementproject.eop.distsim.scoring.feature.PMI: The PMI value for the feature of the element, according to their joint and individual distributions.
 
-The PMI value for the feature of the element, according to their joint and individual distributions.
+ * eu.excitementproject.eop.distsim.scoring.feature.TFIDF: The TF-IDF value for the feature of the element, according to their joint and individual distributions.
 
-* eu.excitementproject.eop.distsim.scoring.feature.TFIDF
+ * eu.excitementproject.eop.distsim.scoring.feature.Dice: Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
 
-The TF-IDF value for the feature of the element, according to their joint and individual distributions.
+ * eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb: The P(feature|element) probability
 
-* eu.excitementproject.eop.distsim.scoring.feature.Dice
+* Element normalization methods
 
-Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
+ * eu.excitementproject.eop.distsim.scoring.element.Const: Defines the normalization value of a given element score as the constant number 1
 
+ * eu.excitementproject.eop.distsim.scoring.element.L1Norm: Defines the normalization value of a given element, as the sum of its features' scores
 
-
-* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb
-
-The P(feature|element) probability
-
-
-
-Normalization
-
-
-
-* eu.excitementproject.eop.distsim.scoring.element.Const
-
-Defines the normalization value of a given element score as the constant number 1
-
-
-
-* eu.excitementproject.eop.distsim.scoring.element.L1Norm
-
-Defines the normalization value of a given element, as the sum of its features' scores
-
-
-
-* eu.excitementproject.eop.distsim.scoring.element.L2Norm
-
-Defines the normalization value of a given element, as the L2 norm of its features' scores
-
-See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
-
-
+ * eu.excitementproject.eop.distsim.scoring.element.L2Norm: Defines the normalization value of a given element, as the L2 norm of its features' scores. See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
 
 Other methods can be flexibly added by implementing the FeatureScoring and ElementScoring interfaces.
 
-
-
-'''    ''''''Vector similarity'''
+* Vector similarity methods
 
 The current module contains the following implementations:
 
+ * eu.excitementproject.eop.distsim.scoring.similarity.Cosine: Cosine similarity
 
+ * eu.excitementproject.eop.distsim.scoring.similarity.Lin: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
 
-* eu.excitementproject.eop.distsim.scoring.similarity.Cosine
+ * eu.excitementproject.eop.distsim.scoring.similarity.Cover: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
 
-Cosine similarity
-
-
-
-* eu.excitementproject.eop.distsim.scoring.similarity.Lin
-
-Lin similarity of two feature vectors
-
-See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
-
-
-
-* eu.excitementproject.eop.distsim.scoring.similarity.Cover 
-
-Similarity according to the method of [Szpektor and Dagan 2008]
-
- See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
-
-
-
-eu.excitementproject.eop.distsim.scoring.similarity.APinc 
-
-Similarity according to the method of [Kotlerman et al. 2009]
-
-See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
-
-
+ * eu.excitementproject.eop.distsim.scoring.similarity.APinc: Similarity according to the method of [Kotlerman et al. 2009]. See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
 
 New methods can be flexibly added by implementing the ElementSimilarityScoring interface.
 
-
-
-    '''Scoring Integration'''
-
-
+* Scoring Integration methods
 
 The current module contains an implementation for geometric mean integration:
 
-eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
-
-
+ * eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
 
 Other methods can be flexibly added by implementing the SimilarityCombination interface.
-
 
 
 #Configuration
