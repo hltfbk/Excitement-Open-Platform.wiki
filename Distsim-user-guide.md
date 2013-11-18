@@ -289,7 +289,7 @@ public interface ElementFeatureExtraction {
 	 * For example, the reversed predicates of Dirt can be 
          * omitted at the final similarity calculation
 	 * 
-	 * @param elementId id of element to be determined whether it is relevant or not
+	 * @param elementId id of element, to be determined whether relevant or not
 	 * @return true if the given element is relevant for similarity calculation
 	 */
 	boolean isRelevantElementForCalculation(int elementId);
@@ -312,15 +312,13 @@ Building of a storage, composed of all elements and features with their scores, 
 public interface ElementFeatureScorer extends Builder {
 	/**
 	 * 
-	 * Builds an element-feature score DB, based on given 
-       * countings 
-       * of elements and features
-	 * @param counts general, total and joint countings of  
-       * elements and features
+	 * Builds an element-feature score DB, based on given countings 
+         * of elements and features
+	 * @param counts general, total and joint countings of elements and features
 	 * @param featureScoring a method for determining the 
-       * score of features, based on their counts
+         * score of features, based on their counts
 	 * @param elementScoring a method for determining the 
-       * score of elements, based on their feature vector
+         * score of elements, based on their feature vector
 	 * @return a database of feature scores
 	 */
 	ElementFeatureScoreStorage scoreElementsFeatures(ElementFeatureCountStorage counts);	
@@ -329,328 +327,177 @@ public interface ElementFeatureScorer extends Builder {
 
 
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.fe</nowiki>ature.FeatureScoring'''
+**eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring**
 
 The FeatureScoring interface defines the weight scoring for features of a given element.
 
-'''public''' '''interface''' FeatureScoring {
+```
+public interface FeatureScoring {
 
-
-
-    /**
-
-     * Measures a scoring weight for a given feature of an 
-
-       * element, based on their general, total, and join  
-
-       * counts
-
-     * 
-
-     * 
-
-     * '''@param''' element an element with count 
-
-     * '''@param''' eature a feature  with count
-
-     * '''@param''' totalElementCount the total count of elements 
-
-       * in the domain 
-
-     * '''@param''' jointCount the joint count of the given element 
-
-       * and the given feature
-
-     * '''@return''' a weight for the given pair of element and 
-
-       * feature, based on the given counts
-
-     */
-
-   '''double''' score(Element element, Feature feature, 
-
-'''       final double''' totalElementCount, '''final''' '''double''' jointCount) 
-
-'''          throws''' ScoringException;
-
+	/**
+	 * Measures a scoring weight for a given feature of an 
+         * element, based on their general, total, and join counts
+	 * 
+	 * 
+	 * @param element an element with count 
+	 * @param eature a feature  with count
+	 * @param totalElementCount the total count of elements in the domain 
+	 * @param jointCount the joint count of the given element and the given feature
+	 * @return a weight for the given pair of element and 
+         * feature, based on the given counts
+	 */
+   double score(Element element, Feature feature, 
+       final double totalElementCount, final double jointCount) 
+          throws ScoringException;
 }
+```
 
 
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.el</nowiki>ement.ElementScoring'''
+**eu.excitementproject.eop.distsim.scoring.element.ElementScoring**
 
-The ''ElementScoring'' interface gives a score to an element, based on its feature vector (the score is usually used for normalization).
+The _ElementScoring_ interface gives a score to an element, based on its feature vector (the score is usually used for normalization).
 
-'''public''' '''interface''' ElementScoring {
-
-    /**
-
-     * Measures a scoring weight for a given element (based 
-
-       * on its feature vector).
-
-     * 
-
-       * '''@param''' featuresScores a list of feature scores of some 
-
-       * element 
-
-     * '''@return''' the combined score for the element. 
-
-     */
-
-    '''double''' score(Collection&lt;Double&gt; featuresScores);
-
+```
+public interface ElementScoring {
+	/**
+	 * Measures a scoring weight for a given element (based on its feature vector).
+	 * 
+         * @param featuresScores a list of feature scores of some element 
+	 * @return the combined score for the element. 
+	 */
+	double score(Collection<Double> featuresScores);
 }
-
-
-
-
+```
 
 ##Element similarity calculation
 
-
-
 The element similarity calculation step takes as input a database of element-feature scoring and builds a database of element pairs and their similarity scores. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. 
 
-The similarity scores are based on a method for vector similarity, namely, the ''ElementSimilarityScoring'' interface.
-
-
+The similarity scores are based on a method for vector similarity, namely, the _ElementSimilarityScoring_ interface.
 
 ###Main high level interface
 
+eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator
 
+The _ElementSimilarityCalculator_ interface defines the similarity measurement between two directed elements ('left' and 'right') according to their feature vectors.
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.builders.similarity.ElementSimilarityCalculator''' 
-
-The ''ElementSimilarityCalculator'' interface defines the similarity measurement between two directed elements ('left' and 'right') according to their feature vectors.
-
-
-
-'''public''' '''interface''' ElementSimilarityCalculator {
-
-    /**
-
-     * 
-
-     * Calculate alll relevant pairs of elements and their  
-
-  * similarity measure, and write them to the given persistence 
-
-  * device
-
-     * 
-
-     * '''@param''' elementFeatureScores a database of features and 
-
-  * elements scores
-
-     * '''@param''' measurement a method for measuring the similarity 
-
-  * between two elements, based on their feature vectors  
-
-     * '''@param''' outDevice a persistence device to store the elements' 
-
- * similarities
-
-     * '''@throws''' ElementSimilarityException
-
-     */
-
-    '''void''' measureElementSimilarity(
-
-'''      '''ElementFeatureScoreStorage elementFeatureScores, 
-
-      PersistenceDevice outDevice) 
-
-         '''throws''' ElementSimilarityException; 
-
-'''}'''
-
-
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.si</nowiki>milarity.ElementSimilarityScoring''' 
-
-
-
-The ''ElementSimilarityScoring'' interface defines the similarity measurement between two directed elements ('left' and 'right')  according to their feature vector scores.
-
-
-
-'''public''' '''interface''' ElementSimilarityScoring {
-
-    
-
-    /**
-
-     * Add the score of one feature of a given left and right 
-
-  * elements to the given numerator
-
-     * 
-
-     * '''@param''' leftElementFeatureScore a feature score of a left 
-
-  * element
-
-     * '''@param''' rightElementFeatureScore a feature score of a right 
-
-  * element
-
-     */
-
-    '''void''' addElementFeatureScore('''double''' leftElementFeatureScore, '''double''' rightElementFeatureScore);
-
-    
-
-    
-
-    /**
-
-     * Calculate the similarity score for two elements, according to their combined feature-based numerator, and their given denominators (usually their element scores)
-
-     * 
-
-     * '''@param''' leftDenominator a denominator for the left element
-
-     * '''@param''' rightElementScore a denominator for the left element
-
-     * '''@return''' the resulted similarity score
-
-     */
-
-    '''double''' getSimilarityScore(
-
-'''              double''' leftDenominator, '''double''' rightDenominator);
-
+```
+public interface ElementSimilarityCalculator {
+  /**
+   * 
+   * Calculate alll relevant pairs of elements and their  
+   * similarity measure, and write them to the given persistence device
+   *
+   * @param elementFeatureScores a database of features and elements scores
+   * @param measurement a method for measuring the similarity 
+   * between two elements, based on their feature vectors  
+   * @param outDevice a persistence device to store the elements' similarities
+   * @throws ElementSimilarityException
+   */
+   void measureElementSimilarity(ElementFeatureScoreStorage elementFeatureScores, 
+      PersistenceDevice outDevice) throws ElementSimilarityException; 
 }
+```
 
+_eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring_
+
+The _ElementSimilarityScoring_ interface defines the similarity measurement between two directed elements ('left' and 'right')  according to their feature vector scores.
+
+```
+public interface ElementSimilarityScoring {
+	
+	/**
+	 * Add the score of one feature of a given left and right 
+         * elements to the given numerator
+	 * 
+	 * @param leftElementFeatureScore a feature score of a left element
+	 * @param rightElementFeatureScore a feature score of a right element
+	 */
+	void addElementFeatureScore(double leftElementFeatureScore, double rightElementFeatureScore);
+	
+	
+	/**
+	 * Calculate the similarity score for two elements, according to their combined feature-based   
+         * numerator, and their given denominators (usually their element scores)
+	 * 
+	 * @param leftDenominator a denominator for the left element
+	 * @param rightElementScore a denominator for the left element
+	 * @return the resulted similarity score
+	 */
+	double getSimilarityScore(double leftDenominator, double rightDenominator);
+}
+```
 
 
 ##Similarity scores integration
 
-
-
-As mention above, there are several methods which combine various similarity measures into one integrated score. The integration step combines a given set of element similarity databases into one integrated element similarity database. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. The combination is based on a method for integrating scores, namely, the ''ElementSimilarityCombination'' interface. 
+As mention above, there are several methods which combine various similarity measures into one integrated score. The integration step combines a given set of element similarity databases into one integrated element similarity database. The output database is accessible via the LexicalResource/SyntacticResource interfaces of the open platform. The combination is based on a method for integrating scores, namely, the _ElementSimilarityCombination_ interface. 
 
 ###Main high level interfaces
 
+**eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCombiner**
 
+The _ElementSimilarityCombiner_ interface Integrates a given set of similarity DB, into one combined DB with unified similarity scores.
 
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>builders.si</nowiki>milarity.ElementSimilarityCombiner'''
-
-
-
-The ''ElementSimilarityCombiner'' interface Integrates a given set of similarity DB, into one combined DB with unified similarity scores.
-
-'''public''' '''interface''' ElementSimilarityCombiner {
-
-    /**
-
-     * Combines a set of similarity scores into one unified  
-
-         measurement
-
-     * 
-
-     * '''@param''' similarityStorageDevices a set of similarity 
-
-          storage devices
-
-     * '''@param''' a method for combining similarity measures into 
-
-        one score
-
-     * '''@return''' a new similarityDB which combines the various 
-
-          given scores for each element pair
-
-     * '''@throws''' SimilarityCombinationException 
-
-     */
-
-    '''void''' combinedScores(List&lt;PersistenceDevice&gt; devices, 
-
+```
+public interface ElementSimilarityCombiner {
+	/**
+	 * Combines a set of similarity scores into one unified  measurement
+	 * 
+	 * @param similarityStorageDevices a set of similarity storage devices
+	 * @param a method for combining similarity measures into one score
+	 * @return a new similarityDB which combines the various given scores for each element pair
+	 * @throws SimilarityCombinationException 
+	 */
+	void combinedScores(List<PersistenceDevice> devices, 
           SimilarityCombination similarityCombination, 
-
           PersistenceDevice combinedStorage) 
+              throws SimilarityCombinationException;
+}
+```
 
-'''              throws''' SimilarityCombinationException;
-
-
-
-
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.<nowiki>scoring.com</nowiki>bine.SimilarityCombination'''
+eu.excitementproject.eop.distsim.scoring.combine.SimilarityCombination
 
 The SimilarityCombiner interface defines the combination of various similarity measures between elements, into one unified similarity score. 
 
 For example, in Dirt setting, the elements are predicate templates and the features are the extractions of one of their arguments. Given two similarity measures between pairs of predicate templates, based on each of their arguments, a new similarity measure between the predicate templates can be provided, by combining the two similarity measures into one unified score.
 
-'''public''' '''interface''' SimilarityCombination {
+```
+public interface SimilarityCombination {
 
-
-
-    /**
-
-     * Combines a given list of scores into one final unified 
-
+	/**
+	 * Combines a given list of scores into one final unified 
          score
-
-     * 
-
-     * '''@param''' scores a list of similarity scores
-
-     * '''@param''' requiredScoreNum the required number of scores 
-
-          to be combined
-
-     * '''@return''' a unified score of the given similarity scores
-
-     * '''@throws''' IlegalScoresException if the number of the 
-
-          given scores does not fit the method of the 
-
-          unification
-
-     */
-
-''' public''' '''double''' combine(
-
-'''      '''List&lt;Double&gt; scores, '''int''' requiredScoreNum) 
-
-'''          throws''' IlegalScoresException;
-
+	 * 
+	 * @param scores a list of similarity scores
+	 * @param requiredScoreNum the required number of scores to be combined
+	 * @return a unified score of the given similarity scores
+	 * @throws IlegalScoresException if the number of the 
+         *  given scores does not fit the method of the unification
+	 */
+ public double combine(
+      List<Double> scores, int requiredScoreNum) 
+          throws IlegalScoresException;
 }
-
-
-
-
+```
 
 #Usage
 
-
-
 The provided module can be used in different levels: The user can apply one of the provided suits for generating common distributional similarity models on her data, configure a new type of model construction setting, define new types of co-occurrence/element/feature, or formulate new methods for element-feature scoring, vector similarity or scoring integration.
 
-
-
 ##Application of provided configured suits
-
-
 
 The build-model script builds a distributional similarity for a given directory of configuration files.
 
 A set of configurations is provided, for the construction of common distributional similarity models on the Reuters CD1 corpus. 
 
-
-
-:* Lin Proximity-based 
-*:* Co-occurrences: pair of lexemes with their dependency relations
-*:* Elements: nouns, verbs, adjectives and adverbs
-*:* Features: nouns, verbs, adjectives and adverbs, without relations
-*:* Feature scoring: PMI
-*:* Vector similarity: Lin
+* Lin Proximity-based 
+ * Co-occurrences: pair of lexemes with their dependency relations
+ * Elements: nouns, verbs, adjectives and adverbs
+ * Features: nouns, verbs, adjectives and adverbs, without relations
+ * Feature scoring: PMI
+ * Vector similarity: Lin
 
 The configuration files for this setting, is given at configurations/LinProximity/ directory. The current configuration gets as input a file, composed of a parsed corpus, where each line contains a  parsed sentence, represented by a base-64 string of serialization of BasicNode object.
 
