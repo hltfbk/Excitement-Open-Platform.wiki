@@ -547,7 +547,7 @@ A description of the configuration file options is given in the documentation of
 
 ###Definition of new types of co-occurrences, elements, and features
 
-**Co-occurrences**
+####Co-occurrences
 
 The current deliverable contains two implementations for the CooccurrenceExtraction interface, for a given BasicNode of parsed sentence:
 
@@ -561,7 +561,7 @@ Extracts co-occurrences composed of predicates and one of their arguments, where
 
 Other types of co-occurrence extraction and/or other types of input can be flexibly added by implementing the CooccurrenceExtraction interface.
 
-**Elements and Features**
+####Elements and Features
 
 The current deliverable contains two implementations for the ElementFeatureExtraction interface:
 
