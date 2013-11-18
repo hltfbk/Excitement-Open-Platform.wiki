@@ -73,48 +73,27 @@ In the following sections we overview the design of the tool, its usage, and the
 
 ##Design
 
-
-
-<nowiki>Following the generic scheme of Dagan [2000], we designed t</nowiki>he process of building a distributional model from a given corpus as composed of separated modular steps (blue rectangles), each based on a given interface implementation (green rectangles).
-
-
-
-
-
-
-
+Following the generic scheme of Dagan [2000], we designed the process of building a distributional model from a given corpus as composed of separated modular steps (blue rectangles), each based on a given interface implementation (green rectangles).
 
 
 ##Preprocessing
 
-
-
 The preprocessing is given by the annotation tool of the Excitement open platform, as defined in the architecture specification.
-
-
 
 ##Co-occurrence extraction
 
+The co-occurrence extraction step takes as input a corpus in the format provided by the pre-processing pipeline of the Excitement open platform, and builds a database of _co-occurrences_, each composed of two _text phrases_ (words, in particular) and their _relation_, as follows. 
 
-
-The co-occurrence extraction step takes as input a corpus in the format provided by the pre-processing pipeline of the Excitement open platform, and builds a database of ''co-occurrences'', each composed of two ''text phrases (words, in particular) ''and their ''relation'', as follows. 
-
-The process of co-occurrence extraction is based on decisions about the definition of the text phrases and the relations between them. For example, one may define the text phrases to be words, and the co-occurrence relation to be the dependency relation. In this case, two co-occurrences extracted from the sentence "Danny ate an apple" are: {''Danny-subj-eat'', ''apple--obj-eat''}. The choice is given by the ''CooccurrenceExtraction'' interface.
+The process of co-occurrence extraction is based on decisions about the definition of the text phrases and the relations between them. For example, one may define the text phrases to be words, and the co-occurrence relation to be the dependency relation. In this case, two co-occurrences extracted from the sentence "Danny ate an apple" are: {_Danny-subj-eat_, _apple--obj-eat_}. The choice is given by the _CooccurrenceExtraction_ interface.
 
 ###Main high level interfaces
 
-
-
-
-
-'''<nowiki>eu.excitementproject.eop.di</nowiki>stsim.items.TextUnit'''
-
-
+**eu.excitementproject.eop.di</nowiki>stsim.items.TextUnit**
 
 The ''TextUnit'' interface defines the text units of the corpus'', e.g.,'' words, dependency paths. Text units are context-free, where various instances of a text unit type are represented by one TextUnit object. Text units are identifiable, countable, and externalizable.
 
 
-<code lang="java">
+```
 public interface TextUnit 
 
 extends Identifiable, Countable&lt;Long&gt;,Externalizable {
@@ -122,7 +101,7 @@ extends Identifiable, Countable&lt;Long&gt;,Externalizable {
 
 
 } 
-</code>
+```
 
 
 
