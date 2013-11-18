@@ -125,7 +125,8 @@ Cooccurrences are identifiable, countable, and Externalizable.
 
 
 ```
-public interface Cooccurrence<R extends Enum<?>> extends Identifiable, Countabl<Long>, Externalizable {
+public interface Cooccurrence<R extends Enum<?>> 
+  extends Identifiable, Countabl<Long>, Externalizable {
     /**
      * @return the first text item of the co-occurrence
      */
