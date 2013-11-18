@@ -41,11 +41,11 @@ Our framework is general enough to capture a wide range of individual models tha
 **Lin dependency-based**
 
    Pre-processed corpus: newswire corpus, parsed
-   Elements: lemmas
-   Features: dependent lemmas with their dependency relations
-   Feature scoring method: PMI
-   Vector similarity measure: Lin
-   Similarity integration method: none
+    Elements: lemmas
+    Features: dependent lemmas with their dependency relations
+    Feature scoring method: PMI
+    Vector similarity measure: Lin
+    Similarity integration method: none
 
 **Directional similarity [Kotlerman _et al._ 2010]**
 
