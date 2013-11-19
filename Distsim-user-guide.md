@@ -565,7 +565,7 @@ The current deliverable contains two implementations for the ElementFeatureExtra
  * element: word1, feature: word2 with or without the dependency relation.
  * element: word2, feature: word1 with or without the inversed dependency relation.
 
-***eu.excitementproject.eop.distsim.nowiki>builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**: For a given co-occurrence of a binary predicate and one of its two arguments, where the relation denotes the type of the argument, extracts element and feature, according to a given relevant argument type: 
+* **eu.excitementproject.eop.distsim.nowiki>builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**: For a given co-occurrence of a binary predicate and one of its two arguments, where the relation denotes the type of the argument, extracts element and feature, according to a given relevant argument type: 
  * element: in case the argument type is the relevant type - predicate, otherwise, the inverse predicate. 
  * feature: in case the argument type is the relevant type ג€“ the argument and the argument type, otherwise , the argument and the inverse type.
 
@@ -635,7 +635,7 @@ In the following sections we describe the various modules of the configuration.
 
 The file of log4j properties can be defined in the logging module.
 
-**Features**
+#####Features
 
 * **properties-file**: the path of the log4j properties file 
 
@@ -644,317 +644,128 @@ The file of log4j properties can be defined in the logging module.
 
 The vector-truncate module defines an implementation of the VectorTruncate interface, which truncates a given vector according to some policy.
 
-**Features**
+#####Features
 
 * **class**: the name of a class which implements the eu.excitementproject.eop.distsim.builders.VectorTruncate interface. Current options:
- * **eu.excitementproject.eop.distsim.builders.BasicVectorTruncate**: truncates the vector according to top-n, minimal score and percent criteria, as defined by the required features:
-  - **top-n**: the truncated vector will be composed of the given top-n features
-  - **min-score** [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
-  - **percent** [0-1, default 1]: the truncated vector will be composed of the top percent features.
+    * **eu.excitementproject.eop.distsim.builders.BasicVectorTruncate**: truncates the vector according to top-n, minimal score and percent criteria, as defined by the required features:
+        * **top-n**: the truncated vector will be composed of the given top-n features
+        * **min-score** [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
+        * **percent** [0-1, default 1]: the truncated vector will be composed of the top percent features.
 
 
-'''Module: common-feature-criterion'''
-
-
+####Module: common-feature-criterion
 
 The common-feature-criterion module defines an implementation of the CommonFeatureCriterion interface, which determines whether a given feature is 'common', according to some policy.
 
+#####Features
 
-
-Features
-
-* class: the name of a class which implements the eu.excitementproject.eop.distsim.builders.scoring.CommonFeatureCriterion interface
-
-Current options:
-
-eu.excitementproject.eop.distsim.builders.scoring.JointElementBased CommonFeatureCriterion
-
-Additional required features:
-
-- min-feature-elements-num: the minimal number of assigned elements for a common feature.
+* **class**: the name of a class which implements the eu.excitementproject.eop.distsim.builders.scoring.CommonFeatureCriterion interface. Current options:
+    * **eu.excitementproject.eop.distsim.builders.scoring.JointElementBasedCommonFeatureCriterion**: a feature is considered 'common' if it is assigned to a given minimal number of elements. Required features:
+        * **min-feature-elements-num**: the minimal number of assigned elements for a common feature.
 
 ###Data structures
 
-
-
 The types of the main data structures of the computation can be configured. Specifically, the user can choose memory-based data structures or file-based (e.g., Redis) ones.
 
+The whole set of the following modules for data structure is usually defined for each of the builders, and will be denote as the 'data structure configuration suite'
 
-
-The whole set of the following modules for data structure is usually defined for each of the builders (section 4.4), and will be denote as the 'data structure configuration suite'
-
-
-
-'''Module: text-units-data-structure'''
-
-
+####Module: text-units-data-structure
 
 Defines the type data structure to store the extracted text units during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options 
+    * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
-
-
-
-
-
-'''Module: co-occurrences-data-structure'''
-
-
+####Module: co-occurrences-data-structure
 
 Defines the type data structure to store the extracted co-occurences during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
-
-
-
-'''Module: elements-data-structure'''
-
-
+####Module: elements-data-structure
 
 Defines the type data structure to store the extracted elements during the computation. 
 
+#####Features
 
+* class: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storagestorage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
-
-
-
-'''Module: features-data-structure'''
-
-
+####Module: features-data-structure
 
 Defines the type data structure to store the extracted features during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage
-
-
-
-'''Module: element-feature-counts-data-structure'''
-
-
+####Module: element-feature-counts-data-structure
 
 Defines the type data structure to store the counts of elements and features during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options 
+    * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
-
-
-
-'''Module: feature-elements-data-structure'''
-
-
+####Module: feature-elements-data-structure
 
 Defines the type data structure to store the elements for each during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
-
-
-
-'''Module: element-feature-scores-data-structure'''
-
-
+####Module: element-feature-scores-data-structure
 
 Defines the type data structure to store the scoring of features in elements during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map.
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
-
-
-
-'''Module: element-scores-data-structure'''
-
-
+####Module: element-scores-data-structure
 
 Defines the type data structure to store the scoring of the elements during the computation. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface.
-
-
-
-Current options 
-
-* Memory-based
-
-eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap
-
-* File-based
-
-eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap
-
-
-
-###Storages
-
-
+###Storage
 
 The type of the persistent storage devices for the various computed data can be configured. Each of the following types of data should be stored in its own device.
 
-
-
-'''Module: text-units-storage-device'''
-
-
+####Module: text-units-storage-device
 
 Defines the persistent storage device for the extracted text-units. 
 
+#####Features
 
-
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the text units
-:* redis-port: the port of the Redis server, to store the text units
-
-
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the text units
+        * **redis-port**: the port of the Redis server, to store the text units
 
 '''Module: co-occurrences-storage-device'''
 
