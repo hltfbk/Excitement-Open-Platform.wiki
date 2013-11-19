@@ -1169,39 +1169,39 @@ The build-model script builds a distributional similarity for a given directory 
 
 The script includes following main programs:
 
-* eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrenceExtractor &lt;configuration file> 
+* eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrenceExtractor &lt;configuration file&gt; 
 
 Gets a corpus and generates co-occurrences database, composed of a text-units storage, where each text-unit has a unique id and count, and a co-occurrence storage, composed of two text-unit ids and their relations.
 
-* eu.excitementproject.eop.distsim.builders.elementfeature.GeneralElementFeatureExtractor <configuration file>
+* eu.excitementproject.eop.distsim.builders.elementfeature.GeneralElementFeatureExtractor &lt;configuration file&gt;
 
 Gets a database of co-occurrences, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
-* eu.excitementproject.eop.distsim.builders.elementfeature. ExtractAndCountBasicNodeBasedElementsFeatures <configuration file>
+* eu.excitementproject.eop.distsim.builders.elementfeature. ExtractAndCountBasicNodeBasedElementsFeatures &lt;configuration file&gt;
 
 Gets a corpus, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
 This program can be used, instead of the two above programs. In contrast to the above program it does not requires memory, since it is based on the map-reduce scheme.
 
-* eu.excitementproject.eop.distsim.builders.scoring.GeneralElementFeatureScorer <configuration file>
+* eu.excitementproject.eop.distsim.builders.scoring.GeneralElementFeatureScorer &lt;configuration file&gt;
 
 Gets a database of elements and features with their counts, and generates a database of elements and features with their scores, composed of storage of element-feature scores, and storage of element scores.
 
-* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator <configuration file>
+* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator &lt;configuration file&gt;
 
 Gets a database of elements and features scores, and generates a database of element similarities, where each element id is assigned to a list of entailing element ids with their similarity scores.
 
-* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCombiner <configuration file>
+* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCombiner &lt;configuration file&gt;
 
 Gets a list of similarity databases, and generates a combined similarity database.
 
-* eu.excitementproject.eop.distsim.storage.File2Redis <configuration file>
+* eu.excitementproject.eop.distsim.storage.File2Redis &lt;configuration file&gt;
 
 Converts a given general storage device of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
 
 
-* eu.excitementproject.eop.distsim.storage.ElementFile2Redis <configuration file>
+* eu.excitementproject.eop.distsim.storage.ElementFile2Redis &lt;configuration file&gt;
 Converts a given storage device of elements of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
 
