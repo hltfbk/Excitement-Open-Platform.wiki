@@ -1169,7 +1169,7 @@ The build-model script builds a distributional similarity for a given directory 
 
 The script includes following main programs:
 
-* eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrenceExtractor <configuration file> 
+* eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrenceExtractor &lt;configuration file> 
 
 Gets a corpus and generates co-occurrences database, composed of a text-units storage, where each text-unit has a unique id and count, and a co-occurrence storage, composed of two text-unit ids and their relations.
 
