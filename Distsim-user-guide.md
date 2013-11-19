@@ -551,31 +551,21 @@ A description of the configuration file options is given in the documentation of
 
 The current deliverable contains two implementations for the CooccurrenceExtraction interface, for a given BasicNode of parsed sentence:
 
-* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction 
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction**: Extracts co-occurrences composed of pairs of words and their dependency relation.
 
-Extracts co-occurrences composed of pairs of words and their dependency relation.
-
-* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction 
-
-Extracts co-occurrences composed of predicates and one of their arguments, where the relations specify the type of the arguments (''e.g.'', X, Y, for binary predicates).
+* **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**: Extracts co-occurrences composed of predicates and one of their arguments, where the relations specify the type of the arguments (''e.g.'', X, Y, for binary predicates).
 
 Other types of co-occurrence extraction and/or other types of input can be flexibly added by implementing the CooccurrenceExtraction interface.
 
 ####Elements and Features
 
-The current deliverable contains two implementations for the ElementFeatureExtraction interface:
+The current deliverable contains two implementations for the ElementFeatureExtraction interface.
 
-* eu.excitementproject.eop.distsim.builders.elementfeature.LemmaPosBasedElementFeatureExtraction
-
-For a given co-occurrence of two words, represented by part-of-speech and lemma and the dependency relation between them, extracts two element-feature pairs:
-
+* **eu.excitementproject.eop.distsim.builders.elementfeature.LemmaPosBasedElementFeatureExtraction**: For a given co-occurrence of two words, represented by part-of-speech and lemma and the dependency relation between them, extracts two element-feature pairs:
  * element: word1, feature: word2 with or without the dependency relation.
  * element: word2, feature: word1 with or without the inversed dependency relation.
 
-*eu.excitementproject.eop.distsim.nowiki>builders.elementfeature.BidirectionalPredArgElementFeatureExtraction
-
-For a given co-occurrence of a binary predicate and one of its two arguments, where the relation denotes the type of the argument, extracts element and feature, according to a given relevant argument type: 
-
+***eu.excitementproject.eop.distsim.nowiki>builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**: For a given co-occurrence of a binary predicate and one of its two arguments, where the relation denotes the type of the argument, extracts element and feature, according to a given relevant argument type: 
  * element: in case the argument type is the relevant type - predicate, otherwise, the inverse predicate. 
  * feature: in case the argument type is the relevant type ג€“ the argument and the argument type, otherwise , the argument and the inverse type.
 
@@ -589,24 +579,24 @@ The current module contains implementations of various feature scoring methods:
 
 #####Feature scoring methods
 
-* eu.excitementproject.eop.distsim.scoring.feature.Count: The feature value is simply the count of the feature
+* **eu.excitementproject.eop.distsim.scoring.feature.Count**: The feature value is simply the count of the feature
 
 
-* eu.excitementproject.eop.distsim.scoring.feature.PMI: The PMI value for the feature of the element, according to their joint and individual distributions.
+* **eu.excitementproject.eop.distsim.scoring.feature.PMI**: The PMI value for the feature of the element, according to their joint and individual distributions.
 
-* eu.excitementproject.eop.distsim.scoring.feature.TFIDF: The TF-IDF value for the feature of the element, according to their joint and individual distributions.
+* **eu.excitementproject.eop.distsim.scoring.feature.TFIDF**: The TF-IDF value for the feature of the element, according to their joint and individual distributions.
 
-* eu.excitementproject.eop.distsim.scoring.feature.Dice: Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
+* **eu.excitementproject.eop.distsim.scoring.feature.Dice**: Based on based on Dice Coefficient [Frakes and Baeza-Yates 1992], see section 4.1  at : [http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf]
 
-* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb: The P(feature|element) probability
+* **eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb**: The P(feature|element) probability
 
 #####Element normalization methods
 
-* eu.excitementproject.eop.distsim.scoring.element.Const: Defines the normalization value of a given element score as the constant number 1
+* **eu.excitementproject.eop.distsim.scoring.element.Const**: Defines the normalization value of a given element score as the constant number 1
 
-* eu.excitementproject.eop.distsim.scoring.element.L1Norm: Defines the normalization value of a given element, as the sum of its features' scores
+* **eu.excitementproject.eop.distsim.scoring.element.L1Norm**: Defines the normalization value of a given element, as the sum of its features' scores
 
-* eu.excitementproject.eop.distsim.scoring.element.L2Norm: Defines the normalization value of a given element, as the L2 norm of its features' scores. See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
+* **eu.excitementproject.eop.distsim.scoring.element.L2Norm**: Defines the normalization value of a given element, as the L2 norm of its features' scores. See: [http://mathworld.wolfram.com/L2-Norm.html http://mathworld.wolfram.com/L2-Norm.html]
 
 Other methods can be flexibly added by implementing the FeatureScoring and ElementScoring interfaces.
 
@@ -614,13 +604,13 @@ Other methods can be flexibly added by implementing the FeatureScoring and Eleme
 
 The current module contains the following implementations:
 
-* eu.excitementproject.eop.distsim.scoring.similarity.Cosine: Cosine similarity
+* **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**: Cosine similarity
 
 * eu.excitementproject.eop.distsim.scoring.similarity.Lin: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
 
-* eu.excitementproject.eop.distsim.scoring.similarity.Cover: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
+* **eu.excitementproject.eop.distsim.scoring.similarity.Cover**: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
 
-* eu.excitementproject.eop.distsim.scoring.similarity.APinc: Similarity according to the method of [Kotlerman et al. 2009]. See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
+* **eu.excitementproject.eop.distsim.scoring.similarity.APinc**: Similarity according to the method of [Kotlerman et al. 2009]. See: [http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf http://u.cs.biu.ac.il/~davidol/lilikotlerman/acl09_kotlerman.pdf]
 
 New methods can be flexibly added by implementing the ElementSimilarityScoring interface.
 
@@ -628,7 +618,7 @@ New methods can be flexibly added by implementing the ElementSimilarityScoring i
 
 The current module contains an implementation for geometric mean integration:
 
-* eu.excitementproject.eop.distsim.scoring.combine.GeometricMean
+* **eu.excitementproject.eop.distsim.scoring.combine**.GeometricMean
 
 Other methods can be flexibly added by implementing the SimilarityCombination interface.
 
@@ -647,7 +637,7 @@ The file of log4j properties can be defined in the logging module.
 
 **Features**
 
-* properties-file: the path of the log4j properties file 
+* **properties-file**: the path of the log4j properties file 
 
 
 ####Module: vector-truncate
