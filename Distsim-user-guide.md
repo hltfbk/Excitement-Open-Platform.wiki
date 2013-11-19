@@ -659,6 +659,7 @@ The vector-truncate module defines an implementation of the VectorTruncate inter
 * **class**: the name of a class which implements the eu.excitementproject.eop.distsim.builders.VectorTruncate interface. Current options:
 
  * **eu.excitementproject.eop.distsim.builders.BasicVectorTruncate**: truncates the vector according to top-n, minimal score and percent criteria, as defined by the required features:
+
   * **top-n**: the truncated vector will be composed of the given top-n features
   * **min-score** [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
   * **percent** [0-1, default 1]: the truncated vector will be composed of the top percent features.
