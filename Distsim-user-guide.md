@@ -1202,6 +1202,7 @@ Converts a given general storage device of type eu.excitementproject.eop.distsim
 
 
 * eu.excitementproject.eop.distsim.storage.ElementFile2Redis &lt;configuration file&gt;
+
 Converts a given storage device of elements of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
 
