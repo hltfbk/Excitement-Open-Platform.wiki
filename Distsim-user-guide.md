@@ -75,6 +75,7 @@ In the following sections we overview the design of the tool, its usage, and the
 
 Following the generic scheme of Dagan [2000], we designed the process of building a distributional model from a given corpus as composed of separated modular steps (blue rectangles), each based on a given interface implementation (green rectangles).
 
+![The Architecture of the Distributional Similarity Tool](http://www.cs.bgu.ac.il/~adlerm/dat/distsim-arch.png)
 
 ###Preprocessing
 
@@ -767,358 +768,150 @@ Defines the persistent storage device for the extracted text-units.
         * **redis-host**: the host of the Redis server to store the text units
         * **redis-port**: the port of the Redis server, to store the text units
 
-'''Module: co-occurrences-storage-device'''
-
-
+####Module: co-occurrences-storage-device
 
 Defines the persistent storage device for the extracted co-occurrences. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.File**: File device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the co-occurrences
+        * **redis-port**: the port of the Redis server to store the co-occurrences
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the co-occurrences
-:* redis-port: the port of the Redis server, to store the co-occurrences
-
-
-
-'''Module: elements-storage-device'''
-
-
+####Module: elements-storage-device
 
 Defines the persistent storage device for the extracted elements. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
 
-Features
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the elements
+        * **redis-port**: the port of the Redis server, to store the elements
 
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the elements
-:* redis-port: the port of the Redis server, to store the elements
-
-
-
-'''Module: prev-elements-storage-device'''
+####Module: prev-elements-storage-device
 
 Defines a persistent storage device, which contains previous extracted elements.
 
-Same features as  '''elements-storage-device '''module
+Same features as for the **elements-storage-device** module
 
 
-
-'''Module: features-storage-device'''
-
-
+####Module: features-storage-device
 
 Defines the persistent storage device for the extracted features. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
 
-Features
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, requires additional features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * redis-host: the host of the Redis server to store the features
+        * redis-port: the port of the Redis server, to store the features
 
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the features
-:* redis-port: the port of the Redis server, to store the features
-
-
-
-'''Module: prev-features-storage-device'''
+####Module: prev-features-storage-device
 
 Defines a persistent storage device, which contains previous extracted features.
 
-Same module features as  '''features-storage-device '''module
+Same module features as **features-storage-device** module.
 
-
-
-
-
-'''Module: element-feature-counts-storage-device'''
-
-
+####Module: element-feature-counts-storage-device
 
 Defines the persistent storage device for the element-feature counts. 
 
+#####Features
+
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, requires features:
+        * **redis-host**: the host of the Redis server to store the element-feature counts
+        * **redis-port**: the port of the Redis server, to store the element-feature counts
 
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the element-feature counts
-:* redis-port: the port of the Redis server, to store the element-feature counts
-
-
-
-'''Module: feature-elements-storage-device'''
-
-
+####Module: feature-elements-storage-device
 
 Defines the persistent storage device for the features' elements. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
 
-Features
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the features' elements
+        * **redis-port**: the port of the Redis server, to store the features' elements
 
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the features' elements
-:* redis-port: the port of the Redis server, to store the features' elements
-
-
-
-'''Module: element-feature-scores-storage-device'''
-
-
+####Module: element-feature-scores-storage-device
 
 Defines the persistent storage device for the element-feature scoring. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the element-feature scorings
+        * **redis-port**: the port of the Redis server to store the element-feature scorings
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the element-feature scorings
-:* redis-port: the port of the Redis server, to store the element-feature scorings
-
-
-
-'''Module: element-scores-storage-device'''
-
-
+####Module: element-scores-storage-device
 
 Defines the persistent storage device for the elements' scorings. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the elements' scorings
+        * **redis-port**: the port of the Redis server, to store the elements' scorings
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the elements' scorings
-:* redis-port: the port of the Redis server, to store the elements' scorings
-
-
-
-'''Module: elements-similarities-l2r-storage-device'''
-
-
+####Module: elements-similarities-l2r-storage-device
 
 Defines the persistent storage device for the left-to-right elements' similarities. 
 
+#####Features
 
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * eu.excitementproject.eop.distsim.storage.File: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * eu.excitementproject.eop.distsim.storage.Redis: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the left-to-right elements' similarities
+        *** redis-port**: the port of the Redis server, to store the left-to-right elements' similarities
 
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the left-to-right elements' similarities
-
-redis-port: the port of the Redis server, to store the left-to-right elements' similarities
-
-
-
-'''Module: elements-similarities-r2l-storage-device'''
-
-
+####Module: elements-similarities-r2l-storage-device
 
 Defines the persistent storage device for the right-to-left elements' similarities. 
 
+#####Features
 
-
-Features
-
-- class: the name of the selected class, which implements the 
-
-eu.excitementproject.eop.distsim.storage.PersistenceDevice interface.
-
-
-
-Current options 
-
-* File
-
-eu.excitementproject.eop.distsim.storage.File
-
-Requires additional features:
-
-:* file: the path of the file
-:* read-write: 'read' for read-only mode, 'write' for write-only mode
-* Redis
-
-eu.excitementproject.eop.distsim.storage.Redis
-
-Requires additional features:
-
-:* redis-host: the host of the Redis server to store the right-to-left elements' similarities
-
-redis-port: the port of the Redis server, to store the right-to-left elements' similarities
-
-
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+    * **eu.excitementproject.eop.distsim.storage.File**: File device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-host**: the host of the Redis server to store the right-to-left elements' similarities
+        * **redis-port**: the port of the Redis server, to store the right-to-left elements' similarities
 
 ###Builders
 
