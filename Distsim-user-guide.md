@@ -635,56 +635,33 @@ Other methods can be flexibly added by implementing the SimilarityCombination in
 
 ##Configuration
 
-
-
 The programs of the module are applied with configuration files which define the various parameters of the program, the nature of the data structure and the storage, and control the running process.
 
 In the following sections we describe the various modules of the configuration.
 
-
-
 ###Utils
 
-
-
-'''Module: logging'''
-
-
+####Module: logging
 
 The file of log4j properties can be defined in the logging module.
 
+**Features**
+
+* properties-file: the path of the log4j properties file 
 
 
-Features
-
-- properties-file: the path of the log4j properties file 
-
-
-
-'''Module: vector-truncate'''
-
-
+####Module: vector-truncate
 
 The vector-truncate module defines an implementation of the VectorTruncate interface, which truncates a given vector according to some policy.
 
+**Features**
 
+* class: the name of a class which implements the eu.excitementproject.eop.distsim.builders.VectorTruncate interface. Current options:
 
-Features
-
-* class: the name of a class which implements the eu.excitementproject.eop.distsim.builders.VectorTruncate interface
-
-Current options:
-
-eu.excitementproject.eop.distsim.builders.BasicVectorTruncate.
-
-Additional required features:
-
-- top-n: the truncated vector will be composed of the given top-n features
-
-- min-score [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
-
-- percent [0ג€¦1, default 1]: the truncated vector will be composed of the top percent features.
-
+ * eu.excitementproject.eop.distsim.builders.BasicVectorTruncate: truncates the vector according to top-n, minimal score and percent criteria, as defined by the required features:
+   * top-n: the truncated vector will be composed of the given top-n features
+   * min-score [default Double.MIN_VALUE]: the truncated vector will be composed of features with score which is equal or greater than the given minimal score.
+   * percent [0-1, default 1]: the truncated vector will be composed of the top percent features.
 
 
 '''Module: common-feature-criterion'''
