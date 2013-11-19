@@ -917,98 +917,40 @@ Defines the persistent storage device for the right-to-left elements' similariti
 
 
 
-'''Module: cooccurence-extractor'''
-
-
+####Module: cooccurence-extractor
 
 Defines the extraction process of co-occurrences from a given corpus.
 
+#####Features
+
+* **thread-num**: the number of concurrent threads for the extraction process
+* **extractor-class**: the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface. Current options:
+        * **eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrencesExtractor**
+* **extraction-class**: the name of the extraction class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtraction interface. Current options:
+   * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction**: extracts co-occurrences, each composed of two words with their dependency relation, from a given parsed sentences, represented a BasicNode. Required features:
+        * **relevant-pos-list**: a list of selected part-of-speech for the extracted words. If this feature is not defined, all part-of-speeches will be accepted. The name of the pos should be defined in capital letters, according to the enum strings of CanonicalPosTag.
+    * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**: extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given parsed sentences, represented a BasicNode.
+    * **eu.excitementproject.eop.distsim.builders.cooccurrence.TupleBasedPredArgCooccurrenceExtraction**: extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given string representation of a tuple of binary predicate and its two arguments.
+* **corpus**: the path of the input corpus
+* **sentence-reader-class**: the name of the eu.excitementproject.eop.distsim.builders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. Current options:
+    * **eu.excitementproject.eop.distsim.builders.reader.LineBasedStringSentenceReader**: Returns the next line of the stream as a textual sentence, of frequency 1.
+    * **eu.excitementproject.eop.distsim.builders.reader.LineBasedStringCountSentenceReader**: Returns the next line of the stream as a textual sentence, where the last tab-separated string in the line indicates its frequency.
+    * **eu.excitementproject.eop.distsim.builders.reader.SerializedNodeSentenceReader**: Returns a BasicNode representation of the next parsed sentence, by deserializating the next line of the stream.
+    * **eu.excitementproject.eop.distsim.reader.cooccurrence.CollNodeSentenceReader**: Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation of a sentence to a BasicNode. Required property:
+        * **part-of-speech-class**: a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the eu.excitementproject.eop.common.representation.CanonicalPosTag enum type.
+    * **eu.excitementproject.eop.distsim.builders.reader.UIMANodeSentenceReader**: Returns a BasicNode represention of the next parsed sentence, given a UIMA Cas representation of parsed corpus. Required property:
+        * **ae-template-file**: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
+    * **eu.excitementproject.eop.distsim.builders.reader.UKwacNodeSentenceReader**: Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus. Required property:
+        * **is-corpus-index**: true for a case of index UkWac representation 
+    * **eu.excitementproject.eop.distsim.builders.reader. XMLNodeSentenceReader**: Returns a BasicNode representation of the next parsed sentence, given EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).Required property:
+        * **ignore-saved-canonical-pos-tag**: does the representation ignore saved canonical pos tag (default, true).
+* **encoding**: the encoding of the corpus. In case this property is not defined, the default encoding is UTF-8.
 
 
-Features:
-
-* thread-num: the number of concurrent threads for the extraction process
-* extractor-class: the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface.
-
-Current options:
-
-eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrencesExtractor
-
-* extraction-class: the name of the extraction class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtraction interface.
-
-Current options:
-
-:* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction, extracts co-occurrences, each composed of two words with their dependency relation, from a given parsed sentences, represented a BasicNode. 
-
-Configured features:
-
-::* relevant-pos-list: a list of selected part-of-speech for the extracted words. If this feature is not defined, all part-of-speeches will be accepted. The name of the pos should be defined in capital letters, according to the enum strings of CanonicalPosTag.
-
-
-
-:* eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given parsed sentences, represented a BasicNode.
-:* eu.excitementproject.eop.distsim.builders.cooccurrence.TupleBasedPredArgCooccurrenceExtraction, extracts co-occurrences, each composed of a binary predicate and one of its arguments with a relation which indicates the position of the argument (X, Y), from a given string representation of a tuple of binary predicate and its two arguments.
-* corpus: the path of the input corpus
-* sentence-reader-class: the name of the eu.excitementproject.eop.distsim.builders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. 
-
-Current options:
-
-* eu.excitementproject.eop.distsim.builders.reader. LineBasedStringSentenceReader
-
-Returns the next line of the stream as a textual sentence, of frequency 1.
-
-* eu.excitementproject.eop.distsim.builders.reader. LineBasedStringCountSentenceReader
-
-Returns the next line of the stream as a textual sentence, where the last tab-separated string in the line indicates its frequency.
-
-* eu.excitementproject.eop.distsim.builders.reader. SerializedNodeSentenceReader
-
-Returns a BasicNode representation of the next parsed sentence, by deserializating the next line of the stream.
-
-* eu.excitementproject.eop.distsim.reader.cooccurrence. CollNodeSentenceReader
-
-Returns a BasicNode representation of the next parsed sentence, by the converting the next lines from Conll representation of a sentence to a BasicNode.
-
-Required property:
-
-::* part-of-speech-class: a class which extends the eu.excitementproject.eop.common.representation.PartOfSpeech class, by mapping a specific set of part-of-speeches into the canonical representation, defined by the eu.excitementproject.eop.common.representation.CanonicalPosTag enum type.
-:* eu.excitementproject.eop.distsim.builders.reader. UIMANodeSentenceReader
-
-Returns a BasicNode represention of the next parsed sentence, given a UIMA Cas representation of parsed corpus.
-
-Required property:
-
-* ae-template-file: a path for the analysis engine template file of the given UIMA Cas (otherwise, a default one will be selected).
-* eu.excitementproject.eop.distsim.builders.reader. UKwacNodeSentenceReader
-
-Returns a BasicNode representation of the next parsed sentence, given a UkWAC corpus.
-
-Required property:
-
-* is-corpus-index: true ג€“ for a case of index UkWac representation 
-*  eu.excitementproject.eop.distsim.builders.reader. XMLNodeSentenceReader
-
-Returns a BasicNode representation of the next parsed sentence, given EOP's serialization of parsed corpus (as defined in the eu.excitementproject.eop.common.representation.parse.tree.dependency.basic.xmldom.XmlTreePartOfSpeechFactory class).
-
-Required property:
-
-:* ignore-saved-canonical-pos-tag: does the representation ignore saved canonical pos tag (default, true).
-
-
-
-* encoding: the encoding of the corpus. In case this property is not defined, the default encoding is UTF-8.
-
-
-
-In case one of the configured classes requires parameters, they should be defined in a separate module.
-
-
-
-Required modules:
-
-:* text-units-storage-device (for the output of extracted text units)
-:* co-occurrences-storage-device (for the output of extracted co-occurrences)
-:* The data structure configuration suite.
+In case one of the configured classes requires parameters, they should be defined in a separate module. Required modules:
+    * text-units-storage-device (for the output of extracted text units)
+    * co-occurrences-storage-device (for the output of extracted co-occurrences)
+    * The data structure configuration suite.
 
 
 
