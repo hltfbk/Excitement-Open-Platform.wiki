@@ -925,7 +925,7 @@ Defines the extraction process of co-occurrences from a given corpus.
 
 * **thread-num**: the number of concurrent threads for the extraction process
 * **extractor-class**: the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface. Current options:
-        * **eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrencesExtractor**
+    * **eu.excitementproject.eop.distsim.builders.cooccurrence.GeneralCooccurrencesExtractor**
 * **extraction-class**: the name of the extraction class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtraction interface. Current options:
    * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedWordCooccurrenceExtraction**: extracts co-occurrences, each composed of two words with their dependency relation, from a given parsed sentences, represented a BasicNode. Required features:
         * **relevant-pos-list**: a list of selected part-of-speech for the extracted words. If this feature is not defined, all part-of-speeches will be accepted. The name of the pos should be defined in capital letters, according to the enum strings of CanonicalPosTag.
