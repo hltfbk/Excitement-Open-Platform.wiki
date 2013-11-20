@@ -947,53 +947,34 @@ Defines the extraction process of co-occurrences from a given corpus.
 * **encoding**: the encoding of the corpus. In case this property is not defined, the default encoding is UTF-8.
 
 
-In case one of the configured classes requires parameters, they should be defined in a separate module. Required modules:
+#####Required modules:
     * text-units-storage-device (for the output of extracted text units)
     * co-occurrences-storage-device (for the output of extracted co-occurrences)
     * The data structure configuration suite.
 
 
 
-'''Module: element-feature-extractor'''
-
-
+####Module: element-feature-extractor
 
 Defines the extraction process of elements and features from a given storage of co-occurrences.
 
+#####Features
 
-
+* **thread-num**: the number of concurrent threads for the extraction process
 Features:
-
-* thread-num: the number of concurrent threads for the extraction process
-* element-feature-extraction-module: the name of the module which defines the  extraction class, implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface, and its parameters.
-
-Current option: pred-arg-extraction module
-
-Features:
-
-* class: the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface.
-
-Current options:
-
-* eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction
-
-Parameters:
-
-* slot: denotes whether the features are the X ('X') or the Y ('Y') arguments.
-* stop-words-file: an optional parameter which denotes the path to a file, composed of stop words (word per line), which should be excluded from the element and/or feature sets.    
-* min-count: minimal number of counts for extracted element.
-* eu.excitementproject.eop.distsim.builders.elementfeature. LemmaPosBasedElementFeatureExtraction
-
-Parameters:
-
-* include-dependency-relation: denotes whether the features should include the dependency relation (true) or not (false).
-* stop-words-file: an optional parameter which denotes the path to a file, composed of excluded stop words (word per line).
-* relevant-pos-list (optional): a list of relevant part-of-speeches for elements and features. In case this parameter is not defined all pos are considered relevant. The name of the pos should be defined in capital letters, according to the enum strings of CanonicalPosTag.
-* min-count: minimal number of counts for extracted element.
+* **extraction-class**: the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface. Current options:
+    * **eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**: extract predicate elements, and there arguments (X or Y, according to the following 'slot' feature) as features.  Required features:
+        * **slot**: denotes whether the features are the X ('X') or the Y ('Y') arguments.
+        * **stop-words-file**: an optional parameter which denotes the path to a file, composed of stop words (word per line), which should be excluded from the element and/or feature sets.    
+        * **min-count**: minimal number of counts for extracted element.
+    * **eu.excitementproject.eop.distsim.builders.elementfeature.LemmaPosBasedElementFeatureExtraction**, extract elements and features, composed of lemma and part of speech, where the element is the head and the feature is the dependent word. Required parameters:
+        * **include-dependency-relation**: denotes whether the features should include the dependency relation (true) or not (false).
+        * **stop-words-file**: an optional parameter which denotes the path to a file, composed of excluded stop words (word per line).
+        * **relevant-pos-list** (optional): a list of relevant part-of-speeches for elements and features. In case this parameter is not defined all pos are considered relevant. The name of the pos should be defined in capital letters, according to the enum strings of CanonicalPosTag.
+        * **min-count**: minimal number of counts for extracted element.
 
 
-
-Required modules:
+#####Required modules:
 
 :* Logging
 :* text-units-storage-device (input of extracted text units)
@@ -1038,7 +1019,7 @@ Current options:
 :* eu.excitementproject.eop.distsim.scoring.element.L1Norm
 :* eu.excitementproject.eop.distsim.scoring.element.L2Norm
 
-Required modules:
+#####Required modules:
 
 :* Logging
 :* The data structure configuration suite.
@@ -1077,7 +1058,7 @@ Current options:
 :* eu.excitementproject.eop.distsim.scoring.similarity.Cosine
 :* eu.excitementproject.eop.distsim.scoring.similarity.Cover
 
-Required modules:
+#####Required modules:
 
 :* Logging
 :* The data structure configuration suite.
