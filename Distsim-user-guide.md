@@ -976,169 +976,111 @@ Features:
 
 #####Required modules:
 
-:* Logging
-:* text-units-storage-device (input of extracted text units)
-:* co-occurrences-storage-device (input of extracted co-occurrences)
-:* Optional: prev-elements-storage-device. In case we want the ids that are assigned to the extracted elements to fit the ids that are defined in the given (prev) elements storage.
-:* Optional: prev-features-storage-device. In case we want the ids that are assigned to the extracted features to fit the ids that are defined in the given (prev) features storage.
-:* The data structure configuration suite.
-:* elements-storage-device (output of extracted elements)
-:* features-storage-device (output of extracted features)
-:* element-feature-counts-storage-device (output of element-feature counts)
-:* feature-elements-storage-device (output of feature element lists)
+* logging
+* text-units-storage-device (input of extracted text units)
+* co-occurrences-storage-device (input of extracted co-occurrences)
+* Optional: prev-elements-storage-device. In case we want the ids that are assigned to the extracted elements to fit the ids that are defined in the given (prev) elements storage.
+* Optional: prev-features-storage-device. In case we want the ids that are assigned to the extracted features to fit the ids that are defined in the given (prev) features storage.
+* The data structure configuration suite.
+* elements-storage-device (output of extracted elements)
+* features-storage-device (output of extracted features)
+* element-feature-counts-storage-device (output of element-feature counts)
+* feature-elements-storage-device (output of feature element lists)
 
-
-
-
-
-'''Module: element-feature-scorer'''
-
-
+####Module: element-feature-scorer
 
 Defines the scoring process of element and feature scoring from a given storage of element-feature countings.
 
+#####Features
 
-
-Features:
-
-* thread-num: the number of concurrent threads for the scoring process
-* feature-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring interface.
-
-Current options: 
-
-:* eu.excitementproject.eop.distsim.scoring.feature.PMI
-:* eu.excitementproject.eop.distsim.scoring.feature.Count
-:* eu.excitementproject.eop.distsim.scoring.feature.Dice
-:* eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb
-:* eu.excitementproject.eop.distsim.scoring.feature.TFIDF
-* element-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface.
-
-Current options: 
-
-:* eu.excitementproject.eop.distsim.scoring.element.Const
-:* eu.excitementproject.eop.distsim.scoring.element.L1Norm
-:* eu.excitementproject.eop.distsim.scoring.element.L2Norm
+* **thread-num**: the number of concurrent threads for the scoring process
+* **feature-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring interface. Current options: 
+    * **eu.excitementproject.eop.distsim.scoring.feature.PMI**
+    * **eu.excitementproject.eop.distsim.scoring.feature.Count**
+    * **eu.excitementproject.eop.distsim.scoring.feature.Dice**
+    * **eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb**
+    * **eu.excitementproject.eop.distsim.scoring.feature.TFIDF**
+* **element-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface. Current options: 
+    * **eu.excitementproject.eop.distsim.scoring.element.Const**
+    * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
+    * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
 
 #####Required modules:
 
-:* Logging
-:* The data structure configuration suite.
-:* elements-storage-device (input of elements)
-:* features-storage-device (input of features)
-:* element-feature-counts-storage-device (input of element-feature counts)
-:* feature-elements-storage-device (input of feature element lists)
-:* element-feature-scores-storage-device (output of element-feature scoring)
-:* element-scores-storage-device (output of element scoring)
-:* Optional: VectorTruncate
+* Logging
+* The data structure configuration suite.
+* elements-storage-device (input of elements)
+* features-storage-device (input of features)
+* element-feature-counts-storage-device (input of element-feature counts)
+* feature-elements-storage-device (input of feature element lists)
+* element-feature-scores-storage-device (output of element-feature scoring)
+* element-scores-storage-device (output of element scoring)
+* Optional: VectorTruncate
 
-
-
-'''Module: element-similarity-calculator'''
-
-
+####Module: element-similarity-calculator
 
 Defines the scoring process of element similarity calculation from a given storage of element-feature scorings.
 
+#####Features
 
-
-Features:
-
-* thread-num: the number of concurrent threads for the scoring process
-* class: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator interface
-
-Current options:
-
-:* eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator
-* similarity-scoring-class: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface.
-
-Current options: 
-
-:* eu.excitementproject.eop.distsim.scoring.similarity.Lin
-:* eu.excitementproject.eop.distsim.scoring.similarity.APinc
-:* eu.excitementproject.eop.distsim.scoring.similarity.Cosine
-:* eu.excitementproject.eop.distsim.scoring.similarity.Cover
+* **thread-num**: the number of concurrent threads for the scoring process
+* **class**: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator interface. Current options:
+    * **eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator**
+* **similarity-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface. Current options: 
+        * **eu.excitementproject.eop.distsim.scoring.similarity.Lin**
+        * **eu.excitementproject.eop.distsim.scoring.similarity.APinc**
+        * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**
+        * **eu.excitementproject.eop.distsim.scoring.similarity.Cover**
 
 #####Required modules:
 
-:* Logging
-:* The data structure configuration suite.
-:* feature-elements-storage-device (input of feature elements lists)
-:* element-feature-scores-storage-device (input of element-feature scoring)
-:* element-scores-storage-device (input of element scoring)
-:* elements-similarities-l2r-storage-device (output of l2r element similarities)
-:* elements-similarities-r2l-storage-device (output of r2l element similarities)
-:* Optional: VectorTruncate
+* Logging
+* The data structure configuration suite.
+* feature-elements-storage-device (input of feature elements lists)
+* element-feature-scores-storage-device (input of element-feature scoring)
+* element-scores-storage-device (input of element scoring)
+* elements-similarities-l2r-storage-device (output of l2r element similarities)
+* elements-similarities-r2l-storage-device (output of r2l element similarities)
+* Optional: VectorTruncate
 
-
-
-'''Module: element-similarity-combiner'''
-
-
+####Module: element-similarity-combiner
 
 Defines the process of combining several element similarity scorings into one unified score.
 
+#####Features
 
+* **class**: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCombiner interface. Current options:
+    * **eu.excitementproject.eop.distsim.builders.similarity.OrderedBasedElementSimilarityCombiner**
+* **in-files**: a list files which are persistence devices (of type File) of various similarity storages to be combined.
+* **out-combined-file**: the name of the output file, composed of the unified scores
+* **storage-device-class**: the specific type of the storage device for the input and output devices, usually the eu.excitementproject.eop.distsim.storage.File class, or one of its subclasses.
+* **similarity-combination-class**: a name of a class which implements the eu.excitementproject.eop.distsim.scoring.combine.ElementSimilarityCombination interface. Current options:
+    * **eu.excitementproject.eop.distsim.scoring.combine.GeometricMean** 
+* **is-sorted**: are the given in-files sorted (by the id of the elements)? [default ג€“ no]
+* **tmp-dir**: in case the files are not sorted, the path of the tmp directory for the Linux 'sort' system call [default, the tmp directory of Linux, usually /tmp/]
 
-Features:
-
-* class: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCombiner interface
-
-Current options:
-
-:* eu.excitementproject.eop.distsim.builders.similarity.OrderedBasedElementSimilarityCombiner
-* in-files: a list files which are persistence devices (of type File) of various similarity storages to be combined.
-* out-combined-file: the name of the output file, composed of the unified scores
-* storage-device-class: the specific type of the storage device for the input and output devices, usually the eu.excitementproject.eop.distsim.storage.File class, or one of its subclasses.
-* similarity-combination-class: a name of a class which implements the eu.excitementproject.eop.distsim.scoring.combine.ElementSimilarityCombination interface.
-
-Current options:
-
-:* eu.excitementproject.eop.distsim.scoring.combine.GeometricMean 
-* is-sorted: are the given in-files sorted (by the id of the elements)? [default ג€“ no]
-* tmp-dir: in case the files are not sorted, the path of the tmp directory for the Linux 'sort' system call [default ג€“ the tmp directory of Linux, usually /tmp/]
-
-
-
-
-
-''''''Module: file-to-redis'''
-
-
+####Module: file-to-redis
 
 Defines the process of converting a general eu.excitementproject.eop.distsim.storage.File device to eu.excitementproject.eop.distsim.storage.Redis
 
+#####Features
+
+* **class**: the specific type of the eu.excitementproject.eop.distsim.storage.File input (can be one of its subclasses).
+* **file**: the path of the similarity input file
+* **elements-file**: the path to the elements file
+* **redis-file**: a path to a new generated redis file
 
 
-Features:
-
-* class: the specific type of the eu.excitementproject.eop.distsim.storage.File input (can be one of its subclasses).
-* file: the path of the similarity input file
-* elements-file: the path to the elements file
-* redis-host: the host of the output redis server
-* redis-port: the port of the redis server
-
-
-
-
-
-'''Module: knowledge-resource'''
-
-
+####Module: knowledge-resource
 
 Defines the parameters of Redis-based knowledge resource
 
+#####Features
 
-
-Features:
-
-* resource-name: the name of the resource (as defined in LexicalResource and SyntacticResource interfaces).
-* top-n-rules: indicate the number of top rules to be retrieved
-* l2r-redis-host: the host of Redis server which contains the left-2-right rules
-* l2r-redis-port: the port of Redis server which contains the left-2-right rules
-* r2l-redis-host: the host of Redis server which contains the right-2-left rules
-* r2l-redis-port: the port of Redis server which contains the right-2-left rules
-
-
+* **resource-name**: the name of the resource (as defined in LexicalResource and SyntacticResource interfaces).
+* **top-n-rules**: indicate the number of top rules to be retrieved
+* l2r-redis-db-file: the path to the Redis db file which contains the left-2-right rules
+* r2l-redis-db-file: the path to the Redis db file which contains the right-2-left rules
 
 ##Application
 
