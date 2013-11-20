@@ -1035,7 +1035,7 @@ Defines the scoring process of element similarity calculation from a given stora
 #####Required modules:
 
 * Logging
-* The data structure configuration suite.
+* The data structure configuration suite (the modules defined at the [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage|storage]] section).
 * feature-elements-storage-device (input of feature elements lists)
 * element-feature-scores-storage-device (input of element-feature scoring)
 * element-scores-storage-device (input of element scoring)
