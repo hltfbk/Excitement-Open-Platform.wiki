@@ -950,7 +950,7 @@ Defines the extraction process of co-occurrences from a given corpus.
 #####Required modules:
     * text-units-storage-device (for the output of extracted text units)
     * co-occurrences-storage-device (for the output of extracted co-occurrences)
-    * The data structure configuration suite.
+    * The data structure configuration suit (the modules defined at the [storage](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage) section).
 
 
 
@@ -981,7 +981,7 @@ Features:
 * co-occurrences-storage-device (input of extracted co-occurrences)
 * Optional: prev-elements-storage-device. In case we want the ids that are assigned to the extracted elements to fit the ids that are defined in the given (prev) elements storage.
 * Optional: prev-features-storage-device. In case we want the ids that are assigned to the extracted features to fit the ids that are defined in the given (prev) features storage.
-* The data structure configuration suite.
+* The data structure configuration suit (the modules defined at the [storage](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage) section).
 * elements-storage-device (output of extracted elements)
 * features-storage-device (output of extracted features)
 * element-feature-counts-storage-device (output of element-feature counts)
@@ -1008,7 +1008,7 @@ Defines the scoring process of element and feature scoring from a given storage 
 #####Required modules:
 
 * Logging
-* The data structure configuration suite.
+* The data structure configuration suit (the modules defined at the [storage](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage) section).
 * elements-storage-device (input of elements)
 * features-storage-device (input of features)
 * element-feature-counts-storage-device (input of element-feature counts)
@@ -1035,7 +1035,7 @@ Defines the scoring process of element similarity calculation from a given stora
 #####Required modules:
 
 * Logging
-* The data structure configuration suite (the modules defined at the [storage](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage) section).
+* The data structure configuration suit (the modules defined at the [storage](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#storage) section).
 * feature-elements-storage-device (input of feature elements lists)
 * element-feature-scores-storage-device (input of element-feature scoring)
 * element-scores-storage-device (input of element scoring)
