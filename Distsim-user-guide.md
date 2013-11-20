@@ -678,7 +678,7 @@ Defines the type data structure to store the extracted text units during the com
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options 
     * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: Redis-based storage
 
 ####Module: co-occurrences-data-structure
 
@@ -688,7 +688,7 @@ Defines the type data structure to store the extracted co-occurences during the 
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: Redis-based storage
 
 ####Module: elements-data-structure
 
@@ -698,7 +698,7 @@ Defines the type data structure to store the extracted elements during the compu
 
 * class: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storagestorage
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: Redis-based storage
 
 ####Module: features-data-structure
 
@@ -708,7 +708,7 @@ Defines the type data structure to store the extracted features during the compu
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.CountableIdentifiableStorage interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.MemoryBasedCountableIdentifiableStorage**: Memory-based storage
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: File-based storage
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedCountableIdentifiableStorage**: Redis-based storage
 
 ####Module: element-feature-counts-data-structure
 
@@ -718,7 +718,7 @@ Defines the type data structure to store the counts of elements and features dur
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options 
     * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: Redis-based map
 
 ####Module: feature-elements-data-structure
 
@@ -728,7 +728,7 @@ Defines the type data structure to store the elements for each during the comput
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: Redis-based map
 
 ####Module: element-feature-scores-data-structure
 
@@ -738,7 +738,7 @@ Defines the type data structure to store the scoring of features in elements dur
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map.
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: redis-based map
 
 ####Module: element-scores-data-structure
 
@@ -748,7 +748,7 @@ Defines the type data structure to store the scoring of the elements during the 
 
 * **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistentBasicMap interface. Current options:
     * **eu.excitementproject.eop.distsim.storage.TroveBasedIDKeyPersistentBasicMap**: Memory-based map
-    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: File-based map
+    * **eu.excitementproject.eop.distsim.storage.RedisBasedIDKeyPersistentBasicMap**: Redis-based map
 
 ###Storage
 
