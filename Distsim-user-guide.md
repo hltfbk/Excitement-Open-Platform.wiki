@@ -951,7 +951,6 @@ Defines the extraction process of elements and features from a given storage of 
 #####Features
 
 * **thread-num**: the number of concurrent threads for the extraction process
-Features:
 * **extraction-class**: the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface. Current options:
     * **eu.excitementproject.eop.distsim.builders.elementfeature.BidirectionalPredArgElementFeatureExtraction**: extract predicate elements, and there arguments (X or Y, according to the following 'slot' feature) as features.  Required features:
         * **slot**: denotes whether the features are the X ('X') or the Y ('Y') arguments.
