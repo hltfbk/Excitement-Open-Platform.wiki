@@ -765,8 +765,7 @@ Defines the persistent storage device for the extracted text-units.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the text units
-        * **redis-port**: the port of the Redis server, to store the text units
+        * **redis-file**: a path to the Redis file to store the text units
 
 ####Module: co-occurrences-storage-device
 
@@ -779,8 +778,7 @@ Defines the persistent storage device for the extracted co-occurrences.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the co-occurrences
-        * **redis-port**: the port of the Redis server to store the co-occurrences
+        * **redis-file**: a path to the Redis file to store the co-occurrences
 
 ####Module: elements-storage-device
 
@@ -794,8 +792,7 @@ Defines the persistent storage device for the extracted elements.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the elements
-        * **redis-port**: the port of the Redis server, to store the elements
+        * **redis-file**: a path to the Redis file to store the elements
 
 ####Module: prev-elements-storage-device
 
@@ -816,8 +813,7 @@ Defines the persistent storage device for the extracted features.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * redis-host: the host of the Redis server to store the features
-        * redis-port: the port of the Redis server, to store the features
+        * **redis-file**: a path to the Redis file to store the features
 
 ####Module: prev-features-storage-device
 
@@ -838,8 +834,7 @@ Defines the persistent storage device for the element-feature counts.
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
 
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, requires features:
-        * **redis-host**: the host of the Redis server to store the element-feature counts
-        * **redis-port**: the port of the Redis server, to store the element-feature counts
+        * **redis-file**: a path to the Redis file to store the element-feature counts
 
 
 ####Module: feature-elements-storage-device
@@ -854,8 +849,7 @@ Defines the persistent storage device for the features' elements.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the features' elements
-        * **redis-port**: the port of the Redis server, to store the features' elements
+        * **redis-file**: a path to the Redis file to store the features' elements
 
 ####Module: element-feature-scores-storage-device
 
@@ -868,8 +862,7 @@ Defines the persistent storage device for the element-feature scoring.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the element-feature scorings
-        * **redis-port**: the port of the Redis server to store the element-feature scorings
+        * **redis-file**: a path to the Redis file to store the element-feature scorings
 
 ####Module: element-scores-storage-device
 
@@ -882,8 +875,7 @@ Defines the persistent storage device for the elements' scorings.
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the elements' scorings
-        * **redis-port**: the port of the Redis server, to store the elements' scorings
+        * **redis-file**: a path to the Redis file to store the elements' scorings
 
 ####Module: elements-similarities-l2r-storage-device
 
@@ -896,8 +888,7 @@ Defines the persistent storage device for the left-to-right elements' similariti
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * eu.excitementproject.eop.distsim.storage.Redis: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the left-to-right elements' similarities
-        *** redis-port**: the port of the Redis server, to store the left-to-right elements' similarities
+        * **redis-file**: a path to the Redis file to store the left-to-right elements' similarities
 
 ####Module: elements-similarities-r2l-storage-device
 
@@ -910,8 +901,7 @@ Defines the persistent storage device for the right-to-left elements' similariti
         * **file**: the path of the file
         * **read-write**: 'read' for read-only mode, 'write' for write-only mode
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
-        * **redis-host**: the host of the Redis server to store the right-to-left elements' similarities
-        * **redis-port**: the port of the Redis server, to store the right-to-left elements' similarities
+        * **redis-file**: a path to the Redis file to store the right-to-left elements' similarities
 
 ###Builders
 
