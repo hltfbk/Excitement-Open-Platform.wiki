@@ -1067,7 +1067,8 @@ Defines the parameters of Redis-based knowledge resource
 
 #####Features
 
-* **resource-name**: the name of the resource (as defined in LexicalResource and SyntacticResource interfaces).
+* **resource-name**: the name of the resource (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
+* **instance-name**: the name of the resource instance (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
 * **top-n-rules**: indicate the number of top rules to be retrieved
 * **l2r-redis-db-file**: the path to the Redis db file which contains the left-2-right rules
 * **r2l-redis-db-file**: the path to the Redis db file which contains the right-2-left rules
