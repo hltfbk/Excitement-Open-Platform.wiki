@@ -1020,7 +1020,7 @@ Defines the scoring process of element similarity calculation from a given stora
     * **eu.excitementproject.eop.distsim.scoring.similarity.APinc**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cover**
-
+For more details, see [vector similarity methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#vector-similarity-methods)
 #####Required modules:
 
 * Logging
