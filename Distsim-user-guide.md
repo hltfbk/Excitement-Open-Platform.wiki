@@ -983,21 +983,17 @@ Defines the scoring process of element and feature scoring from a given storage 
 #####Features
 
 * **thread-num**: the number of concurrent threads for the scoring process
-* **feature-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring interface. Current options: 
+* **feature-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.feature.FeatureScoring interface. Current options (for more details, see [feature scoring methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#feature-scoring-methods)): 
     * **eu.excitementproject.eop.distsim.scoring.feature.PMI**
     * **eu.excitementproject.eop.distsim.scoring.feature.Count**
     * **eu.excitementproject.eop.distsim.scoring.feature.Dice**
     * **eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb**
     * **eu.excitementproject.eop.distsim.scoring.feature.TFIDF**
 
-For more details, see [feature scoring methods]https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#feature-scoring-methods)
-
-* **element-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface. Current options: 
+* **element-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface. Current options (for more details, see [element normalization methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#element-normalization-methods)): 
     * **eu.excitementproject.eop.distsim.scoring.element.Const**
     * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
     * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
-
-For more details, see [feature scoring methods]https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#feature-scoring-methods)
 
 #####Required modules:
 
@@ -1020,13 +1016,11 @@ Defines the scoring process of element similarity calculation from a given stora
 * **thread-num**: the number of concurrent threads for the scoring process
 * **class**: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator interface. Current options:
     * **eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator**
-* **similarity-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface. Current options:
+* **similarity-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface. Current options (for more details, see [vector similarity methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#vector-similarity-methods)):
     * **eu.excitementproject.eop.distsim.scoring.similarity.Lin**
     * **eu.excitementproject.eop.distsim.scoring.similarity.APinc**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cover**
-
-For more details, see [vector similarity methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#vector-similarity-methods)
 
 #####Required modules:
 
@@ -1050,7 +1044,7 @@ Defines the process of combining several element similarity scorings into one un
 * **in-files**: a list files which are persistence devices (of type File) of various similarity storages to be combined.
 * **out-combined-file**: the name of the output file, composed of the unified scores
 * **storage-device-class**: the specific type of the storage device for the input and output devices, usually the eu.excitementproject.eop.distsim.storage.File class, or one of its subclasses.
-* **similarity-combination-class**: a name of a class which implements the eu.excitementproject.eop.distsim.scoring.combine.ElementSimilarityCombination interface. Current options:
+* **similarity-combination-class**: a name of a class which implements the eu.excitementproject.eop.distsim.scoring.combine.ElementSimilarityCombination interface. Current options (for more details, see [scoring integration methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#scoring-integration-methods)):
     * **eu.excitementproject.eop.distsim.scoring.combine.GeometricMean** 
 * **is-sorted**: are the given in-files sorted (by the id of the elements)? [default ג€“ no]
 * **tmp-dir**: in case the files are not sorted, the path of the tmp directory for the Linux 'sort' system call [default, the tmp directory of Linux, usually /tmp/]
