@@ -607,7 +607,7 @@ The current module contains the following implementations:
 
 * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**: Cosine similarity
 
-* eu.excitementproject.eop.distsim.scoring.similarity.Lin: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
+* **eu.excitementproject.eop.distsim.scoring.similarity.Lin**: Lin similarity of two feature vectors. See: http://acl.ldc.upenn.edu/J/J05/J05-4002.pdf, Section 4.6
 
 * **eu.excitementproject.eop.distsim.scoring.similarity.Cover**: Similarity according to the method of [Szpektor and Dagan 2008]. See: [http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf http://eprints.pascal-network.org/archive/00004483/01/C08-1107.pdf]
 
