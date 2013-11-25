@@ -976,6 +976,37 @@ Defines the extraction process of elements and features from a given storage of 
 * element-feature-counts-storage-device (output of element-feature counts)
 * feature-elements-storage-device (output of feature element lists)
 
+####Module: mapred-cooccurrence-counting
+
+Defines the extraction process of elements and features from a given corpus, based on ma-reduce scheme.
+Used by the programs eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedElementsFeatures and eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedDirtElementsFeatures for lexical and DIRT resources, accordingly.
+
+#####Features
+
+* in-dir: the path to the input corpus
+* out-dir: a (temporary) output directory for the map-redus process
+* cooccurrence-extraction-class:  the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface. For more details see the extraction-class feature of the [co-occurrence extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-cooccurence-extractor)
+* sentence-reader-class: the name of the eu.excitementproject.eop.distsim.builders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. For more details see the sentence-reader-class feature of the [co-occurrence extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-cooccurence-extractor)
+* encoding:  the encoding of the corpus. In case this property is not defined, the default encoding is UTF-8.
+minCount: the minimal number counts for the map-reduce extracted elements
+extraction-class:  the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface.  For more details see the extraction-class feature of the [element-feature extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-element-feature-extractor)
+
+#####Required modules:
+
+######Lexical models (the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedElementsFeatures program)
+* logging
+* mapred-cooccurrence-counting
+* separate-filter-and-index-elements-features-1
+* separate-filter-and-index-elements-features-2
+
+######DIRT model (the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedDirtElementsFeatures program)
+* logging
+* mapred-cooccurrence-counting
+* separate-filter-and-index-elements-features-1-x
+* separate-filter-and-index-elements-features-2-x
+* separate-filter-and-index-elements-features-1-y
+* separate-filter-and-index-elements-features-2-y
+
 ####Module: element-feature-scoring
 
 Defines the scoring process of element and feature scoring from a given storage of element-feature countings.
