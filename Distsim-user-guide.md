@@ -1067,11 +1067,11 @@ Defines the parameters of Redis-based knowledge resource
 
 #####Features
 
-* **resource-name**: the name of the resource (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
-* **instance-name**: the name of the resource instance (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
-* **top-n-rules**: indicate the number of top rules to be retrieved
+* **resource-name**: a selected name of the resource (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
+* **instance-name**: a selected name of the resource instance (as defined in the EOP's eu.excitementproject.eop.common.component.Component interface).
+* **top-n-rules**: the number of top rules to be retrieved
 * **l2r-redis-db-file**: the path to the Redis db file which contains the left-2-right rules
-* **r2l-redis-db-file**: the path to the Redis db file which contains the right-2-left rules
+* **r2l-redis-db-file**: for lexical resource, the path to the Redis db file which contains the right-2-left rules
 
 ##Application
 
