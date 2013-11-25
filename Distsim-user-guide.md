@@ -1092,10 +1092,10 @@ Gets a corpus and generates co-occurrences database, composed of a text-units st
 Gets a database of co-occurrences, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
 * eu.excitementproject.eop.distsim.builders.elementfeature. ExtractAndCountBasicNodeBasedElementsFeatures &lt;configuration file&gt;
+* eu.excitementproject.eop.distsim.builders.elementfeature. ExtractAndCountBasicNodeBasedDirtElementsFeatures &lt;configuration file&gt;
+The two programs get a parsed corpus, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
 
-Gets a corpus, and generates a database of elements and features with their counts, composed of elements storage (where each element is assigned to a unique id and count), feature storage (where each feature is assigned to a unique id and count), element-features storage where each element id is assigned to a list of feature ids with their joint counts, and a feature-elements storage, where each feature id is assigned to a set of elements.
-
-This program can be used, instead of the two above programs. In contrast to the above program it does not requires memory, since it is based on the map-reduce scheme.
+The first program are used for lexical resources, where the second one are used for DIRT. These programs can be used, instead of the two above GeneralCooccurrenceExtractor and GeneralElementFeatureExtractor  programs, when sufficient memory is not available for the given corpus - these programs do not requires memory, since they are based on the map-reduce scheme.
 
 * eu.excitementproject.eop.distsim.builders.scoring.GeneralElementFeatureScorer &lt;configuration file&gt;
 
