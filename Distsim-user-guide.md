@@ -976,7 +976,7 @@ Defines the extraction process of elements and features from a given storage of 
 * element-feature-counts-storage-device (output of element-feature counts)
 * feature-elements-storage-device (output of feature element lists)
 
-####Module: element-feature-scorer
+####Module: element-feature-scoring
 
 Defines the scoring process of element and feature scoring from a given storage of element-feature countings.
 
