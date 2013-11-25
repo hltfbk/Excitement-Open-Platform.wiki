@@ -988,8 +988,8 @@ Used by the programs eu.excitementproject.eop.distsim.builders.mapred.ExtractAnd
 * cooccurrence-extraction-class:  the name of the extractor class, which implements the eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrencesExtractor interface. For more details see the extraction-class feature of the [co-occurrence extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-cooccurence-extractor).
 * sentence-reader-class: the name of the eu.excitementproject.eop.distsim.builders.reader.StreamBasedSentenceReader class, which extracts sentences from a given InputStream, with their frequencies. For more details see the sentence-reader-class feature of the [co-occurrence extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-cooccurence-extractor).
 * encoding:  the encoding of the corpus. In case this property is not defined, the default encoding is UTF-8.
-minCount: the minimal number counts for the map-reduce extracted elements.
-extraction-class:  the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface.  For more details see the extraction-class feature of the [element-feature extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-element-feature-extractor).
+* minCount: the minimal number counts for the map-reduce extracted elements.
+* extraction-class:  the name of the class that implements the eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface.  For more details see the extraction-class feature of the [element-feature extraction module](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#module-element-feature-extractor).
 
 #####Required modules:
 
