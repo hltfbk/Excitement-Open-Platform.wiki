@@ -989,10 +989,15 @@ Defines the scoring process of element and feature scoring from a given storage 
     * **eu.excitementproject.eop.distsim.scoring.feature.Dice**
     * **eu.excitementproject.eop.distsim.scoring.feature.ElementConditionedFeatureProb**
     * **eu.excitementproject.eop.distsim.scoring.feature.TFIDF**
+
+For more details, see [feature scoring methods]https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#feature-scoring-methods)
+
 * **element-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.element.ElementScoring interface. Current options: 
     * **eu.excitementproject.eop.distsim.scoring.element.Const**
     * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
     * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
+
+For more details, see [feature scoring methods]https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#feature-scoring-methods)
 
 #####Required modules:
 
@@ -1020,7 +1025,9 @@ Defines the scoring process of element similarity calculation from a given stora
     * **eu.excitementproject.eop.distsim.scoring.similarity.APinc**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**
     * **eu.excitementproject.eop.distsim.scoring.similarity.Cover**
+
 For more details, see [vector similarity methods](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#vector-similarity-methods)
+
 #####Required modules:
 
 * Logging
