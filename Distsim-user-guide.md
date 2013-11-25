@@ -1016,6 +1016,7 @@ Defines the scoring process of element similarity calculation from a given stora
 * **class**: the name of the class which implements the  eu.excitementproject.eop.distsim.builders.similarity.ElementSimilarityCalculator interface. Current options:
     * **eu.excitementproject.eop.distsim.builders.similarity.GeneralElementSimilarityCalculator**
 * **similarity-scoring-class**: the name of the class which implements the eu.excitementproject.eop.distsim.scoring.similarity.ElementSimilarityScoring interface. Current options: 
+
         * **eu.excitementproject.eop.distsim.scoring.similarity.Lin**
         * **eu.excitementproject.eop.distsim.scoring.similarity.APinc**
         * **eu.excitementproject.eop.distsim.scoring.similarity.Cosine**
