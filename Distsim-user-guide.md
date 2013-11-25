@@ -995,61 +995,55 @@ extraction-class:  the name of the class that implements the eu.excitementprojec
 
 * logging
 
-**Lexical models** 
+* Lexical models (the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedElementsFeatures program)
 
-(the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedElementsFeatures program)
-
-* separate-filter-and-index-elements-features-1: defines the first step of extracting lexical elements and features by map-reduce
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * min-count: the minimal number of counts for the final extracted elements
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-    * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
-    * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
-    * elements-file: A path for the output elements file.
-    * features-file: A path for the output features file.
-* separate-filter-and-index-elements-features-2: defines the first step of extracting lexical elements and features by map-reduce
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-   * elements-file: A path to the output elements file.
-   * features-file: A path to the output features file.
-   * element-feature-counts-file: A path to the output element-feature-counts file.
-   * feature-elements-file: A path to the output feature-elements file.
-
-**DIRT model**
-
-(the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedDirtElementsFeatures program)
-
-* separate-filter-and-index-elements-features-1-x: defines the first step of extracting dirt predicate and arg-x features by map-reduce.
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * min-count: the minimal number of counts for the final extracted elements
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-    * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
-    * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
-    * elements-file: A path for the output elements file.
-    * features-file: A path for the output features file.
-* separate-filter-and-index-elements-features-2-x: defines the first step of extracting dirt predicate and arg-x features by map-reduce
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-   * elements-file: A path to the output elements file.
-   * features-file: A path to the output features file.
-   * element-feature-counts-file: A path to the output element-feature-counts file.
-   * feature-elements-file: A path to the output feature-elements file.
-* separate-filter-and-index-elements-features-1-y: defines the first step of extracting dirt predicate and arg-y features by map-reduce.
+    * separate-filter-and-index-elements-features-1: defines the first step of extracting lexical elements and features by map-reduce
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * min-count: the minimal number of counts for the final extracted elements
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+        * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
+        * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
+        * elements-file: A path for the output elements file.
+        * features-file: A path for the output features file.
+    * separate-filter-and-index-elements-features-2: defines the first step of extracting lexical elements and features by map-reduce
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+       * elements-file: A path to the output elements file.
+       * features-file: A path to the output features file.
+       * element-feature-counts-file: A path to the output element-feature-counts file.
+       * feature-elements-file: A path to the output feature-elements file.
+* DIRT model (the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedDirtElementsFeatures program)
+    * separate-filter-and-index-elements-features-1-x: defines the first step of extracting dirt predicate and arg-x features by map-reduce.
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * min-count: the minimal number of counts for the final extracted elements
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+        * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
+        * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
+        * elements-file: A path for the output elements file.
+        * features-file: A path for the output features file.
+    * separate-filter-and-index-elements-features-2-x: defines the first step of extracting dirt predicate and arg-x features by map-reduce
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+       * elements-file: A path to the output elements file.
+       * features-file: A path to the output features file.
+       * element-feature-counts-file: A path to the output element-feature-counts file.
+       * feature-elements-file: A path to the output feature-elements file.
+    * separate-filter-and-index-elements-features-1-y: defines the first step of extracting dirt predicate and arg-y features by map-reduce.
 arg-x features by map-reduce.
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * min-count: the minimal number of counts for the final extracted elements
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-    * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
-    * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
-    * elements-file: A path for the output elements file.
-    * features-file: A path for the output features file.
-* separate-filter-and-index-elements-features-2-y: defines the first step of extracting dirt predicate and arg-y features by map-reduce.
-    * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
-    * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
-   * elements-file: A path to the output elements file.
-   * features-file: A path to the output features file.
-   * element-feature-counts-file: A path to the output element-feature-counts file.
-   * feature-elements-file: A path to the output feature-elements file.
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * min-count: the minimal number of counts for the final extracted elements
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+        * element-class: The type of the extracted elements (an implementation of the eu.excitementproject.eop.distsim.items.Element interface).
+        * feature-class: The type of the extracted features (an implementation of the eu.excitementproject.eop.distsim.items.Fewature interface).
+        * elements-file: A path for the output elements file.
+        * features-file: A path for the output features file.
+    * separate-filter-and-index-elements-features-2-y: defines the first step of extracting dirt predicate and arg-y features by map-reduce.
+        * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
+        * encoding:  the encoding of the texts in the input directory (defined by the in-dir feature), default utf-8.
+       * elements-file: A path to the output elements file.
+       * features-file: A path to the output features file.
+       * element-feature-counts-file: A path to the output element-feature-counts file.
+       * feature-elements-file: A path to the output feature-elements file.
 
 
 ####Module: element-feature-scoring
