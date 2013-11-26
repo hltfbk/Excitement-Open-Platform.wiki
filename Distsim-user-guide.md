@@ -1012,6 +1012,7 @@ Used by the programs eu.excitementproject.eop.distsim.builders.mapred.ExtractAnd
    * features-file: A path to the output features file.
    * element-feature-counts-file: A path to the output element-feature-counts file.
    * feature-elements-file: A path to the output feature-elements file.
+
 **For the DIRT model** (the eu.excitementproject.eop.distsim.builders.mapred.ExtractAndCountBasicNodeBasedDirtElementsFeatures program)
 * separate-filter-and-index-elements-features-1-x: defines the first post-processing step of organizing the extracted predicates X arguments (given by the the map-reduce output) into the traditional distsim 'elements' and 'features-x' files. Required features:
     * in-dir: the path to a directory which contains the output of the map-reduce process (usually, the directory that is defined in the out-dir feature of the above mapred-cooccurrence-counting module).
