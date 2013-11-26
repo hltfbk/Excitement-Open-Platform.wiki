@@ -1,7 +1,7 @@
 ##Distributional similarity models
 
 
-The _distsim_ project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/_preview#sentence-reader) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
+The _distsim_ project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#main-high-level-interfaces) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[artifactory repository|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/exci-dist-sim/4/]]
 
