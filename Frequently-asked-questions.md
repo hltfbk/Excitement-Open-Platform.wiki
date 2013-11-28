@@ -9,7 +9,10 @@
 HowToAddANewLAP outlines the basic knowledge needed for this. It first introduces UIMA CAS, the adopted data representation for preprocessing (linguistic analyiss) result. And then the document describes how to add a new LAP module to the platform, by introducing LAPAccess interface and LAPImplBase_ class. @TODO: By Tae-Gil Noh, (ETA)
 
 ### <a name="How_to_add_a_new_Entailment_Decision_Algorithm"></a> How to add a new Entailment Decision Algorithm (EDA)
+@TODO
 
 ### <a name="How_to_add_new_algorithms_to_the_existing_ones"></a> How to add new algorithms to the existing ones
+@TODO
 
 ### <a name="How_to_use_EOP_as_a_library_and_make_my_code_to_use_the_EDAs"></a> How to use EOP as a library and make my code to use the EDAs
+@TODO
