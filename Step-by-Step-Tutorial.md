@@ -80,7 +80,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 1b.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via its application program interface (API) and a command line interface (CLI). Using EOP via API involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it:
+EOP functionalities are accessible both via its application program interface (API) and a command line interface (CLI). Using EOP via API involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
 * [EOP archive zip file distribution](#EOP archive zip file distribution)
 * [EOP maven artifacts distribution](#EOP maven artifacts distribution)
