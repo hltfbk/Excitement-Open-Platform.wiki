@@ -186,7 +186,7 @@ Actual installation is almost automated with a script. (The script will force yo
 
 1. Downloading the build.xml file needed by the next step
 2. Using the ant tool to download and install TreeTagger
-3. Adding the TreeTagger Maven dependency into the pom.xml file of your project
+3. Adding the TreeTagger Maven dependency into the pom.xml file
 
 
 **Downloading the build.xml file**:
