@@ -140,7 +140,7 @@ EOP is also distributed via the EOP maven artifactory repository. Maven artifact
 </dependencies>
 ```
 
-Repositories exist as a place to collect and store artifacts. Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP the following repository has to be included in the pom.xml file of your project:
+Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP the following repository has to be included in the pom.xml file of your project in addition to the dependency that we have reported above:
 
 ```
 <repositories>
@@ -153,6 +153,9 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
   </repository>
 </repositories>
 ```
+
+You will see an example on how to add these dependencies in the pom file in the Section **Hello World! Example**. 
+
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
@@ -179,13 +182,15 @@ It will create the directory eop-resources-1.0.2 containing all the needed files
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
 
 So you have to install TreeTagger yourself, after reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
-Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 2 steps:
+Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
 
-1. Adding the TreeTagger maven dependency into the pom.xml file of the users project
-2. Downloading the build.xml file needed
+1. Adding the TreeTagger Maven dependency into the pom.xml file of your project
+2. Downloading the build.xml file needed by the next step
 3. Using the ant tool to download and install TreeTagger
 
 **Adding the TreeTagger maven dependency:**
+
+In the pom.xml file of your project (i.e. the pom file where you have put the EOP dependencies) you have to add the following TreeTagger dependencies:
 
 ```
 <!-- TreeTagger related dependencies -->
@@ -212,6 +217,9 @@ Actual installation is almost automated with a script. (The script will force yo
         </dependency>
         <!-- end of TreeTagger related dependencies -->
 ```
+
+You will see an example on how to add these dependencies in the pom file in the Section **Hello World! Example**. 
+
 
 **Downloading the build.xml file**:
 build.xml is a script provided by DKPro. (Thanks! DKPro.)
