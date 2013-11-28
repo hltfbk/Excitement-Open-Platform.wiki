@@ -22,17 +22,32 @@ The following procedure lists the steps for cloning the latest release of EOP; i
 
 ### <a name="Getting_the_maven_artifacts"></a> Maven Artifacts
 
-EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in your project:
+EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located here. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
 ```
-<dependency>
-  <groupId>..............</groupId>
-  <artifactId>............</artifactId>
-  <version>..............</version>
-</dependency>
+<dependencies>
+  <dependency>
+    <groupId>eu.excitementproject</groupId>
+    <artifactId>core</artifactId>
+    <version>1.0.1</version>
+  </dependency>
+</dependencies>
 ```
 
-@TODO
+Repositories exist as a place to collect and store artifacts. Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP this repository has to be put in the pom.xml file of your project to:
+
+```
+<repositories>
+  <repository>
+    <id>FBK</id>
+    <url>http://hlt-services4.fbk.eu:8080/artifactory/repo</url>
+    <snapshots>
+      <enabled>false</enabled>
+    </snapshots>
+  </repository>
+</repositories>
+```
+
 
 
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Configuration Files, Models and Resources
