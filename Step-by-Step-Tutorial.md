@@ -26,7 +26,7 @@ Questions about EOP should be directed to the EOP mailing list.
 
 ## 1. <a name="Basic Installation"></a>Basic Installation
 
-The basic installation is for users who want to start using EOP from now and have PCs with 4GB of RAM installed. The basic installation is then required to install the advanced installation.  
+The basic installation is for users who want to start using EOP from now and have PCs with 4GB of RAM installed. The Basic Installation is then required to install the Advanced Installation.  
 
 Installation, main steps:
 
