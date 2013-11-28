@@ -10,13 +10,16 @@
 
 * __Download__
  * [[Users Distribution | Users Distribution]]
- * [[Developers Distribution | Code Guide]]
+ * [[Developers Distribution | Developers Distribution and Code Contribution Guide]]
 
 * __Documentation__
  * [[Quick Start (by use cases) | quick start]]
  * [[Step by Step Tutorial | step by step tutorial]]
  * [[Components description | components description]]
  * [[Configuration files | configuration files]]
+
+
+* [[Sharing your results | Sharing your results]]
 
 * [[FAQ | Frequently asked questions]]
 
@@ -29,7 +32,7 @@
 * __Development__
  * [[Get Involved | get involved]]
  * [[EOP repository | eop repository]]
- * [[Code Guide | code guide]]
+ * [[Code Contribution Guide | Developers Distribution and Code Contribution Guide]]
  * [[Code Style | code style]]
  * [[Specifications/Deliverables | Specifications]]
  * [[Making a release | making a release]]
