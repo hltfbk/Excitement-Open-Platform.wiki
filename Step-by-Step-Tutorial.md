@@ -272,12 +272,9 @@ This section shows, with minimal code, how to annotate entailment relation via A
 6. You will now notice that your project has been created. You will place your Java code in /src/main/java, resources in /src/main/resources, and your testing code and resources in /src/test/java and /src/test/resources respectively.  
 7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. You may also use the tabs at the bottom of the window to change to view Dependencies, the Dependency Hierarchy, the Effective POM, and the raw xml code for the pom file in the pom.xml tab.  
 Now you have to specify these dependencies in the pom.xml file:
-
   * the EOP dependencies and the repository where they are into the pom.xml file they are in Section: EOP maven artifacts distribution.   
   * the TreeTagger dependencies as described in Section: Installing TreeTagger.  
-
 @TODO add image  
-
 8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as Ex0.  
 @TODO add image  
 9. Add the following code into the page of the created Java class and navigate to Ex0.java > Run As > Java Application to run the code.
