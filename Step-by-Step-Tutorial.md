@@ -12,7 +12,7 @@ Questions about EOP should be directed to the EOP mailing list.
 ### Contents:
 
 1. [Basic Installation](#Basic Installation)
-3. [Hello Word! Example](#Hello Word! Example)
+2. [Hello Word! Example](#Hello Word! Example)
 3. [Advanced Installation](#Advanced Installation)
 4. [Preprocessing data sets](#Preprocessing data sets)
 5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
@@ -128,7 +128,7 @@ It will create the directory eop-resources-1.0.2 containing all the needed files
 
 #### <a name="EOP maven artifacts distribution"></a>EOP maven artifacts distribution
 
-EOP is also distributed via the EOP maven artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of the project; all transient dependencies are resolved automatically.
+EOP is also distributed via the EOP maven artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
 ```
 <dependencies>
@@ -140,7 +140,7 @@ EOP is also distributed via the EOP maven artifactory repository. Maven artifact
 </dependencies>
 ```
 
-Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP the following repository has to be included in the pom.xml file of your project in addition to the dependency that we have reported above:
+Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP the following repository has to be included into the pom.xml file of your project in addition to the dependency that we have reported above:
 
 ```
 <repositories>
@@ -154,7 +154,7 @@ Whenever a project has a dependency upon an artifact, Maven will first attempt t
 </repositories>
 ```
 
-You will see an example on how to add these dependencies in the pom file in the Section **Hello World! Example**. 
+You will see an example on how to use these dependencies in Section [Hello Word! Example](#Hello Word! Example).
 
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
@@ -184,13 +184,35 @@ TreeTagger is a tool for annotating text with part-of-speech and lemma informati
 So you have to install TreeTagger yourself, after reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
 
-1. Adding the TreeTagger Maven dependency into the pom.xml file of your project
-2. Downloading the build.xml file needed by the next step
-3. Using the ant tool to download and install TreeTagger
+1. Downloading the build.xml file needed by the next step
+2. Using the ant tool to download and install TreeTagger
+3. Adding the TreeTagger Maven dependency into the pom.xml file of your project
+
+
+**Downloading the build.xml file**:
+build.xml is a script provided by DKPro. (Thanks! DKPro.)
+...................................................
+
+**Using the ant tool to download and install TreeTagger:**
+
+* Move into the following directory, i.e.
+``` 
+> cd ..............................................
+```
+
+* Run the installation script by calling ANT build tool, i.e. 
+```
+> ant local-maven 
+```
+
+This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (on your computer, only). It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
+
+TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
+
 
 **Adding the TreeTagger maven dependency:**
 
-In the pom.xml file of your project (i.e. the pom file where you have put the EOP dependencies) you have to add the following TreeTagger dependencies:
+If you have decided to use EOP via API you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via CLI you have to uncomment those dependencies in the pom.xml file of the EOP distribution.
 
 ```
 <!-- TreeTagger related dependencies -->
@@ -218,28 +240,7 @@ In the pom.xml file of your project (i.e. the pom file where you have put the EO
         <!-- end of TreeTagger related dependencies -->
 ```
 
-You will see an example on how to add these dependencies in the pom file in the Section **Hello World! Example**. 
-
-
-**Downloading the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.)
-...................................................
-
-**Using the ant tool to download and install TreeTagger:**
-
-* Move into the following directory, i.e.
-``` 
-> cd ..............................................
-```
-
-* Run the installation script by calling ANT build tool, i.e. 
-```
-> ant local-maven 
-```
-
-This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (on your computer, only). It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
-
-TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
+You will see an example on how to use these dependencies in Section [Hello Word! Example](#Hello Word! Example).
 
 
 
@@ -381,7 +382,35 @@ public class Ex0
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
-Go into the EOP-1.0.2 directory, i.e.
+The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory Excitement-Open-Platform-1.0.2/ and uncomment the TreeTagger dependencies, i.e.
+
+```
+<!-- TreeTagger related dependencies -->
+        <!-- You need to install TreeTagger -->
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-bin</artifactId>
+                <version>20130228.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-de</artifactId>
+                <version>20121207.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-en</artifactId>
+                <version>20111109.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-it</artifactId>
+                <version>20101115.0</version>
+        </dependency>
+        <!-- end of TreeTagger related dependencies -->
+```
+
+Then, go into the EOP-1.0.2 directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
