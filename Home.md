@@ -13,5 +13,6 @@ Written in Java, EOP is a main product of the project <a href="http://www.excite
 * Trainable with new sample data
 * Detailed documentation to understand the structure and implementation of EOP
 * Quick Start documentation to start using EOP from now
+* Archive of configurations and results to share with the other EOP users.
     
 Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli: Design and Realization of a Modular Architecture for Textual Entailment. To appear in Natural Language Engineering. Copyright Cambridge University Press, 2013.
