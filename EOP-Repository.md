@@ -6,7 +6,7 @@ When the source code in the master branch reaches a stable point and is ready to
 
 
 
-## EOP Code Structure
+### EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.0 sub-modules for example. 
 
 * eop
@@ -21,7 +21,7 @@ Excitement open platform has various sub projects (sub-modules of Maven). For ex
 You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _LAP_, and _common_ (CLC). 
 
 
-### CLC (Core, LAP and Common): the core sub-modules  
+#### CLC (Core, LAP and Common): the core sub-modules  
 CLC is the heart of EOP. Classes in CLC can be utilized by any code within Excitement open platform. 
 
 - Common: interfaces and common data types
