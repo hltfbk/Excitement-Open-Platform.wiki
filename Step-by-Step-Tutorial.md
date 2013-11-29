@@ -12,7 +12,7 @@ Questions about EOP should be directed to the EOP mailing list.
 ### Contents:
 
 1. [Basic Installation](#Basic Installation)
-2. [Hello Word! Example](#Hello Word! Example)
+2. [Hello World! Example](#Hello World! Example)
 3. [Advanced Installation](#Advanced Installation)
 4. [Preprocessing data sets](#Preprocessing data sets)
 5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
