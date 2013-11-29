@@ -269,7 +269,7 @@ This section shows, with minimal code, how to annotate entailment relation via A
 
 1. Open Eclipse IDE
 2. In Eclipse, navigate to File > New > Other… in order to bring up the project creation wizard.  
-@TODO add image  
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
 3. Scroll to the Maven folder, open it, and choose Maven Project. Then choose Next.  
 @TODO add image  
 4. You may choose to Create a simple project or forgo this option. For the purposes of this tutorial, we will choose the simple project. This will create a basic, Maven-enabled Java project. If you require a more advanced setup, leave this setting unchecked, and you will be able to use more advanced Maven project setup features. Leave other options as is, and click Next.  
