@@ -68,12 +68,12 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
 
    <ul>
       <li> From the File menu in Eclipse select import </li>
-      <li> Select Maven and then Exiting Maven Project </li>
-      <li> Click the next button </li>
+       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg)
+      <li> Select Maven and then Exiting Maven Project and Click the next button </li>
+       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg)  
       <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
       <li> Click the finish button </li>
-      ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg)  
-       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg)  
+       
        ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-imagesdevelopers_distribution//eclipse_open_project_image3.jpg) 
         ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
         ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
