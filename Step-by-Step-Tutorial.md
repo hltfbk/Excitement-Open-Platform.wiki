@@ -19,7 +19,7 @@ Questions about EOP should be directed to the EOP mailing list.
 6. [Training new models](#Training new models)
 7. [Evaluating the results](#Evaluating the results)
 8. [Sharing the results](#Sharing the results)
-9. [Appendix A: Additional code](#Appendix A)
+9. [Appendix A: Additional code](#Appendix A: Additional code)
 
 ***
 
@@ -1204,7 +1204,7 @@ Another way to run EOP by a command line standalone java class, serving as a uni
 
 
 
-## 9. <a name="Appendix A"></a>Appendix A: Additional code
+## 9. <a name="Appendix A: Additional code"></a>Appendix A: Additional code
 
 1. [CASAccessUtilities.java](#CASAccessUtilities.java)
 2. [build.xml](#build.xml)
