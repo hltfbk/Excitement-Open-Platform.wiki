@@ -78,7 +78,7 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
 <p>
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
 </p>
-* pippo
+* The project is loaded and it should appear like in the picture below:
 <p>
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
 </p>
