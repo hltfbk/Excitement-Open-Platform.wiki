@@ -315,6 +315,7 @@ import eu.excitementproject.eop.core.MaxEntClassificationEDA;
 import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
+import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
 
 /**
 * A simple, minimal code that runs one LAP & EDA.
@@ -350,6 +351,7 @@ public class Ex0
         JCas annotated_THpair = null;
         try {
                 LAPAccess lap = new OpenNLPTaggerEN(); // make a new OpenNLP based LAP
+                //LAPAccess lap = new MaltParserEN(); // make a new MaltParser based LAP 
                 annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
         } catch (LAPException e)
         {
@@ -364,7 +366,11 @@ public class Ex0
         try {
                 // TIE (MaxEntClassificationEDA): a simple configuration with no knowledge resource.
                 // extracts features from lemma, tokens and parse tree and use them as features.
-                File configFile = new File("/hardmnt/norris0/zanoli/Downloads/eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+
+                File configFile = new File("~/programs/eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+
+                //File configFile = new File("~/programs/eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+TP_EN.xml");  
+
                 CommonConfig config = new ImplCommonConfig(configFile);
                 eda = new MaxEntClassificationEDA();
                 eda.initialize(config);
@@ -429,7 +435,7 @@ The first thing to do is to open with your favourite text editor (e.g. emacs) po
 Then, go into the EOP-1.0.2 directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
 and call the Demo class with the needed parameters as reported below, i.e.
