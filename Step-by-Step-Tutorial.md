@@ -995,9 +995,7 @@ and call the Demo class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml -test
--text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." -hypothesis "The students must have learned quite a lot about Textual Entailment."
--output ./eop-resources-1.0.2/results/
+@TODO Vivi
 ```
 
 where:
