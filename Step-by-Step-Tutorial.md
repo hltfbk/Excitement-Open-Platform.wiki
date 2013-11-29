@@ -41,10 +41,10 @@ EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upg
 
 This is the list of the tools and environments needed by EOP:
 
-* Java 1.7 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image.jpg) ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
-* Ant (1.8.x or later) -API,CLI
-* Eclipse + m2e Maven plugin (Juno or later) -API
-* Maven tool (3.x or later) -CLI
+* Java 1.7 ![EOP_Repository] (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image.jpg) ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
+* Ant (1.8.x or later) (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image.jpg) ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
+* Eclipse + m2e Maven plugin (Juno or later) (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image.jpg)
+* Maven tool (3.x or later) (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
 
 
 
@@ -82,8 +82,8 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 EOP functionalities are accessible both via its application program interface (API) and a command line interface (CLI). Using EOP via API involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
-* [EOP archive zip file distribution](#EOP archive zip file distribution) -CLI
-* [EOP maven artifacts distribution](#EOP maven artifacts distribution) -API
+* [EOP archive zip file distribution](#EOP archive zip file distribution) (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
+* [EOP maven artifacts distribution](#EOP maven artifacts distribution) (https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image.jpg)
 
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
