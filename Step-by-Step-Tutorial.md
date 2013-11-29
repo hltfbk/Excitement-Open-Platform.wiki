@@ -185,27 +185,21 @@ TreeTagger is a tool for annotating text with part-of-speech and lemma informati
 So you have to install TreeTagger yourself, after reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
 
-1. Downloading the build.xml file needed by the next step
+1. Making a copy the build.xml file
 2. Using the ant tool to download and install TreeTagger
 3. Adding the TreeTagger Maven dependency into the pom.xml file
 
 
-**Downloading the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.)
-...................................................
+**Making a copy the build.xml file**:
+build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger. We reported the content of this file in Appendix A. You can copy and paste its content into a new file build.xml that you can create on your PC. (e.g. the tmp directory).
+
 
 **Using the ant tool to download and install TreeTagger:**
 
-* Move into the directory containing the resources (i.e. eop-resources-1.0.2); you should have already installed it as described in the previous point,e.g.
+* Move into the directory containing the build.xml file (e.g. the tmp directory), e.g.
 
 ``` 
-> cd eop-resources-1.0.2/
-```
-
-Then move to the tree-tagger-config directory containing the build.xml file that we will use ub the next step, e.g.
-
-``` 
-> cd tree-tagger-config/
+> cd /tmp/
 ```
 
 * Run the installation script by calling ANT build tool, i.e. 
@@ -492,7 +486,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 
 1. Create a new Java class with Eclipse and name it as Ex1.
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
-3. The new class uses some functionalities available with the class CASAccessUtilities provided in the eop-resources package and as a result you would need to add a new class to your project namely CASAccessUtilities e copy the content of the provided class into the just created one.
+3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix A. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix A into the new one.
 
 **Java code:**
 ```
