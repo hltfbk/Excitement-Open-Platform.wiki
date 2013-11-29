@@ -82,7 +82,11 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
 <p>
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
 </p>
+* pippo
+<p>
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
+</p>
+
 
 The m2e plugin allows you to run a Maven build within Eclipse. A right click on the pom.xml file available from the eop folder and you can run one of the more common lifecycle phases like clean, install, or package. You can also load up the Run configuration dialog window and configure a Maven build with parameters and more options.
 
