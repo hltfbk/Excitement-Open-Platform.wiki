@@ -286,8 +286,7 @@ Now you have to specify these dependencies in the pom.xml file:
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image7.jpg)
 8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as Ex0.  
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
-9. Add the following code into the page of the created Java class and navigate to Ex0.java > Run As > Java Application to run the code.
-
+9. Add the following code into the page of the created Java class 
 **Java code:**
 ```
 package org.excitement;
@@ -382,6 +381,8 @@ public class Ex0
     }
 }
 ```
+10. Navigate to Ex0.java > Run As > Java Application to run the code.
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg)
 
 
 #### Command line interface (CLI)
