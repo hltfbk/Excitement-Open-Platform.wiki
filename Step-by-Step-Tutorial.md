@@ -1199,6 +1199,11 @@ Another way to run EOP by a command line standalone java class, serving as a uni
 
 
 
+## 7. <a name="Evaluating the results"></a>Evaluating the results
+
+
+
+
 ## 8. <a name="Sharing the results"></a>Sharing the results
 
 
