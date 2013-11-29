@@ -268,29 +268,26 @@ We will propose this example by using the EOP application program interface (API
 This section shows, with minimal code, how to annotate entailment relation via API. We will use Eclipse IDE to write and run the code.
 
 1. Open Eclipse IDE
-2. In Eclipse, navigate to File > New > Other… in order to bring up the project creation wizard.  
-![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
+2. In Eclipse, navigate to File > New > Other… in order to start the project creation wizard.  
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)  
 3. Scroll to the Maven folder, open it, and choose Maven Project. Then choose Next.  
-![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image2.jpg)
-4. You may choose to Create a simple project or forgo this option. For the purposes of this tutorial, we will choose the simple project. This will create a basic, Maven-enabled Java project. If you require a more advanced setup, leave this setting unchecked, and you will be able to use more advanced Maven project setup features. Leave other options as is, and click Next.  
-![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image3.jpg)
-5. Now, you will need to enter information regarding the Maven Project you are creating. You may visit the Maven documentation for a more in-depth look at the Maven Coordinates (http://maven.apache.org/pom.html#Maven_Coordinates). In general, the Group Id should correspond to your organization name, and the Artifact Id should correspond to the project’s name. The version is up to your discretion as is the packing and other fields. If this is a stand-alone project that does not have parent dependencies, you may leave the Parent Project section as is. Fill out the appropriate information, and click Finish.  
-![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image8.jpg)
-6. You will now notice that your project has been created. You will place your Java code in /src/main/java, resources in /src/main/resources, and your testing code and resources in /src/test/java and /src/test/resources respectively.  
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image2.jpg)  
+4. Choose to Create a simple project. For the purposes of this tutorial, we will choose the simple project. This will create a basic, Maven-enabled Java project. Leave other options as is, and click Next.  
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image3.jpg)  
+5. Now, you will need to enter information regarding the Maven Project you are about to create. Visit the Maven documentation for a more in-depth look at the Maven Coordinates (http://maven.apache.org/pom.html#Maven_Coordinates). Basically, the Group Id should correspond to your organization name, and the Artifact Id should correspond to the project’s name. The version is up to your discretion as is the packing and other fields. Fill out the appropriate information, and click Finish.  
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image8.jpg)  
+6. At this point your project should have been created. We will place our Java code in /src/main/java.  
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image4.jpg)
-7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. You may also use the tabs at the bottom of the window to change to view Dependencies, the Dependency Hierarchy, the Effective POM, and the raw xml code for the pom file in the pom.xml tab.  
-Now you have to specify these dependencies in the pom.xml file:
+7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. Now we have to specify these dependencies in the pom.xml file:
   * the EOP dependencies and the repository where they are into the pom.xml file they are in Section: EOP maven artifacts distribution.  
  ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image6.jpg)
   * the TreeTagger dependencies as described in Section: Installing TreeTagger.  
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image7.jpg)
 8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as Ex0.  
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
-9. Add the following code into the page of the created Java class 
+9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 **Java code:**
 ```
-package org.excitement;
-
 import java.io.File;
 
 import org.apache.log4j.BasicConfigurator;
@@ -477,6 +474,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 
 1. Create a new Java class with Eclipse and name it as Ex1.
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
+3. The new class uses some functionalities available with the class CASAccessUtilities provided in the eop-resources package and as a result you would need to add a new class to your project namely CASAccessUtilities e copy the content of the provided class into the just created one.
 
 **Java code:**
 ```
