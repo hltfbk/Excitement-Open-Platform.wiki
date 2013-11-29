@@ -66,18 +66,23 @@ This archive contains internal/external libraries and resources whose licence is
 
 The EOP project has been created as a Maven project. Eclipse with m2e plugin (http://eclipse.org/m2e/) can be used to manage it. The steps to load the project in Eclipse assumes that the EOP project has been already downloaded from its GitHub repository and that both Eclipse and the m2e plugin are already installed. The platform has been tested with Eclipse Juno (http://www.eclipse.org/juno/) and maven v1.3 (http://eclipse.org/m2e/) whereas these are the steps to follow to import the EOP project into Eclipse:
 
-   <ul>
-      <li> From the File menu in Eclipse select import </li>
-       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg)
-      <li> Select Maven and then Exiting Maven Project and Click the next button </li>
-       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg)  
-      <li> Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform </li>
-       ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-imagesdevelopers_distribution//eclipse_open_project_image3.jpg) 
-      <li> Click the finish button </li>
-        ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
-        ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
-   
-   </ul>
+* From the File menu in Eclipse select import  
+<p>
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg)
+</p>
+* Select Maven and then Exiting Maven Project and Click the next button  
+<p>
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg)  
+</p>
+* Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform  
+<p>
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-imagesdevelopers_distribution//eclipse_open_project_image3.jpg) 
+</p>
+* Click the finish button
+<p>
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
+</p>
+![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
 
 The m2e plugin allows you to run a Maven build within Eclipse. A right click on the pom.xml file available from the eop folder and you can run one of the more common lifecycle phases like clean, install, or package. You can also load up the Run configuration dialog window and configure a Maven build with parameters and more options.
 
