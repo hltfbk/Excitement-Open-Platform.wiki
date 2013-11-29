@@ -1,6 +1,6 @@
 # web page under construction
 
-This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. The guide is thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
+This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
 
 The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. 
 
@@ -26,7 +26,7 @@ Questions about EOP should be directed to the EOP mailing list.
 
 ## 1. <a name="Basic Installation"></a>Basic Installation
 
-The basic installation is for users who want to start using EOP from now and have PCs with 4GB of RAM installed. The Basic Installation is then required to install the Advanced Installation.  
+The basic installation is for users who want to start using EOP from now and it requires PCs with 4GB of RAM installed. The Basic Installation is then the preliminary step for the Advanced Installation.  
 
 Installation, main steps:
 
@@ -37,12 +37,12 @@ Installation, main steps:
 
 ### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
 
-EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (API) vs command line interface (CLI). In the rest of this section we report the list of the tools required to run EOP and for some of them we report a note (i.e. API or CLI) so that users can understand if that tool is necessary for the chosen EOP modality. When that note is not present it means that the tool is required for both the modalities.
+EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (API) vs command line interface (CLI). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. API or CLI) let users know if that tool is necessary for the chosen EOP modality.
 
 This is the list of the tools and environments needed by EOP:
 
-* Java 1.7
-* Ant (1.8.x or later) 
+* Java 1.7 -API,CLI
+* Ant (1.8.x or later) -API,CLI
 * Eclipse + m2e Maven plugin (Juno or later) -API
 * Maven tool (3.x or later) -CLI
 
@@ -82,8 +82,8 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 EOP functionalities are accessible both via its application program interface (API) and a command line interface (CLI). Using EOP via API involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
-* [EOP archive zip file distribution](#EOP archive zip file distribution)
-* [EOP maven artifacts distribution](#EOP maven artifacts distribution)
+* [EOP archive zip file distribution](#EOP archive zip file distribution) -CLI
+* [EOP maven artifacts distribution](#EOP maven artifacts distribution) -API
 
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
@@ -92,14 +92,14 @@ This is the distribution for users who want to use EOP via the command line inte
 
   * Download the [Excitement-Open-Platform-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-1.0.2.tar.gz) archive file of the code.
 
-  * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
+  * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
 ```
-> cp Excitement-Open-Platform-1.0.2.tar.gz ~/
+> cp Excitement-Open-Platform-1.0.2.tar.gz ~/programs/
 ```
 
-  * Go into your home directory and extract/unpack it, i.e.
+  * Go into the programs directory and extract/unpack it, i.e.
 ```
-> cd ~/
+> cd ~/programs/
 > tar -xvzf Excitement-Open-Platform-1.0.2.tar.gz
 ```
 
@@ -113,13 +113,13 @@ It will create the directory **Excitement-Open-Platform-1.0.2** containing the s
 
 ```
 > cp eop-resources-1.0.2.tar.gz 
-~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/eop-resources-1.0.2.tar.gz
+~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/eop-resources-1.0.2.tar.gz
 ```
 
 * From the EOP-1.0.2 directory where the archive file has been saved, extract/unpack it, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 > tar -xvzf eop-resources-1.0.2.tar.gz
 ```
 
@@ -161,16 +161,16 @@ You will see an example on how to use these dependencies in Section [Hello Word!
 
 * Click on this link [eop-resources-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz) to download the archive file of the resources.
 
-* Copy it just next to your home directory would be fine, e.g. 
+* Copy it just next to your programs directory into your home would be fine, e.g. 
 
 ```
-> cp eop-resources-1.0.2.tar.gz ~/
+> cp eop-resources-1.0.2.tar.gz ~/programs/
 ```
 
 * extract/unpack it, i.e.
 
 ```
-> cd  ~/
+> cd  ~/programs/
 > tar -xvzf eop-resources-1.0.2.tar.gz
 ```
 
@@ -195,9 +195,16 @@ build.xml is a script provided by DKPro. (Thanks! DKPro.)
 
 **Using the ant tool to download and install TreeTagger:**
 
-* Move into the following directory, i.e.
+* Move into the directory containing the resources (i.e. eop-resources-1.0.2); you should have already installed it as described in the previous point,e.g.
+
 ``` 
-> cd ..............................................
+> cd eop-resources-1.0.2/
+```
+
+Then move to the tree-tagger-config directory containing the build.xml file that we will use ub the next step, e.g.
+
+``` 
+> cd tree-tagger-config/
 ```
 
 * Run the installation script by calling ANT build tool, i.e. 
