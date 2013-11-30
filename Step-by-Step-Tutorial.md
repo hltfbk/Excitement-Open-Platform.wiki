@@ -644,164 +644,17 @@ where:
 
 #### Application Program Interface (API)
 
-1. Create a new Java class with Eclipse and name it as Ex3.
-2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
-
-**Java code:**
+Training also requires the configuration file. We will load a configuration file first.     
 ```
-package package org.excitement;
-
-import java.io.File;
-
-import org.apache.log4j.BasicConfigurator;
-import org.apache.log4j.Level;
-import org.apache.log4j.Logger;
-import org.apache.uima.jcas.JCas;
-
-import eu.excitementproject.eop.common.DecisionLabel;
-import eu.excitementproject.eop.common.EDABasic;
-import eu.excitementproject.eop.common.EDAException;
-import eu.excitementproject.eop.common.TEDecision;
-import eu.excitementproject.eop.common.configuration.CommonConfig;
-import eu.excitementproject.eop.common.exception.ComponentException;
-import eu.excitementproject.eop.common.exception.ConfigurationException;
-import eu.excitementproject.eop.core.ImplCommonConfig;
-import eu.excitementproject.eop.core.MaxEntClassificationEDA;
-import eu.excitementproject.eop.lap.LAPAccess;
-import eu.excitementproject.eop.lap.LAPException;
-//import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
-import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
-
-/**
-* This example code shows how you can train a new model on a new data set.
-*
-* @author Gil
-*
-*/
-
-public class Ex3 {
-
-        public static void main(String[] args) {
-
-            // init logs
-            BasicConfigurator.resetConfiguration();
-            BasicConfigurator.configure();
-            Logger.getRootLogger().setLevel(Level.INFO);
-
-            // read and each of the code sections, one by one.
-            
-            ex3_1(); // start_training() of EDA
-        }
-        
-        /**
-         * This method shows how to train a EDA, with a given configuration & training data.
-         *
-         * The example training process takes a fair amount of time.
-         * (around 10-15 minutes).
-         * It is recommended to read / follow the code first to its end,
-         * before actually running it.
-         */
-        public static void ex3_1()
-        {
-                // The other mode of the EDA is training mode. Let's check how this is done
-                // with one training example.
-                
-                // Training also requires the configuration file.
-                // We will load a configuration file first.                 
-                CommonConfig config = null;
-                try {
-                        // the configuration uses only WordNet (no VerbOcean)
-                        File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN_EN.xml");
-                        config = new ImplCommonConfig(configFile);
-                }
-                catch (ConfigurationException e)
-                {
-                        System.out.println("Failed to read configuration file: "+ e.getMessage());
-                        System.exit(1);
-                }
-                
-                // TODO task ex3_1_a
-                // Check the above configuration XML file by opening and reading it.
-                // Check the following values under the section
-                // "eu.excitementproject.eop.core.MaxEntClassificationEDA" (last section).
-                //                 modelFile: the new model will be generated here.
-                // trainDir: the configuration expects here pre-processed RTE training data as a set of XMI Files.
-                // Where the new model will be generated? Where the configuration
-                // expects to read pre-processed training data?
-                // Also check the first section:
-                // What LAP it requires? (top section, "activatedLAP")
-                
-                        // WARNING: each EDA has different procedures for Training.
-                        // So other EDAs like BIUTEE might expect different parameters
-                        // for training. One needs to consult EDA-specific documentations
-                        // to check this.
-                
-                // Before calling start_training() we have to provide
-                // pre-processed training data. This EDA will train itself with
-                // the provided data that is pointed by trainDir.
-                                        
-                try {
-                        LAPAccess ttLap = new TreeTaggerEN();
-                        // Prepare input file, and output directory.
-                        File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
-                        File outputDir = new File("./target/training/"); // as written in configuration!
-                        if (!outputDir.exists())
-                        {
-                                outputDir.mkdirs();
-                        }
-                        ttLap.processRawInputFormat(f, outputDir);
-                } catch (LAPException e)
-                {
-                        System.out.println("Training data annotation failed: " + e.getMessage());                         
-                        System.exit(1);
-                }
-                        
-                // Okay, now RTE3 data are all tagged and stored in the
-                // trainDir. Let's ask EDA to train itself.
-                try {
-                        @SuppressWarnings("rawtypes")
-                        EDABasic eda = null;
-                        eda = new MaxEntClassificationEDA();
-                        eda.startTraining(config); // This *MAY* take a some time.
-         }
-                catch (EDAException e)
-                {
-                        System.out.println("Failed to do the training: "+ e.getMessage());
-                        System.exit(1);
-                }   
-                catch (ConfigurationException e)
-                {
-                        System.out.println("Failed to do the training: "+ e.getMessage());
-                        System.exit(1);
-                }   
-                catch (ComponentException e)
-                {
-                        System.out.println("Failed to do the training: "+ e.getMessage());
-                        System.exit(1);
-                }   
-
-                System.out.print("Training completed.");
-                
-                // TODO task ex3_1_b
-                // Go to "modelFile" path and check that the newly trained model
-                // has been generated.
-                
-                // TODO task ex3_1_c
-                // modify ex3_1 to use this configuration and its newly trained model.
-                // Check it actually works.
-        
-                // TODO [OPTIONAL] task ex3_1_d
-                // (You can skip optional tasks without affecting the final mini project)
-                //
-                // The best configuration known for current EOP-TIE EDA is
-                // "MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.xml"
-                // Try to train a model based on this configuration.
-                // You can find the configuration in Excitement-Open-Platform/config/
-                //
-                // You have to edit the configuration to update file paths,
-                // output dir, etc.
-                // you also need to provide the proper LAP pre-processing.
-        }                
+CommonConfig config = null;
+try {
+  the configuration uses only WordNet (no VerbOcean)
+  File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN_EN.xml");
+  config = new ImplCommonConfig(configFile);
+}
+catch (ConfigurationException e) {
+  System.out.println("Failed to read configuration file: "+ e.getMessage());
+  System.exit(1);
 }
 ```
 
@@ -2230,6 +2083,172 @@ public class Ex2 {
          
         }
         
+}
+```
+
+
+***
+
+Training new models
+
+1. Create a new Java class with Eclipse and name it as Ex3.
+2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
+
+**Java code:**
+```
+package package org.excitement;
+
+import java.io.File;
+
+import org.apache.log4j.BasicConfigurator;
+import org.apache.log4j.Level;
+import org.apache.log4j.Logger;
+import org.apache.uima.jcas.JCas;
+
+import eu.excitementproject.eop.common.DecisionLabel;
+import eu.excitementproject.eop.common.EDABasic;
+import eu.excitementproject.eop.common.EDAException;
+import eu.excitementproject.eop.common.TEDecision;
+import eu.excitementproject.eop.common.configuration.CommonConfig;
+import eu.excitementproject.eop.common.exception.ComponentException;
+import eu.excitementproject.eop.common.exception.ConfigurationException;
+import eu.excitementproject.eop.core.ImplCommonConfig;
+import eu.excitementproject.eop.core.MaxEntClassificationEDA;
+import eu.excitementproject.eop.lap.LAPAccess;
+import eu.excitementproject.eop.lap.LAPException;
+//import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
+import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
+
+/**
+* This example code shows how you can train a new model on a new data set.
+*
+* @author Gil
+*
+*/
+
+public class Ex3 {
+
+        public static void main(String[] args) {
+
+            // init logs
+            BasicConfigurator.resetConfiguration();
+            BasicConfigurator.configure();
+            Logger.getRootLogger().setLevel(Level.INFO);
+
+            // read and each of the code sections, one by one.
+            
+            ex3_1(); // start_training() of EDA
+        }
+        
+        /**
+         * This method shows how to train a EDA, with a given configuration & training data.
+         *
+         * The example training process takes a fair amount of time.
+         * (around 10-15 minutes).
+         * It is recommended to read / follow the code first to its end,
+         * before actually running it.
+         */
+        public static void ex3_1()
+        {
+                // The other mode of the EDA is training mode. Let's check how this is done
+                // with one training example.
+                
+                // Training also requires the configuration file.
+                // We will load a configuration file first.                 
+                CommonConfig config = null;
+                try {
+                        // the configuration uses only WordNet (no VerbOcean)
+                        File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN_EN.xml");
+                        config = new ImplCommonConfig(configFile);
+                }
+                catch (ConfigurationException e)
+                {
+                        System.out.println("Failed to read configuration file: "+ e.getMessage());
+                        System.exit(1);
+                }
+                
+                // TODO task ex3_1_a
+                // Check the above configuration XML file by opening and reading it.
+                // Check the following values under the section
+                // "eu.excitementproject.eop.core.MaxEntClassificationEDA" (last section).
+                //                 modelFile: the new model will be generated here.
+                // trainDir: the configuration expects here pre-processed RTE training data as a set of XMI Files.
+                // Where the new model will be generated? Where the configuration
+                // expects to read pre-processed training data?
+                // Also check the first section:
+                // What LAP it requires? (top section, "activatedLAP")
+                
+                        // WARNING: each EDA has different procedures for Training.
+                        // So other EDAs like BIUTEE might expect different parameters
+                        // for training. One needs to consult EDA-specific documentations
+                        // to check this.
+                
+                // Before calling start_training() we have to provide
+                // pre-processed training data. This EDA will train itself with
+                // the provided data that is pointed by trainDir.
+                                        
+                try {
+                        LAPAccess ttLap = new TreeTaggerEN();
+                        // Prepare input file, and output directory.
+                        File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
+                        File outputDir = new File("./target/training/"); // as written in configuration!
+                        if (!outputDir.exists())
+                        {
+                                outputDir.mkdirs();
+                        }
+                        ttLap.processRawInputFormat(f, outputDir);
+                } catch (LAPException e)
+                {
+                        System.out.println("Training data annotation failed: " + e.getMessage());                         
+                        System.exit(1);
+                }
+                        
+                // Okay, now RTE3 data are all tagged and stored in the
+                // trainDir. Let's ask EDA to train itself.
+                try {
+                        @SuppressWarnings("rawtypes")
+                        EDABasic eda = null;
+                        eda = new MaxEntClassificationEDA();
+                        eda.startTraining(config); // This *MAY* take a some time.
+         }
+                catch (EDAException e)
+                {
+                        System.out.println("Failed to do the training: "+ e.getMessage());
+                        System.exit(1);
+                }   
+                catch (ConfigurationException e)
+                {
+                        System.out.println("Failed to do the training: "+ e.getMessage());
+                        System.exit(1);
+                }   
+                catch (ComponentException e)
+                {
+                        System.out.println("Failed to do the training: "+ e.getMessage());
+                        System.exit(1);
+                }   
+
+                System.out.print("Training completed.");
+                
+                // TODO task ex3_1_b
+                // Go to "modelFile" path and check that the newly trained model
+                // has been generated.
+                
+                // TODO task ex3_1_c
+                // modify ex3_1 to use this configuration and its newly trained model.
+                // Check it actually works.
+        
+                // TODO [OPTIONAL] task ex3_1_d
+                // (You can skip optional tasks without affecting the final mini project)
+                //
+                // The best configuration known for current EOP-TIE EDA is
+                // "MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.xml"
+                // Try to train a model based on this configuration.
+                // You can find the configuration in Excitement-Open-Platform/config/
+                //
+                // You have to edit the configuration to update file paths,
+                // output dir, etc.
+                // you also need to provide the proper LAP pre-processing.
+        }                
 }
 ```
 
