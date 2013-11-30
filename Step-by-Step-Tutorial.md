@@ -298,7 +298,7 @@ This section shows, with minimal code, how to annotate entailment relation via A
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
-**Java code:**
+
 ```
 import java.io.File;
 
@@ -329,10 +329,10 @@ public class Ex0
     public static void main( String[] args )
     {
 
-            // init logs
-            BasicConfigurator.resetConfiguration();
-            BasicConfigurator.configure();
-            Logger.getRootLogger().setLevel(Level.WARN);
+        // init logs
+        BasicConfigurator.resetConfiguration();
+        BasicConfigurator.configure();
+        Logger.getRootLogger().setLevel(Level.WARN);
 
         System.out.println( "Hello World!" );
         
@@ -345,7 +345,7 @@ public class Ex0
         // 2. Initialize an EDA with configuration & pre-trained model
         // 3. Annotating entailment relations with the selected EDA
         
-        
+
         // 1) Do pre-processing, via an LAP.
         // Here, it runs one pipeline based on OpenNLPTaggerEN.
         System.out.println( "Running LAP for the T-H pair." );
@@ -354,8 +354,7 @@ public class Ex0
                 LAPAccess lap = new OpenNLPTaggerEN(); // make a new OpenNLP based LAP
                 //LAPAccess lap = new MaltParserEN(); // make a new MaltParser based LAP 
                 annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
-        } catch (LAPException e)
-        {
+        } catch (LAPException e) {
                 System.err.print(e.getMessage());
                 System.exit(1);
         }
@@ -375,8 +374,7 @@ public class Ex0
                 CommonConfig config = new ImplCommonConfig(configFile);
                 eda = new MaxEntClassificationEDA();
                 eda.initialize(config);
-        } catch (Exception e)
-        {
+        } catch (Exception e) {
                 System.err.print(e.getMessage());
                 System.exit(1);         
         }
@@ -387,8 +385,7 @@ public class Ex0
         TEDecision decision = null; // the generic type that holds Entailment decision result
         try {
                 decision = eda.process(annotated_THpair);
-        } catch (Exception e)
-        {
+        } catch (Exception e) {
                 System.err.print(e.getMessage());
                 System.exit(1);         
         }
@@ -396,6 +393,7 @@ public class Ex0
     }
 }
 ```
+
 10. Navigate to Ex0.java > Run As > Java Application to run the code.
 <p>
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg)
@@ -488,7 +486,7 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (API)
 
-LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP based on TreeTagger:
+LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP for the English language based on TreeTagger:
 
 ```
 LAPAccess ttLap = null;
@@ -500,14 +498,14 @@ try {
 }
 ```
 
-Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that we distribute with as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
+Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
 
 ```
 File f = new File("/home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml");
 File outputDir = new File("/tmp/");
 ```
 
-After that we call the LAP method for file processing. This could take some time givenn that RTE data has contains 800 T/H pairs. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
+After that we call the method for file processing. This could take some time given that RTE data contains 800 T/H pairs. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
 
 ```
 try {
@@ -552,7 +550,7 @@ where:
 
 #### Application Program Interface (API)
 
-First we need an instance of an EDA (i.e. TIE EDA) and then we would need to initialize it:
+First we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
 
 ```
 EDABasic eda = null;
@@ -676,7 +674,7 @@ try {
 }
 ```
 
-Okay, now RTE3 data are all tagged and stored in the trainDir. Let's ask EDA to train itself.
+RTE3 should have been tagged and stored in the trainDir. Let's ask EDA to train itself.
 
 ```
 try {
