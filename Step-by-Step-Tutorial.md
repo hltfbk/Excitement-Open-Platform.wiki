@@ -488,12 +488,6 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (API)
 
-Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
-
-1. Create a new Java class with Eclipse and name it as Ex1.
-2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
-3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix A. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix A into the new one.
-
 ```
 // Initialize an LAP, here it's TreeTagger
                 LAPAccess ttLap = null;
@@ -1880,6 +1874,15 @@ Actual : ${@{prop.verify.md5.actual}}
 
 
 **LAP EXAMPLE Java code:**
+
+
+Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
+
+1. Create a new Java class with Eclipse and name it as Ex1.
+2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
+3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix A. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix A into the new one.
+
+
 ```
 package package org.excitement;
 
