@@ -471,7 +471,7 @@ The advanced installation is for users with skills in computer science and that 
 
 ## 4. <a name="Preprocessing data sets"></a>Preprocessing data sets
 
-All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like sentence breaking, POS tagging, tokenization, dependency parse, and so on. 
+All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like sentence splitting, Part-of-Speech tagging, tokenization and dependency parsing.
 
 EOP standardizes linguistic analysis modules in two ways: 
 
@@ -479,7 +479,7 @@ EOP standardizes linguistic analysis modules in two ways:
 2. it defines common interface that all pipelines needs to perform. 
 
 * Common Data format 
-In EOP we have borrowed one powerful abstraction that is called CAS. CAS (Common Analysis Structure) is a data structure that is used in Apache UIMA. It has type system strong enough to represent any annotation, and metadata. CAS is the data output format in EOP LAP. All pipelines (LAPs) outputs their results in CAS. You can see CAS as a big container with type system that defines many annotations. 
+EOP has borrowed one powerful abstraction that is called CAS (Common Analysis Structure). CAS is a data structure that is used in Apache UIMA. It has type system strong enough to represent any annotation, and metadata. CAS is the data output format in EOP linguistic analysis pipelines (LAPs). LAPs output their results in CAS and we can see CAS as a big container with type system that defines many annotations. 
 
 * Common access interfaces 
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
@@ -487,31 +487,33 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (API)
 
-LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example TreeTagger is used as a LAP:
+LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP based on TreeTagger:
 
 ```
 LAPAccess ttLap = null;
 try {
   ttLap = new TreeTaggerEN();
 } catch (LAPException e) {
-  System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
+  System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());   
+  System.exit(1);                   
 }
 ```
 
-The we need to prepare the input file, and output directory:  
+Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that we distribute with as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
 
 ```
-File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
-File outputDir = new File("./target/");
+File f = new File("/home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml");
+File outputDir = new File("/tmp/");
 ```
 
-After that we call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
+After that we call the LAP method for file processing. This could take some time givenn that RTE data has contains 800 T/H pairs. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
 
 ```
 try {
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
-  System.out.println("Failed to process EOP RTE data format: " + e.getMessage());                                                 
+  System.out.println("Failed to process EOP RTE data format: " + e.getMessage());  
+  System.exit(1);                                 
 }
 ```
 
@@ -549,16 +551,13 @@ where:
 
 #### Application Program Interface (API)
 
-First we need an instance of an EDA. We will use a TIE instance.
+First we need an instance of an EDA (i.e. TIE EDA) and then we would need to initialize it:
 
 ```
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  // To start "process mode" we need to initialize the EDA.
-  // We have two TIE configuration in /src/main/resource/config/
-  // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
-  File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("/home/programs/eop-resources-1.0.2/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -567,7 +566,7 @@ try {
 }
 ```
 
-Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
 
 ```
 String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
@@ -584,7 +583,7 @@ try {
 }
 ```
 
-Now the pair is ready in the CAS. call process() method to get Entailment decision.
+The annotated pair has been added into the CAS. Call process() method to get Entailment decision.
 Entailment decisions are represented with "TEDecision" class.  
 
 ```
@@ -604,7 +603,7 @@ DecisionLabel r = decision.getDecision();
 System.out.println("The result is: " + r.toString());
 ```
         
-you can call process() multiple times as much as you like.once all is done, we can call this.  
+We can call process() multiple times as much as you like. Once all is done, we should call the _shutdown_ method. 
 
 ```
 eda.shutdown();
@@ -644,12 +643,12 @@ where:
 
 #### Application Program Interface (API)
 
-Training also requires the configuration file. We will load a configuration file first.     
+Training also requires the configuration file. We will load a configuration file first:
+  
 ```
 CommonConfig config = null;
 try {
-  the configuration uses only WordNet (no VerbOcean)
-  File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN_EN.xml");
+  File configFile = new File("/home/programs/eop-resources-1.0.2/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -664,8 +663,8 @@ Before calling start_training() we have to provide pre-processed training data. 
 try {
   LAPAccess ttLap = new TreeTaggerEN();
   Prepare input file, and output directory.
-  File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
-  File outputDir = new File("./target/training/"); // as written in configuration!
+  File f = new File("/home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml");
+  File outputDir = new File("/tmp/training/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
   }
