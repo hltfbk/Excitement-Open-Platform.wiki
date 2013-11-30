@@ -498,12 +498,16 @@ LAPAccess ttLap = null;
     System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
   }
 ```  
-Prepare input file, and output directory:
+
+Prepare input file, and output directory:  
+
 ```
 File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
 File outputDir = new File("./target/");
-```             
-Call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.
+```
+    
+Call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
+
 ```   
 try {
   ttLap.processRawInputFormat(f, outputDir);
@@ -547,6 +551,7 @@ where:
 #### Application Program Interface (API)
 
 First we need an instance of an EDA. We will use a TIE instance.
+
 ```
 EDABasic eda = null;
 try {
@@ -561,8 +566,10 @@ try {
   System.out.println("Failed to init the EDA: "+ e.getMessage());
   System.exit(1);
 }
-```
-// Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.
+```  
+
+// Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+
 ```
 String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
 
@@ -576,10 +583,11 @@ try {
   System.err.print("LAP annotation failed:" + e.getMessage());
   System.exit(1);
 }
-```
+```  
 
 Now the pair is ready in the CAS. call process() method to get Entailment decision.
-Entailment decisions are represented with "TEDecision" class.
+Entailment decisions are represented with "TEDecision" class.  
+
 ```
 TEDecision decision = null;
 try {
@@ -590,13 +598,15 @@ try {
 }
 ```         
 
-And let's look at the result.
+And let's look at the result.  
+
 ```  
 DecisionLabel r = decision.getDecision();
 System.out.println("The result is: " + r.toString());
 ```    
         
-you can call process() multiple times as much as you like.once all is done, we can call this.
+you can call process() multiple times as much as you like.once all is done, we can call this.  
+
 ``` 
 eda.shutdown();
 ``` 
