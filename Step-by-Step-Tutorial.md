@@ -17,8 +17,7 @@ Questions about EOP should be directed to the EOP mailing list.
 4. [Preprocessing data sets](#Preprocessing data sets)
 5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
 6. [Training new models](#Training new models)
-7. [Evaluating the results](#Evaluating the results)
-8. [Sharing the results](#Sharing the results)  
+7. [Evaluating the results](#Evaluating the results) 
 
 [[Appendix A: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
 [[Appendix B: Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
@@ -726,30 +725,5 @@ stored.
 #### Command line interface (CLI)
 
 Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to use EOP.
-
-
-
-
-## 8. <a name="Sharing the results"></a>Sharing the results
-
-EOP allow users to share their configuration files and results with the other EOP users. That is to let people replicate the experiments under the same condition or avoid doing experiments that have already been done. To contribute to enrich the archive with new tested configuration files basically you need this information:
-
-1. The used configuration file: its name and its content; as regards the name you should use a significant name reporting at least the name of the used EDA and that of the resources that have been used with the EDA. The content of the configuration file is instead the content of the used configuration file itself.
-2. the results as reported by the scorer
-3. your name, affiliation, and email address.
-
-If you have a GitHub account (it is free) you can add this information by yourself opening the _Sharing your result_ page available from the menu on the right. In case you do not have a GitHub account you can contact the EOP members by the avalable mailing lists.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
