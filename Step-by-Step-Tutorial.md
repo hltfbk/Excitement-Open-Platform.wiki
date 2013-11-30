@@ -568,7 +568,7 @@ try {
 }
 ```  
 
-// Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
 
 ```
 String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
@@ -611,7 +611,7 @@ you can call process() multiple times as much as you like.once all is done, we c
 eda.shutdown();
 ``` 
 
-
+The whole example is reported in Appendix ....
 
 
 
