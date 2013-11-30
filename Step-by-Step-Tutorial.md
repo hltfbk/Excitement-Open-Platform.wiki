@@ -488,33 +488,31 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (API)
 
-```
-// Initialize an LAP, here it's TreeTagger
-                LAPAccess ttLap = null;
-                try {
-                        ttLap = new TreeTaggerEN();
-                } catch (LAPException e)
-                {
-                        System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
-                }
-                
-                // Prepare input file, and output directory.
-                File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
-                File outputDir = new File("./target/");
-                
-                // Call LAP method for file processing.
-                // This takes some time. RTE data has 800 cases in it.
-                // Each case, will be first annotated as a CAS, and then it will be
-                // serialized into one XMI file.
-                try {
-                        ttLap.processRawInputFormat(f, outputDir);
-                } catch (LAPException e)
-                {
-                        System.out.println("Failed to process EOP RTE data format: " + e.getMessage());                                                 
-                }
+LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example the LAP is based on TreeTagger:
 
 ```
+LAPAccess ttLap = null;
+  try {
+    ttLap = new TreeTaggerEN();
+  } catch (LAPException e) {
+    System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
+  }
+```  
+Prepare input file, and output directory:
+```
+File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
+File outputDir = new File("./target/");
+```             
+Call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.
+```   
+try {
+  ttLap.processRawInputFormat(f, outputDir);
+} catch (LAPException e) {
+  System.out.println("Failed to process EOP RTE data format: " + e.getMessage());                                                 
+}
+```
 
+The whole example is reported in Appendix ....
 
 
 
