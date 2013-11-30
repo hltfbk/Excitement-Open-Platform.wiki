@@ -1,9 +1,9 @@
-1. [Example: Preprocessing data sets](#Example\: Preprocessing data sets)
-2. [Example: Annotating by using pre-trained models](#Example: Annotating by using pre-trained models)
-3. [Example: Training new models](#Example: Training new models)
+1. [Example: Preprocessing data sets](#Example Preprocessing data sets)
+2. [Example: Annotating by using pre-trained models](#Example Annotating by using pre-trained models)
+3. [Example: Training new models](#Example Training new models)
 
 
-### 1. <a name="Example\: Preprocessing data sets"></a>Example Preprocessing data sets
+### 1. <a name="Example Preprocessing data sets"></a>Example: Preprocessing data sets
 
 Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
 
@@ -295,7 +295,7 @@ public class Ex1 {
 ```
 
 
-### 2. <a name="Example: Annotating by using pre-trained models"></a>Example: Annotating by using pre-trained models
+### 2. <a name="Example Annotating by using pre-trained models"></a>Example: Annotating by using pre-trained models
 
 1. Create a new Java class with Eclipse and name it as Ex2.
 2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
@@ -470,7 +470,7 @@ public class Ex2 {
 ```
 
 
-### 3. <a name="Example: Training new models"></a>Example: Training new models
+### 3. <a name="Example Training new models"></a>Example: Training new models
 
 1. Create a new Java class with Eclipse and name it as Ex3.
 2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
