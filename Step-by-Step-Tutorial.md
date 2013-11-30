@@ -546,177 +546,63 @@ where:
 
 #### Application Program Interface (API)
 
-1. Create a new Java class with Eclipse and name it as Ex2.
-2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
-
-**Java code:**
+First we need an instance of an EDA. We will use a TIE instance.
 ```
-package package org.excitement;
-
-import java.io.File;
-
-import org.apache.log4j.BasicConfigurator;
-import org.apache.log4j.Level;
-import org.apache.log4j.Logger;
-import org.apache.uima.jcas.JCas;
-
-import eu.excitementproject.eop.common.DecisionLabel;
-import eu.excitementproject.eop.common.EDABasic;
-import eu.excitementproject.eop.common.EDAException;
-import eu.excitementproject.eop.common.TEDecision;
-import eu.excitementproject.eop.common.configuration.CommonConfig;
-import eu.excitementproject.eop.common.exception.ComponentException;
-import eu.excitementproject.eop.common.exception.ConfigurationException;
-import eu.excitementproject.eop.core.ImplCommonConfig;
-import eu.excitementproject.eop.core.MaxEntClassificationEDA;
-import eu.excitementproject.eop.lap.LAPAccess;
-import eu.excitementproject.eop.lap.LAPException;
-//import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
-import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
-
-/**
-* This example code shows how you can initiate and use an EDA to annotate entailment
-* relations by using a pre-trained model.
-*
-* @author Gil
-*
-*/
-
-public class Ex2 {
-
-        public static void main(String[] args) {
-
-            // init logs
-            BasicConfigurator.resetConfiguration();
-            BasicConfigurator.configure();
-            Logger.getRootLogger().setLevel(Level.INFO);
-
-            // read and each of the code sections, one by one.
-            
-        ex2_1(); // initialize() and process() of EDA
-        
-        }
-        
-        /**
-         * This method shows initializing an EDA with one existing (already trained) model.
-         */
-        public static void ex2_1() {
-            // All EDAs are implementing EDABasic interface. Here, we will visit
-            // "process mode" of an EDA.
-            
-                ///////
-                /// Step #1: initialize an EDA
-                ///////
-            // First we need an instance of an EDA. We will use a TIE instance.
-                // (MaxEntClassificationEDA)
-                @SuppressWarnings("rawtypes") // why this? will be explained later.
-                EDABasic eda = null;
-                try {
-                        eda = new MaxEntClassificationEDA();
-                        // To start "process mode" we need to initialize the EDA.
-                        // We have two TIE configuration in /src/main/resource/config/
-                        // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
-                        File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
-
-                        CommonConfig config = new ImplCommonConfig(configFile);
-                        eda.initialize(config);
-                }
-                catch (EDAException e)
-                {
-                        System.out.println("Failed to init the EDA: "+ e.getMessage());
-                        System.exit(1);
-                }
-                catch (ConfigurationException e)
-                {
-                        System.out.println("Failed to init the EDA: "+ e.getMessage());
-                        System.exit(1); 
-                }
-                catch (ComponentException e)
-                {
-                        System.out.println("Failed to init the EDA: "+ e.getMessage());
-                        System.exit(1);
-                }    
-                
-                // TODO Task ex2_1_a: Take a look at the configuration file.
-                // ( XML file that holds the above configuration. src/main/resources/MaxEntClassificationEDA_Base+WN+VO_EN.xml)
-                //
-                // It is TIE configuration with lexical features (without parse trees),
-                // and the configuration uses WordNet and VerbOcean.
-                // First note the "model path", since we load already existing model.
-                // /fallshool/ code already holds that model in the given path.
-                //
-                // Note that there are two file paths (for WordNet and VerbOcean), and
-                // One model path. When you install EOP on your own computer, you probably
-                // need to update those paths.
-                // (Note that /eop-resources-1.0.2/ can be downloaded from project webpage,
-                // as described in Ex0 exercise sheet)
-                
-                // Full list of configurations and model files can be found in
-                // /Excitement-Open-Platform/core/src/main/resources/configuration-files
-                // and
-                // /Excitement-Open-Platform/core/src/main/resources/model
-                
-                ///////
-                /// Step #2: call process(), and check the result.
-                ///////
-                
-                // Okay. now the EDA is ready. Let's prepare one T-H pair and use it.
-            // simple Text and Hypothesis.
-                // Note that (as written in the configuration file), current configuration
-                // needs TreeTaggerEN Annotations
-        String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
-        String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
-        
-        JCas thPair = null;
-        try {
-                LAPAccess lap = new TreeTaggerEN();
-                thPair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
-        } catch (LAPException e)
-        {
-                System.err.print("LAP annotation failed:" + e.getMessage());
-                System.exit(1);
-        }
-        
-        // Now the pair is ready in the CAS. call process() method to get
-        // Entailment decision.
-        
-        // Entailment decisions are represented with "TEDecision"
-        // class.
-        TEDecision decision = null;
-        try {
-                decision = eda.process(thPair);
-        } catch (EDAException e)
-        {
-                System.err.print("EDA reported exception" + e.getMessage());
-                System.exit(1);
-        }
-        catch (ComponentException e)
-        {
-                System.err.print("EDA reported exception" + e.getMessage());
-                System.exit(1);
-        }
-        
-        // And let's look at the result.
-        DecisionLabel r = decision.getDecision();
-        System.out.println("The result is: " + r.toString());
-        
-        
-        // and you can call process() multiple times as much as you like.
-        // ...
-        // once all is done, we can call this.
-        eda.shutdown();
-        
-        // TODO Task ex2_1_b
-        // Try to ask some more T-H pairs from RTE3 English data.
-        // You can find the RTE3 data in /fallschool/src/main/resources/RTE3-dataset
-        // Just randomly pick a few pairs from the data, type them in the code of this
-        // file (as String t = "xxx", String h = "yyy), and annotate them with the lap,
-        // get JCas data, and call EDA process() to get the result.
-         
-        }
-        
+EDABasic eda = null;
+try {
+  eda = new MaxEntClassificationEDA();
+  // To start "process mode" we need to initialize the EDA.
+  // We have two TIE configuration in /src/main/resource/config/
+  // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
+  File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  CommonConfig config = new ImplCommonConfig(configFile);
+  eda.initialize(config);
+} catch (Exception e) {
+  System.out.println("Failed to init the EDA: "+ e.getMessage());
+  System.exit(1);
 }
 ```
+// Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.
+```
+String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
+
+String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
+        
+JCas thPair = null;
+try {
+  LAPAccess lap = new TreeTaggerEN();
+  thPair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
+} catch (LAPException e) {
+  System.err.print("LAP annotation failed:" + e.getMessage());
+  System.exit(1);
+}
+```
+
+Now the pair is ready in the CAS. call process() method to get Entailment decision.
+Entailment decisions are represented with "TEDecision" class.
+```
+TEDecision decision = null;
+try {
+  decision = eda.process(thPair);
+} catch (Exception e) {
+  System.err.print("EDA reported exception" + e.getMessage());
+  System.exit(1);
+}
+```         
+
+And let's look at the result.
+```  
+DecisionLabel r = decision.getDecision();
+System.out.println("The result is: " + r.toString());
+```    
+        
+you can call process() multiple times as much as you like.once all is done, we can call this.
+``` 
+eda.shutdown();
+``` 
+
+
+
 
 
 #### Command line interface (CLI)
@@ -2162,3 +2048,182 @@ public class Ex1 {
         }
 }
 ```
+
+***
+EXAMPLE annotating with pretrained model
+
+1. Create a new Java class with Eclipse and name it as Ex2.
+2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
+
+**Java code:**
+```
+package package org.excitement;
+
+import java.io.File;
+
+import org.apache.log4j.BasicConfigurator;
+import org.apache.log4j.Level;
+import org.apache.log4j.Logger;
+import org.apache.uima.jcas.JCas;
+
+import eu.excitementproject.eop.common.DecisionLabel;
+import eu.excitementproject.eop.common.EDABasic;
+import eu.excitementproject.eop.common.EDAException;
+import eu.excitementproject.eop.common.TEDecision;
+import eu.excitementproject.eop.common.configuration.CommonConfig;
+import eu.excitementproject.eop.common.exception.ComponentException;
+import eu.excitementproject.eop.common.exception.ConfigurationException;
+import eu.excitementproject.eop.core.ImplCommonConfig;
+import eu.excitementproject.eop.core.MaxEntClassificationEDA;
+import eu.excitementproject.eop.lap.LAPAccess;
+import eu.excitementproject.eop.lap.LAPException;
+//import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
+import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
+
+/**
+* This example code shows how you can initiate and use an EDA to annotate entailment
+* relations by using a pre-trained model.
+*
+* @author Gil
+*
+*/
+
+public class Ex2 {
+
+        public static void main(String[] args) {
+
+            // init logs
+            BasicConfigurator.resetConfiguration();
+            BasicConfigurator.configure();
+            Logger.getRootLogger().setLevel(Level.INFO);
+
+            // read and each of the code sections, one by one.
+            
+        ex2_1(); // initialize() and process() of EDA
+        
+        }
+        
+        /**
+         * This method shows initializing an EDA with one existing (already trained) model.
+         */
+        public static void ex2_1() {
+            // All EDAs are implementing EDABasic interface. Here, we will visit
+            // "process mode" of an EDA.
+            
+                ///////
+                /// Step #1: initialize an EDA
+                ///////
+            // First we need an instance of an EDA. We will use a TIE instance.
+                // (MaxEntClassificationEDA)
+                @SuppressWarnings("rawtypes") // why this? will be explained later.
+                EDABasic eda = null;
+                try {
+                        eda = new MaxEntClassificationEDA();
+                        // To start "process mode" we need to initialize the EDA.
+                        // We have two TIE configuration in /src/main/resource/config/
+                        // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
+                        File configFile = new File("src/main/resources/config/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+
+                        CommonConfig config = new ImplCommonConfig(configFile);
+                        eda.initialize(config);
+                }
+                catch (EDAException e)
+                {
+                        System.out.println("Failed to init the EDA: "+ e.getMessage());
+                        System.exit(1);
+                }
+                catch (ConfigurationException e)
+                {
+                        System.out.println("Failed to init the EDA: "+ e.getMessage());
+                        System.exit(1); 
+                }
+                catch (ComponentException e)
+                {
+                        System.out.println("Failed to init the EDA: "+ e.getMessage());
+                        System.exit(1);
+                }    
+                
+                // TODO Task ex2_1_a: Take a look at the configuration file.
+                // ( XML file that holds the above configuration. src/main/resources/MaxEntClassificationEDA_Base+WN+VO_EN.xml)
+                //
+                // It is TIE configuration with lexical features (without parse trees),
+                // and the configuration uses WordNet and VerbOcean.
+                // First note the "model path", since we load already existing model.
+                // /fallshool/ code already holds that model in the given path.
+                //
+                // Note that there are two file paths (for WordNet and VerbOcean), and
+                // One model path. When you install EOP on your own computer, you probably
+                // need to update those paths.
+                // (Note that /eop-resources-1.0.2/ can be downloaded from project webpage,
+                // as described in Ex0 exercise sheet)
+                
+                // Full list of configurations and model files can be found in
+                // /Excitement-Open-Platform/core/src/main/resources/configuration-files
+                // and
+                // /Excitement-Open-Platform/core/src/main/resources/model
+                
+                ///////
+                /// Step #2: call process(), and check the result.
+                ///////
+                
+                // Okay. now the EDA is ready. Let's prepare one T-H pair and use it.
+            // simple Text and Hypothesis.
+                // Note that (as written in the configuration file), current configuration
+                // needs TreeTaggerEN Annotations
+        String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
+        String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
+        
+        JCas thPair = null;
+        try {
+                LAPAccess lap = new TreeTaggerEN();
+                thPair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
+        } catch (LAPException e)
+        {
+                System.err.print("LAP annotation failed:" + e.getMessage());
+                System.exit(1);
+        }
+        
+        // Now the pair is ready in the CAS. call process() method to get
+        // Entailment decision.
+        
+        // Entailment decisions are represented with "TEDecision"
+        // class.
+        TEDecision decision = null;
+        try {
+                decision = eda.process(thPair);
+        } catch (EDAException e)
+        {
+                System.err.print("EDA reported exception" + e.getMessage());
+                System.exit(1);
+        }
+        catch (ComponentException e)
+        {
+                System.err.print("EDA reported exception" + e.getMessage());
+                System.exit(1);
+        }
+        
+        // And let's look at the result.
+        DecisionLabel r = decision.getDecision();
+        System.out.println("The result is: " + r.toString());
+        
+        
+        // and you can call process() multiple times as much as you like.
+        // ...
+        // once all is done, we can call this.
+        eda.shutdown();
+        
+        // TODO Task ex2_1_b
+        // Try to ask some more T-H pairs from RTE3 English data.
+        // You can find the RTE3 data in /fallschool/src/main/resources/RTE3-dataset
+        // Just randomly pick a few pairs from the data, type them in the code of this
+        // file (as String t = "xxx", String h = "yyy), and annotate them with the lap,
+        // get JCas data, and call EDA process() to get the result.
+         
+        }
+        
+}
+```
+
+
+
+
