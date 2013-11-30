@@ -658,6 +658,36 @@ catch (ConfigurationException e) {
 }
 ```
 
+Before calling start_training() we have to provide pre-processed training data. This EDA will train itself with the provided data that is pointed by trainDir.
+
+```     
+try {
+  LAPAccess ttLap = new TreeTaggerEN();
+  Prepare input file, and output directory.
+  File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
+  File outputDir = new File("./target/training/"); // as written in configuration!
+  if (!outputDir.exists()) {
+    outputDir.mkdirs();
+  }
+  ttLap.processRawInputFormat(f, outputDir);
+} catch (LAPException e) {
+  System.out.println("Training data annotation failed: " + e.getMessage());                         
+  System.exit(1);
+}
+```
+
+Okay, now RTE3 data are all tagged and stored in the trainDir. Let's ask EDA to train itself.
+
+```
+try {
+  EDABasic eda = null;
+  eda = new MaxEntClassificationEDA();
+  eda.startTraining(config); // This *MAY* take a some time.
+} catch (Exception e) {
+  System.out.println("Failed to do the training: "+ e.getMessage());
+  System.exit(1);
+}   
+```
 
 #### Command line interface (CLI)
 
