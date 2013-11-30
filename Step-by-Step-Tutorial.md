@@ -479,8 +479,7 @@ EOP standardizes linguistic analysis modules in two ways:
 2. it defines common interface that all pipelines needs to perform. 
 
 * Common Data format 
-In EOP we have borrowed one powerful abstraction that is called CAS. CAS (Common Analysis Structure) is a data structure that is used in Apache UIMA. It has type system strong enough to represent any annotation, and metadata. The following figure shows one CAS example that holds a Text - Hypothesis pair. 
-http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.3.html#CAS_example. CAS is the data output format in EOP LAP. All pipelines (LAPs) outputs their results in CAS. You can see CAS as a big container with type system that defines many annotations. 
+In EOP we have borrowed one powerful abstraction that is called CAS. CAS (Common Analysis Structure) is a data structure that is used in Apache UIMA. It has type system strong enough to represent any annotation, and metadata. CAS is the data output format in EOP LAP. All pipelines (LAPs) outputs their results in CAS. You can see CAS as a big container with type system that defines many annotations. 
 
 * Common access interfaces 
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
@@ -488,27 +487,27 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (API)
 
-LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example the LAP is based on TreeTagger:
+LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example TreeTagger is used as a LAP:
 
 ```
 LAPAccess ttLap = null;
-  try {
-    ttLap = new TreeTaggerEN();
-  } catch (LAPException e) {
-    System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
-  }
-```  
+try {
+  ttLap = new TreeTaggerEN();
+} catch (LAPException e) {
+  System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());                         
+}
+```
 
-Prepare input file, and output directory:  
+The we need to prepare the input file, and output directory:  
 
 ```
 File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
 File outputDir = new File("./target/");
 ```
-    
-Call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
 
-```   
+After that we call LAP method for file processing. This takes some time. RTE data has 800 cases in it. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
+
+```
 try {
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
@@ -566,7 +565,7 @@ try {
   System.out.println("Failed to init the EDA: "+ e.getMessage());
   System.exit(1);
 }
-```  
+```
 
 Okay. now the EDA is ready. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
 
@@ -583,7 +582,7 @@ try {
   System.err.print("LAP annotation failed:" + e.getMessage());
   System.exit(1);
 }
-```  
+```
 
 Now the pair is ready in the CAS. call process() method to get Entailment decision.
 Entailment decisions are represented with "TEDecision" class.  
@@ -596,20 +595,20 @@ try {
   System.err.print("EDA reported exception" + e.getMessage());
   System.exit(1);
 }
-```         
+```
 
 And let's look at the result.  
 
-```  
+```
 DecisionLabel r = decision.getDecision();
 System.out.println("The result is: " + r.toString());
-```    
+```
         
 you can call process() multiple times as much as you like.once all is done, we can call this.  
 
-``` 
+```
 eda.shutdown();
-``` 
+```
 
 The whole example is reported in Appendix ....
 
