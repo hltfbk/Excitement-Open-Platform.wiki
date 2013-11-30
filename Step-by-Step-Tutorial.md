@@ -192,7 +192,7 @@ Actual installation is almost automated with a script. (The script will force yo
 
 
 **Making a copy the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger. We reported the content of this file in Appendix A. You can copy and paste its content into a new file build.xml that you can create on your PC. (e.g. the tmp directory).
+build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger. We reported the content of this file in Appendix B. You can copy and paste its content into a new file build.xml that you can create on your PC. (e.g. the tmp directory).
 
 
 **Using the ant tool to download and install TreeTagger:**
@@ -518,7 +518,7 @@ try {
 }
 ```
 
-The whole example is reported in Appendix ....
+The whole example is reported in Appendix A.
 
 
 
@@ -610,7 +610,7 @@ We can call process() multiple times as much as you like. Once all is done, we s
 eda.shutdown();
 ```
 
-The whole example is reported in Appendix ....
+The whole example is reported in Appendix A.
 
 
 
@@ -750,7 +750,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 
 1. Create a new Java class with Eclipse and name it as Ex1.
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
-3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix A. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix A into the new one.
+3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
 
 
 ```
