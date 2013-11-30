@@ -21,7 +21,7 @@ Questions about EOP should be directed to the EOP mailing list.
 8. [Sharing the results](#Sharing the results)  
 
 [[Appendix A: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
-[[Appendix B: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
+[[Appendix B: Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
 
 ***
 
