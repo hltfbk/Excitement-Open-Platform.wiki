@@ -1,10 +1,9 @@
-
-1. [Example Preprocessing data sets](#Example Preprocessing data sets)
+1. [Example: Preprocessing data sets](#Example\: Preprocessing data sets)
 2. [Example: Annotating by using pre-trained models](#Example: Annotating by using pre-trained models)
 3. [Example: Training new models](#Example: Training new models)
 
 
-### 1. <a name="Example Preprocessing data sets"></a>Example Preprocessing data sets
+### 1. <a name="Example\: Preprocessing data sets"></a>Example Preprocessing data sets
 
 Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
 
