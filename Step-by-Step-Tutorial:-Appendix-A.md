@@ -1,6 +1,4 @@
 
-## Code examples
-
 1. [Example: Preprocessing data sets](#Example: Preprocessing data sets)
 2. [Example: Annotating by using pre-trained models](#Example: Annotating by using pre-trained models)
 3. [Example: Training new models](#Example: Training new models)
