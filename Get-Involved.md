@@ -8,6 +8,12 @@ To communicate with the people already involved with EOP to report bugs, suggest
 
 
 
+### Sharing your results
+
+EOP allow users to share their configuration files and results with the other EOP users. That is to let people replicate the experiments under the same condition or avoid doing experiments that have already been done.
+
+
+
 ### Projects
 
 EOP is being developed as a reference implementation of algorithms for textual entailment. Extending its functionalities with new algorithms or fixing bugs may be the subject of undergraduate or graduate theses, or class projects. We identified some areas and some specific projects you could be interested in working on:
