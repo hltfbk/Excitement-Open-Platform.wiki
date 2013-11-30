@@ -18,9 +18,9 @@ Questions about EOP should be directed to the EOP mailing list.
 5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
 6. [Training new models](#Training new models)
 7. [Evaluating the results](#Evaluating the results)
-8. [Sharing the results](#Sharing the results)
-9. [[Appendix A: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]
-10. [[Appendix B: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]
+8. [Sharing the results](#Sharing the results)  
+[[Appendix A: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]
+[[Appendix B: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]
 
 ***
 
