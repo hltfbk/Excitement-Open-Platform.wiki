@@ -282,6 +282,8 @@ In case, you have a memory problem, there is an option to apply a memory-free ma
 ### System Requirements
 The development of the Wiki acquisition tool was made using Intel ® Core ™ I7-2670QM CPU with 2.2Ghz (Quad Core) and 8GB of RAM memory and complete running on the English Wikipedia was made in about a week using the same machine as the Database server and application server. Therefore, any weaker machine might consume more time for the execution.
 
+The tool is multi-lingual (the IDM module can be tuned for each specific language, by implementing the eu.excitementproject.eop.lexicalminer.definition.idm.IIDM and the eu.excitementproject.eop.lexicalminer.definition.idm.SyntacticUtils interfaces, as currently done for English and Italian.
+
 The software requirements are: 
 1. Installed MySQL server. (Development was made on version 5.5.27)
 2. Java version 1.6.
