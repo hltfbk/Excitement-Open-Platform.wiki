@@ -530,11 +530,21 @@ Go into the EOP-1.0.2 directory, i.e.
 > cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
-and call the Demo class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with either of the following sets of parameters:
 
+-lap <LAP class>
+-language <the language for the LAP>
+-trainFile|-testFile <the file for preprocessing>
+-trainDir|-testDir <the directory where the LAP will write the xmi files>
+
+or
+-config <configuration file -- make sure the LAP is specified in there>
+-trainFile|-testFile <the file for preprocessing>
+-trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
+
+Example:
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-@TODO by Vivi
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml -trainFile data-set/English-dev.xml
 ```
 
 where:
