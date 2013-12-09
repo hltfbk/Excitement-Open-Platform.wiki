@@ -1,19 +1,25 @@
 ### Command line parameters for the EOPRunner
-
 ***
+**Set-up**
 * -config `<Configuration file for the EDA>`
+   Almost all parameters can be passed to the EOPRunner through the configuration file: the language, the LAP, the EDA, the training and testing directories, the model for training. The values provided through the command line have precedence over the values specified in the configuration file.
+
 * -eda `<The class name of the EDA to be used>`
 * -language `<Language of the dataset (DE|EN|IT)>`
 * -lap `<The LAP to be used>`
+
+
+**For training**
+* -train `(If this option is present, perform training)`
+* -trainFile `<Input file in RTE format with TE pairs for training>`
+* -trainDir `<Directory for LAP-produced xmi files from training data>`
+
 
 * -text `<The text part of a text/hypothesis pair>`
 * -hypothesis `<The hypothesis part of a text/hypothesis pair>`
 
 * -results `<The name of the (xml formatted) results file>`
 
-* -train `(If this option is present, perform training)`
-* -trainFile `<Input file in RTE format with TE pairs for training>`
-* -trainDir `<Directory for LAP-produced xmi files from training data>`
 
 * -test `(If this option is present, perform testing)`
 * -testFile `<Input file in RTE format with TE pairs for testing>`
