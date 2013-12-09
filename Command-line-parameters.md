@@ -27,16 +27,25 @@ If **-trainFile** and **-trainDir** are present without the **-train** option, t
 
 As for training, if **-testFile** and **-testDir** are present without the **-test** option, then the EOPRunner will preprocess the _testFile_ and write the xmi files to _testDir_ (with the LAP specified in the configuration file, or the _lap_ and _language_ given through the command line).
 
+Instead of providing a test file, we can provide a text/hypothesis pair (the **-test** option must also be given)
+
 * -text `<The text part of a text/hypothesis pair>`
 * -hypothesis `<The hypothesis part of a text/hypothesis pair>`
 
-* -results `<The name of the (xml formatted) results file>`
+**Model**
 
-
-
+To use a specific model for training and testing, the best way is to update the configuration file. Otherwise give in on the command line, and the EOPRunner will change the configuration file accordingly.
 
 * -model `<Input model file (obtained through previous training)>`
 
+
+**Output and Results**
+
+If no results file is given, the name of the results file will be composed from the name of the output directory (default "./"), and the name of the configuration file.
+
+* -results `<The name of the (xml formatted) results file>`
 * -output `<Directory for the run's output>`
+
+If the **-score** option is present, it scores the given results file (accuracy and precision/recall/f1-score)
 
 * -score `(If present, it will compute the scores on the test data or the results file)`
