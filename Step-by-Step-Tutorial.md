@@ -440,10 +440,12 @@ Then, go into the EOP-1.0.2 directory, i.e.
 and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|Command line parameters]]
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config
-./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml -test
--text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." -hypothesis "The students must have learned quite a lot about Textual Entailment."
--output ./eop-resources-1.0.2/results/
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+     -config ./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+     -test
+     -text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." 
+     -hypothesis "The students must have learned quite a lot about Textual Entailment."
+     -output ./eop-resources-1.0.2/results/
 ```
 
 where:
@@ -639,6 +641,7 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 ```
 > java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
      -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
      -hypothesis "Baikalfinansgroup was sold to Rosneft."
 ```
