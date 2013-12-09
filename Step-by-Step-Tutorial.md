@@ -401,7 +401,7 @@ public class Ex0
 
 #### Command line interface (CLI)
 
-Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
+Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
 The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory Excitement-Open-Platform-1.0.2/ and uncomment the TreeTagger dependencies, i.e.
 
@@ -437,10 +437,10 @@ Then, go into the EOP-1.0.2 directory, i.e.
 > cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
-and call the Demo class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config
 ./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml -test
 -text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." -hypothesis "The students must have learned quite a lot about Textual Entailment."
 -output ./eop-resources-1.0.2/results/
@@ -532,16 +532,19 @@ Go into the EOP-1.0.2 directory, i.e.
 
 and call the EOPRunner class with either of the following sets of parameters:
 
--lap <LAP class>
--language <the language for the LAP>
--trainFile|-testFile <the file for preprocessing>
--trainDir|-testDir <the directory where the LAP will write the xmi files>
-
+```
+*-lap <LAP class>
+*-language <the language for the LAP>
+*-trainFile|-testFile <the file for preprocessing>
+*-trainDir|-testDir <the directory where the LAP will write the xmi files>
+```
 or
--config <configuration file -- make sure the LAP is specified in there>
--trainFile|-testFile <the file for preprocessing>
--trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
 
+```
+*-config <configuration file -- make sure the LAP is specified in there>
+*-trainFile|-testFile <the file for preprocessing>
+*-trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
+```
 Example:
 ```
 > java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml -trainFile data-set/English-dev.xml
