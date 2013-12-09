@@ -437,7 +437,7 @@ Then, go into the EOP-1.0.2 directory, i.e.
 > cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
-and call the EOPRunner class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|Command line parameters]]
 
 ```
 > java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config
@@ -533,29 +533,28 @@ Go into the EOP-1.0.2 directory, i.e.
 and call the EOPRunner class with either of the following sets of parameters:
 
 ```
-*-lap <LAP class>
-*-language <the language for the LAP>
-*-trainFile|-testFile <the file for preprocessing>
-*-trainDir|-testDir <the directory where the LAP will write the xmi files>
+ -lap <LAP class>
+ -language <the language for the LAP>
+ -trainFile|-testFile <the file for preprocessing>
+ -trainDir|-testDir <the directory where the LAP will write the xmi files>
 ```
 or
 
 ```
-*-config <configuration file -- make sure the LAP is specified in there>
-*-trainFile|-testFile <the file for preprocessing>
-*-trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
+ -config <configuration file -- make sure the LAP is specified in there>
+ -trainFile|-testFile <the file for preprocessing>
+ -trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
 ```
 Example:
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml -trainFile data-set/English-dev.xml
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+     -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+     -trainFile data-set/English-dev.xml
 ```
 
 where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **test** means that the selected EDA has to make its annotation by using a pre-trained model.
-- **text** is the text.
-@TODO by Vivi
-
+- **data-set/English-dev.xml** is the RTE-formatted data for the English development set.
 
 
 ## 5. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
@@ -635,11 +634,13 @@ Go into the EOP-1.0.2 directory, i.e.
 > cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
-and call the Demo class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-@TODO Vivi
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+     -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
+     -hypothesis "Baikalfinansgroup was sold to Rosneft."
 ```
 
 where:
