@@ -649,7 +649,8 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
-@TODO by Vivi
+- **text** the text portion of the text/hypothesis entailment pair.
+- **hypothesis** the hypothesis portion of the text/hypothesis entailment pair.
 
 
 
