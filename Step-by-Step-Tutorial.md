@@ -715,18 +715,19 @@ Go into the EOP-1.0.2 directory, i.e.
 > cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
 ```
 
-and call the Demo class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-@TODO by Vivi
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+   -config MaxEntClassificationEDA_Base+WN_EN.xml
+   -trainFile /home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml
+   -trainDir /tmp/training/
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to 
-stored. 
-@TODO by Vivi
-
+- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
+- **trainFile** the file with training data (in RTE format).
+- **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
 
 
