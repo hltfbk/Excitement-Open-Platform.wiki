@@ -855,6 +855,19 @@ Defines the persistent storage device for the features' elements.
     * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
         * **redis-file**: a path to the Redis file to store the features' elements
 
+####Module: truncated-feature-elements-storage-device
+Defines the persistent storage device for the truncated features' elements (in case vector-truncate module is define, usually with element-feature-scoring). 
+
+#####Features
+
+* **class**: the name of the selected class, which implements the eu.excitementproject.eop.distsim.storage.PersistenceDevice interface. Current options:
+
+    * **eu.excitementproject.eop.distsim.storage.File**: file device, required features:
+        * **file**: the path of the file
+        * **read-write**: 'read' for read-only mode, 'write' for write-only mode
+    * **eu.excitementproject.eop.distsim.storage.Redis**: Redis device, required features:
+        * **redis-file**: a path to the Redis file to store the features' elements
+
 ####Module: element-feature-scores-storage-device
 
 Defines the persistent storage device for the element-feature scoring. 
@@ -1065,6 +1078,8 @@ Defines the scoring process of element and feature scoring from a given storage 
     * **eu.excitementproject.eop.distsim.scoring.element.Const**
     * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
     * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
+
+* **element-scoring-class"**: the minimal number of features per element. Elements with less features will be filtered during the scoring.
 
 #####Required modules:
 
