@@ -1079,7 +1079,7 @@ Defines the scoring process of element and feature scoring from a given storage 
     * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
     * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
 
-* **min-features-size"**: the minimal number of features per element. Elements with less features will be filtered during the scoring.
+* **min-features-size"**: The minimal number of features per element. Elements with less features will be filtered during the scoring. Optional, default 10.
 
 #####Required modules:
 
@@ -1117,7 +1117,7 @@ Defines the scoring process of element similarity calculation from a given stora
 * element-scores-storage-device (input of element scoring)
 * elements-similarities-l2r-storage-device (output of l2r element similarities)
 * elements-similarities-r2l-storage-device (output of r2l element similarities)
-* Optional: VectorTruncate
+* Optional: vector-truncate and truncated-feature-elements-storage-device
 
 ####Module: element-similarity-combiner
 
