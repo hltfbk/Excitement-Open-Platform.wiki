@@ -1079,7 +1079,7 @@ Defines the scoring process of element and feature scoring from a given storage 
     * **eu.excitementproject.eop.distsim.scoring.element.L1Norm**
     * **eu.excitementproject.eop.distsim.scoring.element.L2Norm**
 
-* **element-scoring-class"**: the minimal number of features per element. Elements with less features will be filtered during the scoring.
+* **min-features-size"**: the minimal number of features per element. Elements with less features will be filtered during the scoring.
 
 #####Required modules:
 
