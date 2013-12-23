@@ -190,50 +190,20 @@ Required configuration properties:
 
 The current configuration of the demo defines min-count 10 for lexical models (lin, bap) and 100 for the syntactic one (dirt).
 
-###Storing the model files in Redis DB
+###Usage of the models
 
-In order to use the generated models, they should first be imported into a Redis db. 
+Each of the lexical models  (e.g., lin and bap) is stored in two Redis databases, one for left-to-right similarities, and the other right-to-left similarities. The Redis databases (rdb files) are located at the model directory under redis/db (redis/db/lin/proximity, redis/db/dependency, redis/db/bap). 
 
-Each of the lexical models is stored in two Redis dbs, one for left-to-right similarities, and the other right-to-left similarities. 
-
-For each lexical model, run the File-to-redis script for this model
-
-```
->configurations/lexical-model-to-redis configurations/lin/proximity/
-```
-
-```
->configurations/lexical-model-to-redis configurations/lin/dependency/
-```
-
-```
->configurations/lexical-model-to-redis configurations/bap/
-```
-
-Syntactic models are represented by one Redis DB, for left-2-right similarities. 
-
-For each syntactic model, run the File-to-redis script for this model
-
-```
->configurations/syntactic-model-to-redis configurations/dirt/
-```
-
-
-For each model, two Redis databases are now generated, one for left-to-right similarities and one for right-to-left similarities. The two databases for each model, are the rdb files, located at the model directory under redis/db  (redis/db/bap, redis/db/dirt, redis/db/lin/proximity, redis/db/dependency). 
+Syntactic models are represented by one Redis DB, for left-2-right similarities. The Redis databases (rdb files) are located at the model directory under redis/db (redis/db/dirt). 
 
 Note: 
 
 The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
 
-
-
-###Usage of the models
-
-
-
 ####Running a resource access program
 
-The lexical models (e.g., lin and bap) can be accessed by the eu.excitementproject.eop.distsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
+The lexical models can be accessed by the eu.excitementproject.eop.distsim.resource.SimilarityStorageBasedLexicalResource class, which implements the LexicalResource interface.
+
 
 You can test your lexical models by applying the eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity program, with the appropriate configuration file.
 
@@ -251,7 +221,7 @@ The configuration file of the TestLemmaPosSimilarity  program defines the two re
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestLemmaPosSimilarity configurations/bap/knowledge-resource.xml
 ```
 
-In case your model is not based on lemm-pos element, but on words (e.g., by configuring LineBasedStringSentenceReader and WordPairBasedElementFeatureExtraction, on a given raw text corpus), you can test it by applying the eu.excitementproject.eop.distsim.application.TestWordSimilarity program, with the appropriate configuration file.
+In case your model is not based on lemma-pos element, but on words (e.g., by configuring LineBasedStringSentenceReader and WordPairBasedElementFeatureExtraction, on a given raw text corpus), you can test it by applying the eu.excitementproject.eop.distsim.application.TestWordSimilarity program, with the appropriate configuration file.
 
 ```
 >java -cp distsim.jar eu.excitementproject.eop.distsim.application.TestWordSimilarity configurations/lin/proximity/knowledge-resource.xml
