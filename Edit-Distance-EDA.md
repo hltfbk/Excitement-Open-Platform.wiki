@@ -11,6 +11,14 @@ into H, where each edit operation has a cost associated with it. Different costs
 
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
+Given a certain configuration, the Edit Distance EDA can be trained over a specific data set in order to optimize its
+* performance. In the training phase this class produces a distance model for the data set, which
+* includes a distance threshold that best separates the positive and negative examples in the training data.
+* During the test phase it applies the calculated threshold, so that pairs resulting in a distance below the
+* threshold are classified as ENTAILMENT, while pairs above the threshold are classified as NONENTAILMENT.
+* <code>EditDistanceEDA</code> uses <code>FixedWeightEditDistance</code> for calculating edit distance
+* between each pair of T and H. 
+
 As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations among T-H pairs. In the rest of the section we will see what the available EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
 
 ### Available EDAs
