@@ -12,21 +12,24 @@ into H, where each edit operation has a cost associated with it. Different costs
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
 
+### Edit Distance EDAs
 
-Two different types of Edit Distance EDA are available with the current release of the software: EditDistanceEDA and EditDistancePSOEDA.
+Two different types of Edit Distance EDA are available with the current release of the software: 
 
-**EditDistanceEDA** uses the weights of the edit distance operations as specified in its configuration file. 
+* **EditDistanceEDA** uses the weights of the edit distance operations as specified in its configuration file. 
 
-**EditDistancePSOEDA** calculates the weights automatically on a specified data set by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered.
+* **EditDistancePSOEDA** calculates the weights automatically on a specified data set by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered.
 
-Both EditDistanceEDA and EditDistancePSOEDA use the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. These components are:
 
-**FixedWeightTokenEditDistance** is a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of tokens of T and H.
+### Distance Components
 
-**FixedWeightLemmaEditDistance** is a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
+In the previous sections we have seen that EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment). Distance components are instead algorithms calculating a distance measure between T-H pairs that are used by EditDistanceEDA and EditDistancePSOEDA to predict entailment/non-entailment relations among T-H pairs. The available distance components are:
 
-Running EditDistanceEDA and EditDistancePSOEDA requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance is used lemmas of tokens are required too. In addition given that the edit distance components can use external resources like WordNet and Wikipedia to make their calculation, these resources have to been installed before.
-The remainder of this document describes the possible configurations for EditDistanceEDA and EditDistancePSOEDA.
+* **FixedWeightTokenEditDistance** is a token-based distance algorithm, with edit operations defined over sequences of tokens of T and H.
+
+* **FixedWeightLemmaEditDistance** is a token-based distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
+
+Both the components can be set to work with different weight of the distance edit operations so that basically they can produce a number of distance functions like those reported above (i.e. Levenshtein, Hamming, Episode). 
 
 
 ### Configuration File
