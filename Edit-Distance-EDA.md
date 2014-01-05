@@ -13,30 +13,31 @@ into H, where each edit operation has a cost associated with it. Different costs
 
 Two different types of Edit Distance EDA are available with the current release of the software: EditDistanceEDA and EditDistancePSOEDA.
 
-• EditDistanceEDA uses the weights of the edit distance operations as specified in its configuration file. 
+**EditDistanceEDA** uses the weights of the edit distance operations as specified in its configuration file. 
 
-• EditDistancePSOEDA calculates the weights automatically by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered.
+**EditDistancePSOEDA** calculates the weights automatically by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered.
 
 Both EditDistanceEDA and EditDistancePSOEDA use the calculation made by the distance components to predict entailment/non-entailment relations among T-H pairs. These components are:
 
-• FixedWeightTokenEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of tokens of T and H.
+**FixedWeightTokenEditDistance** is a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of tokens of T and H.
 
-• FixedWeightLemmaEditDistance: a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
+**FixedWeightLemmaEditDistance** is a token-based version of the Levenshtein distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
 Running EditDistanceEDA and EditDistancePSOEDA requires to have the data sets tokenized and their tokens annotated with their part-of-speech tags. When FixedWeightLemmaEditDistance is used lemmas of tokens are required too. In addition given that the edit distance components can use external resources like WordNet and Wikipedia to make their calculation, these resources have to been installed before.
 The remainder of this document describes the possible configurations for EditDistanceEDA and EditDistancePSOEDA.
 
-==Configuration File==
+
+### Configuration File
 
 Configuration files are used to create and use a particular instance of an EDA. With them is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. With the platform we provide 3 configuration files for EditDistanceEDA and other 3 for EditDistancePSOEDA.
 
-EditDistanceEDA files:
+**EditDistanceEDA files**:
 
 • EditDistanceEDA_DE.xml (model for German language)  
 • EditDistanceEDA_EN.xml (model for English language)  
 • EditDistanceEDA_IT.xml (model for Italian language)  
 
-EditDistancePSOEDA files:
+**EditDistancePSOEDA files**:
 
 • EditDistancePSOEDA_DE.xml (model for German language)  
 • EditDistancePSOEDA_EN.xml (model for English language)  
