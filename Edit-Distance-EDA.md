@@ -11,6 +11,7 @@ into H, where each edit operation has a cost associated with it. Different costs
 
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
+As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations among T-H pairs. In the rest of the section we will see what the available EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
 
 ### Available EDAs
 
