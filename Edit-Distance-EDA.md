@@ -12,7 +12,7 @@ into H, where each edit operation has a cost associated with it. Different costs
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
 
-### Edit Distance EDAs
+### Available EDAs
 
 Two different types of Edit Distance EDA are available with the current release of the software: 
 
