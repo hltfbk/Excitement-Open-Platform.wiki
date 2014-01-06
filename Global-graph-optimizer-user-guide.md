@@ -58,19 +58,47 @@ The tool is provided with a set of implementations for graph representations, sc
 The project is composed of the following packages
 
 * eu.excitementproject.eop.globalgraphoptimizer.defs
+
 General definitions of constants and enums.
 
 * eu.excitementproject.eop.globalgraphoptimizer.graph
+
 Implementation of various graph types.
 
 * eu.excitementproject.eop.globalgraphoptimizer.score
+
 Definitions of various scoring models, assign initial scores for graph edges.
 
 * eu.excitementproject.eop.globalgraphoptimizer.edgelearners
+
 Implementation of general optimization methods, which maximize a given graph and a score model, based on the transitivity constraint.
 
+**Main Interface**
+```java
+public interface EdgeLearner {
+	/**
+	 * Initializes a given graph and scoring model according to some initialization methos
+	 * 
+	 * @param ioGraph A given graph to be optimized
+	 * @param iLocalModel A scoring model, which assign score to each possible edge
+	 * @throws Exception
+	 */
+	void init(NodeGraph ioGraph,MapLocalScorer iLocalModel) throws Exception;
+	
+	void learn() throws Exception;
+	double getObjectiveFunctionValue();
+	
+}
+```
+
+**Implementations**
+
 * eu.excitementproject.eop.globalgraphoptimizer.alg
-Implementations of various graph algorithms.
+
+Implementations of various graph algorithms:
+ * Extraction of strong connectivity components
+ * Transitive closure reduction
+ * Topological sort
 
 
 
