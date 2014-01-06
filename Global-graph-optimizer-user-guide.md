@@ -111,5 +111,6 @@ Implementations of various graph algorithms:
  * Transitive closure reduction
  * Topological sort
 
-
+* eu.excitementproject.eop.globalgraphoptimizer.edgelearners
+Main programs
 
