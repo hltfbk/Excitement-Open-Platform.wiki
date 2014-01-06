@@ -85,7 +85,18 @@ public interface EdgeLearner {
 	 */
 	void init(NodeGraph ioGraph,MapLocalScorer iLocalModel) throws Exception;
 	
+	/**
+	 * Optimize the initial graph according to some method
+	 * 
+	 * @throws Exception
+	 */
 	void learn() throws Exception;
+	
+	
+	/**
+	 * Returns the current value of the objective function of the learning process
+	 * @return the current value of the objective function of the learning process
+	 */
 	double getObjectiveFunctionValue();
 	
 }
