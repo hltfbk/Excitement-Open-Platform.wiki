@@ -38,7 +38,7 @@ Given a weighted entailment graph:
  * Construct the transitive closure for the selected edge (a set of edges, composed of edges from nodes that reach directly the source node of the selected edge, to nodes that are reached directly from the target node of the selected edge).
  * In case the overall weight of the selected edge and the edges of its transitive closure (defined by the sum of their weights) is positive, add each of the edges to the graph (if is not yet presented there).
 
-### The global graph optimizer tool
+## The global graph optimizer tool
 
 The globalgraphoptimizer project, of the Excitement Open Platform, is an infrastructure for defining global optimization algorithms, with a set of implemented methods.
 
@@ -53,4 +53,3 @@ The tool is provided with a set of implementations for graph representations, sc
 * Tree node Fix: a set of implementations of the tree-node-fix algorithms.
 * Combined: a combination of the high-to-low and the tree-node-fix algorithms, where the graph is first constructed according the high-to-low method, and then optimized by applying the tree-node-fix algorithm.
 
-A detailed description of the tool, and a step-by-step guide, can be found in the wiki pages of the EOP.
