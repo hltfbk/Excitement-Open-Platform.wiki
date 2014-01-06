@@ -17,7 +17,8 @@ Questions about EOP should be directed to the EOP mailing list.
 4. [Preprocessing data sets](#Preprocessing data sets)
 5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
 6. [Training new models](#Training new models)
-7. [Evaluating the results](#Evaluating the results) 
+7. [Evaluating the results](#Evaluating the results)
+8. Advanced: Create your own knowledge resources - [distributional similarity](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Distributional-similarity), [Wikipedia lexical miner](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Wikipedia-lexical-miner)
 
 [[Appendix A: Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
 [[Appendix B: Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
