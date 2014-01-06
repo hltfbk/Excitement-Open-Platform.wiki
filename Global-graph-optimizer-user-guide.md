@@ -43,14 +43,14 @@ Given a weighted entailment graph:
 The globalgraphoptimizer project, of the Excitement Open Platform, is an infrastructure for defining global optimization algorithms, with a set of implemented methods.
 
 The input of the tool is composed of:
-# A weighted directed acyclic graph.
-# A scoring model, which defines the weight of each possible edge
-# An edge learner, which optimizes the given graph, according to the given scoring model and the transitivity constraint, based on some global optimization algorithm.
+* A weighted directed acyclic graph.
+* A scoring model, which defines the weight of each possible edge
+* An edge learner, which optimizes the given graph, according to the given scoring model and the transitivity constraint, based on some global optimization algorithm.
 The output of the tool is an optimized graph.
 
 The tool is provided with a set of implementations for graph representations, scoring models, and edge learners. In particular, the edge learner package contains a set of implementations for the methods described in the previous section, with some variations:
-# High to Low: a set of implementations of the high-to-low algorithm.
-# Tree node Fix: a set of implementations of the tree-node-fix algorithms.
-# Combined: a combination of the high-to-low and the tree-node-fix algorithms, where the graph is first constructed according the high-to-low method, and then optimized by applying the tree-node-fix algorithm.
+* High to Low: a set of implementations of the high-to-low algorithm.
+* Tree node Fix: a set of implementations of the tree-node-fix algorithms.
+* Combined: a combination of the high-to-low and the tree-node-fix algorithms, where the graph is first constructed according the high-to-low method, and then optimized by applying the tree-node-fix algorithm.
 
 A detailed description of the tool, and a step-by-step guide, can be found in the wiki pages of the EOP.
