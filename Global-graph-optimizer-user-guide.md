@@ -77,7 +77,7 @@ Implementation of general optimization methods, which maximize a given graph and
 ```java
 public interface EdgeLearner {
 	/**
-	 * Initializes a given graph and scoring model according to some initialization methos
+	 * Initializes a given graph and scoring model according to some initialization method
 	 * 
 	 * @param ioGraph A given graph to be optimized
 	 * @param iLocalModel A scoring model, which assign score to each possible edge
