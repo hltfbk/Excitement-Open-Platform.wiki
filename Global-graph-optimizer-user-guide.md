@@ -10,7 +10,7 @@ Berant et al. (2012) formulated the problem of learning entailment rules as a gr
 
 The global optimization algorithms optimize a given weighted entailment graph, by taking into account the transitivity constraint of the entailment relation. In the following sections we describe two approximation algorithms for global optimization.
 
-### Tree node fix
+### Tree Node Fix
 
 The tree node fix algorithm is based on the assumption about the tree-like structure of the directed acyclic entailment graphs.
 
@@ -154,6 +154,19 @@ Implementations of various graph algorithms:
 * **TopologicalSorter** Topological sort
 
 ##### eu.excitementproject.eop.globalgraphoptimizer.edgelearners
-Main programs
+The API is basically the **UntypedPredicateGraphLearner** which defines the whole learning process, for a given edge learner and graph.
 
 ### Usage
+In order to use the tool:
+1. Define your graph as a DirectedOntologyGraph
+2. Choose an edge learner
+3. Provide known entailing and non-entailing edges(optional).
+4. Define score for unknown edges (default, 0).
+5. Create an UntypedPredicateGraphLearner instance 
+6. Apply the 'learn' method, in order to get a set of optimized components
+
+The following program apply the EfficientlyCorrectHtlLearner on a given EntailmentGraphRaw of the transduction layer:
+
+```java
+
+```
