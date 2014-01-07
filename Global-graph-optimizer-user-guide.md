@@ -103,6 +103,10 @@ public interface ScoreModel {
 	
 }
 ```
+######Main implementations
+* **MapLocalScorer** basic implementation, based on a given scoring table, and entailing/non-entailing lists
+* **ContractedGraphLocalScoreModel** a scorer for a graph that has been contracted - built from the original graph and its scorer
+
 
 ##### eu.excitementproject.eop.globalgraphoptimizer.edgelearners
 
@@ -151,3 +155,5 @@ Implementations of various graph algorithms:
 
 ##### eu.excitementproject.eop.globalgraphoptimizer.edgelearners
 Main programs
+
+### Usage
