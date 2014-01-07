@@ -57,23 +57,58 @@ The tool is provided with a set of implementations for graph representations, sc
 
 The project is composed of the following packages
 
-* eu.excitementproject.eop.globalgraphoptimizer.defs
+##### eu.excitementproject.eop.globalgraphoptimizer.defs
 
 General definitions of constants and enums.
 
-* eu.excitementproject.eop.globalgraphoptimizer.graph
+##### eu.excitementproject.eop.globalgraphoptimizer.graph
 
 Implementation of various graph types.
 
-* eu.excitementproject.eop.globalgraphoptimizer.score
-
+##### eu.excitementproject.eop.globalgraphoptimizer.score
 Definitions of various scoring models, assign initial scores for graph edges.
 
-* eu.excitementproject.eop.globalgraphoptimizer.edgelearners
+######Main Interface
+```java
+public interface ScoreModel {
+	/**
+	 * @param fromNode a source node
+	 * @param toNode a target node
+	 * @return an entailemnt score for the given entailment nodes
+	 * @throws Exception
+	 */
+	double getEntailmentScore(RelationNode fromNode, RelationNode toNode) throws Exception;
+	
+	/**
+	 * @param desc1 a description of a source node
+	 * @param desc2 a description of a target node
+	 * @return an entailemnt score for the given entailment node descriptions
+	 * @throws Exception
+	 */
+	double getEntailmentScore(String desc1, String desc2) throws Exception;
+	
+	/**
+	 * Gets a set of entailning nodes
+	 * 
+	 * @return a set of entailment pairs
+	 */
+	public Set<Pair<String,String>> getEntailing();
+	
+	/**
+	 * Gets a set of non-entailning nodes
+	 * 
+	 * @return a set of non-entailing pairs
+	 */
+	public Set<Pair<String,String>> getNonEntailing();
+	
+}
+```
+
+##### eu.excitementproject.eop.globalgraphoptimizer.edgelearners
 
 Implementation of general optimization methods, which maximize a given graph and a score model, based on the transitivity constraint.
 
-**Main Interface**
+######Main Interface
 ```java
 public interface EdgeLearner {
 	/**
@@ -97,20 +132,22 @@ public interface EdgeLearner {
 	 * Returns the current value of the objective function of the learning process
 	 * @return the current value of the objective function of the learning process
 	 */
-	double getObjectiveFunctionValue();
-	
+	double getObjectiveFunctionValue();	
 }
 ```
 
-**Implementations**
+######Main Implementations
+* **LocalLearner** learns a graph composed of edges with scores, according to the given score model, greater than a given minimal score.
+* **HighToLowTreeLearner** implements the high-to-low algorithm, described above
+* **EfficientlyCorrectEmptyTreeLearner** implements the tree-node-fix algorithm, described above
+* **EfficientlyCorrectHtlLearner** implements the combined high-to-low and tree-node-fix algorithm, described above.
 
-* eu.excitementproject.eop.globalgraphoptimizer.alg
+##### eu.excitementproject.eop.globalgraphoptimizer.alg
 
 Implementations of various graph algorithms:
- * Extraction of strong connectivity components
- * Transitive closure reduction
- * Topological sort
+* **StrongConnectivityComponents** extraction of strong connectivity components
+* **TransitiveClosureReduction** Transitive closure reduction
+* **TopologicalSorter** Topological sort
 
-* eu.excitementproject.eop.globalgraphoptimizer.edgelearners
+##### eu.excitementproject.eop.globalgraphoptimizer.edgelearners
 Main programs
-
