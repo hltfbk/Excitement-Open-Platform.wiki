@@ -36,11 +36,12 @@ You may use these external tutorials for defining environment variables [[in Win
 
 === Running Scenarios ===
 BIUTEE can be run via two interfaces:
-# <a name="interface_eop">EOP Interface</a>, accessing LAP and EDA. Currently this entire interface is provided via the class <tt>'''eu.excitementproject.eop.biutee.rteflow.systems.excitement.BiuteeMain'''</tt>, and uses the configuration file <tt>$BIUTEE/workdir/biutee.xml</tt>.
-# <a name="interface_legacy">Legacy Interface</a>, accessing proprietary classes for preprocessing, training and testing. These use the configuration file <tt>$BIUTEE/workdir/biutee_legacy.xml</tt> (which has the same content as <tt>$BIUTEE/workdir/biutee.xml</tt>, only with a slightly different structure, more details [[BIUTEE#configuration-file|here]]).
+# <a name="interface_eop">EOP Interface</a>, accessing LAP and EDA. Currently this entire interface is provided via the class <tt>'''eu.excitementproject.eop.biutee.rteflow.systems.excitement.BiuteeMain'''</tt>.
+
+# <a name="interface_legacy">Legacy Interface</a>, accessing proprietary classes for preprocessing, training and testing.
 	
 BIUTEE can be run on these kinds of input:
-# <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the most kind of input, if you are not sure what to use - use this kind.
+# <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the common kind of input, if you are not sure what to use - use this kind.
 # <a name="input_sum">RTE Sum</a> - used in RTE 6-7. It is formatted as a folder, with topics, where each topic has documents and hypotheses. To train and test on this input, it must first be indexed (as described later in [[BIUTEE#running-steps | the steps table]]).
 
 === Running Steps ===
@@ -63,7 +64,7 @@ For further details regarding running EOP in general via command line, see [[Det
 ! scope="row" | 1
 ! scope="row" | ALL
 | Configure general system parameters
-| Edit configuration file <tt>biutee.xml</tt> / <tt>biutee_legacy.xml</tt>
+| Edit configuration file <tt>biutee.xml</tt>
 | * Parameters like number of threads and knowledge resources. More details [[BIUTEE#configuration-file| here]].
 
 |-
