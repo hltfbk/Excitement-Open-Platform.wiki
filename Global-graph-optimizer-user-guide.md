@@ -178,21 +178,6 @@ The following program apply the EfficientlyCorrectHtlLearner on a given Entailme
 		 *           3) consider adding edges NOT present in the graph as non-entailment edges with some confidence.
 		 * In addition, we should consider all the edges with confidence < confidenceThreshold as non-entailment    
 		 */
-	/*	int i = 1;
-		for (EntailmentRelation entailmentRelation : workGraph.edgeSet()) {
-			EntailmentUnit source = entailmentRelation.getSource();
-			EntailmentUnit target = entailmentRelation.getTarget();
-			Double confidence = entailmentRelation.getConfidence();
-			if (confidence == TEDecision.CONFIDENCE_NOT_AVAILABLE)
-				throw new GraphOptimizerException("Unavaliable score was detected.");
-			RelationNode sourceNode = new RelationNode(i++,source.getText());
-			RelationNode targetNode = new RelationNode(i++,target.getText());
-			try {
-				graph.addEdge(new RuleEdge(sourceNode, targetNode,confidence));
-			} catch (Exception e) {
-				throw new GraphOptimizerException("Problem when adding edge "+source.getText()+" -> "+target.getText()+" with confidence = "+confidence+".\n"+e);
-			}
-		}*/
 
 		HashMap<String, Integer> nodeIndex = new HashMap<String, Integer>(); 
 		int i = 1;
@@ -227,20 +212,6 @@ The following program apply the EfficientlyCorrectHtlLearner on a given Entailme
 		 * We should 1) add "orphan" nodes, not connected with any other node.
 		 *           2) collapse paraphrasing nodes into equivalence classes
 		 */
-		/*	for (AbstractOntologyGraph componnetGraph : componnetGraphs) {
-			for (AbstractRuleEdge componentEdge : componnetGraph.getEdges()) {
-		//		if (componentEdge.score() >= confidenceThreshold) { //TODO: do we need the threshold here?					
-//					EquivalenceClass sourceVertex = new EquivalenceClass(new EntailmentUnit(componentEdge.from().description(),null,null,null,-1));
-//					EquivalenceClass targetVertex = new EquivalenceClass(new EntailmentUnit(componentEdge.to().description(),null,null,null,-1));;
-					EquivalenceClass sourceVertex = new EquivalenceClass(workGraph.getVertex(componentEdge.from().description()));
-					EquivalenceClass targetVertex = new EquivalenceClass(workGraph.getVertex(componentEdge.to().description()));
-					EntailmentRelationCollapsed edge = new EntailmentRelationCollapsed(sourceVertex,targetVertex,componentEdge.score());
-					ret.addEdgeWithNodes(sourceVertex,targetVertex,edge);
-					System.out.println(sourceVertex+" -> "+targetVertex+" "+edge.getConfidence());
-		//		}
-			}
-		}*/
-		
 		EntailmentGraphRaw tmpRawGraph = new EntailmentGraphRaw();
 		for (EntailmentUnit node : workGraph.vertexSet()){
 			tmpRawGraph.addVertex(node);
