@@ -158,12 +158,19 @@ The API is basically the **UntypedPredicateGraphLearner** which defines the whol
 
 ### Usage
 In order to use the tool:
+
 1. Define your graph as a DirectedOntologyGraph
+
 2. Choose an edge learner
+
 3. Provide known entailing and non-entailing edges(optional).
+
 4. Define score for unknown edges (default, 0).
+
 5. Create an UntypedPredicateGraphLearner instance 
+
 6. Apply the 'learn' method, in order to get a set of optimized components
+
 
 The following program apply the EfficientlyCorrectHtlLearner on a given EntailmentGraphRaw of the transduction layer:
 
