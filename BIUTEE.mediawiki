@@ -241,7 +241,7 @@ In order to specify JVM parameters, put them as a concatenated value of the envi
 ==Configuration File==
 IMPORTANT NOTE: A copy of the BIUTEE configuration file is available next to the sample configuration files of the other [[EDA]]s of the [[EOP]] in the config directory. Also, another copy is available next to the sample configuration files of the other [[EDA]]s of the [[EOP]] in the [[EOP Resources archive | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EOP-Resources-package]]. However, neither of these copies are effective at the moment. Therefore, please do not edit them. Instead, please apply changes to the original copy, which resides in the workdir directory of the BIUTEE_Environment directory of the [[EOP Resources archive | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EOP-Resources-package]].
 
-A key element in the BIUTEE environment is the configuration file, found at <tt>$BIUTEE/workdir/biutee.xml</tt>. Note that a second configuration file is provided as well: <tt>$BIUTEE/workdir/biutee_legacy.xml</tt>. This has exactly the same content as the main configuration file, but has a slightly different structure - a <tt>section</tt> here is a <tt>module</tt>, and a <tt>property</tt> is a <tt>param</tt>.
+A key element in the BIUTEE environment is the configuration file, found at <tt>$BIUTEE/workdir/biutee.xml</tt>.
 
 Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
 
