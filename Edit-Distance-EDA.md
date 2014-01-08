@@ -11,34 +11,29 @@ into H, where each edit operation has a cost associated with it. Different costs
 
 • Episode distance (Das et al. 1997): allows only insertions which cost 1. This distance is not symmetric.
 
-Given a certain configuration, the Edit Distance EDA can be trained over a specific data set in order to optimize its
-* performance. In the training phase this class produces a distance model for the data set, which
-* includes a distance threshold that best separates the positive and negative examples in the training data.
-* During the test phase it applies the calculated threshold, so that pairs resulting in a distance below the
-* threshold are classified as ENTAILMENT, while pairs above the threshold are classified as NONENTAILMENT.
-* <code>EditDistanceEDA</code> uses <code>FixedWeightEditDistance</code> for calculating edit distance
-* between each pair of T and H. 
+Given a certain configuration, the Edit Distance EDA can be trained over a specific data set in order to optimize its performance. In the training phase this class produces a distance model for the data set, which includes a distance threshold that best separates the positive and negative examples in the training data. During the test phase it applies the calculated threshold, so that pairs resulting in a distance below the threshold are classified as ENTAILMENT, while pairs above the threshold are classified as NONENTAILMENT.
 
-As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations among T-H pairs. In the rest of the section we will see what the available EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
+As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations. In the rest of the section we will see what the available Edit Distance EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
 
-### Available EDAs
+
+### Available Edit Distance EDAs
 
 Two different types of Edit Distance EDA are available with the current release of the software: 
 
-**EditDistanceEDA** uses the weights of the edit distance operations as specified in its configuration file. 
+**EditDistanceEDA** uses the distance components with the weights of the edit distance operations as specified in its configuration file.
 
-**EditDistancePSOEDA** calculates the weights automatically on a specified data set by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered.
+**EditDistancePSOEDA** calculates the weights automatically on a specified data set by using Particle Swarm Optimization (PSO): Kennedy, J.; Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of IEEE International Conference on Neural Networks IV. pp. 1942–1948. Basically PSO works by having a population (swarm) of candidate solutions (particles). These particles are moved around in the search-space according to a few formulae. The movements of the particles are guided by their own best known position in the search-space as well as the entire swarm's best known position. When improved positions are being discovered these will then come to guide the movements of the swarm. The process is repeated until stopping criteria is meet. It is hoped, but not guaranteed, that a satisfactory solution will eventually be discovered. The calculated weights are then pass to the distance components to make their calculation. 
 
 
-### Distance Components
+### Available Distance Components
 
-In the previous sections we have seen that EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment). Distance components are instead algorithms calculating a distance measure between T-H pairs that are used by EditDistanceEDA and EditDistancePSOEDA to predict entailment/non-entailment relations among T-H pairs. The available distance components are:
+These distance components can be used with the above Edit Distance EDAs to calculate a distance between T/H pairs.
 
 **FixedWeightTokenEditDistance** is a token-based distance algorithm, with edit operations defined over sequences of tokens of T and H.
 
 **FixedWeightLemmaEditDistance** is a token-based distance algorithm, with edit operations defined over sequences of lemmas of tokens of T and H.
 
-Both the components can be set to work with different weight of the distance edit operations so that basically they can produce a number of distance functions like those reported above (i.e. Levenshtein, Hamming, Episode). 
+Both the components can be set to work with different weights of the distance edit operations so that basically they can produce a number of distance functions like those reported above (i.e. Levenshtein, Hamming, Episode). 
 
 
 ### Configuration File
