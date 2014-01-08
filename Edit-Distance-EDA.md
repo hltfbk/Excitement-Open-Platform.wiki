@@ -61,13 +61,15 @@ All these file are distributed as part of the eop-resources package and they can
 | PlatformConfiguration | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 | eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
 | eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
+
 | eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | measure | The measure to be optimized: accuracy vs f1 |
-| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag.
-These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
+
+| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
 
 | eu.excitementproject.eop.core.EditDistanceEDA | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
 
 | eu.excitementproject.eop.core.EditDistancePSOEDA | maxIteration | The max number of iteration of PSO. |
+
 | eu.excitementproject.eop.core.EditDistancePSOEDA | errorTolerance | When the error tollerance is satisfied, PSO stops. |
 | eu.excitementproject.eop.core.EditDistancePSOEDA | maxIterationWithoutChanges | PSO stops when the max number of iteration is reached that is without any changes in the results. |
 | eu.excitementproject.eop.core.EditDistancePSOEDA | swarmSize | The swarm size (i.e. the number of particles). |
