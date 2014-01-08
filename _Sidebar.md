@@ -1,3 +1,10 @@
+<script type="text/javascript">
+
+  var productId = "00001";
+
+</script>
+
+
 * [[Home | Home]]
 
 ***
