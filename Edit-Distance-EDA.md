@@ -64,12 +64,8 @@ All these file are distributed as part of the eop-resources package and they can
 | eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | measure | The measure to be optimized: accuracy vs f1 |
 | eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. 
 These components are available:
-
-<ol>
-    <li>FixedWeightTokenEditDistance</li>
-    <li>FixedWeightLemmaEditDistance</li>
-</ol>
-
+*FixedWeightTokenEditDistance
+*FixedWeightLemmaEditDistance 
 |
 
 | eu.excitementproject.eop.core.EditDistanceEDA | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
