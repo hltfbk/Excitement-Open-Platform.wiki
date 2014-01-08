@@ -54,6 +54,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below. 
 
+```
 <?xml version="1.0" encoding="UTF-8"?><!-- 
 
 Language: English
@@ -193,7 +194,7 @@ a configuration file means allowing other users to replicate the same experiment
 	</section>
 		
 </configuration>
-
+```
 
 
 
