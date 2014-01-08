@@ -55,6 +55,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
 #### Section: PlatformConfiguration
+What is it: This section refers to the global information of the platform.
 | Property | Value |
 | :-------------: | :----- |
 | activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
