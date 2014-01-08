@@ -2,6 +2,7 @@
 
 <script type="text/javascript">
 
+  document.write('Hello World!');
   document.write(productId);
 
 </script>
