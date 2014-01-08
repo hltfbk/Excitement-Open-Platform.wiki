@@ -54,11 +54,15 @@ Configuration files are used to create and use a particular instance of an EDA. 
 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
+### Section: PlatformConfiguration
+| Property | Value |
+| :-------------: | :----- |
+| activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
+| language | For the moment, EditDistanceEDA as well as EditDistancePSOEDA support English (EN), German (DE), and Italian (IT). In principle, the EDA is language-independent. |
+| activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
+
 | Section | Property | Value |
 |:-------------:| :-------------: | :----- |
-| PlatformConfiguration | activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
-| PlatformConfiguration | language | For the moment, EditDistanceEDA as well as EditDistancePSOEDA support English (EN), German (DE), and Italian (IT). In principle, the EDA is language-independent. |
-| PlatformConfiguration | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 | EditDistanceEDA | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
 | EditDistanceEDA | testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
 | EditDistanceEDA | measure | The measure to be optimized: accuracy vs f1. |
