@@ -42,15 +42,15 @@ Configuration files are used to create and use a particular instance of an EDA. 
 
 **EditDistanceEDA files**:
 
-• EditDistanceEDA_DE.xml (model for German language)  
-• EditDistanceEDA_EN.xml (model for English language)  
-• EditDistanceEDA_IT.xml (model for Italian language)  
+• EditDistanceEDA_DE.xml (configuration file for German language)  
+• EditDistanceEDA_EN.xml (configuration file for English language)  
+• EditDistanceEDA_IT.xml (configuration file for Italian language)  
 
 **EditDistancePSOEDA files**:
 
-• EditDistancePSOEDA_DE.xml (model for German language)  
-• EditDistancePSOEDA_EN.xml (model for English language)  
-• EditDistancePSOEDA_IT.xml (model for Italian language)  
+• EditDistancePSOEDA_DE.xml (configuration file for German language)  
+• EditDistancePSOEDA_EN.xml (configuration file for English language)  
+• EditDistancePSOEDA_IT.xml (configuration file for Italian language)  
 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below. 
 
