@@ -1,9 +1,13 @@
+
+<head>
+
 <script type="text/javascript">
 
   var productId = "00001";
 
 </script>
 
+</head>
 
 * [[Home | Home]]
 
