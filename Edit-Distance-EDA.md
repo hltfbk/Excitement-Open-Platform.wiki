@@ -58,11 +58,11 @@ All these file are distributed as part of the eop-resources package and they can
 |-------------|:-------------:|:-----|
 | PlatformConfiguration | activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
 | PlatformConfiguration | language | For the moment, EditDistanceEDA as well as EditDistancePSOEDA support English (EN), German (DE), and Italian (IT). In principle, the EDA is language-independent. |
-| PlatformConfiguration | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. | 
-| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
-| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
-| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | measure | The measure to be optimized: accuracy vs f1 |
-| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. 
+| PlatformConfiguration | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
+| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
+| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
+| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | measure | The measure to be optimized: accuracy vs f1 |
+| eu.excitementproject.eop.core.[EditDistanceEDA/EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. 
 These components are available:
 
 <ol>
