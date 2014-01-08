@@ -54,74 +54,22 @@ Configuration files are used to create and use a particular instance of an EDA. 
 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
-===Common settings===
 
-{|
-
-|-
-! Section
-! Property
-! Value
-! Requirement
-
-|-
-| <tt>PlatformConfiguration</tt>
-| <tt>activatedEDA</tt>
-| The common setting for selecting the EDA. The default value here is <tt>eu.excitementproject.eop.core.EditDistanceEDA</tt>.
-| N/A
-
-|-
-| <tt>PlatformConfiguration</tt>
-| <tt>language</tt>
-| For the moment, <tt>EditDistanceEDA</tt> as well as <tt>EditDistancePSOEDA</tt> support English (<tt>EN</tt>), German (<tt>DE</tt>), and Italian (<tt>IT</tt>). 
-In principle, the EDA is language-independent.
-| N/A
-
-|-
-| <tt>PlatformConfiguration</tt>
-| <tt>activatedLAP</tt>
-| The linguistic analysis pipeline needed to produce input for the EDA. 
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br /> 
-[EditDistanceEDA|EditDistancePSOEDA]</tt>
-| <tt>modelFile</tt>
-| The name of the model learnt by the EDA during the training phase. The model will be used by the EDA to annotate the data of the test data.
-We use a convention that gives informative names to the models -- they include the specified model file name (e.g. EditDistanceEDA_IT_Model) as well as the name of the component used by the EDA and the selected instances (e.g. if EditDistanceEDA_IT_Model is the name of the model as specified in the configuration file and FixedWeightTokenEditDistance is the component to be used with its basic instance then the saved model will be called: EditDistanceEDA_IT_Model_FixedWeightTokenEditDistance_basic).
-
-| For training, the model file should <b>NOT</b> exist.
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-[EditDistanceEDA|EditDistancePSOEDA]</tt>
-| <tt>trainDir</tt>
-| The directory containing the training data, as produced by the LAP 
-(in <tt>xmi</tt> format).
-| The directory should exist.
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-[EditDistanceEDA|EditDistancePSOEDA]</tt>
-| <tt>testDir</tt>
-| The directory containing the test data, as produced by the LAP 
-(in <tt>xmi</tt> format).
-| The directory should exist.
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-[EditDistanceEDA|EditDistancePSOEDA]</tt>
-| <tt>measure</tt>
-| The measure to be optimized: accuracy vs f1
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-[EditDistanceEDA|EditDistancePSOEDA]</tt>
-| <tt>components</tt>
-| The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them. 
-These sections are identified through the name of the component provided as value through this XML tag. 
+| Section | Property | Value |
+| ------------- |:-------------:|-----:|
+| PlatformConfiguration | activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
+| PlatformConfiguration | language | For the moment, EditDistanceEDA as well as EditDistancePSOEDA support English (EN), German (DE), and Italian (IT). In principle, the EDA is language-independent. |
+| PlatformConfiguration | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. | 
+| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
+| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
+| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | measure | The measure to be optimized: accuracy vs f1 |
+| eu.excitementproject.eop.core.[EditDistanceEDA|EditDistancePSOEDA] | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. 
 These components are available:
 
 <ol>
@@ -129,82 +77,19 @@ These components are available:
     <li>FixedWeightLemmaEditDistance</li>
 </ol>
 
-| N/A
+|
 
+| eu.excitementproject.eop.core.EditDistanceEDA | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
 
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistanceEDA</tt>
-| <tt>weights</tt>
-| These are real valued weights for each string edit operation, used by the distance computation component.
-Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000).
-| N/A
-
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>maxIteration</tt>
-| The max number of iteration of PSO. 
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>errorTolerance</tt>
-| When the error tollerance is satisfied, PSO stops.
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>maxIterationWithoutChanges</tt>
-| PSO stops when the max number of iteration is reached that is without any changes in the results.
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>swarmSize</tt>
-| The swarm size (i.e. the number of particles).
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>processors</tt>
-| The number of processors to be used to run PSO.
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>deleteValuesRange</tt>
-| The range of values of the delete edit distance operation that PSO has to select a value from.
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>insertValuesRange</tt>
-| The range of values of the insert edit distance operation that PSO has to select a value from.
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-EditDistancePSOEDA</tt>
-| <tt>substituteValuesRange</tt>
-| The range of values of the substitute edit distance operation that PSO has to select a value from 
-| N/A
-
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-component.distance.<br />
-FixedWeightTokenEditDistance</tt>
-| <tt>instances</tt>
-| The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
-the parameters needed to use this component. The instance to be used can be one of these 4:
+| eu.excitementproject.eop.core.EditDistancePSOEDA | maxIteration | The max number of iteration of PSO. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | errorTolerance | When the error tollerance is satisfied, PSO stops. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | maxIterationWithoutChanges | PSO stops when the max number of iteration is reached that is without any changes in the results. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | swarmSize | The swarm size (i.e. the number of particles). |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | processors | The number of processors to be used to run PSO. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | deleteValuesRange | The range of values of the delete edit distance operation that PSO has to select a value from. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | insertValuesRange | The range of values of the insert edit distance operation that PSO has to select a value from. |
+| eu.excitementproject.eop.core.EditDistancePSOEDA | substituteValuesRange | The range of values of the substitute edit distance operation that PSO has to select a value from .|
+| eu.excitementproject.eop.core.component.distance.FixedWeightTokenEditDistance | instances | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains  the parameters needed to use this component. The instance to be used can be one of these 4:
 
 <ol>
     <li>basic</li>
@@ -213,17 +98,11 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordnet,wikipedia</li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
+basic means that only the tokens will be used to compute the edit distance between T and H. wordnet means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use wikipedia if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. wordnet,wikipedia can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance.
 
 To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
-| N/A
-
-|-
-| <tt>eu.excitementproject.eop.core.<br />
-component.distance.<br />
-FixedWeightLemmaEditDistance</tt>
-| <tt>instances</tt>
-| The component computes the distance between two strings using the lemmas and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
+| 
+| <tt>eu.excitementproject.eop.core.component.distance.FixedWeightLemmaEditDistance | instances | The component computes the distance between two strings using the lemmas and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains 
 the parameters needed to use this component. The instance to be used can be one of these 4:
 
 <ol>
@@ -233,34 +112,24 @@ the parameters needed to use this component. The instance to be used can be one 
     <li>wordent,wikipedia></li>
 </ol>
 
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources.
+basic means that only the tokens will be used to compute the edit distance between T and H. wordnet means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use wikipedia if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. wordnet,wikipedia can be used to combine the information provided by the two resources.
 
 To be able to use this components, the LAP should provide token,lemma and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian).
-| N/A
+|
 
-|-
-| <tt>basic / wordnet / wikipedia</tt>
-| <tt>stopWordRemoval</tt>
-| Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not
-| 
+| basic / wordnet / wikipedia
+| stopWordRemoval
+| Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not | 
 
-|-
 | <tt>wordnet</tt>
 | <tt>path</tt>
 | The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[Italian Lexical Resources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]]
-| WordNet has to been installed.
+|
 
-
-|-
 | <tt>wikipedia</tt>
 | <tt>path</tt>
 | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used.
-| Wikipedia has to been installed.
-
-
-
-|}
-
+| 
 
 
 
