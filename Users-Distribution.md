@@ -2,8 +2,7 @@ We provide different distributions for users depending on the fact that they wan
 
 
 
-### <a name="Zip Files"></a> Zip File  
-EOP v1.1.0 is now available for download.  
+### <a name="Zip Files"></a> Zip File   
 
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
