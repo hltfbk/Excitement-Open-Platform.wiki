@@ -64,7 +64,8 @@ This section refers to the global information of the platform. <tt>activatedEDA<
 | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 
 #### Section: EditDistanceEDA  
-This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. <tt>trainDir</tt>) and the path of the data set (i.e. <tt>testDir</tt>) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter <tt>measure</tt> is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the trainin pahse of the EDA.  
+This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. <tt>trainDir</tt>) and the path of the data set (i.e. <tt>testDir</tt>) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter <tt>measure</tt> is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the trainin pahse of the EDA. The configuration file of EditDistancePSOEDA can contain additional parameters specific of the PSO algorithm (e.g. <tt>maxIteration</tt>) used for the weights optimization.
+
 
 | Property | Value |
 | :-------------: | :----- |
@@ -73,12 +74,6 @@ This section contains the parameters of EditDistanceEDA. They include the direct
 | measure | The measure to be optimized: accuracy vs f1. |
 | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
 | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
-
-#### Section: EditDistancePSOEDA
-This section contains the parameters of EditDistancePSOEDA. As for EditDistanceEDA they include the directory where the data set for training the EDA is (i.e. <tt>trainDir</tt>) and the path of the data set (i.e. <tt>testDir</tt>) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter <tt>measure</tt> is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the trainin pahse of the EDA. In addition EditDistancePSOEDA contains parameters specific of the PSO algorithm (e.g. <tt>maxIteration</tt>)
-
-| Property | Value |
-| :-------------: | :----- |
 | maxIteration | The max number of iteration of PSO. |
 | errorTolerance | When the error tollerance is satisfied, PSO stops. |
 | maxIterationWithoutChanges | PSO stops when the max number of iteration is reached that is without any changes in the results. |
@@ -93,11 +88,11 @@ This section is about the parameters of FixedWeightTokenEditDistance and FixedWe
 
 | Property | Value |
 | :-------------: | :----- |
-| instances | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains the parameters needed to use this component. The instance to be used can be one of these 4: 
+| instances | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains the parameters needed to use this component. The instance to be used can be one of these 4:
 * basic 
 * wordnet 
 * wikipedia 
-* wordnet,wikipedia 
+* wordnet,wikipedia
 <tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance. To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian). | 
 
 
