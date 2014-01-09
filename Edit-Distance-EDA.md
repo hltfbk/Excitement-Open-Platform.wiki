@@ -1,3 +1,7 @@
+
+I would walk [500. miles]{walk_distance: 100..1000 by 10} and I would walk [500]{second_walk} more… @second_walk = @walk_distance * 1
+
+
 Edit distance EDA casts textual entailment as the problem of mapping the whole
 content of H into the content of T. Mappings are performed as sequences of editing
 operations (i.e. insertion, deletion, substitution of text portions) needed to transform T
