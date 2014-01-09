@@ -1,10 +1,5 @@
-~~Mistaken text.~~
-
-``` ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-``` 
+[Google][] 
+[Google]: http://google.com/ 
 
 
 Edit distance EDA casts textual entailment as the problem of mapping the whole
