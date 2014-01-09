@@ -55,7 +55,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
 #### Section: PlatformConfiguration  
-This section refers to the global information of the platform. <tt>activatedEDA</tt> and <tt>activatedLAP</tt> information are basically used by the Runner class (it is in the util package) to call both the needed LAP and the EDA itself. When the EDA is used without the Runner class this information can be useful to see which pipeline has been used or can be used for preprocessing the data set. <tt>language</tt> is instead used by the EDA to set its configuration.  
+This section refers to the global information of the platform. _activatedEDA_ and _activatedLAP_ information are basically used by the Runner class (it is in the _util_ package) to call both the needed LAP and the EDA itself. When the EDA is used without the Runner class this information can be useful to see which pipeline has been used or can be used for preprocessing the data set. _language_ is instead used by the EDA to set its configuration.  
 
 | Property | Value |
 | :-------------: | :----- |
@@ -64,13 +64,13 @@ This section refers to the global information of the platform. <tt>activatedEDA<
 | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 
 #### Section: EditDistanceEDA  
-This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. <tt>trainDir</tt>) and the path of the data set (i.e. <tt>testDir</tt>) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter <tt>measure</tt> is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the trainin pahse of the EDA. The configuration file of EditDistancePSOEDA can contain additional parameters specific of the PSO algorithm (e.g. <tt>maxIteration</tt>) used for the weights optimization.
+This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. _trainDir_) and the path of the data set (i.e. _testDir_) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter _measure_ is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the training phase of the EDA. The configuration file of EditDistancePSOEDA can contain additional parameters specific of the PSO algorithm (e.g. _maxIteration_) used for the weights optimization.
 
 
 | Property | Value |
 | :-------------: | :----- |
-| trainDir | The directory containing the training data, as produced by the LAP (in xmi format). | 
-| testDir | The directory containing the test data, as produced by the LAP (in xmi format). |
+| trainDir | The directory containing the training data, as produced by the LAP (in _xmi_ format). | 
+| testDir | The directory containing the test data, as produced by the LAP (in _xmi_ format). |
 | measure | The measure to be optimized: accuracy vs f1. |
 | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
 | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
