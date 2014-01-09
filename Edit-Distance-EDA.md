@@ -69,8 +69,8 @@ This section contains the parameters of EditDistanceEDA. They include the direct
 
 | Property | Value |
 | :-------------: | :----- |
-| trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
-| testDir | The directory containing the test data, as produced by the LAP (in <tt>xmi</tt> format). |
+| trainDir | The directory containing the training data, as produced by the LAP (in xmi format). | 
+| testDir | The directory containing the test data, as produced by the LAP (in xmi format). |
 | measure | The measure to be optimized: accuracy vs f1. |
 | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
 | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
@@ -88,20 +88,17 @@ This section is about the parameters of FixedWeightTokenEditDistance and FixedWe
 
 | Property | Value |
 | :-------------: | :----- |
-| instances | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains the parameters needed to use this component. The instance to be used can be one of these 4:
-* basic 
-* wordnet 
-* wikipedia 
-* wordnet,wikipedia
-<tt>basic</tt> means that only the tokens will be used to compute the edit distance between T and H. <tt>wordnet</tt> means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use <tt>wikipedia</tt> if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. <tt>wordnet,wikipedia</tt> can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance. To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian). | 
+| instances | The component computes the distance between two strings using the tokens and fixed weights for the string edit operations. The instance specifies the value of a subsection, which contains the parameters needed to use this component. The instance to be used can be one of these 4: _basic_, _wordnet_, _wikipedia_, _wordnet,wikipedia_.
+_basic_ means that only the tokens will be used to compute the edit distance between T and H. _wordnet_ means that the FixedWeightTokenEditDistance will use WordNet as an external resource to compute the edit distance between T and H. Use _wikipedia_ if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. _wordnet,wikipedia_ can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance. To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian). | 
 
 
 ### Section: basic/wordnet/wikipedia
+
 | Property | Value |
 | :-------------: | :----- |
 | stopWordRemoval | Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not | 
-| <tt>wordnet</tt> | <tt>path</tt> | The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[Italian Lexical Resources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]] |
-| <tt>wikipedia</tt> | <tt>path</tt> | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used. | 
+| wordnet | path | The path to the particular WordNet resource used. The English WordNet is freely distributed and is included in the release. The Italian WordNet is also free but must be obtained through request from FBK. Details are provided in the [[Italian Lexical Resources|Doc for the Italian knowledge resources]]. GermaNet is properietary. Details about the resource and how to obtain it are provided in the [[GermanLexicalResources|Doc for the German knowledge resources]] |
+| wikipedia | path | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used. | 
 
 
 ### Appendix A: EditDistanceEDA_EN.xml
