@@ -58,8 +58,6 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 
 * [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]
 
-[eop-resources.tar.gz](https://github.com/hltfbk/Excitement-Open-Platform/wiki/v1.0.2)
-
 This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. In contrast other libraries and resources with licences that are not compatible with this one have to be downloaded and installed separately from their own web site.  
 
 
