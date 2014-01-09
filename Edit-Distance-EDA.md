@@ -55,7 +55,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
 #### Section: PlatformConfiguration
-What is it: This section refers to the global information of the platform.
+This section refers to the global information of the platform. <tt>activatedEDA</tt> and <tt>activatedLAP</tt> information are basically used by the Runner class (it is in the util package) to call both the needed LAP and the EDA itself. When the EDA is used without the Runner class this information can be useful to see which pipeline has been used or can be used for preprocessing the data set. <tt>language</tt> is instead used by the EDA to set its configuration.
 | Property | Value |
 | :-------------: | :----- |
 | activatedEDA | The common setting for selecting the EDA. The default value here is eu.excitementproject.eop.core.EditDistanceEDA |
@@ -63,6 +63,7 @@ What is it: This section refers to the global information of the platform.
 | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 
 #### Section: EditDistanceEDA
+This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. <tt>trainDir</tt>) and the path of the data set (i.e. <tt>testDir</tt>) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter <tt>measure</tt> is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the trainin pahse of the EDA.
 | Property | Value |
 | :-------------: | :----- |
 | trainDir | The directory containing the training data, as produced by the LAP (in <tt>xmi</tt> format). | 
