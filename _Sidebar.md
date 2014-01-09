@@ -1,3 +1,6 @@
+[eop-resources.tar.gz]: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
+
+
 * [[Home | Home]]
 
 ***
