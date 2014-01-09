@@ -1,3 +1,8 @@
+<!--- global variable ------>
+[eop-resources.tar.gz]: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
+<!--- end global variable -->
+
+
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). The developers work on their local copy of the software and then push their local commit to their own repository on GitHub. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
 In the rest of this section we will see how to get the code and how to commit the contributions (Section [Source Code and Contributions](#Getting_the_source_code_and_committing_the_contributions)), how to get the lexical resources (e.g. WordNet), the configuration files and the trained models needed to run the platform (Section [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files)) whereas using Eclipse IDE to develop the EOP code it is another topic that has been discussed (Section [Using Eclipse IDE with EOP](#Using_Eclipse_IDE_with_EOP)). Finally we report some information about the Code Administration Policy (Section [Code Administration Policy](#Code_Administration_Policy)).
 
