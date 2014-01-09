@@ -1,14 +1,5 @@
 <html>
 <head>
-<script type="text/javascript">
-function new()
-{
-window.open("http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz")
-}
-</script>
+<meta http-equiv="refresh" content="0; url=http://example.com/" />
 </head>
-
-<body onload="new()">
-</body>
-
 </html>
