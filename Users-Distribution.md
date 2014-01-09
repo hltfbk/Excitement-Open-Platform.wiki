@@ -8,7 +8,7 @@ EOP v1.0.2 is now available for download.
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
-where _version_ is the EOP release version to be downloaded, e.g.
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of the EOP release 1.0.2:  
 
 * github.com/hltfbk/Excitement-Open-Platform/archive/v1.0.2.zip 
 
@@ -57,5 +57,11 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created by training the platform on the data sets and the data sets themselves are distributed in a separate archive file that can be downloaded from:
 
 * [[eop-resources-1.0.2.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz]]  
+
+* http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
+
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of the EOP release 1.0.2:  
+
+* http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
 
 This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. Libraries and resources with GPL 3.0 incompatible licenses have to be downloaded and installed separately from their own web sites.  
