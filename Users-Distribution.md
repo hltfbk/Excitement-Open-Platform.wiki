@@ -8,7 +8,7 @@ EOP v1.0.2 is now available for download.
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
-where _version_ is the EOP version to be downloaded, e.g.
+where _version_ is the EOP release version to be downloaded, e.g.
 
 * github.com/hltfbk/Excitement-Open-Platform/archive/v1.0.2.zip 
 
