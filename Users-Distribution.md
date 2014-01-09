@@ -8,8 +8,8 @@ EOP v1.0.2 is now available for download.
 * [[Excitement-Open-Platform-1.0.2.zip | https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.0.2.zip]]  
 * [[Excitement-Open-Platform-1.0.2.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.0.2.tar.gz]]  
 
-* github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
-* github.com/hltfbk/Excitement-Open-Platform/archive/v{version}.tar.gz
+* github.com/hltfbk/Excitement-Open-Platform/archive/v{_VERSION_}.zip
+* github.com/hltfbk/Excitement-Open-Platform/archive/v{_VERSION_}.tar.gz
 
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
