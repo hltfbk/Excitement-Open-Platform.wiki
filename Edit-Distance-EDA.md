@@ -1,5 +1,4 @@
 [Google][] 
-[Google]: http://google.com/ 
 
 
 Edit distance EDA casts textual entailment as the problem of mapping the whole
