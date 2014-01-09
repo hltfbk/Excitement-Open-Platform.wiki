@@ -1,7 +1,4 @@
 ---
-layout: 'article'
-title: 'pippo' 
-version: '1.0'
 docid: 'gfm'
 --- 
 
