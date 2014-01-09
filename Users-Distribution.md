@@ -3,14 +3,14 @@ We provide different distributions for users depending on the fact that they wan
 
 
 ### <a name="Zip Files"></a> Zip File  
-EOP v1.0.2 is now available for download.  
+EOP v1.1.0 is now available for download.  
 
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of the EOP release 1.0.2:  
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of the EOP release 1.1.0:  
 
-* github.com/hltfbk/Excitement-Open-Platform/archive/v1.0.2.zip 
+* github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
@@ -19,8 +19,11 @@ The following procedure lists the steps for cloning the latest release of EOP; i
 ```
 1. mkdir excitement_open_platform-git
 2. cd excitement_open_platform-git
-3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v1.0.2
+3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v{_version_}
 ```
+
+where _version_ is the EOP release version to be downloaded, e.g. 1.1.0
+
 
 
 ### <a name="Getting_the_maven_artifacts"></a> Maven Artifacts
@@ -58,8 +61,8 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 
 * hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of the EOP release 1.0.2:  
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of the EOP release 1.1.0:  
 
-* hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz
+* hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
 
 This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. Libraries and resources with GPL 3.0 incompatible licenses have to be downloaded and installed separately from their own web sites.  
