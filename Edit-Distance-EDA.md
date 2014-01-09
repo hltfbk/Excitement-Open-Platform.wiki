@@ -101,6 +101,10 @@ _basic_ means that only the tokens will be used to compute the edit distance bet
 | wikipedia | path | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used. | 
 
 
+### Section: model
+This section refers to the model. The value of the parameters in the section have been learnt by the EDA automatically during the training phase. They do not have been changed by users. 
+
+
 ### Appendix A: EditDistanceEDA_EN.xml
 
 ```
@@ -140,7 +144,7 @@ a configuration file means allowing other users to replicate the same experiment
     <!-- Platform configuration section; the information in this section is used by the EOPRunner class being
     able to perform both the processing of the data set and running the EDA -->
 	<section name="PlatformConfiguration">
-		<!-- The EDA to be used: [EditDistanceEDA|EditDistancePSOEDA] -->
+		<!-- The EDA to be used: EditDistanceEDA -->
 		<property name="activatedEDA">eu.excitementproject.eop.core.EditDistanceEDA</property>
 		<!-- The language: [EN] -->
 		<property name="language">EN</property>
@@ -285,7 +289,7 @@ a configuration file means allowing other users to replicate the same experiment
     <!-- Platform configuration section; the information in this section is used by the EOPRunner class being
     able to perform both the processing of the data set and running the EDA -->
 	<section name="PlatformConfiguration">
-		<!-- The EDA to be used: [EditDistanceEDA|EditDistancePSOEDA] -->
+		<!-- The EDA to be used: EditDistancePSOEDA -->
 		<property name="activatedEDA">eu.excitementproject.eop.core.EditDistancePSOEDA</property>
 		<!-- The language: [EN] -->
 		<property name="language">EN</property>
