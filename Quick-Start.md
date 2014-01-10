@@ -104,19 +104,16 @@ eop-resources/{version}.tar/eop-resources-{version}.tar.gz
 ```
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
-
 ```
 > cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/
 target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
 * From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
-
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 > tar -xvzf eop-resources-{version}.tar.gz
 ```
-
 It will create the directory eop-resources-{_version_} containing all the needed files.
 
 ***
