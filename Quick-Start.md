@@ -36,22 +36,24 @@ Main steps:
 
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
-* Download the [Excitement-Open-Platform-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-1.0.2.tar.gz) archive file of the code.
+* Download the [Excitement-Open-Platform-{_version_}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{_version_}.tar.gz) archive file of the code.
+
+where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
 
 ```
-> cp Excitement-Open-Platform-1.0.2.tar.gz ~/
+> cp Excitement-Open-Platform-{_version_}.tar.gz ~/
 ```
 
 * Go into your home directory and extract/unpack it, i.e.
 
 ```
 > cd ~/
-> tar -xvzf Excitement-Open-Platform-1.0.2.tar.gz
+> tar -xvzf Excitement-Open-Platform-{_version_}.tar.gz
 ```
 
-It will create the directory **Excitement-Open-Platform-1.0.2** containing the source code.
+It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
 
 
 
@@ -59,10 +61,10 @@ It will create the directory **Excitement-Open-Platform-1.0.2** containing the s
 
 To compile the source code and "assembly" the produced files, directories and the needed dependencies, the maven tool needs to be used:
 
-From your home directory go into the Excitement-Open-Platform-1.0.2 directory, i.e.
+From your home directory go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
 ```
-> cd Excitement-Open-Platform-1.0.2
+> cd Excitement-Open-Platform-{_version_}
 ```
 
 Then, build the EOP code using the maven command, i.e.
@@ -71,7 +73,7 @@ Then, build the EOP code using the maven command, i.e.
 > mvn -Dmaven.test.skip=true package assembly:assembly
 ```
 
-It creates a directory called target directory in Excitement-Open-Platform-1.0.2 containing a zip file (i.e. eop-1.0.2-bin.zip) of the generated binary code.
+It creates a directory called target directory in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
 
 Go into the target directory, i.e.
 
@@ -79,13 +81,13 @@ Go into the target directory, i.e.
 > cd target
 ```
 
-and from this directory unzip the new Zip File created before (eop-1.0.2-bin.zip), i.e.
+and from this directory unzip the new Zip File created before (eop-{_version_}-bin.zip), i.e.
 
 ```
-> unzip eop-1.0.2-bin.zip
+> unzip eop-{_version_}-bin.zip
 ```
 
-It creates a new directory (i.e. EOP-1.0.2) containing the binary files (i.e. jar files) that you have to use to run EOP.
+It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i.e. jar files) that you have to use to run EOP.
 
 
 
@@ -93,23 +95,23 @@ It creates a new directory (i.e. EOP-1.0.2) containing the binary files (i.e. ja
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz) to download the archive file of the resources.
+* Click on this link [eop-resources-{_version_}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{_version_}.tar.gz) to download the archive file of the resources.
 
-* Copy the archive file into the EOP-1.0.2 directory created in the previous point, e.g.
-
-```
-> cp eop-resources-1.0.2.tar.gz 
-~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/eop-resources-1.0.2.tar.gz
-```
-
-* From the EOP-1.0.2 directory where the archive file has been saved, extract/unpack it, i.e.
+* Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
-> tar -xvzf eop-resources-1.0.2.tar.gz
+> cp eop-resources-{_version_}.tar.gz 
+~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/eop-resources-{_version_}.tar.gz
 ```
 
-It will create the directory eop-resources-1.0.2 containing all the needed files.
+* From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
+
+```
+> cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
+> tar -xvzf eop-resources-{_version_}.tar.gz
+```
+
+It will create the directory eop-resources-{_version_} containing all the needed files.
 
 ***
 
@@ -128,19 +130,19 @@ Main steps:
 
 The Demo class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{_version_} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
 and call the Demo class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-1.0.2/configuration-files/EditDistanceEDA_EN.xml -test
+> java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.gui.Demo -config
+./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml -test
 -text "Hubble is a telescope" -hypothesis "Hubble is an instrument"
--output ./eop-resources-1.0.2/results/
+-output ./eop-resources-{_version_}/results/
 ```
 
 where:
@@ -150,10 +152,10 @@ where:
 - **hypothesis** is the hypothesis.
 - **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
 
-The prediction is saved in the results.xml file in the eop-resources-1.0.2/results/ directory and you can take a look at it by the following command:
+The prediction is saved in the results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
 
 ```
-> cat eop-resources-1.0.2/results/results.xml
+> cat eop-resources-{_version_}/results/results.xml
 ```
 
 Below we reported the content of the results.xml file:
@@ -184,19 +186,19 @@ Main steps:
 
 The Demo class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{_version_} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
 and call the Demo class with the needed parameters as reported below:
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-1.0.2/configuration-files/EditDistanceEDA_EN.xml -test
--testFile ./eop-resources-1.0.2/data-set/English_test.xml
--output ./eop-resources-1.0.2/results/
+> java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.gui.Demo -config
+./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml -test
+-testFile ./eop-resources-{_version_}/data-set/English_test.xml
+-output ./eop-resources-{_version_}/results/
 ```
 
 where:
@@ -205,10 +207,10 @@ where:
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (EditDistanceEDA_EN.xml_results.xml) containing the predictions has to be stored. 
 
-The prediction is saved in the EditDistanceEDA_EN.xml_results.xml file in the eop-resources-1.0.2/results/ directory and you can take a look at it by the following command:
+The prediction is saved in the EditDistanceEDA_EN.xml_results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
 
 ```
-> cat eop-resources-1.0.2/results/EditDistanceEDA_EN.xml_results.xml
+> cat eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.xml
 ```
 
 The output file contains the annotated text/hypothesis pairs, e.g.
@@ -246,24 +248,24 @@ The Demo class is an utility class provided with EOP that is able to call both t
 
 #### Training TIE on the training data set
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{_version_} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
 Before training the system, TIE asks to check that the model we want to create doesn't already exist and when it exits we would need to remove it. Supposing that we want to create an existing model called: MaxEntClassificationEDAModel_Base+OpenNLP_EN we first need to remove it, i.e.
 
 ```
-> rm  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/eop-resources-1.0.2/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
+> rm  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/eop-resources-{_version_}/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
 ```
 
 After that we can call Demo class with the needed parameters as reported below:
 
 ```
-java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
--train -trainFile ./eop-resources-1.0.2/data-set/English_dev.xml
+java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.gui.Demo -config
+./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+-train -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
 ```
 
 where:
@@ -271,7 +273,7 @@ where:
 - **train** means that the selected EDA has to be trained on the specified training data set.
 - **trainFile** is the data set of the text/hypothesis pairs that has to be used to train the EDA.
 
-A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-1.0.2/model/ directory.
+A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory.
 
 
 #### Testing the learned model on the test data set
@@ -279,10 +281,10 @@ A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_
 In this phase the model learn in the previous phase is used to annotate the test data set:
 
 ```
-java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
--test -testFile ./eop-resources-1.0.2/data-set/English_test.xml 
--output ./eop-resources-1.0.2/results/                        
+java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.gui.Demo -config
+./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+-test -testFile ./eop-resources-{_version_}/data-set/English_test.xml 
+-output ./eop-resources-{_version_}/results/                        
 ```
 
 where:
@@ -291,10 +293,10 @@ where:
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml) containing the predictions has to be stored. 
 
-The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-1.0.2/results/ directory and you can take a look at it by the following command:
+The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
 
 ```
-> cat eop-resources-1.0.2/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
+> cat eop-resources-{_version_}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
 ```
 
 The output file contains the annotated text/hypothesis pairs, e.g.
@@ -312,7 +314,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for TIE 
 
 ### <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
 
-In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its [[web page | https://github.com/hltfbk/EOP-1.0.2/wiki/BIUTEE]] for more information.
+In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its [[web page | https://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE]] for more information.
 
 ***
 
