@@ -43,18 +43,15 @@ https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 where _**version**_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
-
 ```
 > cp Excitement-Open-Platform-{version}.tar.gz  ~/
 ```
 
 * Go into your home directory and extract/unpack it, i.e.
-
 ```
 > cd ~/
 > tar -xvzf Excitement-Open-Platform-{version}.tar.gz
 ```
-
 It will create the directory Excitement-Open-Platform-{_version_} containing the source code.
 
 
