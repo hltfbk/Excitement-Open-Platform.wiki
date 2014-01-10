@@ -4,12 +4,12 @@ We provide different distributions for users depending on the fact that they wan
 
 ### <a name="Zip Files"></a> Zip File   
 
-* github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
-* github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
+* https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
+* https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
 where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of EOP release 1.1.0:  
 
-* github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
+* https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
