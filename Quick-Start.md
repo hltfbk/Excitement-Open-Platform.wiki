@@ -297,7 +297,7 @@ where:
 The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-{_**version**_}/results/ directory and you can take a look at it by the following command:
 
 ```
-> cat eop-resources-{_**version**_}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
+> cat eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
 ```
 
 The output file contains the annotated text/hypothesis pairs, e.g.
