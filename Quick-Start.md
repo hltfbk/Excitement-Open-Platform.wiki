@@ -1,3 +1,10 @@
+
+```javascript
+for (var i = 0; i < items.length; i++) {
+    console.log(items[i], i); // log them
+}
+```
+
 These quick start guides are intended to provide you with some examples (i.e. use cases) that you can follow to install and use EOP in few minutes. No advanced installation options are discussed here - just the basics that will work for most of the users who want to get started.
 
 The section proposes these use cases:
@@ -36,7 +43,7 @@ Main steps:
 
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
-* Download the tarball file of the Excitement Open Platform, i.e.  
+* Download the tarball file of the Excitement Open Platform, i.e. 
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{_**version**_}.tar.gz  
 where _**version**_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
