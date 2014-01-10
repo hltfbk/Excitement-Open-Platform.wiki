@@ -7,7 +7,7 @@ We provide different distributions for users depending on the fact that they wan
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of the EOP release 1.1.0:  
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of EOP release 1.1.0:  
 
 * github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
 
@@ -60,7 +60,7 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 
 * hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of the EOP release 1.1.0:  
+where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of EOP release 1.1.0:  
 
 * hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
 
