@@ -44,7 +44,7 @@ where _**version**_ refers to the EOP release version you want to install (e.g. 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
 
 ```
-> cp Excitement-Open-Platform-{_*version*_}.tar.gz ~/
+> cp Excitement-Open-Platform-{_**version**_}.tar.gz ~/
 ```
 
 * Go into your home directory and extract/unpack it, i.e.
@@ -54,7 +54,7 @@ where _**version**_ refers to the EOP release version you want to install (e.g. 
 > tar -xvzf Excitement-Open-Platform-{_**version**_}.tar.gz
 ```
 
-It will create the directory Excitement-Open-Platform-{_version_} containing the source code.
+It will create the directory Excitement-Open-Platform-{_**version**_} containing the source code.
 
 
 
