@@ -3,7 +3,7 @@ We provide different distributions for users depending on the fact that they wan
 
 ### <a name="Zip Files"></a> Zip File   
 
-<code
+<code>
 * https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 * https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 </code>
