@@ -53,9 +53,9 @@ The following steps will be firstly described and then followed by the commands 
 
 The following figures depict the main git operations of the reported procedure:
 
-![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg?login=amirhmoin&token=3f53f700b012e91e63a319e4b72f14eb)
+![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg)
 
-![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg?login=amirhmoin&token=c932dc5641e0371fe1d4d45c89229452)
+![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg)
 
 At the end of the procedure the new release should be available from the release branch whereas its generated maven artifacts should be available from the EOP maven repository:
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
