@@ -85,7 +85,7 @@ Go into the target directory, i.e.
 and from this directory unzip the new Zip File created before (eop-{_version_}-bin.zip), i.e.
 
 ```
-> unzip eop-{_**version**_}-bin.zip
+> unzip eop-{version}-bin.zip
 ```
 
 It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i.e. jar files) that you have to use to run EOP.
