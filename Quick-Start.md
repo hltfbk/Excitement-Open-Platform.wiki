@@ -54,7 +54,7 @@ where _**version**_ refers to the EOP release version you want to install (e.g. 
 > tar -xvzf Excitement-Open-Platform-{_version_}.tar.gz
 ```
 
-It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
+It will create the directory Excitement-Open-Platform-{_version_} containing the source code.
 
 
 
