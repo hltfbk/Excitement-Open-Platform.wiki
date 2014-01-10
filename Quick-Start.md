@@ -134,7 +134,7 @@ The Demo class is an utility class provided with EOP that is able to call both t
 Go into the EOP-{_version_} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the Demo class with the needed parameters as reported below, i.e.
