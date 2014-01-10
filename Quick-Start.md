@@ -96,7 +96,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-{_version_}.tar.gz](http&zwnj;://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{_versio_}.tar.gz) to download the archive file of the resources.
+* Follow this link: http&zwnj;://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{_versio_}.tar.gz to download the archive file of the resources.
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
 
@@ -315,7 +315,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for TIE 
 
 ### <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
 
-In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its [[web page | https&zwnj;://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE]] for more information.
+In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page: https&zwnj;://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE for more information.
 
 ***
 
