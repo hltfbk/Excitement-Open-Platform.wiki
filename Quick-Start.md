@@ -36,7 +36,7 @@ Main steps:
 
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
-[Link to Header](#header)
+[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Users-Distribution](#Zip File)
 
 * Download the [Excitement-Open-Platform-{_version_}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{_version_}.tar.gz) archive file of the code.
 
