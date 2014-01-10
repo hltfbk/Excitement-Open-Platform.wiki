@@ -10,7 +10,9 @@ https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
 where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of EOP release 1.1.0:  
 
-* https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
+```
+https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
+```
 
 ### <a name="Cloning_the_code_from_the_GitHub_repository"></a> Cloning the code from the GitHub repository
 
@@ -59,10 +61,14 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Configuration Files, Models and Resources
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created by training the platform on the data sets and the data sets themselves are distributed in a separate archive file that can be downloaded from:
 
-* hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
+```
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
+```
 
 where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of EOP release 1.1.0:  
 
-* hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
+```
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
+```
 
 This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. Libraries and resources with GPL 3.0 incompatible licenses have to be downloaded and installed separately from their own web sites.  
