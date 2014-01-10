@@ -39,7 +39,7 @@ EOP provides different distributions for users. In the running example we will u
 * Download the tarball file of the Excitement Open Platform, i.e.  
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{_version_}.tar.gz
 
-where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
+**where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).**
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
 
