@@ -1,4 +1,4 @@
-<html>
+
 <head>
 <script type="text/javascript">
     <!--
@@ -29,4 +29,3 @@
 <body>
     <h4>Current Time: <span id="time" /></h4>
 </body>
-</html>
