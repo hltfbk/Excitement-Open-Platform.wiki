@@ -5,6 +5,7 @@ Differently to other git workflows, like the centralized workflow, in the adopte
 The developers work on their local copy of the software and then push their local commit to their own repository on GitHub. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
 
 
+
 ### <a name="Code_Administration_Policy"></a> Code Administration Policy
 
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
