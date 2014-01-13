@@ -10,7 +10,7 @@
 
 * __Download__
  * [[Users Distribution | Users Distribution]]
- * [[Developers Distribution | Developers Distribution and Code Contribution Guide]]
+ * [[Developers Distribution | Developers Distribution]]
 
 * __Documentation__
  * [[Quick Start (by use cases) | quick start]]
