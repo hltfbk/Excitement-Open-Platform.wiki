@@ -3,12 +3,14 @@ We provide different distributions for users depending on the fact that they wan
 
 ### <a name="Zip Files"></a>Zip File   
 
+EOP is available as tar.gz and zip archives:
+
 ```
 https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip
 https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 ```
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP zip file of EOP release 1.1.0:  
+where _version_ is the EOP release version to be downloaded. For example this is the link in case release 1.1.0 of EOP is required:  
 
 ```
 https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip 
