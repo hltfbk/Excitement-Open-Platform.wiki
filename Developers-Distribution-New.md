@@ -1,5 +1,3 @@
-### <a name="Getting_the_source_code_and_committing_the_contributions"></a> Source Code and Contributions
-
 The following are the steps that developers have to follow to gives their contribution. A prerequisite for this is to have your GitHub account and local git set up previously.
 
 
