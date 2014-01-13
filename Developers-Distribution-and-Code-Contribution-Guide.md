@@ -42,7 +42,6 @@ If the original repository you forked your project from gets updated, you can ad
 
 
 5. Pushing commits to your remote repository stored on GitHub:
-
 ```
 git push origin master
 ```
