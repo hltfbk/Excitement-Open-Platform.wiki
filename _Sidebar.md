@@ -32,7 +32,7 @@
 * __Development__
  * [[Get Involved | get involved]]
  * [[EOP repository | eop repository]]
- * [[Code Contribution Guide | Developers Distribution and Code Contribution Guide]]
+ * [[Code Contribution Guide | Code Contribution Guide]]
  * [[Code Style | code style]]
  * [[Specifications/Deliverables | Specifications]]
  * [[Making a release | making a release]]
