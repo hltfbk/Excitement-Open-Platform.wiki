@@ -9,42 +9,49 @@ The following are the steps that developers have to follow to gives their contri
 
 
 1. Forking the Excitement Open Platform repository  
-From the EOP web page: https://github.com/hltfbk/Excitement-Open-Platform, click the fork button. It will create a copy (your own copy) of the EOP repository in GitHub
+From the EOP web page: 
+
+```
+https://github.com/hltfbk/Excitement-Open-Platform
+```
+
+click the fork button. It will create a copy (your own copy) of the EOP repository in GitHub.
 
 
 2. Cloning your fork  
 By the following instructions you will make a copy of your fork and download the code on your local computer.
 
-   <ul>
-     <li> mkdir excitement_open_platform-git </li>
-     <li> cd excitement_open_platform-git </li>
-     <li> git clone git@github.com:user_name/Excitement-Open-Platform.git </li>
-   </ul>
+```
+1. mkdir excitement_open_platform-git
+2. cd excitement_open_platform-git
+3. git clone git@github.com:user_name/Excitement-Open-Platform.git
+```
 
-   where user_name is developer's user name on GitHub.
+where user_name is developer's user name on GitHub.
 
 
 3. Configuring remotes  
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 
-   <ul>
-     <li> git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git </li>
-   </ul>
+```
+git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git
+```
 
 
 4. Getting changes and merging  
 If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
 
-   <ul>
-     <li> git fetch upstream (Getting changes from the original repo) </li>
-     <li> git merge upstream/master (Merges changes fetched into your working files) </li>
-   </ul>
+```
+1. git fetch upstream (Getting changes from the original repo)
+2. git merge upstream/master (Merges changes fetched into your working files)
+```
 
 
 5. Pushing commits to your remote repository stored on GitHub:
-   <ul>
-     <li> git push origin master </li>
-   </ul>
+
+```
+git push origin master
+```
 
 
 6. Contributing to the project  
