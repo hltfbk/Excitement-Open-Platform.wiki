@@ -1,4 +1,4 @@
-The following are the steps that developers have to follow to gives their contribution. A prerequisite for this is to have your GitHub account and local git set up previously.
+The following are the steps that developers have to follow to download EOP and contribute to the code. A prerequisite for this is to have your GitHub account and local git set up previously.
 
 
 1. Forking the Excitement Open Platform repository  
