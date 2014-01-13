@@ -33,6 +33,7 @@
  * [[Get Involved | get involved]]
  * [[EOP repository | eop repository]]
  * [[Code Contribution Guide | Code Contribution Guide]]
+ * [[Eclipse IDE | Eclipse IDE]]
  * [[Code Style | code style]]
  * [[Specifications/Deliverables | Specifications]]
  * [[Making a release | making a release]]
