@@ -45,20 +45,19 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 
 
-### <a name="Getting_the_resources_and_the_configuration_files"></a>Configuration Files, Models and Resources
-
-Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be downloaded from:
+### <a name="Getting_the_resources_and_the_configuration_files"></a>Configuration Files, Models and Resources  
+Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created by training the platform on the data sets and the data sets themselves are distributed in a separate archive file. The archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. Libraries and resources with GPL 3.0 incompatible licenses have to be downloaded and installed separately from their own web sites. The file containing the resources can be downloaded from:
 
 ```
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
 eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
 ```
 
-where _version_ is the EOP release version to be downloaded. For example this is the link to download the EOP resources file of EOP release 1.1.0:  
+where _version_ is the EOP release version the resources file is referring to. For example this is the link to download the EOP resources file in case EOP release 1.1.0 is used:  
 
 ```
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
 eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
 ```
 
-This archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. In contrast other libraries and resources with licences that are not compatible with this one have to be downloaded and installed separately from their own web site.  
+A specific EOP distribution should always be used with a correspondent version of the file of the resources. For example if EOP release **1.1.0** is installed, eop-resources-**1.1.0**.tar.gz has to be used with. Using a combination of different version for EOP and the file of the resources could produce errors or unexpected results.
