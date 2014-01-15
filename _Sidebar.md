@@ -36,8 +36,8 @@
  * [[Code Contribution Guide | Code Contribution Guide]]
  * [[Code Style | code style]]
  * [[Eclipse IDE | Eclipse IDE]]
- * [[Specifications/Deliverables | Specifications]]
  * [[Making a release | making a release]]
  * [[Continuous Integration | Continuous Integration]]
  * [[Project Team | Project Team]]
+ * [[Specifications/Deliverables | Specifications]]
 
