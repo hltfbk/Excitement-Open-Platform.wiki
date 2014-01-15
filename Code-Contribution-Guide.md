@@ -8,12 +8,12 @@ The fork is called _origin_ (that it because it is the origin of your local deve
 The developers work on their local copy of the software and then push their local commits to origin to update their own repository on GitHub with the changes. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
 
 
-### Forking the EOP project  
+1. Forking the EOP project  
 
-Forking the project is required to take a copy of the project’s source code for independent development. To do that the first step consists in logging in to your personal Github account and then fork the repository project by clicking the Fork button at the top of the EOP github page (i.e. https://github.com/hltfbk/Excitement-Open-Platform). GitHub creates a public clone of the project in your GitHub account, e.g. https://github.com:user_account/Excitement-Open-Platform.git
+Forking the project is required to take a copy of the project’s source code for independent development. To do that the first step consists in logging in to your personal Github account and then fork the repository project by clicking the Fork button at the top of the EOP github page (i.e. https://github.com/hltfbk/Excitement-Open-Platform). GitHub creates a public clone of the project in your GitHub account.
 
 
-### Cloning your fork
+2. Cloning your fork
 
 After forking the project, you need to clone it. By the following instructions you will make a copy of your fork and download the code on your local computer:
 ```
@@ -25,27 +25,33 @@ After forking the project, you need to clone it. By the following instructions y
 where user_account is developer's user name on GitHub.
 
 
-### Configuring remotes  
+3.  Configuring remotes  
+
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 ```
 git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git
 ```
 
-### Getting changes and merging  
+
+4. Getting changes and merging  
+
 If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
 ```
 1. git fetch upstream (Getting changes from the original repo)
 2. git merge upstream/master (Merges changes fetched into your working files)
 ```
 
-### Pushing commits to your remote repository stored on GitHub:
+
+5. Pushing commits to your remote repository:
+
 ```
 git push origin master
 ```
 
-### Contributing to the project  
-When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
+6. Contributing to the project  
+
+When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
 ### <a name="Getting_the_resources_and_the_configuration_files"></a>Configuration Files, Models and Resources  
