@@ -9,16 +9,15 @@ When the source code in the master branch reaches a stable point and is ready to
 
 
 ## EOP Code Structure
-Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.1.0 sub-modules for example. 
+Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.1.0 sub-modules for example.  
 
-#### Common
-Common module contains type systems and data structures that are needed by all submodules. The sub-module also includes all interface (EOP component and EDA APIs) definitions, too. If a data type (or type definition, like UIMA types), has to be shared by all of EOP submodules, that type must be defined in Common. 
-    - core : Core modules contains EXCITEMENT components (like distance component, scoring component, lexical resources and syntactic resources). This is the natural place to put a reusable component implementation, that supports one of the defined EXCITEMENT component interface.  
-    - lap : LAP (linguistic analysis pipeline) contains various linguistic annotation pipelines and related codes. This is the natural place to put a LAP pipeline code, that supports _LAPAccess_ interface. 
-    - util : this module holds various common utility classes like Runner being able to run an EDA with the needed data preprocessing or EDAScorer used to evaluate the accuracy of EDA themselves.
-    - transformation : the module contains codes that are related to transformation of parse trees by using knowledge resources. For the moment, only used by BIUTEE, but it contains generic enough transformation tools that can be reused by other codes in the future. 
-    - biutee : this module holds codes related to the EDA "BIUTEE". (Each EDA will have its own sub module if it needs more than 5 non-component classes.) 
-    - pom.xml : it is the XML file that contains information about the project and configuration details used by Maven to build the EOP project.
+**Common** module contains type systems and data structures that are needed by all submodules. The sub-module also includes all interface (EOP component and EDA APIs) definitions, too. If a data type (or type definition, like UIMA types), has to be shared by all of EOP submodules, that type must be defined in Common. 
+**core** modules contains EXCITEMENT components (like distance component, scoring component, lexical resources and syntactic resources). This is the natural place to put a reusable component implementation, that supports one of the defined EXCITEMENT component interface.  
+**LAP** (linguistic analysis pipeline) contains various linguistic annotation pipelines and related codes. This is the natural place to put a LAP pipeline code, that supports _LAPAccess_ interface. 
+**util** module holds various common utility classes like Runner being able to run an EDA with the needed data preprocessing or EDAScorer used to evaluate the accuracy of EDA themselves.
+**transformation** module contains codes that are related to transformation of parse trees by using knowledge resources. For the moment, only used by BIUTEE, but it contains generic enough transformation tools that can be reused by other codes in the future. 
+**biutee** module holds codes related to the EDA "BIUTEE". (Each EDA will have its own sub module if it needs more than 5 non-component classes.) 
+**pom.xml** XML file that contains information about the project and configuration details used by Maven to build the EOP project.
 
 You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _LAP_, and _common_ (CLC). 
 
