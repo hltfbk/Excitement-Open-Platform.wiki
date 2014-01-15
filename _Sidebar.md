@@ -31,10 +31,11 @@
 
 * __Development__
  * [[Get Involved | get involved]]
- * [[EOP repository | eop repository]]
+ * [[Repository Structure | Repository Structure]]
+ * [[Code Structure | Code Structure]]
  * [[Code Contribution Guide | Code Contribution Guide]]
- * [[Eclipse IDE | Eclipse IDE]]
  * [[Code Style | code style]]
+ * [[Eclipse IDE | Eclipse IDE]]
  * [[Specifications/Deliverables | Specifications]]
  * [[Making a release | making a release]]
  * [[Continuous Integration | Continuous Integration]]
