@@ -8,7 +8,7 @@ When the source code in the master branch reaches a stable point and is ready to
 
 
 
-## EOP Code Structure
+### EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.1.0 sub-modules for example.  
 
 **Common** module contains type systems and data structures that are needed by all submodules. The sub-module also includes all interface (EOP component and EDA APIs) definitions, too. If a data type (or type definition, like UIMA types), has to be shared by all of EOP submodules, that type must be defined in Common. 
