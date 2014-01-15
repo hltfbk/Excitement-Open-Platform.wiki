@@ -8,7 +8,7 @@ When the source code in the master branch reaches a stable point and is ready to
 
 
 
-### EOP Code Structure
+## EOP Code Structure
 Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.1.0 sub-modules for example. 
 
 * eop
