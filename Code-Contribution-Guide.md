@@ -54,11 +54,14 @@ git push origin master
 When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
-### <a name="Code_Administration_Policy"></a> Code Administration Policy
+
+## <a name="Code_Administration_Policy"></a> Code Administration Policy
 
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
-#### Administrators 
+
+### Administrators 
+
 Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
 
 - Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
@@ -75,7 +78,9 @@ Note that administrators are responsible for the following two issues.
 
 It is recommended that a developer should contact the administrator before starting the actual development of a new code module. By doing so, the appropriateness of the contribution can be checked with the intention and goal of the contribution, even before the actual development. 
 
-#### Project Layout 
+
+### Project Layout 
+
 One project (maven module) for each EDA: As a default, we keep each EDA as independent module that depends on CLC. When the number of classes for a specific EDA is too small (less than 5), we can put it in the core.
 
 #### What kind of code can be part of EXCITEMENT open platform? 
