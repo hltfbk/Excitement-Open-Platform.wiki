@@ -2,7 +2,7 @@ EXCITEMENT Open Platform is released under the terms of [[General Public License
 
 ***
 
-The platform can be configured to use different pipelines to process the data sets (e.g. OpenNLP) and different tools and resources (e.g. WordNet) to annotate the data to be annotated. Pipelines, tools, and resources can have licences that are compatible or not compatible with General Public License (GPL) version 3 according to the tables below:
+The platform can be configured to use different pipelines to process the data sets (e.g. OpenNLP) and different tools and resources (e.g. WordNet) to annotate entailment relations. Pipelines, tools, and resources can have licences that are compatible or not compatible with General Public License (GPL) version 3 according to the tables below:
 
 Lib=library, Resource=additional resources (knowledge resources, parsers, tools, etc.)
 
