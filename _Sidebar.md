@@ -38,6 +38,6 @@
  * [[Eclipse IDE | Eclipse IDE]]
  * [[Making a release | making a release]]
  * [[Continuous Integration | Continuous Integration]]
- * [[Project Team | Project Team]]
  * [[Specifications/Deliverables | Specifications]]
+ * [[Project Team | Project Team]]
 
