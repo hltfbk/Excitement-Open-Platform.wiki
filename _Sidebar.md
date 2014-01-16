@@ -29,10 +29,11 @@
 
 * __Development__
  * [[Get Involved | get involved]]
- * [[Repository Structure | Repository Structure]]
- * [[Code Structure | Code Structure]]
+ * __Overview__
+  * [[Repository Structure | Repository Structure]]
+  * [[Code Structure | Code Structure]]
+  * [[Code Style | code style]]
  * [[Code Contribution Guide | Code Contribution Guide]]
- * [[Code Style | code style]]
  * [[Eclipse IDE | Eclipse IDE]]
  * [[Making a release | making a release]]
  * [[Continuous Integration | Continuous Integration]]
