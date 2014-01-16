@@ -35,18 +35,18 @@ __Development__
  
 ***
 
-[[Repository Structure | Repository Structure]]
-[[Continuous Integration | Continuous Integration]]
-[[Code Structure | Code Structure]]
+* [[Repository Structure | Repository Structure]]
+* [[Continuous Integration | Continuous Integration]]
+* [[Code Structure | Code Structure]]
 
 ***
-[[Code Policy | Code Policy]]
-[[Code Contribution | Code Contribution]]
-[[Code Style | code style]]
+* [[Code Policy | Code Policy]]
+* [[Code Contribution | Code Contribution]]
+* [[Code Style | code style]]
 
 ***
 
-[[Eclipse IDE | Eclipse IDE]]
-[[Making a release | making a release]]
-[[Specifications/Deliverables | Specifications]]
-[[Project Team | Project Team]]
+* [[Eclipse IDE | Eclipse IDE]]
+* [[Making a release | making a release]]
+* [[Specifications/Deliverables | Specifications]]
+* [[Project Team | Project Team]]
