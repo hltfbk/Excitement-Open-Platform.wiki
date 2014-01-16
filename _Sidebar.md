@@ -31,7 +31,7 @@ __Development__
 
 ***
 
-[[Get Involved | get involved]]
+* [[Get Involved | get involved]]
  
 ***
 
