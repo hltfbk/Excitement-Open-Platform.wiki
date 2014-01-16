@@ -34,7 +34,7 @@ One of the most important advantages using Maven is that there is a standard loc
 
 * **target/** directory contains the result of the build (e.g. JAR files).
 
-Multi-modules contain in addition a Project Object Model or POM (i.e. pom.xml) that is the fundamental unit of work in Maven. It is an XML file that contains information about the project and configuration details used by Maven to build the project.
+Multi-modules contain in addition a Project Object Model or POM (i.e. **pom.xml**) that is the fundamental unit of work in Maven. It is an XML file that contains information about the project and configuration details used by Maven to build the project.
 
 
 
