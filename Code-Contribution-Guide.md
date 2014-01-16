@@ -84,7 +84,7 @@ It is recommended that a developer should contact the administrator before start
 One project (maven module) for each EDA: As a default, we keep each EDA as independent module that depends on CLC. When the number of classes for a specific EDA is too small (less than 5), we can put it in the core.
 
 
-### What kind of code can be part of EXCITEMENT open platform? 
+### What kind of code can be part of EOP? 
 
 Excitement Open Platform has a clear goal policy on inclusion of a code in the EOP project space. EOP project will include codes that implement the EXCITEMENT open specification: codes that are directly and indirectly used by components that implements EXCITEMENT specification. This means that generic NLP tools, as long as they are not related/used by a component, should not be included in the platform. 
 Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
