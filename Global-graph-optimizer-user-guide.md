@@ -1,5 +1,3 @@
-Under construction
-
 ##Introduction
 
 Textual entailment is inherently a transitive relation, that is, the rules _'x -> y'_ and _'y -> z'_ imply the rule _'x -> z'_. The transitivity constraint can improve the quality of a given set of weighted entailment rules, by filtering rules which contradict the constraint.
