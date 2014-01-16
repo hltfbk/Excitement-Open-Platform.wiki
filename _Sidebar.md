@@ -29,11 +29,10 @@
 
 __Development__
 
-***
-
 * [[Get Involved | get involved]]  
 * [[Repository Structure | Repository Structure]]
 * [[Continuous Integration | Continuous Integration]]  
+
 * [[Code Structure | Code Structure]]
 * [[Code Policy | Code Policy]]
 * [[Code Contribution | Code Contribution]]
