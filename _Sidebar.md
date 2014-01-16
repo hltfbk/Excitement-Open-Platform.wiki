@@ -29,7 +29,6 @@
 
 * __Development__
  * [[Get Involved | get involved]]
- 
  * __Overview__
    * [[Repository Structure | Repository Structure]]
    * [[Code Structure | Code Structure]]
