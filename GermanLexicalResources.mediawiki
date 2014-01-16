@@ -1,19 +1,71 @@
-This page keeps information about German Lexical Resource modules (that implements LexicalResource interface) within EXCITEMENT open platform. 
+
+This page keeps information about German Lexical Resource modules (that implements <tt>LexicalResource</tt> interface) within EXCITEMENT open platform. 
 
 
 == List of German Lexical Resources ==
-For the moment (release 1.0) there are three lexical resources within CORE of EOP. They are:
-* DewakDistributional: A resource based on distributional similarities observed on DeWac corpus. The resource holds 10k most frequent terms and their inter-similarity, and returns lexical rules based on those similarities.  
-* DerivBase: The resource holds various forms (inter-POSes) of related derivational words, and returns lexical rules based on this resource.  
-* GermaNetWrapper: This is an implementation that interacts with GermaNet to generate lexical rules. Note that GermaNet itself is not provided, and the user has to install it to use. 
+For the moment, there are four lexical resources within CORE of EOP. They are:
+* TransDM: A distributional similarity resource that "translates" an English syntactic vector space into German, and refines the information with monolingual German data. It returns lexical rules based on the assumption that words with similar context are synonymous and thus, also entailing.
+* DewakDistributional: A resource based on distributional similarities observed on deWac corpus. The resource holds 10k most frequent terms and their inter-similarity, and returns lexical rules based on those similarities (basic assumption similar to TransDM).
+* DerivBase: The resource holds groups of derivationally words (e.g., sleepy_adj, sleep_n, sleepless_adj), and returns lexical rules based on the assumption that derivationally related words have a common meaning, and are thus useful for Textual Entailment.
+* GermaNetWrapper: This is an implementation that interacts with GermaNet, the German WordNet. It generates lexical rules for lemma pairs which share a semantic relationship in GermaNet (synonyms, hypernyms, ...). Note that GermaNet itself is not provided, and the user has to install it to use. 
 
+For a sample configuration file which initializes these resources, please see [https://github.com/hltfbk/Excitement-Open-Platform/blob/master/core/src/test/resources/german_resource_test_configuration.xml].
+
+
+== TransDM (core.component.lexicalknowledge.transDm.GermanTransDmResource) ==
+=== Introduction ===
+
+Added in version 1.0.2.
+
+This multilingual resource contains syntax-based distributional information. It is motivated by the 
+fact that available corpora for English are still larger than for other languages, and syntactic analysis 
+is still more reliable. As a result, the creation of high-quality syntax-based distributional resources 
+for other languages is still problematic. 
+
+TransDM addresses this problem by "translating" the standard English syntax-based distributional resource 
+(Baroni and Lenci's Distributional Memory), into German using a simple translation lexicon, and complementing 
+it with co-occurrence information gathered from a German corpus. 
+This combination outperforms monolingual German distributional models while keeping coverage constant.
+
+For each word pair, the maximum similarity of the similarities in the translated and the monolingual German model is chosen. 
+
+Two similarity measures are implemented:
+* cosine (standard vector similarity measure)
+* balapinc (especially suitable for Textual Entailment)
+
+The underlying English corpus is ukWac, the translation lexicon is dict.cc, and the German corpus is sdeWac. 
+The resource contains the 2 million word pairs with the highest similarity values achieved with the method 
+described above. 
+
+GermanTransDmResource is a simple <tt>LexicalResource</tt> and does not support <tt>LexicalResourceWithRelation</tt>.
+
+=== Configurable values ===
+
+GermanTransDmResource has one configurable value, specifying which similarity measure(s) of the resource 
+should be considered. 
+
+{|
+|-
+! Section
+! Property
+! Value
+! Requirement
+
+|-
+| <tt>GermanTransDm</tt>
+| <tt>simMeasure</tt>
+| Specifies, which similarity measure should be used from this <tt>LexicalResource</tt>. Three options are available: <tt>all</tt> (i.e., lemma pairs with both high cosine and balapinc measures are considered), 
+<tt>cosine</tt> (only pairs with high cosine measures are considered), 
+<tt>balapinc</tt> (only pairs with high balapinc measures are considered). The default value is <tt>all</tt>.
+| N/A
+|}
 
 == DewakDistributional (core.component.lexicalknowledge.dewakdistributional.GermanDistSim) ==
 === Introduction ===
 
 This resource implements a German lexical resource based on corpus term distribution. It uses the distance vectors which have been gathered from DeWac, a web corpus for German. The vectors are based on the 10k most frequent words observed in the corpus. Similarity is calculated with five different similarity measures (balAPinc, lin, linOpt, jaccard, dice). Only pairs which achieve a predefined minimum similarity are stored in the resource (for balAPinc: .7, for lin: .6, for linOpt: .6, for jaccard: .8, for dice: .9).
 As a confidence score, the resource returns the distributional similarity score which has been calculated for the lemma-POS pairs. Thus, depending on the measure used, it lies between .6 and 1.0.
-The DEWakDistributional is a simple LexicalResource and does not support LexicalResourceWithRelation.
+The DewakDistributional is a simple <tt>LexicalResource</tt> and does not support <tt>LexicalResourceWithRelation</tt>.
 
 === Configurable values ===
 
@@ -37,12 +89,12 @@ DErivBase = 0.5; EXCITEMENT = 0.75
 DErivBase = 0.33; EXCITEMENT = 0.665  
 etc.
 
-DerivBaseResource is a simple LexicalResource and does not support LexicalResourceWithRelation.
+DerivBaseResource is a simple <tt>LexicalResource</tt> and does not support <tt>LexicalResourceWithRelation</tt>.
 
 
 === Configurable values ===
 
-DerivBaseResource has a two configurable values, indicating if confidence scores for derivationally related lemma pairs in the resource should be used, and in which way.
+DerivBaseResource has two configurable values, indicating if confidence scores for derivationally related lemma pairs in the resource should be used, and in which way.
 
 {|
 |-
@@ -68,18 +120,17 @@ DerivBaseResource has a two configurable values, indicating if confidence scores
 == GermaNetWrapper (core.component.lexicalknowledge.germanet.GermaNetWrapper) ==
 === Introduction ===
 
-This class implements a German Lexical Resource based on GermaNet 7.0, which is the German WordNet. The implementation accesses GermaNet via GermaNet API. The implementation supports both LexicalResource and LexicalResourceWithRelation. 
+This class implements a German Lexical Resource based on GermaNet 7.0, which is the German WordNet. The implementation accesses GermaNet via GermaNet API. The implementation supports both <tt>LexicalResource</tt> and <tt>LexicalResourceWithRelation</tt>. 
 For the relations, it supports both OwnRelationSpecifier (with GermaNetRelation; possible relation types: synonym, hypernym, hyponym, causes, entails) and CanonicalRelationSpecifier (possible relation types: TERuleRelation.Entailment or .Nonentailment).
 For each OwnRelation, a confidence score can be set. They can be set in the configuration. If a configuration is used, but the scores are not defined, the confidences for all relations are all set to 0.0 by default. If no configuration is used, the confidences for all relations are all set to 1.0 by default.
 
 Note 1: The EXCITEMENT project cannot and do not redistribute GermaNet, and the user of this component must get it with a proper license agreement from Tuebingen University. The GermaNet API, however, is provided with the project.
 
-Note 2: In the current version, GermaNet's antonymy relation is not supported. It will be integrated in a later version.
+Note 2: In the current version (1.0.2 and previous), GermaNet's antonymy relation is not supported. It will be integrated in a later version.
 
 === Configurable values ===
 
 The GermaNet resource has a few configurable values. Basically, it needs path to GermaNet data itself, and a set of double values that indicates "confidence" for each own relation when they are treated as "entailment". 
-For an example of a configuration file, please see [https://github.com/hltfbk/Excitement-Open-Platform/blob/master/core/src/test/resources/german_resource_test_configuration.xml].
 
 {|
 |-
@@ -131,4 +182,3 @@ Synonyms are used for both rules RHS - LHS and LHS - RHS.
 | Not integrated yet.
 | 
 |}
-

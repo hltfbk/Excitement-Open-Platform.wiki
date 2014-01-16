@@ -27,15 +27,15 @@
 
 ***
 
-__Development__
-* [[Get Involved | get involved]]  
-* [[Repository Structure | Repository Structure]]
-* [[Continuous Integration | Continuous Integration]]
-* [[Code Structure | Code Structure]]
-* [[Code Policy | Code Policy]]
-* [[Code Contribution | Code Contribution]]
-* [[Code Style | code style]]
-* [[Eclipse IDE | Eclipse IDE]]
-* [[Making a release | making a release]]
-* [[Specifications/Deliverables | Specifications]]
-* [[Project Team | Project Team]]
+* __Development__
+ * [[Get Involved | get involved]]
+ * __Overview__
+   * [[Repository Structure | Repository Structure]]
+   * [[Code Structure | Code Structure]]
+   * [[Code Style | code style]]
+ * [[Code Contribution Guide | Code Contribution Guide]]
+ * [[Eclipse IDE | Eclipse IDE]]
+ * [[Making a release | making a release]]
+ * [[Continuous Integration | Continuous Integration]]
+ * [[Specifications/Deliverables | Specifications]]
+ * [[Project Team | Project Team]]
