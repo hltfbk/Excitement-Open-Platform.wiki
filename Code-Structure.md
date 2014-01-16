@@ -13,7 +13,7 @@ EOP is available as a maven project. One of the most important advantages using 
 * **target/** directory contains the result of the build (e.g. JAR files).
 
 
-### EOP Structure and Maven Submodules
+### EOP as Maven Submodules
 
 EOP has been developed as a Maven multi-modules project that is a particular type of project composed of several other projects known as modules. Each of the module have a typical Maven directory structure like that reported above. When you run a command on the project, it will execute it on all of its children projects. Even better, Maven is able to discover the correct execution order and to detect circular dependencies. The main modules in EOP are:
 
