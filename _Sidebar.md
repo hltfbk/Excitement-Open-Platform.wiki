@@ -28,8 +28,7 @@
 ***
 
 __Development__
-* [[Get Involved | get involved]]
-
+* [[Get Involved | get involved]]  
 * [[Repository Structure | Repository Structure]]
 * [[Continuous Integration | Continuous Integration]]
 * [[Code Structure | Code Structure]]
