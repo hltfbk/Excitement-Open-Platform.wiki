@@ -1,6 +1,6 @@
 # This site is under developing
 
-**Given that developers are finishing to write their pages, some pages have been already completed and that reviewers are about to start reviewing all the documentation we have decided to use these labels to label the pages of the EOP website**:
+**Given that developers are finishing to write their pages, that some pages have been already completed and that reviewers are about to start reviewing all the documentation we have decided to use these labels to label the pages of the EOP website**:
 
 * **under developing** --> a developer is writing it. 
 * **to be reviewed** --> the page is finished. Developers use this mark to allow reviewers to see that they can start checking it.
