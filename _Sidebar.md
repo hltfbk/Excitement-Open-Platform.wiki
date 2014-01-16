@@ -29,7 +29,7 @@
 
 * __Development__
  * [[Get Involved | get involved]]
- * __Overview__
+ * Overview
     * [[Repository Structure | Repository Structure]]
     * [[Code Structure | Code Structure]]
     * [[Code Style | code style]]
