@@ -36,7 +36,8 @@ __Development__
 
 * [[Code Policy | Code Policy]]
 * [[Code Contribution | Code Contribution]]
-* [[Code Style | code style]]  
+* [[Code Style | code style]]
+
 * [[Eclipse IDE | Eclipse IDE]]
 * [[Making a release | making a release]]
 * [[Specifications/Deliverables | Specifications]]
