@@ -8,9 +8,7 @@
 
 * [[Requirements | Hardware Requirements]]
 
-* __Download__
- * [[Users Distribution | Users Distribution]]
- * [[Developers Distribution | Developers Distribution]]
+* [[Download | Users Distribution]]
 
 * __Documentation__
  * [[Quick Start (by use cases) | quick start]]
