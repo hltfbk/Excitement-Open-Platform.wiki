@@ -30,9 +30,9 @@
 * __Development__
  * [[Get Involved | get involved]]
  * __Overview__
-  * [[Repository Structure | Repository Structure]]
-  * [[Code Structure | Code Structure]]
-  * [[Code Style | code style]]
+   * [[Repository Structure | Repository Structure]]
+   * [[Code Structure | Code Structure]]
+   * [[Code Style | code style]]
  * [[Code Contribution Guide | Code Contribution Guide]]
  * [[Eclipse IDE | Eclipse IDE]]
  * [[Making a release | making a release]]
