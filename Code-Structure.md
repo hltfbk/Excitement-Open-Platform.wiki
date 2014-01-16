@@ -9,11 +9,7 @@ EOP has been developed as a Maven multi-modules project that is a particular typ
   * **transformation** module contains codes that are related to transformation of parse trees by using knowledge resources. For the moment, only used by BIUTEE, but it contains generic enough transformation tools that can be reused by other codes in the future.  
   * **biutee** module holds codes related to the EDA "BIUTEE". (Each EDA will have its own sub module if it needs more than 5 non-component classes).  
 
-You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _lap_, and _common_ (CLC). 
-
-
-#### CLC (Core, LAP and Common): the core sub-modules  
-CLC is the heart of EOP. Classes in CLC can be utilized by any code within EOP. 
+You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _lap_, and _common_ (CLC). CLC is the heart of EOP. Classes in CLC can be utilized by any code within EOP. 
 
 - Common: interfaces and common data types
 - Core: Excitement components 
@@ -24,7 +20,7 @@ For a code to be included in CLC, it has to be _general_. This can be further br
 This might sound complicated. But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
 
 
-## Multi-modules Structure
+### Multi-modules Structure
 
 One of the most important advantages using Maven is that there is a standard location structure for all of the files of the project. This means that Maven projects generally have a similar directory layout that makes it easy to find files in a project once one is used to it. Another advantage is that the different tools integrated with Maven knows that structure: for example the Java compiler knows that the source files are in src/main/java and that the resulted files have to be put into target/classes. Basically each of the Maven multi-modules is a single Maven project and share with the others one the same Maven directory layout:
 
