@@ -39,3 +39,12 @@
  * [[Specifications/Deliverables | Specifications]]
  * [[Project Team | Project Team]]
 
+***
+
+* [[Making a release | making a release]]
+
+***
+
+* [[Project Team | Project Team]]
+
+
