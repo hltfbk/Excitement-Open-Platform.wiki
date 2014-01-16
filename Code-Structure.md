@@ -14,7 +14,8 @@ EOP is available as a maven project. One of the most important advantages using 
 
 
 ### EOP Code Structure
-Excitement open platform has various sub projects (sub-modules of Maven). For example, let's see EOP 1.1.0 sub-modules for example.  
+
+EOP has been developed as a multi-modules project that is a particular type of project composed of several other projects known as modules. Each of the module have a typical Maven directory structure like that reported above. When you run a command on the project, it will execute it on all of its children projects. Even better, Maven is able to discover the correct execution order and to detect circular dependencies. The main modules in EOP are:
 
 **common** module contains type systems and data structures that are needed by all submodules. The sub-module also includes all interface (EOP component and EDA APIs) definitions, too. If a data type (or type definition, like UIMA types), has to be shared by all of EOP submodules, that type must be defined in common.  
 **core** modules contains EXCITEMENT components (like distance component, scoring component, lexical resources and syntactic resources). This is the natural place to put a reusable component implementation, that supports one of the defined EXCITEMENT component interface.  
