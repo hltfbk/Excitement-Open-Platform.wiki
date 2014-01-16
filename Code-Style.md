@@ -1,4 +1,4 @@
-# This page is under review
+### [under developing]
 
 This page describes the general coding standard for EXCITEMENT open platform codes. 
 
