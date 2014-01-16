@@ -2,7 +2,7 @@ EOP is available as a maven project. One of the most important advantages using 
 
 **pom.xml** A Project Object Model or POM is the fundamental unit of work in Maven. It is an XML file that contains information about the project and configuration details used by Maven to build the project.
 
-**src** directory contains all of the code and resource files that you will use for developing the project.
+* **src** directory contains all of the code and resource files that you will use for developing the project.
 
 * src/main/ directory contains all of the code and resources needed for building the artifact. 
 * * src/main/java directory contains all of the bundle source code for building the artifact. 
