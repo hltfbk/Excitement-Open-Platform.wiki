@@ -1,13 +1,13 @@
 # This site is under developing
 
-* Each page has been labelled with one of these labels:
+**Each page has been labelled with one of these labels**:
 
-* **under developing** --> a developer is writing it. 
-* **to be reviewed** --> the page is finished and reviewers can start checking it. 
-* **under reviewing** --> reviewers are checking it. In case something is not clear they could ask their authors to make some changes. 
+* **under developing** --> a developer is writing it.
+* **to be reviewed** --> the page is finished and reviewers can start checking it.
+* **under reviewing** --> reviewers are checking it. In case something is not clear they could ask their authors to make some changes.
 * **reviewed** -->  the page has been reviewed and developers should ask reviewers in case they would like to update it. 
- 
-* The pages should be written by using markdown format when possible. 
+
+**The pages should be written by using markdown format when possible. **
 
 ***
 
