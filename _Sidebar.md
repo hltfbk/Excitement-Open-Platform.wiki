@@ -33,7 +33,7 @@
     * [[Repository Structure | Repository Structure]]
     * [[Continuous Integration | Continuous Integration]]
     * [[Code Structure | Code Structure]]
- * [[Code Contribution Guide | Code Contribution Guide]]
+ * __Code Contribution Guide__
     * [[Code Policy | Code Policy]]
     * [[Code Contribution | Code Contribution]]
     * [[Code Style | code style]]
