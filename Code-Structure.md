@@ -26,7 +26,7 @@ EOP has been developed as a Maven multi-modules project that is a particular typ
   * **transformation** module contains codes that are related to transformation of parse trees by using knowledge resources. For the moment, only used by BIUTEE, but it contains generic enough transformation tools that can be reused by other codes in the future.  
   * **biutee** module holds codes related to the EDA "BIUTEE". (Each EDA will have its own sub module if it needs more than 5 non-component classes).  
 
-You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _LAP_, and _common_ (CLC). 
+You can expect additional Maven sub modules as the project grows. In any case, you will always see the "core sub-modules", that are _core_, _lap_, and _common_ (CLC). 
 
 
 #### CLC (Core, LAP and Common): the core sub-modules  
