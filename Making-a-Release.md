@@ -7,7 +7,7 @@ As shown in the picture below, the EOP repository contains three main branches, 
 Making a new release involves these steps:
 
 1. [Creating a New Code Release](#Creating_a_New_Code_Release)
-2. [Creating the Resources Archive File, Models and Configuration Files](#Creating_the_Resources_Archive File_Models_and_Configuration_Files)
+2. [Creating the Resources Archive File](#Creating_the_Resources_Archive File)
 3. [Creating the Documentation Release](#Creating_the_Documentation_Release)
 4. [Release Numbering Policy](#Release_Numbering_Policy)
 
@@ -66,7 +66,7 @@ At the end of the procedure the new release should be available from the release
 Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy).
 
 
-### <a name="Creating_the_Resources_Archive File_Models_and_Configuration_Files"></a>  Creating the Resources Archive File, Models and Configuration Files
+### <a name="Creating_the_Resources_Archive File"></a>  Creating the Resources Archive File
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
