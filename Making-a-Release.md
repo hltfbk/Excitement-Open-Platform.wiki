@@ -78,13 +78,13 @@ However it should be noticed that the archive must contain internal/external lib
 
 ### <a name="Creating_the_Documentation_Release"></a> Creating the Documentation Release
 
-The picture below reports the mechanism that has been adopted to manage the EOP documentation.
+For each new release, after the creation of the code release, the release managers should also upgrade the EOP website. The EOP website consists of 1+N different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. the project description). Here for static information we mean something that we think doesn't change frequently. It is build by the GitHub Automatic Page Generator and is shared among the different N EOP releases. The other N web sites (i.e. https://github.com/hltfbk/EOP-1.0.2/wiki), a web site for each of the N releases, contain instead the documentation that belongs to the specific releases. They are created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. The picture below reports such a structure:
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/eop_documentation_repository.jpg)
 
-**EOP web site (a):** We used the Automatic Page Generator available in GitHub to quickly create the EOP web site. This web site should contain general information about the EOP platform that is common to all the releases and that doesn’t change frequently (e.g. the link to the excitement project and to the EOP demo) whereas it definitely contains the links to the EOP GitHub repository, the last EOP release and the previous ones.  The EOP web site is available at: http://hltfbk.github.io/Excitement-Open-Platform/. 
+**EOP web site (a):** We used the Automatic Page Generator available in GitHub to quickly create the EOP web site. This web site should contain general information about the EOP platform that is common to all the releases and that doesn’t change frequently (e.g. the link to the excitement project and to the EOP demo) whereas it definitely contains the links to the EOP GitHub repository, the last EOP release and the previous ones. The EOP web site is available at: http://hltfbk.github.io/Excitement-Open-Platform/. 
 
-The following step were done to create this site. Please note that these steps do not need to be done again when a new release of the code has to be produced given that the EOP web site is shared among the different releases. We reported these steps to document the procedure only.
+The following step were done to create this site. Please note that these steps do not need to be done each time a new release is created. That is because the EOP web site is shared among the different releases. We reported the procedure to create it to document the adopted procedure only.
 
 * Go to the repository's settings page Page Generator Button
 * Click the Automatic Page Generator button
@@ -104,7 +104,7 @@ The following step were done to create this site. Please note that these steps d
 **EOP release repository (c):** Each of the EOP releases is stored in a GitHub repository (i.e. a repository for each of the releases). Each repository contains the wiki pages of the documentation of that release as well as a link to the code of the release that is stored in the EOP GitHub central repository (b). The wiki pages are both readable and writable whereas no code is stored in the repository (i.e. only a link to the code).
 
 
-### How to prepare the documentation of a new release
+### The procedure
 
 A release of EOP consists of its code as well as its documentation. The wiki pages in the EOP GitHub central repository contain the documentation that has to be copied into the repository of the new release; after that the wiki pages in the EOP GitHub central repository are used to store the documentation of the next release (e.g. v1.1.1). These are the main steps to create the documentation of a new release:
 
