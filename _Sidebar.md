@@ -35,7 +35,7 @@ __Development__
 * [[Code Structure | Code Structure]]
 * [[Code Style | code style]]
 * [[Code Contribution Guide | Code Contribution Guide]]
+* [[Specifications/Deliverables | Specifications]]
 * [[Eclipse IDE | Eclipse IDE]]
 * [[Making a release | making a release]]
-* [[Specifications/Deliverables | Specifications]]
 * [[Project Team | Project Team]]
