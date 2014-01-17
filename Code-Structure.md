@@ -3,9 +3,13 @@
 EOP has been developed as a Maven multi-modules project whereas the modules share the same Maven standard location structure making it easier to find files in a project once one is used to such a structure.
 
 ### Contents:
-EOP layaout
-Submodules layout
 
+1. [EOP main modules](#EOP_main_modules)
+2. [Modules Layout](#modules_layout)
+
+
+
+## 1. <a name="EOP_main_modules"></a>EOP Main Modules
 
 EOP has been developed as a Maven multi-modules project that is a particular type of project composed of several other projects known as modules. When you run a command on the project, it will execute it on all of its children projects. Even better, Maven is able to discover the correct execution order and to detect circular dependencies. The main modules in EOP are:
 
@@ -29,7 +33,7 @@ For a code to be included in CLC, it has to be _general_. This can be further br
 This might sound complicated. But practically, this means that you should consult one of the Administrators about appropriateness of your "new component" before you try to develop something for CLC modules. Essentially, the administrators have final say on including something on CLC or not. 
 
 
-### Multi-modules Structure
+## 2. <a name="Modules_Layout"></a>Modules Layout
 
 One of the most important advantages using Maven is that there is a standard location structure for all of the files of the project. This means that Maven projects generally have a similar directory layout that makes it easy to find files in a project once one is used to it. Another advantage is that the different tools integrated with Maven knows that structure: for example the Java compiler knows that the source files are in src/main/java and that the resulted files have to be put into target/classes. Basically each of the Maven multi-modules in EOP (e.g. lap, core) is a single Maven project and share with the other ones the same Maven directory structure:
 
