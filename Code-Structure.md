@@ -4,7 +4,7 @@ EOP has been developed as a Maven multi-modules project whereas the modules shar
 
 ### Contents:
 
-1. [EOP main modules](#EOP_main_modules)
+1. [EOP main Modules](#EOP_main_modules)
 2. [Modules Layout](#modules_layout)
 
 
