@@ -23,8 +23,6 @@ Questions about EOP should be directed to the EOP mailing list.
 [[Appendix B: Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
 Appendix C: Create your own knowledge resources [Distributional similarity](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Distributional-similarity), [Wikipedia lexical miner](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Wikipedia-lexical-miner)
 
-***
-
 
 
 ## 1. <a name="Basic Installation"></a>Basic Installation
