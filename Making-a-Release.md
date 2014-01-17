@@ -163,36 +163,7 @@ Using Wiki for Open Source Software (OSS) development is still controversial. Al
 
 
 
-
-# OLD PART
-
-
-For each new release, after following the above mentioned procedure, the release managers should also upgrade the EOP website. The EOP website consists of two different web sites. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. Contact). Here for static information we mean something that we think doesn't change frequently. It is built by the maven site plugin. The second web site (i.e. https://github.com/hltfbk/Excitement-Open-Platform/wiki/) contains instead what we think we need to change frequently. It is created by the GitHub wikis new editor and it reachable by a link from the entry point web site as well as the EOP code repository. In the next future we are taking into consideration the possibility to use the second web site only that will contain all the needed information but for the time being as said above it consists of two different web sites.
-
-
-#### Updating the maven web site
-
-To this aim, after updating the links in the src/site/site.xml file from the previous release number to the new release number and committing the file to the master and release branches, they should:
-
-1. Switch to the release branch: "git checkout release".
-
-2. Run "mvn clean", then "mvn package assembly:assembly", and finally "mvn site:site" to generate the website for the new release.
-
-3. Copy the content of the target/site directory into a backup directory, then switch the branch to gh-pages (via "git checkout gh-pages") and put the content of the backup folder there in the gh-pages branch. This branch should always store the content of the EOP website which is hosted on Github.
-
-4. Finally, push it: "git add .", then "git commit -m 'The EOP website upgraded for the new release'", and then "git push origin gh-pages"
-
-
-#### Updating the GitHub Wiki web site
-
-Differently to the previous case editing the GitHub Wiki pages does not need to use git. In fact GitHub uses the GitHub wikis new editor to manage the wiki pages that is available from the GitHub web interface. An exception to that is when one wants to add new images because GitHub does not allow you to directly upload images in case you would like to insert them in a Wiki page; the next section explain how to do that by git commands.
-
-
-
-
-
-
-### <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
+## <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
 
 _(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
 
