@@ -66,9 +66,14 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
-@TODO 
 
-The new editor has the capability to support every markup language that GitHub Wikis support. If you're a fan of Markdown, Textile, pod or RDoc, the function bar buttons (e.g. bold, italic, underline, etc.) will now work. We've even written brand new inline help for many of GitHub Wiki's supported markup languages.
+To write the documentation the new GitHub wiki editor has to be used. The main features are:
+
+* **Functional support for most popular markup languages**. The new editor has the capability to support every markup language that GitHub Wikis support. If you're a fan of Markdown, Textile, pod or RDoc, the function bar buttons (e.g. bold, italic, underline, etc.) will now work.
+
+* **Full-page preview**. Previews open in a new window or tab on a real Wiki page, giving you the ability to really see your changes as they would appear to a reader.
+
+* **Revert capabilities**. Before this release, the only way to solve the problem was to revert to an older version of a Wiki page was via the git command-line or manually editing the change via the web-based editor. Revert capabilities have now been added to the web interface. Want to change back to a version before a dumb edit you've made? Don't worry about opening a terminal window -- you can now fix it by selecting a commit and reverting all changes in the time range.
 
 
 ### Wiki policy
