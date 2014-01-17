@@ -2,8 +2,14 @@
 
 Two are the most important aspects when one wants to contribute to the EOP code. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation typo fix to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and the person in the EOP team that can follow that work.
 
+Contents:
 
-## Working with the EOP repository    
+1. [Working with the EOP Repository](#working_with_the_eop_repository)
+1. [Contributing to the Documentation](#contributing_to_the_documentation)
+1. [Administration Policy](#administration_policy)
+
+
+## <a name="Working_with_the_EOP_repository"></a> Working with the EOP repository  
 
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). 
 
@@ -59,8 +65,11 @@ git push origin master
 When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
+## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
+@TODO 
 
-## Code Administration Policy
+
+## <a name="administration_policy"></a> Administration Policy 
 
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
