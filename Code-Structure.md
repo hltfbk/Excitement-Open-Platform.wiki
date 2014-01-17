@@ -24,7 +24,7 @@ This might sound complicated. But practically, this means that you should consul
 
 ### Multi-modules Structure
 
-One of the most important advantages using Maven is that there is a standard location structure for all of the files of the project. This means that Maven projects generally have a similar directory layout that makes it easy to find files in a project once one is used to it. Another advantage is that the different tools integrated with Maven knows that structure: for example the Java compiler knows that the source files are in src/main/java and that the resulted files have to be put into target/classes. Basically each of the Maven multi-modules in EOP is a single Maven project and share with the other one the same Maven directory structure:
+One of the most important advantages using Maven is that there is a standard location structure for all of the files of the project. This means that Maven projects generally have a similar directory layout that makes it easy to find files in a project once one is used to it. Another advantage is that the different tools integrated with Maven knows that structure: for example the Java compiler knows that the source files are in src/main/java and that the resulted files have to be put into target/classes. Basically each of the Maven multi-modules in EOP is a single Maven project and share with the other ones the same Maven directory structure:
 
 * **src/** directory contains all of the code and resource files that you will use for developing the project.
   * **src/main/** directory contains all of the code and resources needed for building the artifact.
