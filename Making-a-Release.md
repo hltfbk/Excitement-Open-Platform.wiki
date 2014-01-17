@@ -77,14 +77,50 @@ However it should be noticed that the archive must contain internal/external lib
 
 ### <a name="How_to_create_the_documentation_of_the_new_release"></a> Creating the documentation of the new release
 
+#### EOP web site (a)
+
+We used the Automatic Page Generator available in GitHub to quickly create the EOP web site. This web site should contain general information about the EOP platform that is common to all the releases and that doesn’t change frequently (e.g. the link to the excitement project and to the EOP demo) whereas it definitely contains the links to the EOP GitHub repository, the last EOP release and the previous ones.  The EOP web site is available at: http://hltfbk.github.io/Excitement-Open-Platform/. 
+
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/eop_documentation_repository.jpg)
 
+These are the steps we followed to create the web site:
+
+* Go to the repository's settings page Page Generator Button
+* Click the Automatic Page Generator button
+* Author your content in the Markdown editor
+* Click the Continue To Layouts button
+* Preview your content in our themes
+* Publish button
+* When you find a theme that you like, click Publish 
+
+The web site has label _a_ in the figure above.
+
+#### EOP GitHub repository (b)
+
+The EOP repository (i.e. https://github.com/hltfbk/Excitement-Open-Platform) is the GitHub repository containing:
+
+* the code under developing; it is in the master branch.
+* the releases; they are in the release branch.
+* the EOP web site; it is in the gh-pages branch.
+* the wiki pages documentation of the NEXT release.
 
 
+#### EOP release repository (c)
+
+Each of the EOP releases is stored in a GitHub repository (i.e. a repository for each of the releases). Each repository contains the wiki pages of the documentation of that release as well as a link to the code of the release that is stored in the EOP GitHub central repository (b). The wiki pages are both readable and writable whereas no code is stored in the repository (i.e. only a link to the code).
 
 
+#### How to prepare the documentation of a new release
+
+As soon as a new release of the code is build (e.g. v1.0.2) one also needs to produce its documentation. The wiki pages in the EOP GitHub central repository contain the documentation that has to be copied into the repository of the new release; after that the wiki pages in the EOP GitHub central repository can be used to store the documentation of the next release (e.g. v1.0.3). These are the main steps to create the documentation of a new release:
+
+Create a new project in GitHub (e.g. https://github.com/hltfbk/EOPv1.0.2) to store the documentation of the new release (e.g. v1.0.2).
+Clone the wiki pages that are in the EOP GitHub central repository and copy them into the new repository (e.g. https://github.com/hltfbk/EOPv1.0.2). Add a link to the code of this release that is in the EOP GitHub central repository.
+Update the html pages of the EOP web site that are in the site directory in the EOP code to include a link to the repository of the new release. Use the maven site plugin to update the web pages in the gh-pages. GitHub will read the content of this branch to update the EOP web site automatically.
 
 
+create a GitHub repository for the release v1.0.2 and copy its documentation from the EOP GitHub central repositories into the new repository. Add a link to its code.
+update the EOP web site to eliminate the most of its links to the wiki pages in the EOP GitHub central repositories (e.g. Beginner’s doc, Expert’s doc, Developer’s documentation) and check if a link to the EOP GitHub central repositories and to the repository of the last release (v1.0.2) exists.
 
 
 # OLD PART
