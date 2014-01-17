@@ -66,7 +66,7 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
-
+@TODO
 To write the documentation the new GitHub wiki editor has to be used. The main features are:
 
 * **Functional support for most popular markup languages**. The new editor has the capability to support every markup language that GitHub Wikis support. If you're a fan of Markdown, Textile, pod or RDoc, the function bar buttons (e.g. bold, italic, underline, etc.) will now work.
