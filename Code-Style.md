@@ -57,7 +57,7 @@ This page describes the general coding standard for EXCITEMENT open platform cod
 
 
 
-## 3. <a name="Naming Conventions"></a>Naming Conventions
+## 3. <a name="Naming_Conventions"></a>Naming Conventions
 
 * Package names should be in lower case letters only. Even a multi-word name should not include any upper-case letter.
 * Class names must start with an upper case letter.
@@ -67,7 +67,7 @@ This page describes the general coding standard for EXCITEMENT open platform cod
 
 
 
-## 4. <a name=" Writing_Good_Code"></a> Writing Good Code
+## 4. <a name="Writing_Good_Code"></a>Writing Good Code
 
 * Local variables should be declared in the inner-most possible block. Don't declare local variables in advance, but ad-hoc. This convention helps eliminating some hard-to-observe bugs.
    1.Nevertheless, for the sake of saving many calls to a costly constructor, it may be wise to declared a local variable out of its minimal scope. 
