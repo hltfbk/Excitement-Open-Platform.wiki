@@ -75,6 +75,10 @@ To write the documentation the new GitHub wiki editor has to be used. The main f
 
 * **Revert capabilities**. Before this release, the only way to solve the problem was to revert to an older version of a Wiki page was via the git command-line or manually editing the change via the web-based editor. Revert capabilities have now been added to the web interface. Want to change back to a version before a dumb edit you've made? Don't worry about opening a terminal window -- you can now fix it by selecting a commit and reverting all changes in the time range.
 
+![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
+
+![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
+
 
 ### Wiki policy
 
