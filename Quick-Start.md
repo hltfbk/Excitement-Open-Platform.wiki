@@ -2,7 +2,7 @@
 
 These quick start guides are intended to provide you with some examples (i.e. use cases) that you can follow to install and use EOP in few minutes. No advanced installation options are discussed here - just the basics that will work for most of the users who want to get started.
 
-The section proposes these use cases:
+### Contents:
 
 - [Downloading and Installing EOP](#Downloading_and_Installing_EOP) [d:2, t:2]
 - [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
