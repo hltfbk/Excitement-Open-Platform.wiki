@@ -5,8 +5,8 @@ Two are the most important aspects when one wants to contribute to the EOP code.
 ### Contents:
 
 1. [Working with the EOP Repository](#working_with_the_eop_repository)
-1. [Contributing to the Documentation](#contributing_to_the_documentation)
-1. [Administration Policy](#administration_policy)
+2. [Contributing to the Documentation](#contributing_to_the_documentation)
+3. [Administration Policy](#administration_policy)
 
 
 ## <a name="Working_with_the_EOP_repository"></a> Working with the EOP repository  
