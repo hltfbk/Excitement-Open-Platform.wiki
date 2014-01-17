@@ -1,6 +1,6 @@
 ### [under developing]
 
-EOP has been developed as a Maven multi-modules project whereas the modules share the same Maven standard location structure making it easier to find files in a project once one is used to such a structure.
+EOP has been developed as a Maven multi-modules project whereas all the modules share the same Maven standard location structure making it easier to find files in a project once one is used to such a structure.
 
 ### Contents:
 
