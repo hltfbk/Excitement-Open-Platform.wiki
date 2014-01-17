@@ -9,7 +9,7 @@ To use the platform the following software is supposed to be already installed:
 
 * [[Java Development Kit (JDK) 1.7 | http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (Please note that JDK 1.6 might not work).
 * [[Apache Maven 3.0.x | http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz]] (Please note that Apache Maven 2.x might not work).
-* [[git | http://git-scm.com/]] (That is for developers only).
+* [[git | http://git-scm.com/]] (That is for developers only or for those users who wants to work with the source code hosted on GitHub.).
 
 
 ## Supported Operative Systems ##
