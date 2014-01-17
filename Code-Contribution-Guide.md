@@ -18,7 +18,7 @@ The developers work on their local copy of the software and then push their loca
 Forking the project is required to take a copy of the project’s source code for independent development. To do that the first step consists in logging in to your personal Github account and then fork the repository project by clicking the Fork button at the top of the EOP github page (i.e. https://github.com/hltfbk/Excitement-Open-Platform). GitHub creates a public clone of the project in your GitHub account.
 
 
-### Cloning your fork
+#### Cloning your fork
 
 After forking the project, you need to clone it. By the following instructions you will make a copy of your fork and download the code on your local computer:
 ```
@@ -30,7 +30,7 @@ After forking the project, you need to clone it. By the following instructions y
 where user_account is developer's user name on GitHub.
 
 
-### Configuring remotes  
+#### Configuring remotes  
 
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 ```
@@ -38,7 +38,7 @@ git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git
 ```
 
 
-### Getting changes and merging  
+#### Getting changes and merging  
 
 If the original repository you forked your project from gets updated, you can add updates to your fork by the following code:
 ```
@@ -47,25 +47,25 @@ If the original repository you forked your project from gets updated, you can ad
 ```
 
 
-### Pushing commits to your remote repository:
+#### Pushing commits to your remote repository:
 
 ```
 git push origin master
 ```
 
 
-### Contributing to the project  
+#### Contributing to the project  
 
 When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
 
-## Code Administration Policy
+### Code Administration Policy
 
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
 
-### Administrators 
+#### Administrators 
 
 Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
 
@@ -84,18 +84,18 @@ Note that administrators are responsible for the following two issues.
 It is recommended that a developer should contact the administrator before starting the actual development of a new code module. By doing so, the appropriateness of the contribution can be checked with the intention and goal of the contribution, even before the actual development. 
 
 
-### Project Layout 
+#### Project Layout 
 
 One project (maven module) for each EDA: As a default, we keep each EDA as independent module that depends on CLC. When the number of classes for a specific EDA is too small (less than 5), we can put it in the core.
 
 
-### What kind of code can be part of EOP? 
+#### What kind of code can be part of EOP? 
 
 Excitement Open Platform has a clear goal policy on inclusion of a code in the EOP project space. EOP project will include codes that implement the EXCITEMENT open specification: codes that are directly and indirectly used by components that implements EXCITEMENT specification. This means that generic NLP tools, as long as they are not related/used by a component, should not be included in the platform. 
 Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
 
 
-### Improving existing codes: To whom should I discuss?  
+#### Improving existing codes: To whom should I discuss?  
 
 - If you are improving something in CLC: coordinate this with one of the administrator. If the issue is not simple, the administrator will discuss the issue with other administrators, to make a concrete decision. 
 - If you are improving something not in CLC, but in a module provided by EOP code base: you have to discuss this with the module owner. Each of the module has one or more owners, basically noted in the JavaDoc. Module owners can decline your propose. If module owner is unclear, simply contact one of the administrators. 
@@ -103,7 +103,7 @@ Practically, consult one of the Administrators and ask him/her about adding a mo
 In both cases, contacting an administrator as soon as possible and declare your intention and goal is a sound idea. This will make things much clearer for your contribution to be included in EOP. 
 
 
-### Issue of License 
+#### Issue of License 
 
 - Note that the Excitement Open Platform has "dual license" policy. Its main license is GPL v3, but all EOP contributions (codes that are stored in EXCITEMENT GitHub) can be released as LGPL. This dual license policy is to support industrial use cases where EOP has to be used with proprietary licensed code modules. 
 - Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
