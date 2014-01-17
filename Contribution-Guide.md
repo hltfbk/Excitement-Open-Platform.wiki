@@ -4,12 +4,12 @@ Two are the most important aspects when one wants to contribute to the EOP devel
 
 ### Contents:
 
-1. [Working with the EOP Repository](#working_with_the_eop_repository)
+1. [Cloning/Pushing the code](#Cloning/Pushing the code)
 2. [Contributing to the Documentation](#contributing_to_the_documentation) [TODO]
 3. [Administration Policy](#administration_policy)
 
 
-## <a name="Working_with_the_EOP_repository"></a> Working with the EOP repository  
+## <a name="Cloning/Pushing the code"></a> Cloning/Pushing the code
 
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). 
 
