@@ -1,8 +1,3 @@
-<div style="background-color:orange;text-align:center">
-<p>Navigation section</p>
-</div>
-
-
 * [[Home | Home]]
 
 ***
