@@ -2,7 +2,9 @@
 
 This page describes the general coding standard for EXCITEMENT open platform codes. 
 
-## Documentation
+
+### Documentation
+
 * Every class / interface / enum should include a main comment in its beginning, describing:
    1. the purpose of the class
    2. its contents
@@ -20,7 +22,7 @@ This page describes the general coding standard for EXCITEMENT open platform cod
 * The best practice is writing in such a way that a programmer that will read your code will be able to understand it, without additional explanations.
 
 
-## Error Handling
+### Error Handling
 
 * Make sure you're familiar with the concept of Checked Exceptions in Java [[http://en.wikibooks.org/wiki/Java_Programming/Checked_Exceptions|http://en.wikibooks.org/wiki/Java_Programming/Checked_Exceptions]]
 
@@ -44,7 +46,8 @@ This page describes the general coding standard for EXCITEMENT open platform cod
    1. Catch them, and throw a new exception that wraps the original ones.
    2. Let them be thrown up in the call-stack.
 
-## Naming Conventions
+
+### Naming Conventions
 
 * Package names should be in lower case letters only. Even a multi-word name should not include any upper-case letter.
 * Class names must start with an upper case letter.
@@ -52,7 +55,8 @@ This page describes the general coding standard for EXCITEMENT open platform cod
 * Constant names must include upper-case letters only, No lower case letters are allowed in constant names. The underscore (_) character can be used to separate words in constant names. 
 * Use meaningful names for everything.
 
-## Writing Good Code
+
+### Writing Good Code
 
 * Local variables should be declared in the inner-most possible block. Don't declare local variables in advance, but ad-hoc. This convention helps eliminating some hard-to-observe bugs.
    1.Nevertheless, for the sake of saving many calls to a costly constructor, it may be wise to declared a local variable out of its minimal scope. 
@@ -86,7 +90,8 @@ Put all the constants together at the beginning of the class, and make them "fin
    3. Write clear and simple interfaces for any module. A simple interface consists of a relatively small set of functions, that take very few parameters. UNIX system calls are a very good example of a very small set of function (about 100 functions), each takes very few parameters (1 or 2. Only one function takes 3 parameters). That set supplies all of the required functionality that an OS should supply.
    4. A module should not be aware of any module that is not logically connected to it. In other words: If a module X is not necessary for the definition of another module Y, than Y should not refer to X in any way.
 
-# Code annotations
+
+### Code annotations
 
 * EXCITEMENT platform will adopt some Java code annotations, starting with the followings.
    1. @LanguageDependent: Every class that is language dependent (e.g. only for English, only for Spanish, etc) should be annotated by @LanguageDependent.
