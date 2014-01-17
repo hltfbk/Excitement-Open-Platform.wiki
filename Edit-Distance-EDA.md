@@ -14,7 +14,7 @@ Given a certain configuration, the Edit Distance EDA can be trained over a speci
 As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations. In the rest of the section we will see what the available Edit Distance EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
 
 
-### Available Edit Distance EDAs
+## Available Edit Distance EDAs
 
 Two different types of Edit Distance EDA are available with the current release of the software: 
 
