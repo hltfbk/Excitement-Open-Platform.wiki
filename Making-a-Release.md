@@ -12,7 +12,7 @@ Making a new release involves these steps:
 4. [Release Numbering Policy](#Release_Numbering_Policy)
 
 
-## <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
+## 1. <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
 
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4.fbk.eu:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
@@ -66,7 +66,7 @@ At the end of the procedure the new release should be available from the release
 Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy).
 
 
-## <a name="Creating_the_Resources_Archive File"></a>  Creating the Resources Archive File
+## 2. <a name="Creating_the_Resources_Archive File"></a>  Creating the Resources Archive File
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
@@ -76,7 +76,7 @@ However it should be noticed that the archive must contain internal/external lib
 
 
 
-## <a name="Creating_the_Documentation_Release"></a> Creating the Documentation Release
+## 3. <a name="Creating_the_Documentation_Release"></a> Creating the Documentation Release
 
 For each new release, after the creation of the code release, the release managers should also upgrade the EOP website. The EOP website consists of 1+_N_ different web sites with _N_ depending of the releases number. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. the project description). Here for static information we mean something that we think doesn't change frequently. It is build by the GitHub Automatic Page Generator and is shared among the different _N_ EOP releases. The other _N_ web sites (i.e. https://github.com/hltfbk/EOP-1.0.2/wiki), a web site for each of the _N_ releases, contain instead the documentation that belongs to the specific releases. They are created by the GitHub wikis new editor and they are reachable by a link from the entry point web site. The picture below reports such a structure and the mechanism we used to manage it:
 
@@ -167,7 +167,7 @@ Using Wiki for Open Source Software (OSS) development is still controversial. Al
 
 
 
-## <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
+## 4. <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
 
 _(K. Fogel, Producing Open Source Software: How to Run a Successful Free Software Project, 2011)_
 
