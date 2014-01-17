@@ -20,7 +20,7 @@ For each of the proposed use cases you can see (on their right) the level of dif
 
 
 
-### <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
+## <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
 
 Goal: downloading and installing EOP by using the .tar.gz (gzip) archive file of its distribution.
 
@@ -34,7 +34,7 @@ Main steps:
 
 
 
-####  <a name="Downloading_the_EOP_source_code"></a>Downloading the .tar.gz (gzip) archive file
+###  <a name="Downloading_the_EOP_source_code"></a>Downloading the .tar.gz (gzip) archive file
 
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
@@ -58,7 +58,7 @@ It will create the directory Excitement-Open-Platform-{_version_} containing the
 
 
 
-#### Building the EOP code
+### Building the EOP code
 
 To compile the source code and "assembly" the produced files, directories and the needed dependencies, the maven tool needs to be used:
 
@@ -92,7 +92,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 
 
 
-#### Downloading and installing the file of the resources
+### Downloading and installing the file of the resources
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
@@ -119,7 +119,7 @@ It will create the directory eop-resources-{_version_} containing all the needed
 
 
 
-### <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
+## <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
 
 Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
@@ -175,7 +175,7 @@ The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for
 
 
 
-### <a name="Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model
+## <a name="Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model
 
 Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating the English RTE-3 data set containing multiple text/hypothesis pairs (i.e. for each of the pairs in the data set we want to know if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
@@ -229,7 +229,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for Edit
 
 
 
-### <a name="Creating_and_testing_a_new_model"></a>Creating and testing a new model
+## <a name="Creating_and_testing_a_new_model"></a>Creating and testing a new model
 
 Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using TIE EDA to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
 
@@ -248,7 +248,7 @@ The Demo class is an utility class provided with EOP that is able to call both t
 
 
 
-#### Training TIE on the training data set
+### Training TIE on the training data set
 
 Go into the EOP-{_version_} directory, i.e.
 
@@ -278,7 +278,7 @@ where:
 A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_**version**_}/model/ directory.
 
 
-#### Testing the learned model on the test data set
+### Testing the learned model on the test data set
 
 In this phase the model learn in the previous phase is used to annotate the test data set:
 
@@ -314,7 +314,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for TIE 
 ***
 
 
-### <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
+## <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
 
 In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:
 ```
