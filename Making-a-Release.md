@@ -4,7 +4,8 @@ As shown in the picture below, the EOP repository contains three main branches, 
 
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/releases.jpg)
 
-Making a new release involves these steps:
+
+### Contents:
 
 1. [Creating a New Code Release](#Creating_a_New_Code_Release)
 2. [Creating the Resources Archive File](#Creating_the_Resources_Archive File)
