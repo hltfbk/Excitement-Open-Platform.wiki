@@ -122,14 +122,18 @@ TO BE DONE: list of the command we used to do that
 
 ### How to add new images into the wiki pages
 
-If you would like to put images in your documentation on the Wiki,
-please commit them to the wiki-images directory that resides in the
-EOP distribution's Git repository (in the gh-pages branch):
+If you would like to put images in your documentation on the Wiki, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch): https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
 
-https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/
+To commit the new images into the gh-pages branch:
 
-Then, go to the Git repository on Github, obtain the raw URL to your
-image by opening the image and clicking on the button "Raw".
+* git checkout origin/gh-pages
+* copy your files into this directory
+* git add your_files
+* git commit
+* git push origin HEAD:gh-pages 
+* git checkout master
+
+Then, go to the Git repository on Github, obtain the raw URL to your image by opening the image and clicking on the button "Raw".
 
 We have committed one sample image here:
 
