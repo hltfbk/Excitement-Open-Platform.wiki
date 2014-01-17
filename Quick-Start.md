@@ -4,11 +4,11 @@ These quick start guides are intended to provide you with some examples (i.e. us
 
 ### Contents:
 
-- [Downloading and Installing EOP](#Downloading_and_Installing_EOP) [d:2, t:2]
-- [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
-- [Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
-- [Creating and testing a new model](#Creating_and_testing_a_new_model) [d:1, t:3]
-- [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
+1. [Downloading and Installing EOP](#Downloading_and_Installing_EOP) [d:2, t:2]
+2. [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
+3. [Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
+4. [Creating and testing a new model](#Creating_and_testing_a_new_model) [d:1, t:3]
+5. [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
 
 For each of the proposed use cases you can see (on their right) the level of difficulty of the task (e.g. d:1) and the lead time (e.g. t:2) needed to complete it. Then for each of these measures we assigned a number ranging from 1 to 5:
 
@@ -20,7 +20,7 @@ For each of the proposed use cases you can see (on their right) the level of dif
 
 
 
-## <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
+## 1. <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
 
 Goal: downloading and installing EOP by using the .tar.gz (gzip) archive file of its distribution.
 
