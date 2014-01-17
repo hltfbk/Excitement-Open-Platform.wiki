@@ -1,6 +1,6 @@
 ### [under developing]
 
-Every major open-source project has its own style guide that are a set of conventions about how to write the code for that project: it is easier to understand a large codebase when all the code in it is in a consistent style.
+Every major open-source project has its own style guide that are a set of conventions about how to write the code for that project: it is easier to understand a large codebase when all the code in it is in a consistent style. This section reports the major items of the adopted style guide:
 
 ### Contents:
 
