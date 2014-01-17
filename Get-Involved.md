@@ -4,7 +4,7 @@ The EOP platform is developed by the members of the Excitement project and by vo
 
 ### Contents:
 
-1. [Mailing_List](#Mailing_List)
+1. [Mailing_List](#Mailing List)
 2. [Sharing_your_results](#Sharing your results)
 3. [Projects](#Projects)
 
