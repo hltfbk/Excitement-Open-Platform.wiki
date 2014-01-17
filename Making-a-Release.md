@@ -6,12 +6,13 @@ As shown in the picture below, the EOP repository contains three main branches, 
 
 Making a new release involves these steps:
 
-1. [Creating a new release of the code](#How_to_create_a new_release_of_the_code)
-2. [Creating the archive file of the Configuration Files, Models and Resources](#How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources)
-3. [Creating the documentation of the new release](#How_to_create_the_documentation_of_the_new_release)
+1. [Creating a New Code Release](#Creating_a_New_Code_Release)
+2. [Creating the Resources Archive File, Models and Configuration Files](#Creating_the_Resources_Archive File_Models_and_Configuration_Files)
+3. [Creating the Documentation Release](#Creating_the_Documentation_Release)
+4. [Release Numbering Policy](#Release_Numbering_Policy)
 
 
-### <a name="How_to_create_a new_release_of_the_code"></a> Creating a new release of the code
+### <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
 
 This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4.fbk.eu:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
 
@@ -65,7 +66,7 @@ At the end of the procedure the new release should be available from the release
 Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy).
 
 
-### <a name="How_to_create_the_archive_file_of_the_Configuration_Files_Models_and_Resources"></a> Creating the archive file of the Configuration Files, Models and Resources  
+### <a name="Creating_the_Resources_Archive File_Models_and_Configuration_Files"></a>  Creating the Resources Archive File, Models and Configuration Files
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
@@ -75,7 +76,7 @@ However it should be noticed that the archive must contain internal/external lib
 
 
 
-## <a name="How_to_create_the_documentation_of_a_new_release"></a> Creating the documentation of a new release
+### <a name="Creating_the_Documentation_Release"></a> Creating the Documentation Release
 
 The picture below reports the mechanism that has been adopted to manage the EOP documentation.
 
@@ -182,6 +183,9 @@ Using Wiki for Open Source Software (OSS) development is still controversial. Al
 4. Please do not edit pages without carefully reading them. Do not add your content somewhere in the middle of other irrelevant contents.
 5. Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks. Please note that not all of such cases are for the upcoming release.
 6. The idea behind using a Wiki, is to be able to quickly develop a large number of inter-linked web-pages in a collaborative manner. Therefore, try to use relevant internal and external links as much as possible. However, please avoid using irrelevant and/or advertising links.
+
+
+
 
 
 
