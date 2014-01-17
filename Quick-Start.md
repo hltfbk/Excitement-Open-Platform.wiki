@@ -119,7 +119,7 @@ It will create the directory eop-resources-{_version_} containing all the needed
 
 
 
-## <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
+## 2. <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
 
 Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
@@ -175,7 +175,7 @@ The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for
 
 
 
-## <a name="Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model
+## 3. <a name="Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model
 
 Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating the English RTE-3 data set containing multiple text/hypothesis pairs (i.e. for each of the pairs in the data set we want to know if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
@@ -229,7 +229,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for Edit
 
 
 
-## <a name="Creating_and_testing_a_new_model"></a>Creating and testing a new model
+## 4. <a name="Creating_and_testing_a_new_model"></a>Creating and testing a new model
 
 Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using TIE EDA to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
 
@@ -314,7 +314,7 @@ The prediction made by the EDA (**entailment="Entailment"**) means that for TIE 
 ***
 
 
-## <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
+## 5. <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
 
 In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:
 ```
