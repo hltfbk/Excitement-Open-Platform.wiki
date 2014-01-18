@@ -67,20 +67,18 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
 
-To write the documentation the new GitHub wiki editor is used. Its main features are:
+To write the documentation the new GitHub wiki editor is used. It is available from the EOP GitHub repository and its main features include:
 
-* Functional support for most popular markup languages (e.g. Markdown, Textile, pod or RDoc).
+* Functional support for most popular markup languages (e.g. Markdown).
 * Full-page preview.
 * Revert capabilities.
 
+![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
 
-#### How to use the wiki editor
+With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the_ Edit_ button).
 
-* Open the wiki editor
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
-* Create a new page or Edit an existing one 
-![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
 
 
 #### Adopted style conventions
