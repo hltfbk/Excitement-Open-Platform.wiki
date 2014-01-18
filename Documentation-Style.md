@@ -8,7 +8,7 @@ EOP documentation is written as wiki pages by using the GitHub wiki editor. Thes
 
 ## Template
 
-An abstract is a brief summary of the page's content, and is used to help the reader quickly ascertain the page's purpose.
+An abstract is a brief summary of the page's content, and is used to help the reader quickly ascertain the page's purpose. Content contains an _Index_ reporting links to the page's _Sections_.
 
 ### Content:
 1. [Section 1](#Section_1)
