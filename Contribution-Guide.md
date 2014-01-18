@@ -66,14 +66,12 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
-@TODO
+
 To write the documentation the new GitHub wiki editor is used. Its main features are:
 
-* **Functional support for most popular markup languages**, e.g. Markdown, Textile, pod or RDoc.
-
-* **Full-page preview**. Previews open in a new window or tab on a real Wiki page, giving you the ability to really see your changes as they would appear to a reader.
-
-* **Revert capabilities**. It is not necessary opening a terminal window any more. Fix it by selecting a commit and reverting all changes in the time range.
+* Functional support for most popular markup languages (e.g. Markdown, Textile, pod or RDoc).
+* Full-page preview.
+* Revert capabilities.
 
 
 #### How to use the wiki editor
