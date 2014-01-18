@@ -1,0 +1,8 @@
+EOP documentation is written as wiki pages by using the GitHub wiki editor. These are the adopted conventions 
+
+* Using English for the documentation.
+* Using proper page titles and avoid creating duplicate pages.
+* Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks.
+* Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's _Sections_.
+* Markdown plain text formatting syntax should be used (http://en.wikipedia.org/wiki/Markdown).
+
