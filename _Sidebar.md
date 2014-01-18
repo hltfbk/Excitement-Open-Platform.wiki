@@ -34,6 +34,7 @@ __Development__
 * [[Continuous Integration | Continuous Integration]]
 * [[Code Structure | Code Structure]]
 * [[Code Style | code style]]
+* [[Documentation Style | documentation style]]
 * [[Contribution Guide | Contribution Guide]]
 * [[Specifications/Deliverables | Specifications]]
 * [[Eclipse IDE | Eclipse IDE]]
