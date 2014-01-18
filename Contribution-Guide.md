@@ -5,7 +5,7 @@ Two are the most important aspects when one wants to contribute to the EOP devel
 ### Contents:
 
 1. [Contributing to the code](#Contributing_to_the_code)
-2. [Contributing to the Documentation](#contributing_to_the_documentation) [TODO]
+2. [Contributing to the Documentation](#contributing_to_the_documentation)
 3. [Administration Policy](#administration_policy)
 
 
@@ -75,7 +75,7 @@ To write the documentation the new GitHub wiki editor is used. It is available f
 
 ![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
 
-With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the_ Edit_ button).
+With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the_ Edit Page_ button).
 
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
@@ -86,7 +86,8 @@ With the wiki editor you can both create new pages (by the _New Page_ button) or
 * Using English for the documentation.
 * Using proper page titles and avoid creating duplicate pages.
 * Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks.
-* Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's **Sections**.
+* Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's _Sections_.
+* Markdown plain text formatting syntax should be used (http://en.wikipedia.org/wiki/Markdown).
 
 
 ## <a name="administration_policy"></a> Administration Policy 
