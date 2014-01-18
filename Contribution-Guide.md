@@ -67,30 +67,30 @@ When you want to contribute to the original fork (i.e. EOP repository), you have
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
 @TODO
-To write the documentation the new GitHub wiki editor has to be used. The main features are:
+To write the documentation the new GitHub wiki editor is used. Its main features are:
 
-* **Functional support for most popular markup languages**. The new editor has the capability to support every markup language that GitHub Wikis support. If you're a fan of Markdown, Textile, pod or RDoc, the function bar buttons (e.g. bold, italic, underline, etc.) will now work.
+* **Functional support for most popular markup languages**, e.g. Markdown, Textile, pod or RDoc.
 
 * **Full-page preview**. Previews open in a new window or tab on a real Wiki page, giving you the ability to really see your changes as they would appear to a reader.
 
-* **Revert capabilities**. Before this release, the only way to solve the problem was to revert to an older version of a Wiki page was via the git command-line or manually editing the change via the web-based editor. Revert capabilities have now been added to the web interface. Want to change back to a version before a dumb edit you've made? Don't worry about opening a terminal window -- you can now fix it by selecting a commit and reverting all changes in the time range.
+* **Revert capabilities**. It is not necessary opening a terminal window any more. Fix it by selecting a commit and reverting all changes in the time range.
 
+
+#### How to use the wiki editor
+
+* Open the wiki editor
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
+* Create a new page or Edit an existing one 
 ![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
 
 
-### Wiki policy
+#### Adopted style conventions
 
-Using Wiki for Open Source Software (OSS) development is still controversial. Although it is a very useful tool, refusing to follow a unified policy will result in an inconsistent documentation. Therefore, please respect the policy defined here. We reserve the right to change this policy at anytime without notifications. Moreover, violation of this policy might result in deletion of your content and/or revocation of your user rights and/or user account for limited or unlimited time.
-
-1. In order to contribute to the content, you should have a user account.
-2. Please only use English for the documentation.
-3. Try to use proper page titles and avoid creating duplicate pages. Please first check out the previously created pages.
-4. Please do not edit pages without carefully reading them. Do not add your content somewhere in the middle of other irrelevant contents.
-5. Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks. Please note that not all of such cases are for the upcoming release.
-6. The idea behind using a Wiki, is to be able to quickly develop a large number of inter-linked web-pages in a collaborative manner. Therefore, try to use relevant internal and external links as much as possible. However, please avoid using irrelevant and/or advertising links.
-
+* Using English for the documentation.
+* Using proper page titles and avoid creating duplicate pages.
+* Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks.
+* Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's **Sections**.
 
 
 ## <a name="administration_policy"></a> Administration Policy 
