@@ -30,9 +30,3 @@ Development
 * [[Eclipse IDE | Eclipse IDE]]
 * [[Making a release | making a release]]
 * [[Project Team | Project Team]]
-
-***
-
-Master Branch  
-[![Build Status](http://hlt-services4.fbk.eu:8080/jenkins/buildStatus/icon?job=master_branch)](http://hlt-services4.fbk.eu:8080/jenkins/job/master_branch/)
-
