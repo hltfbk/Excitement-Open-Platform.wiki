@@ -75,7 +75,7 @@ To write the documentation the new GitHub wiki editor is used. It is available f
 
 ![wiki_editor_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_2.jpg)
 
-With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the_ Edit Page_ button).
+With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the _Edit Page_ button).
 
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
