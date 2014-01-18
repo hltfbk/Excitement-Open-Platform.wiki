@@ -27,7 +27,7 @@
 
 ***
 
-__Development__ [![Build Status](http://hlt-services4.fbk.eu:8080/jenkins/buildStatus/icon?job=master_branch)](http://hlt-services4.fbk.eu:8080/jenkins/job/master_branch/)
+__Development__
 
 * [[Get Involved | get involved]]
 * [[Repository Structure | Repository Structure]]
