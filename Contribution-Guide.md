@@ -80,16 +80,6 @@ With the wiki editor you can both create new pages (by the _New Page_ button) or
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
 
-
-#### Adopted style conventions
-
-* Using English for the documentation.
-* Using proper page titles and avoid creating duplicate pages.
-* Annotate those parts which still need future work, clarification and/or explanation and/or verification with @TODO annotation marks.
-* Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's _Sections_.
-* Markdown plain text formatting syntax should be used (http://en.wikipedia.org/wiki/Markdown).
-
-
 ## <a name="administration_policy"></a> Administration Policy 
 
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
