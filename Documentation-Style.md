@@ -6,7 +6,7 @@ EOP documentation is written as wiki pages by using the GitHub wiki editor. Thes
 * Markdown plain text formatting syntax should be used (http://en.wikipedia.org/wiki/Markdown).
 * Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's _Sections_.
 
-
+```
 ## Template
 
 An abstract is a brief summary of the page's content, and is used to help the reader quickly ascertain the page's purpose. Content contains an _Index_ reporting links to the page's _Sections_.
@@ -22,7 +22,7 @@ Here is the content of the Section 1 that can contain subsections too, e.g.
 
 ## 2. <a name="Section_2"></a>Section 2
 Here is the content of the Section 2
-
+```
 
 
 
