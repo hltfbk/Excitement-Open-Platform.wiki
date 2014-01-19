@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 A successful project requires many people to play many roles. Some members write code or documentation, while others are valuable as testers, submitting patches and suggestions.
 
