@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 This page reports the results obtained by EOP users and the configuration files they used to produce those results. Using the reported configuration files allows other users to replicate experiments under the same condition or avoid doing experiments that have already been done. 
 
