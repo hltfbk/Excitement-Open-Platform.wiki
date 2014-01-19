@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and the person in the EOP team that can follow that work.
 
