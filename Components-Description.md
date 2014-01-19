@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 To understand the components and their interaction in EOP we just need to start from the EOP architecture in which the most important top-level distinction is between the Linguistic Analysis Pipeline (LAP) and the Entailment Core. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the Entailment Core only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the LAP and the Entailment Core can be run independently of one another (e.g.,to preprocess all data beforehand).
 
