@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 ### Contents
 * [How to add a new Linguistic Analysis Pipeline (LAP)](#How_to_add_a_new_Linguistic_Analysis_Pipeline)
