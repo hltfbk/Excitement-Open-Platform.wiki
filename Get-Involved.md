@@ -1,4 +1,4 @@
-### [under developing]
+### [under development]
 
 The EOP platform is developed by the members of the Excitement project and by volunteers and is always looking for new contributors to work on all parts of the project. Every contribution is welcome and can be anything from a small documentation typo fix to new components development and/or modification of exiting ones. In addition we reported a list of already identified projects that may be the subject of undergraduate or graduate theses, or class projects. Before you start to contribute we suggest to join the user and development mailing lists.
 
