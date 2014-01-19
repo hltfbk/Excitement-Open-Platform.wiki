@@ -2,7 +2,7 @@
 
 **Given that developers are finishing to write their pages, that some pages have been already completed and that reviewers are about to start reviewing all the documentation we have decided to use these labels to label the pages of the EOP website**:
 
-* **under developing** --> a developer is writing it. 
+* **under development** --> a developer is writing it. 
 * **to be reviewed** --> the page is finished. Developers use this mark to allow reviewers to see that they can start checking it.
 * **under reviewing** --> reviewers are checking it. In case something is not clear they could ask their authors to make some changes.
 * **reviewed** -->  the page has been reviewed and developers should ask reviewers in case they would like to update it.  
