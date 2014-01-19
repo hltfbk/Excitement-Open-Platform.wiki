@@ -1,4 +1,4 @@
-# This site is under developing
+# This site is under development
 
 **Given that developers are finishing to write their pages, that some pages have been already completed and that reviewers are about to start reviewing all the documentation we have decided to use these labels to label the pages of the EOP website**:
 
