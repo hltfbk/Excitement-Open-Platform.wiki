@@ -1,4 +1,4 @@
-### [under development]
+### [to be reviewed]
 
 * [LATEST version of the specification] EXCITEMENT open specification - Architecture and Interfaces - v1.1.4: [[PDF | http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.pdf]], [[HTML | http://hltfbk.github.io/Excitement-Open-Platform/specification/spec-1.1.4.html]] 
 
