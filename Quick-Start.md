@@ -139,7 +139,11 @@ Go into the EOP-{_version_} directory, i.e.
 and call the Demo class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./eop-resources-{version}/results/
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
+       -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml
+       -test -text "Hubble is a telescope"
+       -hypothesis "Hubble is an instrument"
+       -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -194,7 +198,10 @@ Go into the EOP-{_version_} directory, i.e.
 and call the Demo class with the needed parameters as reported below:
 
 ```
-> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test -testFile ./eop-resources-{version /data-set/English_test.xml -output ./eop-resources-{version}/results/
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
+       -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml
+       -test -testFile ./eop-resources-{version /data-set/English_test.xml
+       -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -260,7 +267,9 @@ Before training the system, TIE asks to check that the model we want to create d
 After that we can call Demo class with the needed parameters as reported below:
 
 ```
-java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml -train -trainFile ./eop-resources-{version}/data-set/English_dev.xml
+java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
+     -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -train -trainFile ./eop-resources-{version}/data-set/English_dev.xml
 ```
 
 where:
@@ -276,7 +285,10 @@ A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_
 In this phase the model learn in the previous phase is used to annotate the test data set:
 
 ```
-java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  -test -testFile ./eop-resources-{version}/data-set/English_test.xml -output ./eop-resources-{version}/results/                        
+java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
+     -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -test -testFile ./eop-resources-{version}/data-set/English_test.xml
+     -output ./eop-resources-{version}/results/                        
 ```
 
 where:
