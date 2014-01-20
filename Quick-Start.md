@@ -71,7 +71,7 @@ From your home directory go into the Excitement-Open-Platform-{_version_} direct
 Then, build the EOP code using the maven command, i.e.
 
 ```
-> mvn -Dmaven.test.skip=true package assembly:assembly
+> mvn package assembly:assembly
 ```
 
 It creates a directory called target directory in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
@@ -141,10 +141,7 @@ Go into the EOP-{_version_} directory, i.e.
 and call the Demo class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test
--text "Hubble is a telescope" -hypothesis "Hubble is an instrument"
--output ./eop-resources-{version}/results/
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test -text "Hubble is a telescope" -hypothesis "Hubble is an instrument" -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -160,14 +157,16 @@ The prediction is saved in the results.xml file in the eop-resources-{_version_}
 > cat eop-resources-{version}/results/results.xml
 ```
 
-Below we reported the content of the results.xml file:
+Below we reported an example the results.xml file:
 
-\<entailment-corpus lang="null"\>  
-    \<pair id="1" entailment="Entailment" benchmark="N/A" score="1.0658141036401503E-14" confidence="1" task="EOP test"\>  
-        \<t\>Hubble is a telescope\</t\>  
-        \<h\>Hubble is an instrument\</h\>  
-    \</pair\>  
-\</entailment-corpus\>
+```
+<entailment-corpus lang="null">
+  <pair id="1" entailment="Entailment" benchmark="N/A" score="0.24084249084248882" confidence="1" task="EOP test">
+    <t>Hubble is a telescope</t>
+    <h>Hubble is an instrument</h>
+  </pair>
+</entailment-corpus>
+```
 
 The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text: Hubble is a telescope and the hypothesis: Hubble is an instrument.
 
