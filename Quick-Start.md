@@ -10,11 +10,12 @@ These quick start guides are intended to provide you with some examples (i.e. us
 4. [Creating and testing a new model](#Creating_and_testing_a_new_model) [d:1, t:3]
 5. [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
 
-For each of the proposed use cases you can see (on their right) the level of difficulty of the task (e.g. d:1) and the lead time (e.g. t:2) needed to complete it. Then for each of these measures we assigned a number ranging from 1 to 5:
+For each of the proposed use cases you can see (on their right) the level of difficulty of the task (e.g. d:1) and the lead time (e.g. t:2) needed to complete it. Then for each of these measures a number ranging from 1 to 5 is reported:
 
 * d:1 (easy), d:5 (difficult)
 * t:1 (no time consuming), t:5 (time consuming)
 
+These values were assigned by a group of software testing people with medium computer skills who were asked to do the proposed tasks.
 
 ***
 
