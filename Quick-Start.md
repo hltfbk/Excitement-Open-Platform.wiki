@@ -98,14 +98,12 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 
 * Follow this link to download the archive file of the resources:  
 ```
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
-eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
 ```
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
 ```
-> cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/
-target/EOP-{version}/eop-resources-{version}.tar.gz
+> cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
 * From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
@@ -196,10 +194,7 @@ Go into the EOP-{_version_} directory, i.e.
 and call the Demo class with the needed parameters as reported below:
 
 ```
-> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test
--testFile ./eop-resources-{version}/data-set/English_test.xml
--output ./eop-resources-{version}/results/
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml -test -testFile ./eop-resources-{version /data-set/English_test.xml -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -216,11 +211,12 @@ The prediction is saved in the EditDistanceEDA_EN.xml_results.xml file in the eo
 
 The output file contains the annotated text/hypothesis pairs, e.g.
 
-\<pair id="1" entailment="Entailment" benchmark="ENTAILMENT" score="1.0658141036401503E-14" confidence="1" task="IE"\>  
-  \<t\>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher.\</t\>  
-  \<h\>Le Beau Serge was directed by Chabrol.\</h\>  
-\</pair\>  
-
+```
+<pair id="1" entailment="Entailment" benchmark="ENTAILMENT" score="1.0658141036401503E-14" confidence="1" task="IE" >
+  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher .</t>
+  <h>Le Beau Serge was directed by Chabrol.</h>
+</pair>
+```
 
 The prediction made by the EDA (**entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text t and the hypothesis h.
 
@@ -258,15 +254,13 @@ Go into the EOP-{_version_} directory, i.e.
 Before training the system, TIE asks to check that the model we want to create doesn't already exist and when it exits we would need to remove it. Supposing that we want to create an existing model called: MaxEntClassificationEDAModel_Base+OpenNLP_EN we first need to remove it, i.e.
 
 ```
-> rm  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
+> rm  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}/mode/MaxEntClassificationEDAModel_Base+OpenNLP_EN
 ```
 
 After that we can call Demo class with the needed parameters as reported below:
 
 ```
-java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
--train -trainFile ./eop-resources-{version}/data-set/English_dev.xml
+java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml -train -trainFile ./eop-resources-{version}/data-set/English_dev.xml
 ```
 
 where:
@@ -282,10 +276,7 @@ A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_
 In this phase the model learn in the previous phase is used to annotate the test data set:
 
 ```
-java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.gui.Demo -config
-./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
--test -testFile ./eop-resources-{version}/data-set/English_test.xml 
--output ./eop-resources-{version}/results/                        
+java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  -test -testFile ./eop-resources-{version}/data-set/English_test.xml -output ./eop-resources-{version}/results/                        
 ```
 
 where:
@@ -302,11 +293,13 @@ The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_resul
 
 The output file contains the annotated text/hypothesis pairs, e.g.
 
-
-\<pair id="2" entailment="Entailment" benchmark="ENTAILMENT" score="0.5155268135406939" confidence="1" task="IE"\>  
-\<t\>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher .\</t\>  
-\<h\>Le Boucher was made by a French movie director.\</h\>  
-\</pair\>  
+```
+<pair id="1" entailment="NonEntailment" benchmark="ENTAILMENT" score="0.564448681389333" confidence="1" task="IE" >
+  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tal
+es of murder, including Le Boucher .</t>
+  <h>Le Beau Serge was directed by Chabrol.</h>
+</pair>
+```
 
 The prediction made by the EDA (**entailment="Entailment"**) means that for TIE EDA there is a relation of Entailment between the text t and the hypothesis h.
 
