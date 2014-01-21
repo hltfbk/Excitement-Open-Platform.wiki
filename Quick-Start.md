@@ -7,7 +7,7 @@ These quick start guides are intended to provide you with some examples (i.e. us
 1. [Downloading and Installing EOP](#Downloading_and_Installing_EOP) [d:2, t:2]
 2. [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
 3. [Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
-4. [Creating and testing a new model](#Creating_and_testing_a_new_model) [d:1, t:3]
+4. [Creating, testing and evaluating a new model](#Creating_testing_and_evaluating_a_new_model) [d:1, t:3]
 5. [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
 
 For each of the proposed use cases you can see (on their right) the level of difficulty of the task (e.g. d:1) and the lead time (e.g. t:2) needed to complete it. Then for each of these measures a number ranging from 1 to 5 is reported:
@@ -235,7 +235,7 @@ The first and the second column report the T/H pairs ID and the annotation as re
 
 
 
-## 4. <a name="Creating_and_testing_a_new_model"></a>Creating and testing a new model
+## 4. <a name="Creating_testing_and_evaluating_a_new_model"></a>Creating, testing and evaluating a new model
 
 Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using TIE EDA to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
 
