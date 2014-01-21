@@ -733,16 +733,20 @@ where:
 
 ## 7. <a name="Evaluating the results"></a>Evaluating the results
 
-The annotation produced by EDAs is evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer to do that. 
+The annotation produced by EDAs is evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer. 
 
 #### Application Program Interface (API)
 
 ```
-public void scoreResults(String resultsFile, Path target) {
-                EDAScorer.score(new File(resultsFile), target.toString());
-                logger.info("Results file: " + resultsFile);
-                logger.info("Evaluation file: " + target.toString());
-        }
+/*
+* @param inputFile is the name of the file containing the annotation to be evaluated
+* @param outputFile is the name of the file containing the produced results
+*/
+public void scoreResults(String inputFile, String outputFile) {
+
+    EDAScorer.score(new File(inputFile), outputFile);
+
+}
 ```
 
 
