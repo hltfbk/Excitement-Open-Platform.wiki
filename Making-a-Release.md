@@ -128,7 +128,7 @@ cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file
 
 * Adding/Updating resources into the new resources file:
 
-* Creating the tar ball resources file:
+* Creating the tarball resources file:
 ```
 tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
 ```
