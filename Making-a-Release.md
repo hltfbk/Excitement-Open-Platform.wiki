@@ -40,23 +40,35 @@ Before starting the procedure, the following checks need to be performed:
 
 The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
-1. Create a tmp branch from master and switch to it: `git checkout -b tmp/v0.1 master`;
+1. Create a tmp branch from master and switch to it:  
+`git checkout -b tmp/v0.1 master`
 
-2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit: `mvn release:prepare`; Note that during this step, the correct release version number and the development version number need to be entered.
+2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
+`mvn release:prepare`  
+Note that during this step, the correct release version number and the development version number need to be entered.
 
-3. Get the tagged version, compile and deploy: `mvn release:perform`;
+3. Get the tagged version, compile and deploy:  
+`mvn release:perform`
 
-4. Switch back to the master branch: `git checkout master`;
+4. Switch back to the master branch:  
+`git checkout master`
 
-5. Merge the version back into master: `git merge --no-ff tmp/v0.1`; Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
+5. Merge the version back into master:  
+`git merge --no-ff tmp/v0.1`  
+Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
-6. Switch to the release branch: `git checkout release`;
+6. Switch to the release branch:  
+`git checkout release`
 
-7. Merge the version back into release but the tagged version instead of the `tmp/v0.1` HEAD: `git merge --no-ff tmp/v0.1~1`; This means merging into release the commit **before** the HEAD of the branch `tmp/v0.1`.
+7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:  
+`git merge --no-ff tmp/v0.1~1`  
+This means merging into release the commit **before** the HEAD of the branch tmp/v0.1.
 
-8. Removing the tmp branch: `git branch -D tmp/v0.1`;
+8. Removing the tmp branch:  
+`git branch -D tmp/v0.1`
 
-9. Push everything, branches and tags: `git push --all && git push --tags`.
+9. Push everything, branches and tags:  
+`git push --all && git push --tags`
 
 The following figures depict the main git operations of the reported procedure:
 
