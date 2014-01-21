@@ -775,4 +775,60 @@ where:
 The results are saved in a file having the same ResultsFile's name but with extension .xml.
 
 
+## 8. <a name="Evaluating the quality of a model"></a>Evaluating the quality of a model
+
+When there are two or more reasonable models for an EDA and one has to select one of them, one would need to know if their performances are significantly different. EOP functionalities allow to answer this question by calculating confidence intervals. Given a certain probability value (generally 90%, 95%), EOP calculates a confidence intervals providing a range of values that the EDA model error can assume with the specified confidence value. Supposing to have two models then if the confidence intervals do not overlap, the model performances are considered to be significantly different, and as a result the best model should be used. In contrast, if the two intervals do overlap, the model performances are considered not significantly different and other criteria can be taken into account to select the model to be used (e.g. the less complex model).
+
+
+#### Application Program Interface (API)
+
+```
+try {
+            
+  BasicConfigurator.configure();
+                    
+  // the class name of the EDA to be tested
+  // e.g. eu.excitementproject.eop.core.EditDistanceEDA
+  String edaClassName = args[0];
+
+  // the configuration file of the selected EDA
+  // e.g. ./src/main/resources/configuration-file/EditDistanceEDA_IT.xml
+  String edaConfigFileName = args[1];
+
+  /*
+  * the directory where the training files (i.e. preprocessed cas files) are.
+  */
+  String trainDirSource = args[2];
+
+  /*
+  * the directory where the bootstrap samples for training have to be stored; this is the same directory
+  * reported in the configuration file of the EDA. In fact the EDA will use this data set
+  * for training.
+  */
+  String trainDirTarget = args[3];
+
+  /*
+  * the number of bootstrap samples
+  */
+  int samples = Integer.parseInt(args[4]);
+                    
+  File configFile = new File(edaConfigFileName);
+  CommonConfig config = new ImplCommonConfig(configFile);
+  EDAStatisticalSignificance statisticalSignificance =
+    new EDAStatisticalSignificance(edaClassName, config, trainDirSource, trainDirTarget, samples);
+                 
+  double[] interval = statisticalSignificance.computeModelError();
+  
+  logger.info("[" + interval[0] + "," + interval[1] + "]");
+                 
+} catch (Exception e) {
+                    
+  logger.error(e.getMessage());
+                    
+}
+```
+
+#### Command line interface (CLI)
+
+
 
