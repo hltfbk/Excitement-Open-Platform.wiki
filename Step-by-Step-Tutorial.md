@@ -91,7 +91,7 @@ EOP functionalities are accessible both via its application program interface (A
 
 This is the distribution for users who want to use EOP via the command line interface (CLI).
 
-  * Download the [Excitement-Open-Platform-{version}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz) archive file of the code.  
+  * Download the [Excitement-Open-Platform-{version}.tar.gz](http:&nbsp;//hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz) archive file of the code.  
   Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
   * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
