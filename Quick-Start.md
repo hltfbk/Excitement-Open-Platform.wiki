@@ -6,7 +6,7 @@ These quick start guides are intended to provide you with some examples (i.e. us
 
 1. [Downloading and Installing EOP](#Downloading_and_Installing_EOP) [d:2, t:2]
 2. [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
-3. [Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
+3. [Annotating multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
 4. [Creating, testing and evaluating a new model](#Creating_testing_and_evaluating_a_new_model) [d:1, t:3]
 5. [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
 
@@ -177,7 +177,7 @@ The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for
 
 
 
-## 3. <a name="Annotating_a_data_set_of_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating a data set of multiple text/hypothesis pairs by using a pre-trained model
+## 3. <a name="Annotating_multiple_text/hypothesis_pairs_by_using_a_pre-trained model"></a>Annotating multiple text/hypothesis pairs by using a pre-trained model
 
 Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating the English RTE-3 data set containing multiple text/hypothesis pairs (i.e. for each of the pairs in the data set we want to know if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
