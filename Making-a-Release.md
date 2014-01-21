@@ -118,7 +118,8 @@ A release of EOP consists of its code as well as its documentation. The wiki pag
 has been created before.
 
 ```
-TO BE DONE: list of the command we used to do that
+git clone git@github.com:hltfbk/Excitement-Open-Platform.git
+#TODO
 ```
 
 * Add a link to the code of this release that is in the EOP GitHub central repository.
