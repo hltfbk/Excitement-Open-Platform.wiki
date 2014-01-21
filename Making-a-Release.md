@@ -87,8 +87,56 @@ Note about the Release Numbering Policy can be found in: [Release Numbering Poli
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
 
-#### Steps to create the archive file and the procedure needed to update the paths in the configuration files
-@TODO
+#### Creating a new resources file
+
+To create a new resources file we start from the resources file of the previous version release:
+
+* Downloading it from the artifactory repository, e.g.
+```
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
+eop-resources/{_previuous-version_}.tar/eop-resources-{previuos-version}.tar.gz
+```
+
+* From the directory where the file has been downloaded, unzip it:
+```
+> tar -xvzf eop-resources-{previuous-version}.tar.gz
+```
+
+* Creating a copy of it:
+``` cp -r eop-resources-{previuous-version} eop-resources-{version}
+```
+
+Cloning the EOP code in the GitHub repository to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
+```
+git clone git@github.com:user_account/Excitement-Open-Platform.git
+```
+
+Changing the paths of the EDAs' configuration files
+
+* Getting the script to transform the configuration files
+```
+
+```
+
+* Running the script:
+```
+editConfigFiles.sh -d eop-resources-{version} -p ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/
+```
+
+* Copying the updated configuration files into the new resources file:
+```
+cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/*  ...../eop-resources-{version}/configuration-file/
+```
+
+* Adding/Updating resources into the new resources file:
+
+* Creating the tar ball resources file:
+```
+tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
+```
+
+* Uploading the new file into artifactory
+Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
 
 
 
