@@ -737,6 +737,8 @@ The annotation produced by EDAs is evaluated in terms of accuracy, Precision, Re
 
 #### Application Program Interface (API)
 
+EDAScorer is the class implementing the scorer. It can be used as in the example below:
+
 ```
 /*
 * @param inputFile is the name of the file containing the annotation to be evaluated
