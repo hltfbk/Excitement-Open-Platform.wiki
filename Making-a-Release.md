@@ -87,9 +87,7 @@ Note about the Release Numbering Policy can be found in: [Release Numbering Poli
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
 
-#### Creating a new resources file
-
-To create a new resources file we start from the resources file of the previous version release:
+To create a new resources file we start from the resources file of the previous release:
 
 * Downloading it from the artifactory repository, e.g.
 ```
