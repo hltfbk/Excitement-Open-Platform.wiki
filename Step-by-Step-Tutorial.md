@@ -91,40 +91,41 @@ EOP functionalities are accessible both via its application program interface (A
 
 This is the distribution for users who want to use EOP via the command line interface (CLI).
 
-  * Download the [Excitement-Open-Platform-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-1.0.2.tar.gz) archive file of the code.
+  * Download the [Excitement-Open-Platform-{version}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz) archive file of the code.  
+  Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
   * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
 ```
-> cp Excitement-Open-Platform-1.0.2.tar.gz ~/programs/
+> cp Excitement-Open-Platform-{version.tar.gz ~/programs/
 ```
 
   * Go into the programs directory and extract/unpack it, i.e.
 ```
 > cd ~/programs/
-> tar -xvzf Excitement-Open-Platform-1.0.2.tar.gz
+> tar -xvzf Excitement-Open-Platform-{version.tar.gz
 ```
 
-It will create the directory **Excitement-Open-Platform-1.0.2** containing the source code.
+It will create the directory **Excitement-Open-Platform-{version** containing the source code.
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz) to download the archive file of the resources.
+* Click on this link [eop-resources-{version.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz) to download the archive file of the resources.
 
-* Copy the archive file into the EOP-1.0.2 directory created in the previous point, e.g.
-
-```
-> cp eop-resources-1.0.2.tar.gz 
-~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/eop-resources-1.0.2.tar.gz
-```
-
-* From the EOP-1.0.2 directory where the archive file has been saved, extract/unpack it, i.e.
+* Copy the archive file into the EOP-{version} directory created in the previous point, e.g.
 
 ```
-> cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
-> tar -xvzf eop-resources-1.0.2.tar.gz
+> cp eop-resources-{version}.tar.gz 
+~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
-It will create the directory eop-resources-1.0.2 containing all the needed files.
+* From the EOP-{version} directory where the archive file has been saved, extract/unpack it, i.e.
+
+```
+> cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
+> tar -xvzf eop-resources-{version}.tar.gz
+```
+
+It will create the directory eop-resources-{version} containing all the needed files.
 
 
 #### <a name="EOP maven artifacts distribution"></a>EOP maven artifacts distribution
@@ -160,22 +161,22 @@ You will see an example on how to use these dependencies in Section [Hello Word!
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-1.0.2.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.0.2.tar/eop-resources-1.0.2.tar.gz) to download the archive file of the resources.
+* Click on this link [eop-resources-{version}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz) to download the archive file of the resources.
 
 * Copy it just next to your programs directory into your home would be fine, e.g. 
 
 ```
-> cp eop-resources-1.0.2.tar.gz ~/programs/
+> cp eop-resources-{version}.tar.gz ~/programs/
 ```
 
 * extract/unpack it, i.e.
 
 ```
 > cd  ~/programs/
-> tar -xvzf eop-resources-1.0.2.tar.gz
+> tar -xvzf eop-resources-{version}.tar.gz
 ```
 
-It will create the directory eop-resources-1.0.2 containing all the needed files.
+It will create the directory eop-resources-{version} containing all the needed files.
 
 
 ### 1c.  <a name="Installing TreeTagger"></a>Installing TreeTagger
@@ -366,9 +367,9 @@ public class Ex0
                 // TIE (MaxEntClassificationEDA): a simple configuration with no knowledge resource.
                 // extracts features from lemma, tokens and parse tree and use them as features.
 
-                File configFile = new File("~/programs/eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+                File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
 
-                //File configFile = new File("~/programs/eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+TP_EN.xml");  
+                //File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+TP_EN.xml");  
 
                 CommonConfig config = new ImplCommonConfig(configFile);
                 eda = new MaxEntClassificationEDA();
@@ -402,7 +403,7 @@ public class Ex0
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
-The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory Excitement-Open-Platform-1.0.2/ and uncomment the TreeTagger dependencies, i.e.
+The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory Excitement-Open-Platform-{version}/ and uncomment the TreeTagger dependencies, i.e.
 
 ```
 <!-- TreeTagger related dependencies -->
@@ -430,21 +431,21 @@ The first thing to do is to open with your favourite text editor (e.g. emacs) po
         <!-- end of TreeTagger related dependencies -->
 ```
 
-Then, go into the EOP-1.0.2 directory, i.e.
+Then, go into the EOP-{version} directory, i.e.
 
 ```
-> cd  ~/programs/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|Command line parameters]]
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
-     -config ./eop-resources-1.0.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
+     -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
      -test
      -text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." 
      -hypothesis "The students must have learned quite a lot about Textual Entailment."
-     -output ./eop-resources-1.0.2/results/
+     -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -502,7 +503,7 @@ try {
 Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
 
 ```
-File f = new File("/home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml");
+File f = new File("/home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml");
 File outputDir = new File("/tmp/");
 ```
 
@@ -525,10 +526,10 @@ The whole example is reported in Appendix A.
 
 As usual we can use the standalone Java class, serving as a unique entry point to the EOP main included functionalities, to run the preprocessing.
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{version} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with either of the following sets of parameters:
@@ -548,7 +549,7 @@ or
 ```
 Example:
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
      -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
      -trainFile data-set/English-dev.xml
 ```
@@ -569,7 +570,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("/home/programs/eop-resources-1.0.2/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("/home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -629,16 +630,16 @@ The whole example is reported in Appendix A.
 
 Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{version} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
      -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml
      -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
@@ -664,7 +665,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  File configFile = new File("/home/programs/eop-resources-1.0.2/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
+  File configFile = new File("/home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -679,7 +680,7 @@ Before calling start_training() we have to provide pre-processed training data. 
 try {
   LAPAccess ttLap = new TreeTaggerEN();
   Prepare input file, and output directory.
-  File f = new File("/home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml");
+  File f = new File("/home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml");
   File outputDir = new File("/tmp/training/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
@@ -708,18 +709,18 @@ try {
 
 Another way to run EOP by a command line standalone java class.
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{version} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -config MaxEntClassificationEDA_Base+WN_EN.xml
-   -trainFile /home/programs/eop-resources-1.0.2/RTE3-dataset/English_dev.xml
+   -trainFile /home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml
    -trainDir /tmp/training/
 ```
 
@@ -744,16 +745,16 @@ where:
 
 Another way to run EOP by a command line standalone java class.
 
-Go into the EOP-1.0.2 directory, i.e.
+Go into the EOP-{version} directory, i.e.
 
 ```
-> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
-> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -score -results <ResultsFile>
 ```
 
