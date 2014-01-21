@@ -26,7 +26,6 @@ Before starting the procedure, the following checks need to be performed:
 * Make sure the clone of the repository is update-to-date: `git clone https://github.com/hltfbk/Excitement-Open-Platform`;
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
-
 ```
 <servers>
   <server>
@@ -116,7 +115,6 @@ A release of EOP consists of its code as well as its documentation. The wiki pag
 * Create a new project in GitHub (e.g. https://github.com/hltfbk/EOPv1.1.0) to store the documentation of the new release (e.g. v1.1.0).
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
 has been created before.
-
 ```
 git clone git@github.com:hltfbk/Excitement-Open-Platform.git
 #TODO
