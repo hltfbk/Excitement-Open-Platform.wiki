@@ -540,6 +540,7 @@ and call the EOPRunner class with either of the following sets of parameters:
  -trainFile|-testFile <the file for preprocessing>
  -trainDir|-testDir <the directory where the LAP will write the xmi files>
 ```
+
 or
 
 ```
@@ -547,16 +548,18 @@ or
  -trainFile|-testFile <the file for preprocessing>
  -trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
 ```
+
 Example:
+
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-     -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
-     -trainFile data-set/English-dev.xml
+       -config ./eop-resources-{version}/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+       -trainFile ./eop-resources-{version}/data-set/English-dev.xml
 ```
 
 where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **data-set/English-dev.xml** is the RTE-formatted data for the English development set.
+- **English-dev.xml** is the RTE-formatted data for the English development set.
 
 
 ## 5. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
@@ -640,7 +643,7 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-     -config MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -config ./eop-resources-{version}/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
      -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
      -hypothesis "Baikalfinansgroup was sold to Rosneft."
@@ -719,8 +722,8 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-   -config MaxEntClassificationEDA_Base+WN_EN.xml
-   -trainFile /home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml
+   -config /home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml
+   -trainFile /home/programs/eop-resources-{version}/configuration-file/data-set/English_dev.xml
    -trainDir /tmp/training/
 ```
 
@@ -773,62 +776,5 @@ where:
 - **<ResultsFile>** is the file containing the annotated entailment relations.
 
 The results are saved in a file having the same ResultsFile's name but with extension .xml.
-
-
-## 8. <a name="Evaluating the quality of a model"></a>Evaluating the quality of a model
-
-When there are two or more reasonable models for an EDA and one has to select one of them, one would need to know if their performances are significantly different. EOP functionalities allow to answer this question by calculating confidence intervals. Given a certain probability value (generally 90%, 95%), EOP calculates a confidence intervals providing a range of values that the EDA model error can assume with the specified confidence value. Supposing to have two models then if the confidence intervals do not overlap, the model performances are considered to be significantly different, and as a result the best model should be used. In contrast, if the two intervals do overlap, the model performances are considered not significantly different and other criteria can be taken into account to select the model to be used (e.g. the less complex model).
-
-
-#### Application Program Interface (API)
-
-```
-try {
-            
-  BasicConfigurator.configure();
-                    
-  // the class name of the EDA to be tested
-  // e.g. eu.excitementproject.eop.core.EditDistanceEDA
-  String edaClassName = args[0];
-
-  // the configuration file of the selected EDA
-  // e.g. ./src/main/resources/configuration-file/EditDistanceEDA_IT.xml
-  String edaConfigFileName = args[1];
-
-  /*
-  * the directory where the training files (i.e. preprocessed cas files) are.
-  */
-  String trainDirSource = args[2];
-
-  /*
-  * the directory where the bootstrap samples for training have to be stored; this is the same directory
-  * reported in the configuration file of the EDA. In fact the EDA will use this data set
-  * for training.
-  */
-  String trainDirTarget = args[3];
-
-  /*
-  * the number of bootstrap samples
-  */
-  int samples = Integer.parseInt(args[4]);
-                    
-  File configFile = new File(edaConfigFileName);
-  CommonConfig config = new ImplCommonConfig(configFile);
-  EDAStatisticalSignificance statisticalSignificance =
-    new EDAStatisticalSignificance(edaClassName, config, trainDirSource, trainDirTarget, samples);
-                 
-  double[] interval = statisticalSignificance.computeModelError();
-  
-  logger.info("[" + interval[0] + "," + interval[1] + "]");
-                 
-} catch (Exception e) {
-                    
-  logger.error(e.getMessage());
-                    
-}
-```
-
-#### Command line interface (CLI)
-
 
 
