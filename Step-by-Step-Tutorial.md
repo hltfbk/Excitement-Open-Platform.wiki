@@ -9,7 +9,7 @@ In the rest of this guide we will report examples for both of these possibilitie
 Questions about EOP should be directed to the EOP mailing list.
 
 
-### Contents:
+### Content:
 
 1. [Basic Installation](#Basic Installation)
 2. [Hello World! Example](#Hello World! Example)
