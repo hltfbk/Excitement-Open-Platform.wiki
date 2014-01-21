@@ -91,12 +91,15 @@ EOP functionalities are accessible both via its application program interface (A
 
 This is the distribution for users who want to use EOP via the command line interface (CLI).
 
-  * Download the [Excitement-Open-Platform-{version}.tar.gz](http:&nbsp;//hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz) archive file of the code.  
+  * Download the Excitement-Open-Platform-{version}.tar.gz archive file of the code, i.e.
+  ```
+   http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz
+  ```
   Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
   * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
 ```
-> cp Excitement-Open-Platform-{version.tar.gz ~/programs/
+> cp Excitement-Open-Platform-{version}.tar.gz ~/programs/
 ```
 
   * Go into the programs directory and extract/unpack it, i.e.
@@ -105,17 +108,19 @@ This is the distribution for users who want to use EOP via the command line inte
 > tar -xvzf Excitement-Open-Platform-{version.tar.gz
 ```
 
-It will create the directory **Excitement-Open-Platform-{version** containing the source code.
+It will create the directory **Excitement-Open-Platform-{version}** containing the source code.
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-{version.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz) to download the archive file of the resources.
+* Follow this link to download the archive file of the resources:
+```
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
+```
 
 * Copy the archive file into the EOP-{version} directory created in the previous point, e.g.
 
 ```
-> cp eop-resources-{version}.tar.gz 
-~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
+> cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
 * From the EOP-{version} directory where the archive file has been saved, extract/unpack it, i.e.
@@ -161,10 +166,12 @@ You will see an example on how to use these dependencies in Section [Hello Word!
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Click on this link [eop-resources-{version}.tar.gz](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz) to download the archive file of the resources.
+* Follow this link to download the archive file of the resources:
+```
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
+```
 
 * Copy it just next to your programs directory into your home would be fine, e.g. 
-
 ```
 > cp eop-resources-{version}.tar.gz ~/programs/
 ```
@@ -449,7 +456,7 @@ and call the EOPRunner class with the needed parameters as shown in the example 
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **text** is the text.
 - **hypothesis** is the hypothesis.
@@ -503,7 +510,7 @@ try {
 Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
 
 ```
-File f = new File("/home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml");
+File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
 File outputDir = new File("/tmp/");
 ```
 
@@ -558,8 +565,8 @@ Example:
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **English-dev.xml** is the RTE-formatted data for the English development set.
+- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **trainFile** is the RTE-formatted data for the English development set.
 
 
 ## 5. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
@@ -573,7 +580,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("/home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -643,14 +650,14 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-     -config ./eop-resources-{version}/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -config ./eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
      -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
      -hypothesis "Baikalfinansgroup was sold to Rosneft."
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **text** the text portion of the text/hypothesis entailment pair.
 - **hypothesis** the hypothesis portion of the text/hypothesis entailment pair.
@@ -668,7 +675,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  File configFile = new File("/home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -683,7 +690,7 @@ Before calling start_training() we have to provide pre-processed training data. 
 try {
   LAPAccess ttLap = new TreeTaggerEN();
   Prepare input file, and output directory.
-  File f = new File("/home/programs/eop-resources-{version}/RTE3-dataset/English_dev.xml");
+  File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
   File outputDir = new File("/tmp/training/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
@@ -722,13 +729,13 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-   -config /home/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml
-   -trainFile /home/programs/eop-resources-{version}/configuration-file/data-set/English_dev.xml
+   -config ./eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml
+   -trainFile ./eop-resources-{version}/configuration-file/data-set/English_dev.xml
    -trainDir /tmp/training/
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
+- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
 - **trainFile** the file with training data (in RTE format).
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
