@@ -301,18 +301,16 @@ where:
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt) containing the predictions has to be stored. 
 
-***
 
+### Evaluating the created model
 
-## 5. <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
-
-In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:
 ```
-https://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
+java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
+     -score -results ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt
 ```
 
-***
-
+where:
+- **results** is the file containing the produced annotations, in this case: ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt.
 
 The output file contains the annotated text/hypothesis pairs, e.g.
 
@@ -324,4 +322,18 @@ The output file contains the annotated text/hypothesis pairs, e.g.
 ```
 
 The prediction made by the EDA (**entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text t and the hypothesis h.
+
+
+
+***
+
+
+## 5. <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
+
+In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:
+```
+https://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
+```
+
+***
 
