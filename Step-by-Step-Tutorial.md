@@ -627,7 +627,7 @@ The whole example is reported in Appendix A.
 
 #### Command line interface (CLI)
 
-Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to use EOP.
+Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
 
 Go into the EOP-1.0.2 directory, i.e.
 
@@ -706,7 +706,7 @@ try {
 
 #### Command line interface (CLI)
 
-Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to use EOP.
+Another way to run EOP by a command line standalone java class.
 
 Go into the EOP-1.0.2 directory, i.e.
 
@@ -742,8 +742,7 @@ where:
 
 #### Command line interface (CLI)
 
-Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to use EOP.
-
+Another way to run EOP by a command line standalone java class.
 
 Go into the EOP-1.0.2 directory, i.e.
 
