@@ -737,7 +737,11 @@ where:
 #### Application Program Interface (API)
 
 ```
-@TODO
+public void scoreResults(String resultsFile, Path target) {
+                EDAScorer.score(new File(resultsFile), target.toString());
+                logger.info("Results file: " + resultsFile);
+                logger.info("Evaluation file: " + target.toString());
+        }
 ```
 
 
