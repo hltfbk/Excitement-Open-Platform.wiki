@@ -103,20 +103,18 @@ eop-resources/{_previuous-version_}.tar/eop-resources-{previuos-version}.tar.gz
 ```
 
 * Creating a copy of it:
-``` cp -r eop-resources-{previuous-version} eop-resources-{version}
+```
+cp -r eop-resources-{previuous-version} eop-resources-{version}
 ```
 
-Cloning the EOP code in the GitHub repository to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
+* Cloning the EOP code in the GitHub repository to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
 ```
 git clone git@github.com:user_account/Excitement-Open-Platform.git
 ```
 
-Changing the paths of the EDAs' configuration files
-
 * Getting the script to transform the configuration files
-```
+It is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
 
-```
 
 * Running the script:
 ```
