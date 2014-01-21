@@ -89,23 +89,24 @@ However it should be noticed that the archive must contain internal/external lib
 
 To create a new resources file we start from the resources file of the previous release version. Let us to call the version of the previous release _previuous-version_ in contrast to _version_ that is the new version to be produced.
 
-* Downloading it from the artifactory repository, e.g.
+* Downloading it from the artifactory repository
 ```
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
 eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
 ```
 
-* From the directory where the file has been downloaded, unzip it:
+* From the directory where the file has been downloaded, unzip it
 ```
 > tar -xvzf eop-resources-{previous-version}.tar.gz
 ```
 
-* Creating a copy of it:
+* Creating a copy of it
 ```
 cp -r eop-resources-{previous-version} eop-resources-{version}
 ```
 
-* Cloning the EOP code in the GitHub repository to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
+* Cloning the EOP code from the GitHub repository
+It is necessary to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
 ```
 git clone git@github.com:user_account/Excitement-Open-Platform.git
 ```
@@ -114,17 +115,18 @@ git clone git@github.com:user_account/Excitement-Open-Platform.git
 It is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
 
 
-* Running the script:
+* Running the script
 ```
 editConfigFiles.sh -d eop-resources-{version} -p ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/
 ```
+it substitutes all the occurrences of _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version}. _.*target_ (e.g. ./target/EN/dev/) is also susbtituted with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
-* Copying the updated configuration files into the new resources file:
+* Copying the updated configuration files into the new resources file
 ```
 cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/*  ...../eop-resources-{version}/configuration-file/
 ```
 
-* Adding/Updating resources into the new resources file:
+* Adding/Updating resources into the new resources file
 
 * Creating the tarball resources file:
 ```
