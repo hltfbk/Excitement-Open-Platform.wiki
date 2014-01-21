@@ -119,7 +119,9 @@ It is available from the artifactory repository: private-internal:eu/excitementp
 ```
 editConfigFiles.sh -d eop-resources-{version} -p ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/
 ```
-it substitutes all the occurrences of _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version}. _.*target_ (e.g. ./target/EN/dev/) is also susbtituted with _/tmp/_ (e.g. ./tmp/EN/dev/).
+it substitutes all the occurrences of:
+  * _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version} 
+  * _.*target_ (e.g. ./target/EN/dev/) is also susbtituted with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
 * Copying the updated configuration files into the new resources file
 ```
