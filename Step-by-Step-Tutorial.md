@@ -745,3 +745,23 @@ where:
 Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the gui directory is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to use EOP.
 
 
+Go into the EOP-1.0.2 directory, i.e.
+
+```
+> cd  ~/Excitement-Open-Platform-1.0.2/target/EOP-1.0.2/
+```
+
+and call the EOPRunner class with the needed parameters as reported below, i.e.
+
+```
+> java -Djava.ext.dirs=../EOP-1.0.2/ eu.excitementproject.eop.util.runner.EOPRunner 
+   -score -results <ResultsFile>
+```
+
+where:
+- **<ResultsFile>** is the file containing the annotated entailment relations.
+
+The results are saved in a file having the same ResultsFile's name but with extension .xml.
+
+
+
