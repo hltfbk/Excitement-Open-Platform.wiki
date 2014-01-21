@@ -58,17 +58,17 @@ Note that during this step, the correct release version number and the developme
 Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
 6. Switch to the release branch:  
-`git checkout release`
+`git checkout release`  
 
-7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:  
-`git merge --no-ff tmp/v0.1~1`  
+7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:   
+`git merge --no-ff tmp/v0.1~1`    
 This means merging into release the commit **before** the HEAD of the branch tmp/v0.1.
 
-8. Removing the tmp branch:  
-`git branch -D tmp/v0.1`
+8. Removing the tmp branch:   
+`git branch -D tmp/v0.1`  
 
-9. Push everything, branches and tags:  
-`git push --all && git push --tags`
+9. Push everything, branches and tags:    
+`git push --all && git push --tags`  
 
 The following figures depict the main git operations of the reported procedure:
 
