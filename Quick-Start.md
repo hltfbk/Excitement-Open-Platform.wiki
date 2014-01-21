@@ -229,7 +229,7 @@ Here is an example of such a file:
 509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The first and the second column report the T/H pairs ID and the annotation as reported the gold standard. The third column contains the prediction made by the EDA whereas the last is the confidence level of the prediction. 
+The first and the second column report the T/H pairs ID and the annotation as reported in the gold standard. The third column contains the prediction made by the EDA whereas the last is the confidence level of the prediction. 
 
 ***
 
@@ -299,10 +299,13 @@ where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
-- **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt) containing the predictions has to be stored. 
+- **output** is the directory where the result file 
+(MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt) containing the predictions has to be stored. 
 
 
 ### Evaluating the created model
+
+The annotation produced above can be evaluated in terms of accuracy, Precision, Recall, and F1 measure by using the scorer available with EOP. The evaluation can be done either during the testing phase (to do that it is sufficient to add the parameter _-score_ to the command line of the previous example) or after the testing phase, e.g.
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
@@ -310,20 +313,31 @@ java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPR
 ```
 
 where:
-- **results** is the file containing the produced annotations, in this case: ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt.
+- **results** is the file containing the produced annotations, in this case: ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt  
 
-The output file contains the annotated text/hypothesis pairs, e.g.
+It produces the file ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml_results.txt containing the calculated results, e.g.
 
 ```
-<pair id="1" entailment="Entailment" benchmark="ENTAILMENT" score="1.0658141036401503E-14" confidence="1" task="IE" >
-  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher .</t>
-  <h>Le Beau Serge was directed by Chabrol.</h>
-</pair>
+<?xml version="1.0" encoding="UTF-8"?>
+<Result EDA_Configuration="MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt">
+<Total_Pairs>800</Total_Pairs>
+<Accuracy>0.615</Accuracy>
+<Positive_Pairs Number="410">
+    <Precision>0.60991377</Precision>
+    <Recall>0.6902439</Recall>
+    <F_Measure>0.6475972</F_Measure>
+    <Classified_As_Positive>283</Classified_As_Positive>
+    <Classified_As_Negative>127</Classified_As_Negative>
+</Positive_Pairs>
+<Negative_Pairs Number="390">
+    <Precision>0.6220238</Precision>
+    <Recall>0.53589743</Recall>
+    <F_Measure>0.57575756</F_Measure>
+    <Classified_As_Positive>181</Classified_As_Positive>
+    <Classified_As_Negative>209</Classified_As_Negative>
+</Negative_Pairs>
+</Result>
 ```
-
-The prediction made by the EDA (**entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text t and the hypothesis h.
-
-
 
 ***
 
