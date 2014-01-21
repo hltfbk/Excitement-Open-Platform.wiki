@@ -43,7 +43,7 @@ EOP provides different distributions for users. In the running example we will u
 ```
 https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 ```
-where _**version**_ refers to the EOP release version you want to install (e.g. 1.1.0).
+where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
 ```
@@ -201,7 +201,7 @@ and call the Demo class with the needed parameters as reported below:
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
        -config ./eop-resources-{version}/configuration-files/EditDistanceEDA_EN.xml
-       -test -testFile ./eop-resources-{version /data-set/English_test.xml
+       -test -testFile ./eop-resources-{version}/data-set/English_test.xml
        -output ./eop-resources-{version}/results/
 ```
 
@@ -278,7 +278,7 @@ where:
 - **train** means that the selected EDA has to be trained on the specified training data set.
 - **trainFile** is the data set of the text/hypothesis pairs that has to be used to train the EDA.
 
-A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_**version**_}/model/ directory.
+A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory.
 
 
 ### Testing the learned model on the test data set
@@ -298,7 +298,7 @@ where:
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml) containing the predictions has to be stored. 
 
-The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-{_**version**_}/results/ directory and you can take a look at it by the following command:
+The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
 
 ```
 > cat eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
