@@ -19,8 +19,8 @@ Questions about EOP should be directed to the EOP mailing list.
 6. [Training new models](#Training new models)
 7. [Evaluating the results](#Evaluating the results)
 
-Appendix A: [[Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]] 
-Appendix B: [[Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]] 
+Appendix A: [[Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
+Appendix B: [[Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
 Appendix C: Create your own knowledge resources
 * [Distributional similarity](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Distributional-similarity)
 * [Wikipedia lexical miner](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Wikipedia-lexical-miner)
