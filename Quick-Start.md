@@ -160,7 +160,7 @@ The prediction is saved in the results.xml file in the eop-resources-{_version_}
 > cat eop-resources-{version}/results/results.xml
 ```
 
-Below we reported an example the results.xml file:
+Below we reported an example of the results.xml file:
 
 ```
 <entailment-corpus lang="null">
@@ -211,22 +211,25 @@ where:
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (EditDistanceEDA_EN.xml_results.xml) containing the predictions has to be stored. 
 
-The prediction is saved in the EditDistanceEDA_EN.xml_results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
+The annotations are saved in the EditDistanceEDA_EN.xml_results.txt file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
 
 ```
-> cat eop-resources-{version}/results/EditDistanceEDA_EN.xml_results.xml
+> cat eop-resources-{version}/results/EditDistanceEDA_EN.xml_results.txt
 ```
 
-The output file contains the annotated text/hypothesis pairs, e.g.
+Here is an example of such a file:
 
 ```
-<pair id="1" entailment="Entailment" benchmark="ENTAILMENT" score="1.0658141036401503E-14" confidence="1" task="IE" >
-  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher .</t>
-  <h>Le Beau Serge was directed by Chabrol.</h>
-</pair>
+747     NONENTAILMENT   NonEntailment   0.2258241758241779
+795     ENTAILMENT      Entailment      0.5741758241758221
+60      ENTAILMENT      Entailment      0.24084249084248882
+546     NONENTAILMENT   NonEntailment   0.15309690309690516
+.....................
+.....................
+509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The prediction made by the EDA (**entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text t and the hypothesis h.
+The first and the second column report the T/H pairs ID and the annotation as reported the gold standard. The third column contains the prediction made by the EDA whereas the last is the confidence level of the prediction. 
 
 ***
 
@@ -296,25 +299,7 @@ where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
-- **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml) containing the predictions has to be stored. 
-
-The prediction is saved in the MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
-
-```
-> cat eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml
-```
-
-The output file contains the annotated text/hypothesis pairs, e.g.
-
-```
-<pair id="1" entailment="NonEntailment" benchmark="ENTAILMENT" score="0.564448681389333" confidence="1" task="IE" >
-  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tal
-es of murder, including Le Boucher .</t>
-  <h>Le Beau Serge was directed by Chabrol.</h>
-</pair>
-```
-
-The prediction made by the EDA (**entailment="Entailment"**) means that for TIE EDA there is a relation of Entailment between the text t and the hypothesis h.
+- **output** is the directory where the result file (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt) containing the predictions has to be stored. 
 
 ***
 
@@ -328,4 +313,15 @@ https://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
 
 ***
 
+
+The output file contains the annotated text/hypothesis pairs, e.g.
+
+```
+<pair id="1" entailment="Entailment" benchmark="ENTAILMENT" score="1.0658141036401503E-14" confidence="1" task="IE" >
+  <t>Claude Chabrol (born June 24, 1930) is a French movie director and has become well-known in the 40 years since his first film, Le Beau Serge , for his chilling tales of murder, including Le Boucher .</t>
+  <h>Le Beau Serge was directed by Chabrol.</h>
+</pair>
+```
+
+The prediction made by the EDA (**entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text t and the hypothesis h.
 
