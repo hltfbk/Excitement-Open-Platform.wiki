@@ -180,7 +180,6 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 ```
 
 * extract/unpack it, i.e.
-
 ```
 > cd  ~/programs/
 > tar -xvzf eop-resources-{version}.tar.gz
@@ -208,7 +207,6 @@ build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in
 **Using the ant tool to download and install TreeTagger:**
 
 * Move into the directory containing the build.xml file (e.g. the tmp directory), e.g.
-
 ``` 
 > cd /tmp/
 ```
