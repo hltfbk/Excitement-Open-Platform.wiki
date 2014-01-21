@@ -733,6 +733,7 @@ where:
 
 ## 7. <a name="Evaluating the results"></a>Evaluating the results
 
+The annotation produced by EDAs is evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer to do that. 
 
 #### Application Program Interface (API)
 
