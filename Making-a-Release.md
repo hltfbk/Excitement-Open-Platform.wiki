@@ -87,22 +87,22 @@ Note about the Release Numbering Policy can be found in: [Release Numbering Poli
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created training the platform on the data sets and the data sets themselves are distributed in a separated archive file that can be created with the procedure described in the rest of this section.
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
 
-To create a new resources file we start from the resources file of the previous release:
+To create a new resources file we start from the resources file of the previous release version. Let us to call the version of the previous release _previuous-version_ in contrast to _version_ that is the new version to be produced.
 
 * Downloading it from the artifactory repository, e.g.
 ```
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
-eop-resources/{_previuous-version_}.tar/eop-resources-{previuos-version}.tar.gz
+eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
 ```
 
 * From the directory where the file has been downloaded, unzip it:
 ```
-> tar -xvzf eop-resources-{previuous-version}.tar.gz
+> tar -xvzf eop-resources-{previous-version}.tar.gz
 ```
 
 * Creating a copy of it:
 ```
-cp -r eop-resources-{previuous-version} eop-resources-{version}
+cp -r eop-resources-{previous-version} eop-resources-{version}
 ```
 
 * Cloning the EOP code in the GitHub repository to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
