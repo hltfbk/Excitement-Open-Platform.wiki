@@ -114,19 +114,17 @@ git clone git@github.com:user_account/Excitement-Open-Platform.git
 * Getting the script to transform the configuration files
 It is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
 
-
-* Running the script
+* Copying the configuration files into the eop-resources file
 ```
-editConfigFiles.sh -d eop-resources-{version} -p ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/
+> cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
+
+* Running the script to update the configuration files
+```
+> ./editConfigFiles.sh -d eop-resources-{version} -p ......./eop-resources-{version}/configuration-file/
 ```
 it substitutes all the occurrences of:
   * _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version} 
   * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
-
-* Copying the updated configuration files into the new resources file
-```
-cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/*  ...../eop-resources-{version}/configuration-file/
-```
 
 * Adding/Updating resources into the new resources file
 
