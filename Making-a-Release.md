@@ -147,7 +147,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/exciteme
 It will create a directory BIUTEE_Environment containing some subdirectories too (e.g. workdir).
 
 #### Adding/Updating other resources
-
+Add new resources or update the existing ones
 
 #### Creating/Uploading the tarball file
 
