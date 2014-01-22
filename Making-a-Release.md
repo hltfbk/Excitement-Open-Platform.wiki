@@ -149,7 +149,7 @@ It will create a directory BIUTEE_Environment containing some subdirectories too
 ### Adding/Updating other resources
 
 
-### Creating/Uploading the new resources file
+### Creating/Uploading the tarball file
 
 * Creating the archive file
 ```
