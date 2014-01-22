@@ -88,7 +88,7 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 However it should be noticed that the archive must contain internal/external libraries and resources whose licence is compatible with General Public License (GPL) version 3. Others whose licences are not compatible with this one will have to be downloaded and installed separately by users.
 
 
-### Starting to create the new file
+### How to prepare it
 
 To create a new resources file we start from the resources file of the previous release version. Let us to call the version of the previous release _previuous-version_ in contrast to _version_ that is the new version to be produced.
 
@@ -108,7 +108,7 @@ eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
 > cp -r eop-resources-{previous-version} eop-resources-{version}
 ```
 
-### Adding the EDAs' configuration files
+#### Adding the EDAs' configuration files
 
 * Getting the new files from the GitHub repository
 ```
@@ -132,7 +132,7 @@ it substitutes all the occurrences of:
   * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
 
-### Adding the BIUTEE Environment
+#### Adding the BIUTEE Environment
 BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-Ilan may update occasionally and independently, and that for each release, this version will be taken.
 
 * Downloading the Environment from:
@@ -146,10 +146,10 @@ http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/exciteme
 ```
 It will create a directory BIUTEE_Environment containing some subdirectories too (e.g. workdir).
 
-### Adding/Updating other resources
+#### Adding/Updating other resources
 
 
-### Creating/Uploading the tarball file
+#### Creating/Uploading the tarball file
 
 * Creating it
 ```
