@@ -203,6 +203,7 @@ git clone git@github.com:hltfbk/Excitement-Open-Platform.git
 
 * Add a link to the code of this release that is in the EOP GitHub central repository.
 * Update the html pages of the EOP web site that are in the site directory in the EOP code to include a link to the repository of the new release. 
+* Remove the _development_ section from the menu on the right. 
 
 
 ### How to add new images into the wiki pages
