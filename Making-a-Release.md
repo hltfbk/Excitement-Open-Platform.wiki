@@ -132,7 +132,7 @@ it substitutes all the occurrences of:
   * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
 
-### Adding the BIUTEE Environmen
+### Adding the BIUTEE Environment
 BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-Ilan may update occasionally and independently, and that for each release, this version will be taken.
 
 * Downloading the Environment from:
