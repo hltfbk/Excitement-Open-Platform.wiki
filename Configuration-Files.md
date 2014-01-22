@@ -6,6 +6,7 @@ Let's first see an example file that follows the proposed file format. It has a 
 within it. Each name-values are represented with a property element. The element has one attribute
 (name), and actual value is written as element value within the property element.
 
+
         <section name="PlatformConfiguration">
                 <property name="activatedEDA">eu.excitementproject.eop.core.MaxEntClassificationEDA</property>
                 <property name="language">DE</property>
@@ -23,8 +24,8 @@ within it. Each name-values are represented with a property element. The element
         </section>
         
         <section name="DerivBaseResource">
-         <property name="scoreInfo">true</property>
-                <property name="scoreConfidence">0.01</property>
+         <property name="useScores">true</property>
+                <property name="derivationSteps">10</property>
         </section>
         
         <section name="eu.excitementproject.eop.core.MaxEntClassificationEDA">
