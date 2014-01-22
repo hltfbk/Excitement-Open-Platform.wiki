@@ -117,6 +117,7 @@ It is available from the artifactory repository: private-internal:eu/excitementp
 * Copying the configuration files into the eop-resources file
 ```
 > cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
+```
 
 * Running the script to update the configuration files
 ```
