@@ -144,6 +144,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/exciteme
 ```
 > unzip biutee_env-0.0.0.zip -d eop-resources-{version}
 ```
+It will create a directory BIUTEE_Environment containing some subdirectories too (e.g. workdir).
 
 ### Adding/Updating other resources
 
@@ -155,7 +156,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/exciteme
 > tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
 ```
 
-* Uploading the archive file
+* Uploading the archive file  
 Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
 
 
