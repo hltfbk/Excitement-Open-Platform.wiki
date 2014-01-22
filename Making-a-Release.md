@@ -45,7 +45,17 @@ The following steps will be firstly described and then followed by the commands 
 
 2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
 `mvn release:prepare`  
-Note that during this step, the correct release version number and the development version number need to be entered.
+Note that during this step, the correct release version number and the development version number need to be entered, e.g.  
+```
+What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.0.3: :**1.1.0**
+What is the release version for "common"? (eu.excitementproject:common) 1.0.3: :**1.1.0**
+...................
+What is SCM release tag or label for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) v1.1.0: :**1.1.0**
+
+What is the new development version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.1.1-SNAPSHOT:
+What is the new development version for "common"? (eu.excitementproject:common) 1.1.1-SNAPSHOT: : 
+...................
+```
 
 3. Get the tagged version, compile and deploy:  
 `mvn release:perform`
