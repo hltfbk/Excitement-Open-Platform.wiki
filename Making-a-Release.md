@@ -105,21 +105,21 @@ eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
 cp -r eop-resources-{previous-version} eop-resources-{version}
 ```
 
-* Cloning the EOP code from the GitHub repository
-It is necessary to get the EDA configuration files whose internal paths (e.g. the training directory) need to be changeed. 
+### Adding the EDAs' configuration files
+
+* Getting the new files from the GitHub repository
 ```
 git clone git@github.com:user_account/Excitement-Open-Platform.git
 ```
 
-* Getting the script to transform the configuration files
-It is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
-
-* Copying the configuration files into the eop-resources file
+* Copying the files into the new eop-resources file
 ```
 > cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
-```
 
-* Running the script to update the configuration files
+* Getting the script to change some paths in the configuration files
+The script is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
+
+* Running the script to change the paths
 ```
 > ./editConfigFiles.sh -d eop-resources-{version} -p ......./eop-resources-{version}/configuration-file/
 ```
@@ -127,14 +127,31 @@ it substitutes all the occurrences of:
   * _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version} 
   * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
-* Adding/Updating resources into the new resources file
 
-* Creating the tarball resources file:
+### Adding the BIUTEE Environmen
+BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-Ilan may update occasionally and independently, and that for each release, this version will be taken.
+
+* Downloading the Environment from:
+```
+http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
+```
+
+* Unzip the archive file into eop-resources-{version}:
+```
+unzip biutee_env-0.0.0.zip -d eop-resources-{version}
+```
+
+### Adding/Updating other resources
+
+
+### Creating/Uploading the tarball resources file
+
+* Creating the archive file
 ```
 tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
 ```
 
-* Uploading the new file into artifactory
+* Uploading the archive file
 Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
 
 
