@@ -156,7 +156,7 @@ It will create a directory BIUTEE_Environment containing some subdirectories too
 > tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
 ```
 
-* Uploading it
+* Uploading it  
 Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
 
 
