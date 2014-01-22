@@ -115,6 +115,7 @@ git clone git@github.com:user_account/Excitement-Open-Platform.git
 * Copying the files into the new eop-resources file
 ```
 > cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
+```
 
 * Getting the script to change some paths in the configuration files
 The script is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
