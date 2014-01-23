@@ -108,7 +108,7 @@ Administrators are responsible for the following two issues:
 
 To evaluate the quality of the contribution they should at least do:
 * Check the report prepared by Jenkins of the local repository of the developer on GitHub. Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
-  * could wait for the report
+  * wait for the report
   * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
   * run that test by themselves. 
 
