@@ -55,6 +55,13 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
+* Rebuilding an existing release
+You probably won't need to do this often but just in case, here is how to delete a tag from a remote Git repository. If for example you have a tag named '1.1.0' then you would just do this:
+
+  * git tag -d 1.1.0
+  * git push origin :refs/tags/1.1.0
+
+
 The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
 1. Create a tmp branch from master and switch to it:  
@@ -104,7 +111,7 @@ Note that merging the tmp branch into the master branch generating a merge commi
 ```
 > git merge --no-ff tmp/v0.1~1
 ```
-This means merging into release the commit **before** the HEAD of the branch tmp/v0.1.
+This means merging into release the commit **before** the HEAD of the branch tmp/v0.1. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
 
 8. Removing the tmp branch:   
 ```
