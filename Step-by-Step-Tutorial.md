@@ -108,7 +108,7 @@ This is the distribution for users who want to use EOP via the command line inte
   * Go into the programs directory and extract/unpack it, i.e.
 ```
 > cd ~/programs/
-> tar -xvzf Excitement-Open-Platform-{version.tar.gz
+> tar -xvzf Excitement-Open-Platform-{version}.tar.gz
 ```
 
 It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
@@ -121,13 +121,11 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 ```
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
-
 ```
 > cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
 * From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
-
 ```
 > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
 > tar -xvzf eop-resources-{version}.tar.gz
@@ -224,7 +222,6 @@ TreeTagger Installation will take sometime (about 1 minute). If it works success
 **Adding the TreeTagger maven dependency:**
 
 If you have decided to use EOP via API you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via CLI you have to uncomment those dependencies in the pom.xml file of the EOP distribution.
-
 ```
 <!-- TreeTagger related dependencies -->
         <!-- You need to install TreeTagger -->
@@ -306,7 +303,6 @@ This section shows, with minimal code, how to annotate entailment relation via A
 ![EOP_Repository](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
-
 ```
 import java.io.File;
 
