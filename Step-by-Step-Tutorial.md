@@ -94,7 +94,7 @@ EOP functionalities are accessible both via its application program interface (A
 
 This is the distribution for users who want to use EOP via the command line interface (CLI).
 
-  * Download the Excitement-Open-Platform-{_version_}.tar.gz archive file of the code, i.e.
+  * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file of the code, i.e.
   ```
    http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz
   ```
@@ -120,18 +120,18 @@ It will create the directory **Excitement-Open-Platform-{_version_}** containing
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
 ```
 
-* Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
+* Copy the archive file into the **EOP-{_version_}** directory created in the previous point, e.g.
 ```
 > cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
 ```
 
-* From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
+* From the **EOP-{_version_}** directory where the archive file has been saved, extract/unpack it, i.e.
 ```
 > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
 > tar -xvzf eop-resources-{version}.tar.gz
 ```
 
-It will create the directory eop-resources-{_version_} containing all the needed files.
+It will create the directory **eop-resources-{_version_}** containing all the needed files.
 
 
 #### <a name="EOP maven artifacts distribution"></a>EOP maven artifacts distribution
@@ -183,7 +183,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 > tar -xvzf eop-resources-{version}.tar.gz
 ```
 
-It will create the directory eop-resources-{_version_} containing all the needed files.
+It will create the directory **eop-resources-{_version_}** containing all the needed files.
 
 
 ### 1c.  <a name="Installing TreeTagger"></a>Installing TreeTagger
@@ -407,7 +407,7 @@ public class Ex0
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
-The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory Excitement-Open-Platform-{_version_}/ and uncomment the TreeTagger dependencies, i.e.
+The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}** and uncomment the TreeTagger dependencies, i.e.
 
 ```
 <!-- TreeTagger related dependencies -->
@@ -435,7 +435,7 @@ The first thing to do is to open with your favourite text editor (e.g. emacs) po
         <!-- end of TreeTagger related dependencies -->
 ```
 
-Then, go into the EOP-{_version_} directory, i.e.
+Then, go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -530,7 +530,7 @@ The whole example is reported in Appendix A.
 
 As usual we can use the standalone Java class, serving as a unique entry point to the EOP main included functionalities, to run the preprocessing.
 
-Go into the EOP-{_version_} directory, i.e.
+Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -637,7 +637,7 @@ The whole example is reported in Appendix A.
 
 Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
 
-Go into the EOP-{_version_} directory, i.e.
+Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -716,7 +716,7 @@ try {
 
 Another way to run EOP by a command line standalone java class.
 
-Go into the EOP-{_version_} directory, i.e.
+Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -763,7 +763,7 @@ public void scoreResults(String inputFile, String outputFile) {
 
 Another way to run EOP by a command line standalone java class.
 
-Go into the EOP-{_version_} directory, i.e.
+Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
