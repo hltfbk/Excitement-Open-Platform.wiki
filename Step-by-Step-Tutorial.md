@@ -323,7 +323,6 @@ import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
 import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
-
 /**
 * A simple, minimal code that runs one LAP & EDA.
 *
