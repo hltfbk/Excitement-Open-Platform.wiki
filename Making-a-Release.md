@@ -74,8 +74,7 @@ What is the release version for "common"? (eu.excitementproject:common) 1.0.3: :
 What is SCM release tag or label for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) v1.1.0: :**1.1.0**
 
 What is the new development version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.1.1-SNAPSHOT:
-What is the new development version for "common"? (eu.excitementproject:common) 1.1.1-SNAPSHOT: : 
-...................
+What is the new development version for "common"? (eu.excitementproject:common) 1.1.1-SNAPSHOT: :
 ```
 
 3. Get the tagged version, compile and deploy:
