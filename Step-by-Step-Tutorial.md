@@ -96,7 +96,7 @@ This is the distribution for users who want to use EOP via the command line inte
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file of the code, i.e.
   ```
-   http://hlt-services4.fbk.eu:8080/artifactory/simple/zip-releases/Excitement-Open-Platform-{version}.tar.gz
+  https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
   ```
   Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
@@ -143,10 +143,12 @@ EOP is also distributed via the EOP maven artifactory repository. Maven artifact
   <dependency>
     <groupId>eu.excitementproject</groupId>
     <artifactId>core</artifactId>
-    <version>1.0.1</version>
+    <version>{version}</version>
   </dependency>
 </dependencies>
 ```
+
+where version is the EOP version, e.g. 1.1.0.  
 
 Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP the following repository has to be included into the pom.xml file of your project in addition to the dependency that we have reported above:
 
