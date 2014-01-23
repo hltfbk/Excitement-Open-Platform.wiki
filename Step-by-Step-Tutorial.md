@@ -41,7 +41,7 @@ Installation, main steps:
 
 ### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
 
-EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (API) vs command line interface (CLI). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. API or CLI) let users know if that tool is necessary for the chosen EOP modality.
+EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (API) vs command line interface (CLI). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg) or ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)) let users know if that tool is necessary for the chosen EOP modality.
 
 This is the list of the tools and environments needed by EOP:
 
