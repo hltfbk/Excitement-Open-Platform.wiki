@@ -27,13 +27,31 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
 ```
-<servers>
-  <server>
-    <username>...</username>
-    <password>...</password>
-    <id>hlt-services4.fbk.eu</id>
-  </server>
-</servers>
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+  <servers>
+    <server>
+        <id>hlt-services4.fbk.eu</id>
+         <username>..............</username>
+         <password>..............</password>
+    </server>
+  </servers>
+  <profiles>
+    <profile>
+      <id>default</id>
+      <repositories>
+          <repository>
+              <id>hlt-services4.fbk.eu</id>
+              <url>http://hlt-services4.fbk.eu:8080/artifactory/repo</url>
+          </repository>
+      </repositories>
+    </profile>
+  </profiles>
+  <activeProfiles>
+    <activeProfile>default</activeProfile>
+  </activeProfiles>
+</settings>
+
 ```
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
@@ -41,10 +59,14 @@ Before starting the procedure, the following checks need to be performed:
 The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
 1. Create a tmp branch from master and switch to it:  
-`git checkout -b tmp/v0.1 master`
+```
+> git checkout -b tmp/v0.1 master
+```
 
 2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
-`mvn release:prepare`  
+```
+> mvn release:prepare
+```
 Note that during this step, the correct release version number and the development version number need to be entered, e.g.  
 ```
 What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.0.3: :**1.1.0**
@@ -58,27 +80,42 @@ What is the new development version for "common"? (eu.excitementproject:common) 
 ```
 
 3. Get the tagged version, compile and deploy:  
-`mvn release:perform`
+```
+> mvn -U -Dmaven.repo.local=/home/user_home/.m2/ release:perform 
+```
+At this point the created maven artifacts should be available from artifactory/releases/
 
 4. Switch back to the master branch:  
-`git checkout master`
+```
+> git checkout master
+```
 
 5. Merge the version back into master:  
-`git merge --no-ff tmp/v0.1`  
+```
+> git merge --no-ff tmp/v0.1
+```
 Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
 6. Switch to the release branch:  
-`git checkout release`  
+```
+> git checkout release
+```
 
 7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:   
-`git merge --no-ff tmp/v0.1~1`    
+```
+> git merge --no-ff tmp/v0.1~1
+```
 This means merging into release the commit **before** the HEAD of the branch tmp/v0.1.
 
 8. Removing the tmp branch:   
-`git branch -D tmp/v0.1`  
+```
+> git branch -D tmp/v0.1
+```  
 
 9. Push everything, branches and tags:    
-`git push --all && git push --tags`  
+```
+> git push --all && git push --tags
+```  
 
 The following figures depict the main git operations of the reported procedure:
 
