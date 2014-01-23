@@ -307,12 +307,10 @@ This section shows, with minimal code, how to annotate entailment relation via A
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 ```
 import java.io.File;
-
 import org.apache.log4j.BasicConfigurator;
 import org.apache.log4j.Level;
 import org.apache.log4j.Logger;
 import org.apache.uima.jcas.JCas;
-
 import eu.excitementproject.eop.common.EDABasic;
 import eu.excitementproject.eop.common.TEDecision;
 import eu.excitementproject.eop.common.configuration.CommonConfig;
@@ -333,14 +331,11 @@ public class Ex0
 {
     public static void main( String[] args )
     {
-
         // init logs
         BasicConfigurator.resetConfiguration();
         BasicConfigurator.configure();
         Logger.getRootLogger().setLevel(Level.WARN);
-
         System.out.println( "Hello World!" );
-        
         // Here's T-H of this welcome code.
         String text = "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment.";
         String hypothesis = "The students must have learned quite a lot about Textual Entailment.";
@@ -349,8 +344,8 @@ public class Ex0
         // 1. Doing pre-processing by calling a LAP
         // 2. Initialize an EDA with configuration & pre-trained model
         // 3. Annotating entailment relations with the selected EDA
-        
-
+        //
+        //
         // 1) Do pre-processing, via an LAP.
         // Here, it runs one pipeline based on OpenNLPTaggerEN.
         System.out.println( "Running LAP for the T-H pair." );
@@ -363,7 +358,7 @@ public class Ex0
                 System.err.print(e.getMessage());
                 System.exit(1);
         }
-
+        //
         // 2) Initialize an EDA with a configuration (& corresponding model)
         // (Model path is given in the configuration file.)
         System.out.println("Initializing the EDA.");
@@ -371,11 +366,11 @@ public class Ex0
         try {
                 // TIE (MaxEntClassificationEDA): a simple configuration with no knowledge resource.
                 // extracts features from lemma, tokens and parse tree and use them as features.
-
+                //
                 File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
-
+                //
                 //File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+TP_EN.xml");  
-
+                //
                 CommonConfig config = new ImplCommonConfig(configFile);
                 eda = new MaxEntClassificationEDA();
                 eda.initialize(config);
@@ -383,7 +378,7 @@ public class Ex0
                 System.err.print(e.getMessage());
                 System.exit(1);         
         }
-        
+        //
         // 3) Now, one input data is ready, and the EDA is also ready.
         // Call the EDA.
         System.out.println("Calling the EDA for decision.");
