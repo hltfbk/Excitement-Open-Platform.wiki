@@ -94,7 +94,7 @@ EOP functionalities are accessible both via its application program interface (A
 
 This is the distribution for users who want to use EOP via the command line interface (CLI).
 
-  * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file of the code, i.e.
+  * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file of the code from:
   ```
   https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
   ```
