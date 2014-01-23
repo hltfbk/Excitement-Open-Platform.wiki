@@ -55,7 +55,7 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
-* In case you want to rebuild an existing release
+* In case you want to rebuild an existing release  
 You probably won't need to do this often but just in case, here is how to delete a tag from a remote Git repository. If for example you have a tag named '1.1.0' then you would just do this:
 
   * git tag -d 1.1.0
