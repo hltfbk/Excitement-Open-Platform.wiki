@@ -93,7 +93,6 @@ At this point the created maven artifacts should be available from artifactory/r
 ```
 > git merge --no-ff tmp/v0.1
 ```
-
 Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
 6. Switch to the release branch:  
