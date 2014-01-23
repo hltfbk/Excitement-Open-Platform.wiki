@@ -16,14 +16,14 @@ At the end of the procedure the created artifacts will be available from the EOP
 
 ## 1. <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
 
-This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4.fbk.eu:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 0.1-SNAPSHOT will be 0.2-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v0.1) and their SNAPSHOT suffixes removed.
+This procedure allows for preparing and deploying the EOP maven artifacts in an “automatic” way (i.e. the maven plugins take care of a number of operations that otherwise should be done manually). At the end of the procedure the maven artifacts will be in the EOP internal artifactory maven repository (i.e. http://hlt-services4.fbk.eu:8080/artifactory) whereas the version of the SNAPSHOT in the master branch will have been incremented (e.g. 1.1.0-SNAPSHOT will be 1.1.1-SNAPSHOT) and the releases in the release branch will have been tagged (e.g. v1.1.0) and their SNAPSHOT suffixes removed.
 
 
 ### How to prepare it
 
 Before starting the procedure, the following checks need to be performed:
 
-* Make sure the clone of the repository is update-to-date: `git clone https://github.com/hltfbk/Excitement-Open-Platform`;
+* Make sure that the EOP repository is update-to-date.
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
 ```
@@ -55,18 +55,18 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
-* Rebuilding an existing release
+* In case you want to rebuild an existing release
 You probably won't need to do this often but just in case, here is how to delete a tag from a remote Git repository. If for example you have a tag named '1.1.0' then you would just do this:
 
   * git tag -d 1.1.0
   * git push origin :refs/tags/1.1.0
 
 
-The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
+The following steps will be firstly described and then followed by the commands need to be entered. `v1.1.0` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
 1. Create a tmp branch from master and switch to it:  
 ```
-> git checkout -b tmp/v0.1 master
+> git checkout -b tmp/v1.1.0 master
 ```
 
 2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
@@ -98,7 +98,7 @@ At this point the created maven artifacts should be available from artifactory/r
 
 5. Merge the version back into master:  
 ```
-> git merge --no-ff tmp/v0.1
+> git merge --no-ff tmp/v1.1.0
 ```
 Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
@@ -109,13 +109,13 @@ Note that merging the tmp branch into the master branch generating a merge commi
 
 7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:   
 ```
-> git merge --no-ff tmp/v0.1~1
+> git merge --no-ff tmp/v1.1.0~1
 ```
-This means merging into release the commit **before** the HEAD of the branch tmp/v0.1. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
+This means merging into release the commit **before** the HEAD of the branch tmp/v1.1.0. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
 
 8. Removing the tmp branch:   
 ```
-> git branch -D tmp/v0.1
+> git branch -D tmp/v1.1.0
 ```  
 
 9. Push everything, branches and tags:    
