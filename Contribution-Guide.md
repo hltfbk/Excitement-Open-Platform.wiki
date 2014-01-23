@@ -85,7 +85,7 @@ With the wiki editor you can both create new pages (by the _New Page_ button) or
 This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
 
 
-### Administrators 
+### Administrators
 
 Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
 
@@ -97,16 +97,27 @@ Administrators are the people who have the right to merge code contributions bac
 
 If you are a developer who belongs to one of the institutions, the person of your institute is your administrator. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrator based on the topics of the administrators.  
 
-Note that administrators are responsible for the following two issues. 
-+ Appropriateness of the contribution: For example, the new code is well located in CLC, etc  
-+ Quality of the contribution: The code follows the coding standard and component policy of EXCITEMENT, as defined in the specification.  
-
 It is recommended that a developer should contact the administrator before starting the actual development of a new code module. By doing so, the appropriateness of the contribution can be checked with the intention and goal of the contribution, even before the actual development. 
 
 
-### Project Layout 
+### Administrators Responsibilities
 
-One project (maven module) for each EDA: As a default, we keep each EDA as independent module that depends on CLC. When the number of classes for a specific EDA is too small (less than 5), we can put it in the core.
+Administrators are responsible for the following two issues:
+* Appropriateness of the contribution: For example, the new code is well located in CLC, etc  
+* Quality of the contribution: The code follows the coding standard and component policy of EXCITEMENT, as defined in the specification.  
+
+To evaluate the quality of the contribution they should at least do:
+* Check the report prepared by Jenkins of the local repository of the developer on GitHub. Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
+  * could wait for the report
+  * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
+  * run that test by themselves. 
+
+
+### Developers Responsibilities
+
+To help the administrator developers should check their code before making a pull request:
+* Check for errors and warnings. Eclipse IDE have functionalities for doing that.
+* Check the report prepared by Jenkins for their repository. Jenkins tests the developers' repositories only during the night but it is possible to run the tests from the Jenkins web interface.
 
 
 ### What kind of code can be part of EOP? 
