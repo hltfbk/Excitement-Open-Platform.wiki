@@ -775,7 +775,7 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 ```
 
 where:
-- **<ResultsFile>** is the file containing the annotated entailment relations.
+- **ResultsFile** is the file containing the annotated entailment relations.
 
 The results are saved in a file having the same ResultsFile's name but with extension .xml.
 
