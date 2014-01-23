@@ -80,7 +80,7 @@ What is the new development version for "common"? (eu.excitementproject:common) 
 
 3. Get the tagged version, compile and deploy:
 ```
-> mvn -U -Dmaven.repo.local=/home/user_home/.m2/ release:perform
+;;ll;
 ```
 At this point the created maven artifacts should be available from artifactory/releases/  
 
