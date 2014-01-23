@@ -66,7 +66,6 @@ The following steps will be firstly described and then followed by the commands 
 ```
 > mvn release:prepare
 ```
-
 Note that during this step, the correct release version number and the development version number need to be entered, e.g.  
 ```
 What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.0.3: :**1.1.0**
@@ -81,7 +80,7 @@ What is the new development version for "common"? (eu.excitementproject:common) 
 
 3. Get the tagged version, compile and deploy:
 ```
-poppo
+mvn -U -Dmaven.repo.local=/home/user_home/.m2/ release:perform
 ```
 At this point the created maven artifacts should be available from artifactory/releases/
 
