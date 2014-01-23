@@ -118,10 +118,15 @@ This means merging into release the commit **before** the HEAD of the branch tmp
 > git branch -D tmp/v1.1.0
 ```  
 
-9. Push everything, branches and tags:    
+9. Push everything, branches and tags into your local repository on GitHub:    
 ```
 > git push --all && git push --tags
 ```  
+
+10. Update the main EOP repository:
+* Get Jenkins test both the master and the release branch of your local repository on GitHub:
+* Do a pull request and merge it   
+
 
 The following figures depict the main git operations of the reported procedure:
 
