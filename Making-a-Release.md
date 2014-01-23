@@ -51,7 +51,6 @@ Before starting the procedure, the following checks need to be performed:
     <activeProfile>default</activeProfile>
   </activeProfiles>
 </settings>
-
 ```
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
