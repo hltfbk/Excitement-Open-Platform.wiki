@@ -268,7 +268,7 @@ If you would like to put images in your documentation on the Wiki, please commit
 To commit the new images into the gh-pages branch:
 
 * git checkout origin/gh-pages
-* copy your files into this directory
+* copy your files into the wiki_pages directory
 * git add your_files
 * git commit
 * git push origin HEAD:gh-pages 
