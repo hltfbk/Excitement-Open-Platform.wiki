@@ -19,6 +19,7 @@ More specifically administrators are responsible for the following two main issu
   * wait for the report
   * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
   * run that test by themselves.  
+
 If the contribution doesn't pass the test they should ask its developers to change it according to the results of the report. In contrast when the contribution passes the test, administrator can merge it into the EOP upstream and then they should read the report prepared by Jenkins after testing the upstream.
 
 
