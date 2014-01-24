@@ -443,7 +443,7 @@ Then, go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|Command line parameters]]
+and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]]
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
