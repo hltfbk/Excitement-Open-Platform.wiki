@@ -193,7 +193,7 @@ Go into the EOP-{_version_} directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/test/). Before running EOPRunner you should check that that directory exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
@@ -265,7 +265,7 @@ Before training the system, TIE asks to check that the model we want to create d
 > rm  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}/mode/MaxEntClassificationEDAModel_Base+OpenNLP_EN
 ```
 
-EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/dev/). Before running EOPRunner you should check that that directory exists and in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with the needed parameters as reported below:
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. trainDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/dev/) exists and in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
@@ -283,7 +283,7 @@ A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_
 
 ### Testing the learned model on the test data set
 
-In this phase the model learn in the previous phase is used to annotate the test data set. EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/test/). Before running EOPRunner you should check that that directory exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
+In this phase the model learn in the previous phase is used to annotate the test data set. EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
