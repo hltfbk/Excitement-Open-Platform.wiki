@@ -11,7 +11,7 @@ End
 
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
 
-The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP application program interface (![api][api_image]). In addition, a command line interface (![cli][cli_image]) is provided for convenience of experiments and training. 
+The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP Application Program Interface (![api][api_image]). In addition, a Command Line Interface (![cli][cli_image]) is provided for convenience of experiments and training. 
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples have been taken from the material used in the Fall School class for Textual Entailment in Heidelberg (http://fallschool2013.cl.uni-heidelberg.de/). We assume some familiarity with Unix-like command-line shells such as bash for Linux and the referenced operative system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
@@ -50,7 +50,7 @@ Installation, main steps:
 
 ### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
 
-EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (![api][api_image]) vs command line interface (![cli][cli_image]). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. ![api][api_image] or ![cli][cli_image]) let users know if that tool is necessary for the chosen EOP modality.
+EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: ![api][api_image] vs ![cli][cli_image]. Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. ![api][api_image] or ![cli][cli_image]) let users know if that tool is necessary for the chosen EOP modality.
 
 This is the list of the tools and environments needed by EOP:
 
@@ -93,7 +93,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 1b.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via its application program interface (![api][api_image]) and a command line interface (![cli][cli_image]). Using EOP via ![api][api_image] involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
+EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
 * [EOP archive zip file distribution](#EOP archive zip file distribution) ![cli][cli_image]
 * [EOP maven artifacts distribution](#EOP maven artifacts distribution) ![api][api_image]
@@ -101,7 +101,7 @@ EOP functionalities are accessible both via its application program interface (!
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
 
-This is the distribution for users who want to use EOP via the command line interface (![cli][cli_image]).
+This is the distribution for users who want to use EOP via ![cli][cli_image].
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:
   ```
@@ -272,7 +272,7 @@ We dedicated an entire section to an example showing how to annotate a T/H pair 
 2. Initialize an EDA with configuration & pre-trained model
 3. Using the selected EDA to see if an entailment relations exists between T and H
 
-We will propose this example by using the EOP application program interface (![api][api_image]) and the EOP command line interface (![cli][cli_image]).
+We will propose this example by ![api][api_image] and ![cli][cli_image].
 
 
 #### Application Program Interface (![api][api_image])
