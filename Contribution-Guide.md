@@ -1,15 +1,68 @@
 ### [under development]
 
-Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and the person in the EOP team that can follow that work.
+This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and existing developers EOP who can offer advice, help them become familiar with the EOP development process.
 
 ### Contents:
 
-1. [Contributing to the code](#Contributing_to_the_code)
-2. [Contributing to the Documentation](#contributing_to_the_documentation)
-3. [Administration Policy](#administration_policy)
+1. [Administrators](#Administrators)
+2. [Contribution Policy](#Contribution_Policy)
+3. [Contributing to the Code](#Contributing_to_the_code)
+4. [Contributing to the Documentation](#contributing_to_the_documentation)
+
+### Administrators
+
+Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
+
+- Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
+- Roberto Zanoli (FBK, EDITS EDA and EOP development environment (Mvn, GitHub, etc)) 
+- Rui Wang (DFKI, TIE EDA and German TE) 
+- Tae-Gil Noh (Heidelberg University, German resources, LAP and UIMA type system)
+- Amir H. Moin (DFKI, distribution release management)
 
 
-## <a name="Contributing_to_the_code"></a> Contributing to the code
+#### Main Administrators Responsibilities
+
+Administrators are responsible for the following two main issues:
+* Appropriateness of the contribution: For example, the new code is well located in CLC, etc  
+* Quality of the contribution: The code follows the coding standard and component policy of EXCITEMENT, as defined in the specification.  
+
+To evaluate the quality of a contribution they should do at least:
+* Check the contribution for correctness, and coding style.
+* Check the report prepared by Jenkins for that contribution: Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
+  * wait for the report
+  * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
+  * run that test by themselves. 
+
+
+### Contribution Policy
+
+This page focuses on the contributing side of the process.
+
+1. Find something interesting to work on
+
+The most obvious thing to work on is a bug or enhancement about which you are passionate. In addition a list of available projects may be found in the _Get Involved_ Section.
+
+2. Discuss your intended change
+
+Before you invest significant time working on a change it may be worth discussing what you're trying to do with other engineers working on the same code. They're likely to be able to offer comments and suggestions that will result in a higher-quality change and a smoother submission process. Announcing that you're working on a particular item can also help to avoid wasted effort in case someone else is already working on it.
+
+3. Discuss your intended change
+
+EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
+
+3. Submit you code
+
+Your code must be built and tested on all relevant platforms before submission. To help the administrator developers check your code, before making a pull request, you should:
+
+* Check for errors and warnings. Preparing junit tests for testing the code and using software environments like Eclipse IDE for development are good practices.
+* We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as the developers' repositories on GitHub. Check the report prepared by Jenkins for the code on your repository. Jenkins tests the developers' repositories only during the night but it is possible to run the tests from the Jenkins web interface.
+
+4. Work with your sponsor
+
+If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. If an existing EOP developer decides to sponsor your proposed work then that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after your pull request, he/she will push your contribution into the EOP upstream.
+
+
+## <a name="Contributing_to_the_code"></a> Contributing to the Code
 
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). 
 
@@ -78,65 +131,4 @@ To write the documentation the new GitHub wiki editor is used. It is available f
 With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the _Edit Page_ button).
 
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
-
-
-## <a name="administration_policy"></a> Administration Policy 
-
-This section holds project code administration policy of EXCITEMENT open platform: things like what are accepted as contributions, and where the contributions should be included, and with whom you should contact for adding/improving codes. 
-
-
-### Administrators
-
-Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
-
-- Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
-- Roberto Zanoli (FBK, EDITS EDA and EOP development environment (Mvn, GitHub, etc)) 
-- Rui Wang (DFKI, TIE EDA and German TE) 
-- Tae-Gil Noh (Heidelberg University, German resources, LAP and UIMA type system)
-- Amir H. Moin (DFKI, distribution release management)
-
-If you are a developer who belongs to one of the institutions, the person of your institute is your administrator. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrator based on the topics of the administrators.  
-
-It is recommended that a developer should contact the administrator before starting the actual development of a new code module. By doing so, the appropriateness of the contribution can be checked with the intention and goal of the contribution, even before the actual development. 
-
-
-### Administrators Responsibilities
-
-Administrators are responsible for the following two issues:
-* Appropriateness of the contribution: For example, the new code is well located in CLC, etc  
-* Quality of the contribution: The code follows the coding standard and component policy of EXCITEMENT, as defined in the specification.  
-
-To evaluate the quality of the contribution they should at least do:
-* Check the report prepared by Jenkins of the local repository of the developer on GitHub. Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
-  * wait for the report
-  * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
-  * run that test by themselves. 
-
-
-### Developers Responsibilities
-
-To help the administrator developers should check their code before making a pull request:
-* Check for errors and warnings. Eclipse IDE have functionalities for doing that.
-* Check the report prepared by Jenkins for their repository. Jenkins tests the developers' repositories only during the night but it is possible to run the tests from the Jenkins web interface.
-
-
-### What kind of code can be part of EOP? 
-
-Excitement Open Platform has a clear goal policy on inclusion of a code in the EOP project space. EOP project will include codes that implement the EXCITEMENT open specification: codes that are directly and indirectly used by components that implements EXCITEMENT specification. This means that generic NLP tools, as long as they are not related/used by a component, should not be included in the platform. 
-Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
-
-
-### Improving existing codes: To whom should I discuss?  
-
-- If you are improving something in CLC: coordinate this with one of the administrator. If the issue is not simple, the administrator will discuss the issue with other administrators, to make a concrete decision. 
-- If you are improving something not in CLC, but in a module provided by EOP code base: you have to discuss this with the module owner. Each of the module has one or more owners, basically noted in the JavaDoc. Module owners can decline your propose. If module owner is unclear, simply contact one of the administrators. 
-
-In both cases, contacting an administrator as soon as possible and declare your intention and goal is a sound idea. This will make things much clearer for your contribution to be included in EOP. 
-
-
-### Issue of License 
-
-- Note that the Excitement Open Platform has "dual license" policy. Its main license is GPL v3, but all EOP contributions (codes that are stored in EXCITEMENT GitHub) can be released as LGPL. This dual license policy is to support industrial use cases where EOP has to be used with proprietary licensed code modules. 
-- Each and every developer must accept this dual license policy. See [AcceptingLicensePolicy], for the information how you can express your acceptance. This must be done before merging any new contribution back to EOP. 
-- If you code uses 3rd-party codes, please make sure you code is not breaking the license compatibility. (For example, linking a proprietary library in main release (GPL v3), can be done on your computer, but such code cannot be re-distributed to EOP main upstream). See [Platform license] for more detail. 
 
