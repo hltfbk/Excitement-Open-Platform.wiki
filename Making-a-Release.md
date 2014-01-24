@@ -55,18 +55,17 @@ Before starting the procedure, the following checks need to be performed:
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
-* In case you want to rebuild an existing release  
-You probably won't need to do this often but just in case, here is how to delete a tag from a remote Git repository. If for example you have a tag named '1.1.0' then you would just do this:
+* In case you want to rebuild an existing release: you probably won't need to do this often but just in case, here is how to delete a tag from a remote Git repository. If for example you have a tag named '1.1.0' then you would just do this:
 
   * git tag -d 1.1.0
   * git push origin :refs/tags/1.1.0
 
 
-The following steps will be firstly described and then followed by the commands need to be entered. `v1.1.0` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
+The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
 1. Create a tmp branch from master and switch to it:  
 ```
-> git checkout -b tmp/v1.1.0 master
+> git checkout -b tmp/v0.1 master
 ```
 
 2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
@@ -75,13 +74,13 @@ The following steps will be firstly described and then followed by the commands 
 ```
 Note that during this step, the correct release version number and the development version number need to be entered, e.g.  
 ```
-What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.0.3: :**1.1.0**
-What is the release version for "common"? (eu.excitementproject:common) 1.0.3: :**1.1.0**
+What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.1: :**0.1**
+What is the release version for "common"? (eu.excitementproject:common) 0.1: :**0.1**
 ...................
-What is SCM release tag or label for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) v1.1.0: :**1.1.0**
+What is SCM release tag or label for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) v0.1: :**0.1**
 ...................
-What is the new development version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 1.1.1-SNAPSHOT:
-What is the new development version for "common"? (eu.excitementproject:common) 1.1.1-SNAPSHOT: :
+What is the new development version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.2-SNAPSHOT:
+What is the new development version for "common"? (eu.excitementproject:common) 0.2-SNAPSHOT: :
 ...................
 ```
 
@@ -98,7 +97,7 @@ At this point the created maven artifacts should be available from artifactory/r
 
 5. Merge the version back into master:  
 ```
-> git merge --no-ff tmp/v1.1.0
+> git merge --no-ff tmp/v0.1
 ```
 Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
@@ -109,13 +108,13 @@ Note that merging the tmp branch into the master branch generating a merge commi
 
 7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:   
 ```
-> git merge --no-ff tmp/v1.1.0~1
+> git merge --no-ff tmp/v0.1~1
 ```
-This means merging into release the commit **before** the HEAD of the branch tmp/v1.1.0. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
+This means merging into release the commit **before** the HEAD of the branch tmp/v0.1. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
 
 8. Removing the tmp branch:   
 ```
-> git branch -D tmp/v1.1.0
+> git branch -D tmp/v0.1
 ```  
 
 9. Push everything, branches and tags into your local repository on GitHub:    
