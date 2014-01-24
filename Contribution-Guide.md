@@ -42,7 +42,7 @@ This page focuses on the contributing side of the process.
 The most obvious thing to work on is a bug or enhancement about which you are passionate. In addition a list of available projects may be found in the _Get Involved_ Section.
 
 2. Discuss your intended change
-Before you invest significant time working on a change it may be worth discussing what you're trying to do with other engineers working on the same code. They're likely to be able to offer comments and suggestions that will result in a higher-quality change and a smoother submission process. Announcing that you're working on a particular item can also help to avoid wasted effort in case someone else is already working on it.
+Before you invest significant time working on a change it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it.
 
 3. Discuss your intended change
 EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
