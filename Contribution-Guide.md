@@ -30,7 +30,7 @@ This page focuses on the contributing side of the process.
 1. Find something interesting to work on  
 The most obvious thing to work on is a bug or enhancement about which you are passionate. In addition a list of available projects may be found in the _Get Involved_ Section.
 
-2. Discuss your contribution
+2. Discuss your contribution  
 Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it.
 
 3. Register on GitHub
