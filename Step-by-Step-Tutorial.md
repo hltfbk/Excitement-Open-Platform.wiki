@@ -1,8 +1,14 @@
 ### [under development]
 
+[comment]: These links are available anywhere in the document
+[api_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg 
+[cli_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg
+[comment]: End 
+
+
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
 
-The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP application program interface (![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg)). In addition, a command line interface (![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)) is provided for convenience of experiments and training. 
+The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP application program interface ([api_image2]). In addition, a command line interface ([cli_image]) is provided for convenience of experiments and training. 
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples have been taken from the material used in the Fall School class for Textual Entailment in Heidelberg (http://fallschool2013.cl.uni-heidelberg.de/). We assume some familiarity with Unix-like command-line shells such as bash for Linux and the referenced operative system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
@@ -41,14 +47,14 @@ Installation, main steps:
 
 ### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
 
-EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface (API) vs command line interface (CLI). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg) or ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)) let users know if that tool is necessary for the chosen EOP modality.
+EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same thing for Apache Maven given that EOP requires version 3.0.x and older version might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: application program interface ([api_image]) vs command line interface ([cli_image]). Following we report the list of the tools required to run EOP whreas a note after the name of the tool (i.e. [api_image] or [cli_image]) let users know if that tool is necessary for the chosen EOP modality.
 
 This is the list of the tools and environments needed by EOP:
 
-* Java 1.7 ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg) ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
-* Ant (1.8.x or later) ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg) ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
-* Eclipse + m2e Maven plugin (Juno or later) ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg)
-* Maven tool (3.x or later) ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
+* Java 1.7 [api_image] [cli_image]
+* Ant (1.8.x or later) [api_image] [cli_image]
+* Eclipse + m2e Maven plugin (Juno or later) [api_image]
+* Maven tool (3.x or later) [cli_image]
 
 
 
@@ -72,7 +78,7 @@ There are two ways of installing Ant in Ubuntu:
 
 **Installing Eclipse:** Installing Eclipse is relatively easy, but does involve a few steps and software from at least two different sources. Eclipse is a Java-based application and, as such, requires a Java runtime environment (JRE) in order to run. 
 
-There are two ways of installing eclipse IDE in Ubuntu:
+There are two ways of installing Eclipse IDE in Ubuntu:
   * Using Ubuntu Software Center
   * Download  Eclipse IDE package and then install manually (http://www.eclipse.org/juno/)
 
@@ -84,15 +90,15 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 1b.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via its application program interface (API) and a command line interface (CLI). Using EOP via API involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
+EOP functionalities are accessible both via its application program interface ([api_image]) and a command line interface ([cli_image]). Using EOP via [api_image] involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
-* [EOP archive zip file distribution](#EOP archive zip file distribution) ![cli_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg)
-* [EOP maven artifacts distribution](#EOP maven artifacts distribution) ![api_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg)
+* [EOP archive zip file distribution](#EOP archive zip file distribution) [cli_image]
+* [EOP maven artifacts distribution](#EOP maven artifacts distribution) [api_image2]
 
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
 
-This is the distribution for users who want to use EOP via the command line interface (CLI).
+This is the distribution for users who want to use EOP via the command line interface ([cli_image]).
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:
   ```
@@ -223,7 +229,7 @@ TreeTagger Installation will take sometime (about 1 minute). If it works success
 
 **Adding the TreeTagger maven dependency:**
 
-If you have decided to use EOP via API you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via CLI you have to uncomment those dependencies in the pom.xml file of the EOP distribution.
+If you have decided to use EOP via [api_image] you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via [cli_image] you have to uncomment those dependencies in the pom.xml file of the EOP distribution.
 ```
 <!-- TreeTagger related dependencies -->
         <!-- You need to install TreeTagger -->
@@ -263,12 +269,12 @@ We dedicated an entire section to an example showing how to annotate a T/H pair 
 2. Initialize an EDA with configuration & pre-trained model
 3. Using the selected EDA to see if an entailment relations exists between T and H
 
-We will propose this example by using the EOP application program interface (API) and the EOP command line interface (CLI).
+We will propose this example by using the EOP application program interface ([api_image]) and the EOP command line interface ([cli_image]).
 
 
-#### Application Program Interface (API)
+#### Application Program Interface ([api_image])
 
-This section shows, with minimal code, how to annotate entailment relation via API. We will use Eclipse IDE to write and run the code.
+This section shows, with minimal code, how to annotate entailment relation via [api_image]. We will use Eclipse IDE to write and run the code.
 
 1. Open Eclipse IDE
 2. In Eclipse, navigate to File > New > Other… in order to start the project creation wizard.  
@@ -401,7 +407,7 @@ public class Ex0
 
 
 
-#### Command line interface (CLI)
+#### Command line interface ([cli_image])
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
@@ -488,7 +494,7 @@ EOP has borrowed one powerful abstraction that is called CAS (Common Analysis St
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
 
 
-#### Application Program Interface (API)
+#### Application Program Interface (
 
 LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP for the English language based on TreeTagger:
 
@@ -524,7 +530,7 @@ The whole example is reported in Appendix A.
 
 
 
-#### Command line interface (CLI)
+#### Command line interface ([cli_image])
 
 As usual we can use the standalone Java class, serving as a unique entry point to the EOP main included functionalities, to run the preprocessing.
 
@@ -567,7 +573,7 @@ where:
 ## 5. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
 
 
-#### Application Program Interface (API)
+#### Application Program Interface ([api_image])
 
 First we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
 
@@ -631,7 +637,7 @@ The whole example is reported in Appendix A.
 
 
 
-#### Command line interface (CLI)
+#### Command line interface ([cli_image])
 
 Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
 
@@ -663,7 +669,7 @@ where:
 ## 6. <a name="Training new models"></a>Training new models
 
 
-#### Application Program Interface (API)
+#### Application Program Interface ([api_image])
 
 Training also requires the configuration file. We will load a configuration file first:
   
@@ -710,7 +716,7 @@ try {
 }   
 ```
 
-#### Command line interface (CLI)
+#### Command line interface ([cli_image])
 
 Another way to run EOP by a command line standalone java class.
 
@@ -740,7 +746,7 @@ where:
 
 The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer. 
 
-#### Application Program Interface (API)
+#### Application Program Interface ([api_image])
 
 EDAScorer is the class implementing the scorer. It can be used as in the example below:
 
@@ -757,7 +763,7 @@ public void scoreResults(String inputFile, String outputFile) {
 ```
 
 
-#### Command line interface (CLI)
+#### Command line interface ([cli_image])
 
 Another way to run EOP by a command line standalone java class.
 
