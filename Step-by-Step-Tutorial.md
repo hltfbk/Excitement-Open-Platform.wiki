@@ -538,7 +538,7 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the EOPRunner class with either of the following sets of parameters:
+Call the EOPRunner class with either of the following sets of parameters:
 
 ```
  -lap <LAP class>
@@ -645,7 +645,7 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the EOPRunner class with the needed parameters as reported below, i.e.
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with either of the following sets of parameters:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
@@ -724,7 +724,7 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the EOPRunner class with the needed parameters as reported below, i.e.
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. trainDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/dev/) exists and in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with either of the following sets of parameters:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
