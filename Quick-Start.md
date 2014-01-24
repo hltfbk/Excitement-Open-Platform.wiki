@@ -259,12 +259,6 @@ Go into the EOP-{_version_} directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-Before training the system, TIE asks to check that the model we want to create doesn't already exist and when it exits we would need to remove it. Supposing that we want to create an existing model called: MaxEntClassificationEDAModel_Base+OpenNLP_EN we first need to remove it, i.e.
-
-```
-> rm  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}/mode/MaxEntClassificationEDAModel_Base+OpenNLP_EN
-```
-
 EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. trainDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/dev/) exists and in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
@@ -278,7 +272,7 @@ where:
 - **train** means that the selected EDA has to be trained on the specified training data set.
 - **trainFile** is the data set of the text/hypothesis pairs that has to be used to train the EDA.
 
-A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory.
+A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory. With TIE when a user uses a model file with the same name as an existing one, e.g., myModelFIle,  then the old myModelFile will be overwritten. In order to be on a save side, actually the existing old myModelFile is copied to myModelFile_old and stored in the same directory before it is overwritten.
 
 
 ### Testing the learned model on the test data set
