@@ -150,11 +150,10 @@ However it should be noticed that the archive must contain internal/external lib
 
 To create a new resources file we start from the resources file of the previous release version. Let us to call the version of the previous release _previuous-version_ in contrast to _version_ that is the new version to be produced.
 
-* Downloading it from the artifactory repository
-```
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
+* Downloading it from the artifactory repository:  
+http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
 eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
-```
+
 
 * From the directory where the file has been downloaded, unzip it
 ```
@@ -193,10 +192,9 @@ it substitutes all the occurrences of:
 #### Adding the BIUTEE Environment
 BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-Ilan may update occasionally and independently, and that for each release, this version will be taken.
 
-* Downloading the Environment from:
-```
-http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
-```
+* Downloading the Environment from:  
+http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
+
 
 * Unzip the archive file into eop-resources-{version}:
 ```
@@ -266,7 +264,7 @@ git clone git@github.com:hltfbk/Excitement-Open-Platform.git
 
 ### How to add new images into the wiki pages
 
-If you would like to put images in your documentation on the Wiki, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch): https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
+If you would like to put images in your documentation on the Wiki, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch):  https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
 
 To commit the new images into the gh-pages branch:
 
