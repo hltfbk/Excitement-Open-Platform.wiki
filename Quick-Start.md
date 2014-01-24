@@ -8,7 +8,6 @@ These quick start guides are intended to provide you with some examples (i.e. us
 2. [Annotating a single text/hypothesis pair by using a pre-trained model](#Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model) [d:1, t:1]
 3. [Annotating multiple text/hypothesis pairs by using a pre-trained model] (#Annotating_multiple_text/hypothesis_pairs_by_using_a_pre-trained model) [d:1, t:2]
 4. [Creating, testing and evaluating a new model](#Creating_testing_and_evaluating_a_new_model) [d:1, t:3]
-5. [Installing and using BIUTEE EDA](#Installing_and_using_BIUTEE_EDA) [d:3, t:5]
 
 For each of the proposed use cases you can see (on their right) the level of difficulty of the task (e.g. d:1) and the lead time (e.g. t:2) needed to complete it. Then for each of these measures a number ranging from 1 to 5 is reported:
 
@@ -331,13 +330,3 @@ It produces the file ./eop-resources-{version}/results/MaxEntClassificationEDA_B
 ```
 
 ***
-
-
-## 5. <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
-
-In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:  
-https:&zwnj;//github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
-
-
-***
-
