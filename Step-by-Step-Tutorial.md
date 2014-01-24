@@ -1,10 +1,13 @@
 ### [under development]
 
-[//]: These links are available anywhere in the document
+<!---
+These links are available anywhere in the document
+--> 
 [api_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg 
 [cli_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg
-[//]: End 
-
+<!---
+End
+--> 
 
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
 
