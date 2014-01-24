@@ -39,10 +39,9 @@ Main steps:
 
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
-* Download the Excitement Open Platform archive file from: 
-```
-https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
-```
+* Download the Excitement Open Platform archive file from:  
+https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
+
 where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
@@ -98,9 +97,8 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:  
-```
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
-```
+http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
+
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
 ```
@@ -344,10 +342,9 @@ It produces the file ./eop-resources-{version}/results/MaxEntClassificationEDA_B
 
 ## 5. <a name="Installing_and_using_BIUTEE_EDA"></a>Installing and using BIUTEE EDA
 
-In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:
-```
-https://github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
-```
+In the current release installing and using BIUTEE EDA is quite different than using the other EDAs. BIUTEE is by far the most relevant, accurate and complex EDA and that is because we remind to its page for more information:  
+https:&zwnj;//github.com/hltfbk/EOP-{_version_}/wiki/BIUTEE
+
 
 ***
 
