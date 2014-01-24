@@ -170,7 +170,7 @@ Whenever a project has a dependency upon an artifact, Maven will first attempt t
 </repositories>
 ```
 
-You will see an example on how to use these dependencies in Section [Hello Word! Example](#Hello Word! Example).
+You will see an example on how to use these dependencies in Section [Hello World! Example](#Hello World! Example).
 
 
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
@@ -254,7 +254,7 @@ If you have decided to use EOP via ![api][api_image] you have to add the followi
         <!-- end of TreeTagger related dependencies -->
 ```
 
-You will see an example on how to use these dependencies in Section [Hello Word! Example](#Hello Word! Example).
+You will see an example on how to use these dependencies in Section [Hello World! Example](#Hello World! Example).
 
 
 
