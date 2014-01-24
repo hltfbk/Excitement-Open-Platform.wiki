@@ -11,27 +11,15 @@ This page describes the contribution process for the EOP Project. This process i
 
 ### Administrators
 
-Administrators are the people who have the right to merge code contributions back to EOP upstream. Currently, there are five EOP administrators. Here's the list and their main role for the first release. 
+Administrators are the people who have the right to merge code contributions back to EOP upstream. You can find the current list of administrators in the _Project Team_ Section available from the right menu.
 
-- Asher Stern (Bar Ilan University, BIUTEE EDA and related codes) 
-- Roberto Zanoli (FBK, EDITS EDA and EOP development environment (Mvn, GitHub, etc)) 
-- Rui Wang (DFKI, TIE EDA and German TE) 
-- Tae-Gil Noh (Heidelberg University, German resources, LAP and UIMA type system)
-- Amir H. Moin (DFKI, distribution release management)
-
-
-#### Main Administrators Responsibilities
-
-Administrators are responsible for the following two main issues:
-* Appropriateness of the contribution: For example, the new code is well located in CLC, etc  
-* Quality of the contribution: The code follows the coding standard and component policy of EXCITEMENT, as defined in the specification.  
-
-To evaluate the quality of a contribution they should do at least:
-* Check the contribution for correctness, and coding style.
-* Check the report prepared by Jenkins for that contribution: Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
+More specifically administrators are responsible for the following two main issues:
+* Appropriateness of a contribution.  
+* Quality of a contribution: correctness, and coding style. To do that before merging the contribution into the EOP upstream they should check the report prepared by Jenkins for that contribution: Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
   * wait for the report
   * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
   * run that test by themselves. 
+If the contribution doesn't pass the test they should ask its developers to change it according to the results of the report. In contrast when the contribution passes the test, administrator can merge it into the EOP upstream and then they should read the report prepared by Jenkins after testing the upstream.
 
 
 ### Contribution Policy
