@@ -1,5 +1,4 @@
-### Command line parameters for the EOPRunner
-***
+
 **Set-up**
 
 Except for the situation when we want only scoring of an existing results file, some of the parameters in this section are necessary.
