@@ -104,7 +104,7 @@ EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_ima
 This is the distribution for users who want to use EOP via ![cli][cli_image].
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:
-  _https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz_
+  _https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz_
 
   Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
