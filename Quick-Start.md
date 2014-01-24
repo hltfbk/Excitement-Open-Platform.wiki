@@ -305,7 +305,10 @@ java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPR
 where:
 - **results** is the file containing the produced annotations, in this case: ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt  
 
-It produces the file ./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.xml_results.txt containing the calculated results, e.g.
+It produces the file:
+./eop-resources-{version}/results/MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt_report.xml
+
+containing the calculated results, e.g.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
