@@ -33,15 +33,15 @@ The most obvious thing to work on is a bug or enhancement about which you are pa
 2. Discuss your contribution  
 Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it.
 
-3. Register on GitHub
+3. Register on GitHub  
 EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
 
-3. Submit you code
-Your code must be built and tested on all relevant platforms before submission. To help the administrator developers check your code, before making a pull request, you should:  
+3. Submit you code  
+Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should:  
 * Check for errors and warnings. Preparing junit tests for testing the code and using software environments like Eclipse IDE for development are good practices.
 * We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as the developers' repositories on GitHub. Check the report prepared by Jenkins for the code on your repository. Jenkins tests the developers' repositories only during the night but it is possible to run the tests from the Jenkins web interface.
 
-4. Work with your sponsor
+4. Work with your sponsor  
 If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. If an existing EOP developer decides to sponsor your proposed work then that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after your pull request, he/she will push your contribution into the EOP upstream.
 
 
