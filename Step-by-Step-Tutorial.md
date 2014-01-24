@@ -11,7 +11,7 @@ End
 
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in the developers distribution page accessible from the menu bar on the right.   
 
-The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP application program interface (![api][api_image2]). In addition, a command line interface (![cli][cli_image]) is provided for convenience of experiments and training. 
+The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP application program interface (![api][api_image]). In addition, a command line interface (![cli][cli_image]) is provided for convenience of experiments and training. 
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples have been taken from the material used in the Fall School class for Textual Entailment in Heidelberg (http://fallschool2013.cl.uni-heidelberg.de/). We assume some familiarity with Unix-like command-line shells such as bash for Linux and the referenced operative system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
@@ -96,7 +96,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 EOP functionalities are accessible both via its application program interface (![api][api_image]) and a command line interface (![cli][cli_image]). Using EOP via ![api][api_image] involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
 * [EOP archive zip file distribution](#EOP archive zip file distribution) ![cli][cli_image]
-* [EOP maven artifacts distribution](#EOP maven artifacts distribution) ![api][api_image2]
+* [EOP maven artifacts distribution](#EOP maven artifacts distribution) ![api][api_image]
 
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
