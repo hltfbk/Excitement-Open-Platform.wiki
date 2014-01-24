@@ -104,9 +104,8 @@ EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_ima
 This is the distribution for users who want to use EOP via ![cli][cli_image].
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:
-  ```
-  https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
-  ```
+  _https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz_
+
   Where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
   * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
@@ -125,9 +124,7 @@ It will create the directory **Excitement-Open-Platform-{_version_}** containing
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:
-```
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
-```
+_http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz_
 
 * Copy the archive file into the **EOP-{_version_}** directory created in the previous point, e.g.
 ```
@@ -179,9 +176,7 @@ You will see an example on how to use these dependencies in Section [Hello Word!
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:
-```
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
-```
+_http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz_
 
 * Copy it just next to your programs directory into your home would be fine, e.g. 
 ```
