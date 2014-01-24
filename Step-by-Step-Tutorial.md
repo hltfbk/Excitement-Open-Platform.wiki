@@ -54,7 +54,7 @@ EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upg
 
 This is the list of the tools and environments needed by EOP:
 
-[cli][cli_image]
+[cli_image]
 
 * Java 1.7 [api][api_image]    [cli][cli_image]
 * Ant (1.8.x or later) [api_image] [cli_image]
