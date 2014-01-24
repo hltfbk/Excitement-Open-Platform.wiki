@@ -127,7 +127,7 @@ Main steps:
 * pre-processing the text/hypothesis pair by the needed linguistic pipeline
 * annotating the pair with Edit Distance EDA 
 
-The Demo class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
+The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
 Go into the EOP-{_version_} directory, i.e.
 
@@ -135,7 +135,7 @@ Go into the EOP-{_version_} directory, i.e.
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the Demo class with the needed parameters as reported below, i.e.
+and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
@@ -186,15 +186,14 @@ Main steps:
 * pre-processing the data set of text/hypothesis pairs by the needed linguistic pipeline
 * annotating the data set with Edit Distance EDA 
 
-The Demo class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
+The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
 Go into the EOP-{_version_} directory, i.e.
-
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-and call the Demo class with the needed parameters as reported below:
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/test/). Before running EOPRunner you should check that that directory exists an in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
@@ -248,7 +247,7 @@ Main steps:
  * pre-processing the English RTE-3 test set by the needed linguistic pipeline
  * testing the new model on the RTE-3 test data set
 
-The Demo class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task. We will use the Demo class both for training the EDA and for testing the learned model on the test data set. 
+The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task. We will use the EOPRunner class both for training the EDA and for testing the learned model on the test data set. 
 
 
 
@@ -266,7 +265,7 @@ Before training the system, TIE asks to check that the model we want to create d
 > rm  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}/mode/MaxEntClassificationEDAModel_Base+OpenNLP_EN
 ```
 
-After that we can call Demo class with the needed parameters as reported below:
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/dev/). Before running EOPRunner you should check that that directory exists an in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
@@ -284,7 +283,7 @@ A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_
 
 ### Testing the learned model on the test data set
 
-In this phase the model learn in the previous phase is used to annotate the test data set:
+In this phase the model learn in the previous phase is used to annotate the test data set. EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file (e.g. /tmp/EN/test/). Before running EOPRunner you should check that that directory exists an in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
