@@ -3,7 +3,7 @@
 <!---
 These links are available anywhere in the document
 --> 
-[api_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg 
+[api_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg
 [cli_image]: https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg
 <!---
 End
@@ -54,7 +54,9 @@ EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upg
 
 This is the list of the tools and environments needed by EOP:
 
-* Java 1.7 [api_image] [cli][cli_image]
+[cli][cli_image]
+
+* Java 1.7 [api][api_image]    [cli][cli_image]
 * Ant (1.8.x or later) [api_image] [cli_image]
 * Eclipse + m2e Maven plugin (Juno or later) [api_image]
 * Maven tool (3.x or later) [cli_image]
