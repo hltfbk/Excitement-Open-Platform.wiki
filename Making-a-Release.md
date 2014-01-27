@@ -128,7 +128,7 @@ This means merging into release the commit **before** the HEAD of the branch tmp
 
 10. Update the EOP upstream:
 The updated code as well as the created release is located on your local repository on GitHub and to make these changes available from the EOP repository first of all we would need to test the generated code and secondly to merge it into the EOP repository itself:
-  * Get Jenkins test both the master and the release branch of your local repository on GitHub
+  * Get Jenkins test both master and release of your local repository on GitHub
   * Do a pull request and merge it:  
     * a pull request to merge from your **master** branch into the EOP upstream one
     * a pull request to merge from your **release** branch into the EOP upstream one  
