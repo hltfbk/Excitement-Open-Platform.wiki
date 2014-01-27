@@ -38,7 +38,7 @@ EOP is stored in a GitHub repository. GitHub offers free accounts for users and 
 Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should at least:  
   * Check for errors and warnings. Preparing Junit tests for testing the code and using software environments like Eclipse IDE for development could help you do that.
   * Check for missing Javadoc comments (public classes and methods).
-  * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting.
+  * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting. If the report shows errors, administrators will ask you to fix the code and to resubmit.
 
 
 ## <a name="Contributing_to_the_code"></a> Contributing to the Code
