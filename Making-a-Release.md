@@ -23,10 +23,10 @@ This procedure allows for preparing and deploying the EOP maven artifacts in an 
 
 Before starting the procedure, the following checks need to be performed:
 
-* Make sure that your local copy of the EOP repository is update-to-date:
+* Make sure that the code on your local machine is update-to-date: 
 ```
 > git fetch upstream (Getting changes from the EOP repository)
-> git merge upstream/master (Merges changes fetched into your local repository)
+> git merge upstream/master (Merges changes fetched into your local copy)
 ```
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
@@ -121,17 +121,15 @@ This means merging into release the commit **before** the HEAD of the branch tmp
 > git branch -D tmp/v0.1
 ```  
 
-9. Push everything, branches and tags into your local repository on GitHub:    
+9. Push everything, branches and tags into your server-side copy of the repository on GitHub:    
 ```
 > git push --all && git push --tags
 ```  
 
 10. Update the EOP upstream:
-The updated code as well as the created release is located on your local repository on GitHub and to make these changes available from the EOP repository first of all we would need to test the generated code and secondly to merge it into the EOP repository itself:
-  * Get Jenkins test both master and release of your local repository on GitHub
-  * Do a pull request and merge it:  
-    * a pull request to merge from your **master** branch into the EOP upstream one
-    * a pull request to merge from your **release** branch into the EOP upstream one  
+The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to test it by getting Jenkins test both master and release in your server-side copy of EOP. Then we need to merge the changes into the upstream itself by doing a pull request:
+  * a pull request to merge from your **master** branch into the EOP upstream one
+  * a pull request to merge from your **release** branch into the EOP upstream one  
 
   Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
   * Select **releases** from the menu bar on top of the GitHub web interface
