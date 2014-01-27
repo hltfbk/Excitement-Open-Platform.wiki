@@ -1,6 +1,6 @@
 ### [under development]
 
-This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and existing developers (here called sponsors) who can offer advice and help to become familiar with the EOP development process.
+This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and existing developers who can offer advice and help to become familiar with the EOP development process.
 
 ### Contents:
 
@@ -20,7 +20,7 @@ More specifically administrators are responsible for the following two main issu
 
 ### Contribution Policy
 
-This page focuses on the contributing side of the process.
+This section focuses on the contributing side of the process.
 
 1. Find something interesting to work on  
 The most obvious thing to work on is a bug or enhancement about which you are passionate. In addition a list of available projects may be found in the _Get Involved_ Section.
@@ -28,16 +28,16 @@ The most obvious thing to work on is a bug or enhancement about which you are pa
 2. Discuss your contribution  
 Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it.
 
-3. Register on GitHub  
+3. Work with your sponsor  
+If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. They will check if there is a person working for the project who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, administrators will push your contribution into the EOP upstream.
+
+4. Register on GitHub  
 EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
 
-3. Submit you code  
+5. Submit your code  
 Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should:  
 * Check for errors and warnings. Preparing junit tests for testing the code and using software environments like Eclipse IDE for development are good practices.
-* We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as that in the developers' repositories on GitHub so that a good practise is checking that report. Please note that Jenkins tests the developers' repositories during the night only but that there is the possible for developers to run these tests manually from the Jenkins web interface (i.e. a simple click on the Schedule a build button).
-
-4. Work with your sponsor  
-If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. They will check if there is a developer who can sponsor your. If such a sponsor that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, administrators will push your contribution into the EOP upstream.
+* We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as that in the developers' repositories on GitHub so that before submitting your code you should check that report. Please note that Jenkins tests the developers' repositories during the night only but that there is the possible for developers to run these tests manually from the Jenkins web interface (i.e. a simple click on the Schedule a build button).
 
 
 ## <a name="Contributing_to_the_code"></a> Contributing to the Code
