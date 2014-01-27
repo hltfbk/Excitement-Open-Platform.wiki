@@ -531,8 +531,8 @@ Example:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-       -config ./eop-resources-{version}/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
-       -trainFile ./eop-resources-{version}/data-set/English-dev.xml
+       -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+       -trainFile ./eop-resources-{version}/data-set/English_dev.xml
 ```
 
 where:
