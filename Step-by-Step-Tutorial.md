@@ -201,7 +201,7 @@ Actual installation is almost automated with a script. (The script will force yo
 
 1. Making a copy the build.xml file
 2. Using the ant tool to download and install TreeTagger
-3. Adding the TreeTagger Maven dependency into the pom.xml file
+3. Adding the TreeTagger Maven dependency
 
 
 **Making a copy the build.xml file**:
@@ -227,7 +227,7 @@ TreeTagger Installation will take sometime (about 1 minute). If it works success
 
 **Adding the TreeTagger maven dependency:**
 
-If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via ![cli][cli_image] you have to uncomment those dependencies in the pom.xml file of the EOP distribution.
+If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via ![cli][cli_image] you have to uncomment these dependencies in the pom.xml file of the LAP module in the EOP distribution: open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies, i.e.
 ```
 <!-- TreeTagger related dependencies -->
         <!-- You need to install TreeTagger -->
@@ -408,34 +408,6 @@ public class Ex0
 #### Command line interface (![cli][cli_image])
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
-
-The first thing to do is to open with your favourite text editor (e.g. emacs) pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}** and uncomment the TreeTagger dependencies, i.e.
-
-```
-<!-- TreeTagger related dependencies -->
-        <!-- You need to install TreeTagger -->
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-bin</artifactId>
-                <version>20130228.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-de</artifactId>
-                <version>20121207.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-en</artifactId>
-                <version>20111109.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-it</artifactId>
-                <version>20101115.0</version>
-        </dependency>
-        <!-- end of TreeTagger related dependencies -->
-```
 
 Then, go into the **EOP-{_version_}** directory, i.e.
 
