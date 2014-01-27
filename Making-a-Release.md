@@ -136,16 +136,15 @@ This means merging into release the commit **before** the HEAD of the branch tmp
   * Press the **Publish release** button
   
 
-####The following figures depict the main git operations of this procedure:
+At the end of the procedure the new release should be available from the release branch whereas its generated maven artifacts should be available from the EOP maven repository:
+[[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
+Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy) whereas the following figures depict the main git operations of the proposed procedure:
 
 ![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg)
 
 ![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg)
 
-At the end of the procedure the new release should be available from the release branch whereas its generated maven artifacts should be available from the EOP maven repository:
-[[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 
-Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy).
 
 
 ## 2. <a name="Creating_the_Resources_Archive File"></a>  Creating the Resources Archive File
