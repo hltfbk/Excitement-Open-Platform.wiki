@@ -285,7 +285,11 @@ To commit new images into the gh-pages branch:
 * git push origin HEAD:gh-pages 
 * git checkout master
 
-Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch:
+Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
+```
+> git branch -a
+```
+If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
 ```
 git checkout -b gh-pages origin/gh-pages
 ```
