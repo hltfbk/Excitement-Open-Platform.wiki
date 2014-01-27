@@ -291,7 +291,7 @@ Please note that when you do a fetch that brings down new remote branches (like 
 ```
 If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
 ```
-git checkout -b gh-pages origin/gh-pages
+> git checkout -b gh-pages origin/gh-pages
 ```
 
 
