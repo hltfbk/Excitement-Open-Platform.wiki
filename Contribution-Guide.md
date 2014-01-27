@@ -35,9 +35,10 @@ If you are a developer who belongs to one of the institutions involved in the Ex
 EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
 
 5. Submit your code  
-Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should:  
-  * Check for errors and warnings. Preparing junit tests for testing the code and using software environments like Eclipse IDE for development are good practices.
-  * We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as that in the developers' repositories on GitHub so that before submitting your code you should check that report. Please note that Jenkins tests the developers' repositories during the night only but that there is the possible for developers to run these tests manually from the Jenkins web interface (i.e. a simple click on the Schedule a build button).
+Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should at least:  
+  * Check for errors and warnings. Preparing Junit tests for testing the code and using software environments like Eclipse IDE for development could help you do that.
+  * Check for missing Javadoc comments (public classes and methods).
+  * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting.
 
 
 ## <a name="Contributing_to_the_code"></a> Contributing to the Code
