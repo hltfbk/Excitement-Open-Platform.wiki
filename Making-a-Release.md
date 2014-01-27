@@ -134,9 +134,9 @@ This means merging into release the commit **before** the HEAD of the branch tmp
   * Choose the tag version (e.g. v1.1.0)
   * Set Release title (e.g. Release 1.1.0)
   * Press the **Publish release** button
-
   
-The following figures depict the main git operations of the reported procedure:
+
+####The following figures depict the main git operations of the reported procedure:
 
 ![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg)
 
