@@ -274,9 +274,9 @@ git clone git@github.com:hltfbk/Excitement-Open-Platform.git
 
 ### How to add new images into the wiki pages
 
-If you would like to put images in your documentation on the Wiki, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch):  https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
+If you would like to put images in the wiki pages, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch):  https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
 
-To commit the new images into the gh-pages branch:
+To commit new images into the gh-pages branch:
 
 * git checkout gh-pages
 * copy your files into the wiki_pages directory
