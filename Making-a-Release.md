@@ -278,12 +278,16 @@ If you would like to put images in the wiki pages, please commit them to the wik
 
 To commit new images into the gh-pages branch:
 
-* git checkout gh-pages
-* copy your files into the wiki_pages directory
-* git add your_files
-* git commit
-* git push origin HEAD:gh-pages 
-* git checkout master
+```
+> git checkout gh-pages
+```
+then copy your files into the wiki_pages directory and after that:
+```
+> git add your_files
+> git commit
+> git push origin HEAD:gh-pages 
+> git checkout master
+```
 
 Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
 ```
