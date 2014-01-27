@@ -4,7 +4,7 @@ EOP has been developed as a Maven multi-modules project whereas all the modules 
 
 ### Contents:
 
-1. [EOP main Modules](#EOP_main_modules)
+1. [Main Modules](#EOP_main_modules)
 2. [Modules Layout](#modules_layout)
 
 
