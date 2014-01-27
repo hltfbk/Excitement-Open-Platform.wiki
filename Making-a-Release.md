@@ -136,7 +136,7 @@ This means merging into release the commit **before** the HEAD of the branch tmp
   * Press the **Publish release** button
   
 
-####The following figures depict the main git operations of the reported procedure:
+####The following figures depict the main git operations of this procedure:
 
 ![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg)
 
