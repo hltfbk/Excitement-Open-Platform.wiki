@@ -127,6 +127,7 @@ This means merging into release the commit **before** the HEAD of the branch tmp
   * Do a pull request and merge it:
     * a pull request to merge the code from your **master** branch into the EOP upstream one
     * a pull request to merge the code from your **release** branch into the EOP upstream one
+
 Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
   * Select **releases** from the menu bar on top of the GitHub web interface
   * Press the **Draft a new release** button
