@@ -23,7 +23,11 @@ This procedure allows for preparing and deploying the EOP maven artifacts in an 
 
 Before starting the procedure, the following checks need to be performed:
 
-* Make sure that the EOP repository is update-to-date.
+* Make sure that your local copy of the EOP repository is update-to-date:
+```
+> git fetch upstream (Getting changes from the EOP repository)
+> git merge upstream/master (Merges changes fetched into your local repository)
+```
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
 ```
@@ -122,7 +126,8 @@ This means merging into release the commit **before** the HEAD of the branch tmp
 > git push --all && git push --tags
 ```  
 
-10. Update the EOP upstream:  
+10. Update the EOP upstream:
+The updated code as well as the created release is located on your local repository on GitHub and to make these changes available from the EOP repository first of all we would need to test the generated code and secondly to merge it into the EOP repository itself:
   * Get Jenkins test both the master and the release branch of your local repository on GitHub
   * Do a pull request and merge it:  
     * a pull request to merge the code from your **master** branch into the EOP upstream one
