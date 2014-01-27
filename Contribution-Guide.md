@@ -1,6 +1,6 @@
 ### [under development]
 
-This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and existing developers EOP who can offer advice, help them become familiar with the EOP development process.
+This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. One is more technical and is related to how to work with the EOP repository to get the code and add the contributions that can be anything from a small documentation to a new component. The second aspect is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, his/her plan to do that and existing developers (here called sponsors) who can offer advice and help to become familiar with the EOP development process.
 
 ### Contents:
 
@@ -15,12 +15,7 @@ Administrators are the people who have the right to merge code contributions bac
 
 More specifically administrators are responsible for the following two main issues:
 * Appropriateness of a contribution.  
-* Quality of a contribution: correctness, and coding style. To do that before merging the contribution into the EOP upstream they should check the report prepared by Jenkins for that contribution: Jenkins runs the junit tests, builds the code, as well as run some maven plugins (e.g. checkstyle) to evaluate the software quality. Given that Jenkins tests the developers' repositories only during the night that report couldn't be available. In that case the administrators:
-  * wait for the report
-  * ask the developers to build their code from now by Jenkins (it is possible by using the Jenkins functionalities available from the its web interface)
-  * run that test by themselves.  
-
-If the contribution doesn't pass the test they should ask its developers to change it according to the results of the report. In contrast when the contribution passes the test, administrator can merge it into the EOP upstream and then they should read the report prepared by Jenkins after testing the upstream.
+* Quality of a contribution: correctness, and coding style. 
 
 
 ### Contribution Policy
@@ -39,10 +34,10 @@ EOP is stored in a GitHub repository. GitHub offers free accounts for users and 
 3. Submit you code  
 Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should:  
 * Check for errors and warnings. Preparing junit tests for testing the code and using software environments like Eclipse IDE for development are good practices.
-* We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as the developers' repositories on GitHub. Check the report prepared by Jenkins for the code on your repository. Jenkins tests the developers' repositories only during the night but it is possible to run the tests from the Jenkins web interface.
+* We use Jenkins for continuous integration. It monitors the code in the EOP upstream as well as that in the developers' repositories on GitHub so that a good practise is checking that report. Please note that Jenkins tests the developers' repositories during the night only but that there is the possible for developers to run these tests manually from the Jenkins web interface (i.e. a simple click on the Schedule a build button).
 
 4. Work with your sponsor  
-If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. If an existing EOP developer decides to sponsor your proposed work then that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after your pull request, he/she will push your contribution into the EOP upstream.
+If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. They will check if there is a developer who can sponsor your. If such a sponsor that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, administrators will push your contribution into the EOP upstream.
 
 
 ## <a name="Contributing_to_the_code"></a> Contributing to the Code
