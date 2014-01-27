@@ -126,7 +126,7 @@ This means merging into release the commit **before** the HEAD of the branch tmp
 > git push --all && git push --tags
 ```  
 
-10. Update the EOP upstream:
+10. Update the EOP upstream:  
 The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to test it by getting Jenkins test both master and release in your server-side copy of EOP. Then we need to merge the changes into the upstream itself by doing a pull request:
   * a pull request to merge from your **master** branch into the EOP upstream one
   * a pull request to merge from your **release** branch into the EOP upstream one  
