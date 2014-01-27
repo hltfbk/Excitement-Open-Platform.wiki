@@ -404,7 +404,6 @@ public class Ex0
 </p>
 
 
-
 #### Command line interface (![cli][cli_image])
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
