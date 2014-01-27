@@ -462,7 +462,7 @@ EOP has borrowed one powerful abstraction that is called CAS (Common Analysis St
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
 
 
-#### Application Program Interface (
+#### Application Program Interface (![api][api_image])
 
 LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP for the English language based on TreeTagger:
 
