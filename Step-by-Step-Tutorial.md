@@ -399,9 +399,8 @@ public class Ex0
 ```
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
-<p>
-![eclipse_image12](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)  
-</p>
+![eclipse_image12](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg)  
+
 
 
 #### Command line interface (![cli][cli_image])
