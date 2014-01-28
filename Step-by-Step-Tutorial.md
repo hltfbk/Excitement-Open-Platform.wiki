@@ -596,7 +596,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -666,7 +666,7 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-     -config ./eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+     -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
      -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
      -hypothesis "Baikalfinansgroup was sold to Rosneft."
@@ -691,7 +691,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -745,9 +745,9 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-   -config ./eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml
+   -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN_EN.xml
    -train
-   -trainFile ./eop-resources-{version}/configuration-file/data-set/English_dev.xml
+   -trainFile ./eop-resources-{version}/configuration-files/data-set/English_dev.xml
    -trainDir /tmp/training/
 ```
 
