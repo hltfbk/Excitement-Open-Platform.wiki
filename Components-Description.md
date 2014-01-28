@@ -1,6 +1,6 @@
 ### [to be reviewed]
 
-To understand the components and their interaction in the Excitement Open Platform <a name="EOP"></a>EOP 
+To understand the components and their interaction in the Excitement Open Platform (<a name="EOP">EOP</a>) 
 we just need to start from the EOP architecture in which the most important top-level distinction is between the Linguistic Analysis Pipeline (<a href="LAP">LAP</a>) and the Entailment Core. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the Entailment Core only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the LAP and the Entailment Core can be run independently of one another (e.g.,to preprocess all data beforehand).
 
 Since it has been shown that deciding entailment on the basis of unprocessed text is a very difficult
@@ -20,6 +20,3 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 * 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
 * 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
-
-<a href="https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP">Visit the Useful Tips Section</a> 
-[this is my anchored link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP)
