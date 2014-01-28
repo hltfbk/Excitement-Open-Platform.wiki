@@ -286,7 +286,7 @@ If you have decided to use EOP via ![api][api_image] you have to add the followi
         <!-- end of TreeTagger related dependencies -->
 ```
 
-whereas when you decided to use it via ![cli][cli_image] you have to uncomment those dependencies in the pom.xml file of the LAP module and rebuild the code:
+whereas when you decided to use it via ![cli][cli_image] you have to uncomment the above dependencies in the pom.xml file of the LAP module and rebuild the code:
 
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies
 
