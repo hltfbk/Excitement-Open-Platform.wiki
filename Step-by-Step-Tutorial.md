@@ -545,6 +545,7 @@ Call the EOPRunner class with either of the following sets of parameters:
 ```
  -lap <LAP class>
  -language <the language for the LAP>
+ -train|-test (indicate whether you want to do training or testing)
  -trainFile|-testFile <the file for preprocessing>
  -trainDir|-testDir <the directory where the LAP will write the xmi files>
 ```
@@ -553,6 +554,7 @@ or
 
 ```
  -config <configuration file -- make sure the LAP is specified in there>
+ -train|-test (indicate whether you want to do training or testing)
  -trainFile|-testFile <the file for preprocessing>
  -trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
 ```
@@ -562,11 +564,13 @@ Example:
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
        -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+       -train
        -trainFile ./eop-resources-{version}/data-set/English_dev.xml
 ```
 
 where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **train** indicates that the system will perform training
 - **trainFile** is the RTE-formatted data for the English development set.
 
 
@@ -731,12 +735,14 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -config ./eop-resources-{version}/configuration-file/MaxEntClassificationEDA_Base+WN_EN.xml
+   -train
    -trainFile ./eop-resources-{version}/configuration-file/data-set/English_dev.xml
    -trainDir /tmp/training/
 ```
 
 where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
+- **train** indicates that the system will perform training
 - **trainFile** the file with training data (in RTE format).
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
@@ -781,6 +787,7 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 ```
 
 where:
+- **score** signals to the system to perform scoring
 - **ResultsFile** is the file containing the annotated entailment relations.
 
 The results are saved in a file having the same ResultsFile's name but with extension .xml.
