@@ -259,7 +259,15 @@ The following step were done to create this site. Please note that these steps d
 
 A release of EOP consists of its code as well as its documentation. The wiki pages in the EOP GitHub central repository contain the documentation that has to be copied into the repository of the new release; after that the wiki pages in the EOP GitHub central repository are used to store the documentation of the next release (e.g. v1.1.1). These are the main steps to create the documentation of a new release:
 
+* Pages reviewing  
+Before creating a release documentation the new created pages (those created during the period of time from the last release and the new one) or those that have been changed need to be reviewed. Looking for new pages or changed ones is easy given that they have been marked with a proper label at the top of the page (i.e. **[new page]** for new pages, **[changed]** for those that have been changed). During the review we adopt some labels to see the page status:  
+  * under development --> developers are still working on it
+  * to be reviewed --> the page is finished. Developers use this mark to let reviewers see that they can start reviewing it
+  * under reviewing --> reviewers are reviewing it.
+  * reviewed --> the page has been reviewed. Comments and suggestions can be added by reviewers. After that a page has been reviewed no other changes are possible. When all the pages have been reviewed we can move to the next step.
+
 * Create a new project in GitHub (e.g. https://github.com/hltfbk/EOPv1.1.0) to store the documentation of the new release (e.g. v1.1.0).
+
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
 has been created before.
 ```
