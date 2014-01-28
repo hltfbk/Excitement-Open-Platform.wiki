@@ -17,6 +17,6 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 * 4. [[TIE (MaxEntClassification) EDA | MaxEntClassificationEDA]]
 
 ### Lexical Resources:
-* 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
+* 1. [[Doc for the English knowledge resources | EnglishLexicalResources]]
 * 2. [[Doc for the Italian knowledge resources | ItalianLexicalResources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
