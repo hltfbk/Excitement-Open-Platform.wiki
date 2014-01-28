@@ -20,3 +20,6 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 * 1. [[Doc for the English knowledge resources | BIUTEE#db-based-knowledge-resources]]
 * 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
+
+<a href="http://www.w3schools.com/html_links.htm#EOP">
+Visit the Useful Tips Section</a> 
