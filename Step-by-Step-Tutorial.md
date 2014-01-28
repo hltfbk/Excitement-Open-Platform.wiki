@@ -290,14 +290,12 @@ whereas when you decided to use it via ![cli][cli_image] you have to uncomment t
 
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies
 
-* Rebuild the code. Go into the Excitement-Open-Platform-{_version_} directory, i.e.
-
+* Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 ```
 > cd Excitement-Open-Platform-{version}
 ```
 
-Then, build the code as usual by using the maven command, i.e.
-
+* Then, build the code as usual by using the maven command, i.e.
 ```
 > mvn package assembly:assembly
 ```
