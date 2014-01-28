@@ -22,4 +22,4 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
 
 <a href="https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP">Visit the Useful Tips Section</a> 
-[this is my anchored link](#EOP)
+[this is my anchored link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP)
