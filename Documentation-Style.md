@@ -25,8 +25,3 @@ Here is the content of the Section 1 that can contain subsections too, e.g.
 ## 2. <a name="Section_2"></a>Section 2
 Here is the content of the Section 2
 ```
-
-
-
-
-
