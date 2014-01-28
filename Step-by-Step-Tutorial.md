@@ -121,6 +121,38 @@ This is the distribution for users who want to use EOP via ![cli][cli_image].
 
 It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
 
+
+**Building the EOP code**: To compile the source code and "assembly" the produced files, directories and the needed dependencies, the maven tool needs to be used:
+
+Go into the Excitement-Open-Platform-{_version_} directory, i.e.
+
+```
+> cd Excitement-Open-Platform-{version}
+```
+
+Then, build the EOP code using the maven command, i.e.
+
+```
+> mvn package assembly:assembly
+```
+
+It creates a directory called target directory in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
+
+Go into the target directory, i.e.
+
+```
+> cd target
+```
+
+and from this directory unzip the new Zip File created before (eop-{_version_}-bin.zip), i.e.
+
+```
+> unzip eop-{version}-bin.zip
+```
+
+It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i.e. jar files) that you have to use to run EOP.
+
+
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:  
