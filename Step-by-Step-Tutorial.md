@@ -259,7 +259,7 @@ TreeTagger Installation will take sometime (about 1 minute). If it works success
 
 **Adding the TreeTagger maven dependency:**
 
-If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project whereas when you decided to use it via ![cli][cli_image] you have to uncomment these dependencies in the pom.xml file of the LAP module in the EOP distribution and this can be done in the following way: open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies, i.e.
+If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project:  
 ```
 <!-- TreeTagger related dependencies -->
         <!-- You need to install TreeTagger -->
@@ -286,20 +286,21 @@ If you have decided to use EOP via ![api][api_image] you have to add the followi
         <!-- end of TreeTagger related dependencies -->
 ```
 
-After that we would need to rebuild the code. Go into the Excitement-Open-Platform-{_version_} directory, i.e.
+whereas when you decided to use it via ![cli][cli_image] you have to uncomment those dependencies in the pom.xml file of the LAP module and rebuild the code:
+
+* Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies
+
+* Rebuild the code. Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
 ```
 > cd Excitement-Open-Platform-{version}
 ```
 
-Then, build the EOP code as usual by using the maven command, i.e.
+Then, build the code as usual by using the maven command, i.e.
 
 ```
 > mvn package assembly:assembly
 ```
-
-You will see an example on how to use these dependencies in Section [Hello World! Example](#Hello World! Example).
-
 
 
 
