@@ -115,3 +115,4 @@ With the wiki editor you can both create new pages (by the _New Page_ button) or
 
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
+Before creating a new documentation release its pages need to be reviewed. To let reviewers easy look for new pages or for pages that have been changed we used to putting a label on top of the page in case a new page is created or changed. **[under development]** is the label to be used to let reviewers see that you are working on it whereas **[to be reviewed]** is the label to be uses when you finish it. 
