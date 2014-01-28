@@ -21,5 +21,5 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 * 2. [[Doc for the Italian knowledge resources | Italian Lexical Resources]]
 * 3. [[Doc for the German knowledge resources | GermanLexicalResources]]
 
-<a href="#EOP">Visit the Useful Tips Section</a> 
+<a href="https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP">Visit the Useful Tips Section</a> 
 [this is my anchored link](#EOP)
