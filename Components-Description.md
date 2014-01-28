@@ -1,10 +1,6 @@
 ### [to be reviewed]
 
-To understand the components and their interaction in the Excitement Open Platform 
-  
-<a name="EOP">EOP
-
-
+To understand the components and their interaction in the Excitement Open Platform <a name="EOP"></a>EOP
 we just need to start from the EOP architecture in which the most important top-level distinction is between the Linguistic Analysis Pipeline (<a href="LAP">LAP</a>) and the Entailment Core. We separate these two parts in order to (a), on a conceptual level, ensure that the algorithms in the Entailment Core only rely on linguistic analyses in well-defined ways; and (b), on a practical level, make sure that the LAP and the Entailment Core can be run independently of one another (e.g.,to preprocess all data beforehand).
 
 Since it has been shown that deciding entailment on the basis of unprocessed text is a very difficult
