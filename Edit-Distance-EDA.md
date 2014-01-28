@@ -1,3 +1,5 @@
+[to be reviewed]
+
 Edit distance EDA casts textual entailment as the problem of mapping the whole
 content of H into the content of T. Mappings are performed as sequences of editing
 operations (i.e. insertion, deletion, substitution of text portions) needed to transform T
