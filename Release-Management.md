@@ -352,13 +352,15 @@ Maintenance branch (i.e. issue-#15) contain important updates that need to be in
 > git branch -d issue-#15
 ```
 
-The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to merge the changes into the upstream itself by doing a pull request:  
-  * a pull request to merge from your **master** branch into the EOP upstream one
-  * a pull request to merge from your **release** branch into the EOP upstream one
+The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to merge the changes into the upstream itself by doing a pull request:
 
-  Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
-  * Select **releases** from the menu bar on top of the GitHub web interface
-  * Press the **Draft a new release** button
-  * Choose the tag version (e.g. v1.1.0)
-  * Set Release title (e.g. Release 1.1.0)
-  * Press the **Publish release** button
+* a pull request to merge from your **master** branch into the EOP upstream one
+* a pull request to merge from your **release** branch into the EOP upstream one
+
+Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
+
+* Select **releases** from the menu bar on top of the GitHub web interface
+* Press the **Draft a new release** button
+* Choose the tag version (e.g. v1.1.0)
+* Set Release title (e.g. Release 1.1.0)
+* Press the **Publish release** button
