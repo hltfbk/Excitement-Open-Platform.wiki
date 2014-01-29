@@ -22,40 +22,41 @@ This procedure allows for preparing and deploying the EOP maven artifacts in an 
 ### How to prepare it
 
 Before starting the procedure, the following checks need to be performed:
+* Make sure that the code on your local machine is update-to-date:
 
-* Make sure that the code on your local machine is update-to-date: 
-```
-> git fetch upstream (Getting changes from the EOP repository)
-> git merge upstream/master (Merges changes fetched into your local copy)
-```
+ ```
+ > git fetch upstream (Getting changes from the EOP repository)
+ > git merge upstream/master (Merges changes fetched into your local copy)
+ ```
 
 * Make sure the user and password for the internal repository are in the local maven setting, i.e. `.../.m2/settings.xml`, like this:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<settings>
-  <servers>
-    <server>
-        <id>hlt-services4.fbk.eu</id>
-         <username>..............</username>
-         <password>..............</password>
-    </server>
-  </servers>
-  <profiles>
-    <profile>
-      <id>default</id>
-      <repositories>
-          <repository>
-              <id>hlt-services4.fbk.eu</id>
-              <url>http://hlt-services4.fbk.eu:8080/artifactory/repo</url>
-          </repository>
-      </repositories>
-    </profile>
-  </profiles>
-  <activeProfiles>
-    <activeProfile>default</activeProfile>
-  </activeProfiles>
-</settings>
-```
+
+ ```
+ <?xml version="1.0" encoding="UTF-8"?>
+ <settings>
+   <servers>
+     <server>
+         <id>hlt-services4.fbk.eu</id>
+          <username>..............</username>
+          <password>..............</password>
+     </server>
+   </servers>
+   <profiles>
+     <profile>
+       <id>default</id>
+       <repositories>
+           <repository>
+               <id>hlt-services4.fbk.eu</id>
+               <url>http://hlt-services4.fbk.eu:8080/artifactory/repo</url>
+           </repository>
+       </repositories>
+     </profile>
+   </profiles>
+   <activeProfiles>
+     <activeProfile>default</activeProfile>
+   </activeProfiles>
+ </settings>
+ ```
 
 * Make sure the `JAVA_HOME` variable is probably set (maybe for Mac OS only, no need for Ubuntu).
 
@@ -65,69 +66,79 @@ Before starting the procedure, the following checks need to be performed:
   * git push origin :refs/tags/1.1.0
 
 
-The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
+Following we report the step by step procedure for creating a release. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
 1. Create a tmp branch from master and switch to it:
-```
-> git checkout -b tmp/v0.1 master
-```
+
+ ```
+ > git checkout -b tmp/v0.1 master
+ ```
 
 2.  Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:
-```
-> mvn release:prepare
-```
-Note that during this step, the correct release version number and the development version number need to be entered, e.g.
-```
-What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.1: :**0.1**
-What is the release version for "common"? (eu.excitementproject:common) 0.1: :**0.1**
+
+ ```
+ > mvn release:prepare
+ ```
+
+ Note that during this step, the correct release version number and the development version number need to be entered, e.g.
+
+ ```
+ What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.1: :**0.1**
+ What is the release version for "common"? (eu.excitementproject:common) 0.1: :**0.1**
 ...................
 What is SCM release tag or label for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) v0.1: :**0.1**
 ...................
 What is the new development version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.2-SNAPSHOT:
 What is the new development version for "common"? (eu.excitementproject:common) 0.2-SNAPSHOT: :
 ...................
-```
+ ```
 
 3. Get the tagged version, compile and deploy:
-```
-mvn -U -Dmaven.repo.local=/user_home/.m2/ release:perform
-```
-At this point the created maven artifacts should be available from artifactory/releases/
 
-4. Switch back to the master branch:  
-```
-> git checkout master
-```
+ ```
+ mvn -U -Dmaven.repo.local=/user_home/.m2/ release:perform
+ ```
+ At this point the created maven artifacts should be available from artifactory/releases/
 
-5. Merge the version back into master:  
-```
-> git merge --no-ff tmp/v0.1
-```
-Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
+4. Switch back to the master branch:
 
-6. Switch to the release branch:  
-```
-> git checkout release
-```
+ ```
+ > git checkout master
+ ```
 
-7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:   
-```
-> git merge --no-ff tmp/v0.1~1
-```
-This means merging into release the commit **before** the HEAD of the branch tmp/v0.1. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
+5. Merge the version back into master:
 
-8. Removing the tmp branch:   
-```
-> git branch -D tmp/v0.1
-```  
+ ```
+ > git merge --no-ff tmp/v0.1
+ ```
+ Note that merging the tmp branch into the master branch generating a merge commit (even if it was a fast-forward merge).
 
-9. Push everything, branches and tags into your server-side copy of the repository on GitHub:    
-```
-> git push --all && git push --tags
-```  
+6. Switch to the release branch:
+
+ ```
+ > git checkout release
+ ```
+
+7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:
+ ```
+ > git merge --no-ff tmp/v0.1~1
+ ```
+ This means merging into release the commit **before** the HEAD of the branch tmp/v0.1. This step could create conflicts when it merges the code. In that case follow the instructions reported running the command _git status_ (generally you will have to add or remove files: _git rm file1_, _git add file1_) and finally you have to commit the changes by the command _git commit_.
+
+8. Removing the tmp branch:
+
+ ```
+ > git branch -D tmp/v0.1
+ ```  
+
+9. Push everything, branches and tags into your server-side copy of the repository on GitHub: 
+ ```
+ > git push --all && git push --tags
+ ```  
 
 10. Update the EOP upstream:  
-The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to test it by getting Jenkins test both master and release in your server-side copy of EOP. Then we need to merge the changes into the upstream itself by doing a pull request:  
+ The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to test it by getting Jenkins test both master and release in your server-side copy of EOP. Then we need to merge the changes into the upstream itself by doing a pull request:
+
   * a pull request to merge from your **master** branch into the EOP upstream one
   * a pull request to merge from your **release** branch into the EOP upstream one
 
