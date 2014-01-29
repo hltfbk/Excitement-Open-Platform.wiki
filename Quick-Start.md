@@ -45,15 +45,18 @@ https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.ta
 where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
 * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
-```
-> cp Excitement-Open-Platform-{version}.tar.gz  ~/
-```
+
+  ```
+  > cp Excitement-Open-Platform-{version}.tar.gz  ~/
+  ```
 
 * Go into your home directory and extract/unpack it, i.e.
-```
-> cd ~/
-> tar -xvzf Excitement-Open-Platform-{version}.tar.gz
-```
+
+  ```
+  > cd ~/
+  > tar -xvzf Excitement-Open-Platform-{version}.tar.gz
+  ```
+
 It will create the directory Excitement-Open-Platform-{_version_} containing the source code.
 
 
@@ -101,15 +104,18 @@ http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop
 
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
-```
-> cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
-```
+
+  ```
+  > cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
+  ```
 
 * From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
-```
-> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
-> tar -xvzf eop-resources-{version}.tar.gz
-```
+
+  ```
+  > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
+  > tar -xvzf eop-resources-{version}.tar.gz
+  ```
+
 It will create the directory eop-resources-{_version_} containing all the needed files.
 
 ***
@@ -189,6 +195,7 @@ Main steps:
 The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
 Go into the EOP-{_version_} directory, i.e.
+
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
