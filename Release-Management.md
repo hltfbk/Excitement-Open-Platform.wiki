@@ -177,65 +177,77 @@ http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
 eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
 
 
-* From the directory where the file has been downloaded, unzip it
-```
-> tar -xvzf eop-resources-{previous-version}.tar.gz
-```
+* From the directory where the file has been downloaded, unzip it:
 
-* Creating a copy of it
-```
-> cp -r eop-resources-{previous-version} eop-resources-{version}
-```
+ ```
+ > tar -xvzf eop-resources-{previous-version}.tar.gz
+ ```
+
+* Creating a copy of it:
+ ```
+ > cp -r eop-resources-{previous-version} eop-resources-{version}
+ ```
 
 #### Adding the EDAs' configuration files
 
-* Getting the new files from the GitHub repository
-```
-git clone git@github.com:user_account/Excitement-Open-Platform.git
-```
+* Getting the new files from the GitHub repository:
 
-* Copying the files into the new eop-resources file
-```
-> cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
-```
+ ```
+ git clone git@github.com:user_account/Excitement-Open-Platform.git
+ ```
+
+* Copying the files into the new eop-resources file:
+
+ ```
+ > cp -r ....../Excitement-Open-Platform/core/src/main/resources/configuration-file/* ..../eop-resources-{version}/configuration-file/
+ ```
 
 * Getting the script to change some paths in the configuration files
-The script is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
+ The script is available from the artifactory repository: private-internal:eu/excitementproject/eop-resources/script/editConfigFiles.sh. To download it you can use the download Button available from artifactory. 
 
-* Running the script to change the paths
-```
-> ./editConfigFiles.sh -d eop-resources-{version} -p ......./eop-resources-{version}/configuration-file/
-```
-it substitutes all the occurrences of:
-  * _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version} 
-  * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
+* Running the script to change the paths:
+
+ ```
+ > ./editConfigFiles.sh -d eop-resources-{version} -p ......./eop-resources-{version}/configuration-file/
+ ```
+ it substitutes all the occurrences of:
+
+   * _.*resources_ (e.g. ../core/src/main/resources/) with eop-resources-{version} 
+   * _.*target_ (e.g. ./target/EN/dev/) with _/tmp/_ (e.g. ./tmp/EN/dev/).
 
 
 #### Adding the BIUTEE Environment
+
 BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-Ilan may update occasionally and independently, and that for each release, this version will be taken.
 
-* Downloading the Environment from:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
-
+* Downloading the Environment from:
+ 
+ http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
 
 * Unzip the archive file into eop-resources-{version}:
-```
-> unzip biutee_env-0.0.0.zip -d eop-resources-{version}
-```
+
+ ```
+ > unzip biutee_env-0.0.0.zip -d eop-resources-{version}
+ ```
 It will create a directory BIUTEE_Environment containing some subdirectories too (e.g. workdir).
 
+
 #### Adding/Updating other resources
+
 Add new resources or update the existing ones
+
 
 #### Creating/Uploading the tarball file
 
-* Creating it
-```
-> tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
-```
+* Creating it:
 
-* Uploading it  
-Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
+ ```
+ > tar -cvzf eop-resources-{version}.tar.gz eop-resources-{version}
+ ```
+
+* Uploading it:
+
+ Use artifactory to upload it (from its main web page there is the Upload button to do that). The file shoud be stored in: private-internal:eu/excitementproject/eop-resources
 
 
 
@@ -281,11 +293,12 @@ Before creating a release documentation the new created pages or those that have
 * Create a new project in GitHub (e.g. https://github.com/hltfbk/EOPv1.1.0) to store the documentation of the new release (e.g. v1.1.0).
 
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
-has been created before.
-```
-git clone git@github.com:hltfbk/Excitement-Open-Platform.git
-#TODO
-```
+has been created before
+
+ ```
+ git clone git@github.com:hltfbk/Excitement-Open-Platform.git
+ #TODO
+ ```
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
 * Remove the _development_ section from the menu on the right. 
@@ -302,7 +315,9 @@ To commit new images into the gh-pages branch:
 ```
 > git checkout gh-pages
 ```
+
 then copy your files into the wiki_pages directory and after that:
+
 ```
 > git add your_files
 > git commit
@@ -311,10 +326,13 @@ then copy your files into the wiki_pages directory and after that:
 ```
 
 Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
+
 ```
 > git branch -a
 ```
+
 If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
+
 ```
 > git checkout -b gh-pages origin/gh-pages
 ```
