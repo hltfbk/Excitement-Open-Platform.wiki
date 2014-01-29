@@ -358,7 +358,7 @@ Some projects like the Linux Kernel Project, use the parity of the minor number 
 In the EOP, we are also going to follow the same policies which are mentioned for the ARP and the Linux Kernel projects for our distribution release numbering.
 
 
-## 5. <a name="Fixing_Discovered_Bugs"></a>Fixing_Discovered_Bugs
+## 5. <a name="Fixing_Discovered_Bugs"></a>Fixing Discovered Bugs
 
 Despite the test passing it could happen to find a bug after shipping a release. To address such bugs we create a maintenance branch off of release, fix the bugs by the needed commits. As soon as the fix is complete, it is merged into both release and master, and release is then tagged with an updated version number. For example suppose finding bug_15 in release 1.1.0:
 
