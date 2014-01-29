@@ -72,7 +72,7 @@ The following steps will be firstly described and then followed by the commands 
 > git checkout -b tmp/v0.1 master
 ```
 
-2. Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
+2.  Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
 ```
 > mvn release:prepare
 ```
