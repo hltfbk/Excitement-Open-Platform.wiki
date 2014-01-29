@@ -228,7 +228,9 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
 
-So you have to install TreeTagger yourself, after reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
+The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so you don't need to install TreeTagger to do them. However TreeTagger produces additional annotation then OpenNLP (i.e. lemma) and this could be necessary for others experiments when for example you want to use external resources like Wordnet.
+
+If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
 
 1. Making a copy the build.xml file
@@ -512,9 +514,10 @@ LAPs implement the interface LAPAccess and the first step to pre-process data co
 ```
 LAPAccess ttLap = null;
 try {
-  ttLap = new TreeTaggerEN();
+  //ttLap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
+  ttLap = new OpenNLPTaggerEN();
 } catch (LAPException e) {
-  System.out.println("Unable to initiated TreeTagger LAP: " + e.getMessage());   
+  System.out.println("Unable to initiated LAP: " + e.getMessage());   
   System.exit(1);                   
 }
 ```
@@ -596,7 +599,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -614,7 +617,8 @@ String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
         
 JCas thPair = null;
 try {
-  LAPAccess lap = new TreeTaggerEN();
+  //LAPAccess lap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
+  LAPAccess lap = new OpenNLPTaggerEN();
   thPair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
 } catch (LAPException e) {
   System.err.print("LAP annotation failed:" + e.getMessage());
@@ -691,7 +695,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN_EN.xml");
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -704,7 +708,8 @@ Before calling start_training() we have to provide pre-processed training data. 
 
 ```     
 try {
-  LAPAccess ttLap = new TreeTaggerEN();
+  //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
+  LAPAccess ttLap = new OpenNLPTaggerEN();
   Prepare input file, and output directory.
   File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
   File outputDir = new File("/tmp/training/"); // as written in configuration!
@@ -745,7 +750,7 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
-   -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN_EN.xml
+   -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
    -train
    -trainFile ./eop-resources-{version}/configuration-files/data-set/English_dev.xml
    -trainDir /tmp/training/
