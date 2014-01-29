@@ -29,5 +29,5 @@ Development
 * [[Contribution Guide | Contribution Guide]]
 * [[Specifications/Deliverables | Specifications]]
 * [[Eclipse IDE | Eclipse IDE]]
-* [[Release management | Release Management]]
+* [[Release Management | Release Management]]
 * [[Project Team | Project Team]]

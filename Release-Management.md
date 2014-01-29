@@ -12,7 +12,7 @@ At the end of the procedure the created artifacts will be available from the EOP
 2. [Creating the Resources Archive File](#Creating_the_Resources_Archive File)
 3. [Creating the Documentation Release](#Creating_the_Documentation_Release)
 4. [Release Numbering Policy](#Release_Numbering_Policy)
-5. [Fixing discovered bugs](#Fixing_discovered_bugs)
+5. [Fixing Discovered Bugs](#Fixing_Discovered_Bugs)
 
 ## 1. <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
 
