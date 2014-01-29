@@ -67,16 +67,16 @@ Before starting the procedure, the following checks need to be performed:
 
 The following steps will be firstly described and then followed by the commands need to be entered. `v0.1` is the placeholder here, which should be replaced by the real release version number (please consider the [[release numbering policy | https://github.com/hltfbk/Excitement-Open-Platform/wiki/How-do-we-make-a-new-release%3F#release-numbering-policy]]).
 
-1. Create a tmp branch from master and switch to it:  
+1. Create a tmp branch from master and switch to it:
 ```
 > git checkout -b tmp/v0.1 master
 ```
 
-2.  Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:  
+2.  Change the pom (by removing the SNAPSHOT suffix), commit and tag version, re-change pom (by adding the SNAPSHOT suffix and incrementing the SNAPSHOT version and commit:
 ```
 > mvn release:prepare
 ```
-Note that during this step, the correct release version number and the development version number need to be entered, e.g.  
+Note that during this step, the correct release version number and the development version number need to be entered, e.g.
 ```
 What is the release version for "Free Open Source Platform for Recognizing Textual Entailments (RTE)"? (eu.excitementproject:eop) 0.1: :**0.1**
 What is the release version for "common"? (eu.excitementproject:common) 0.1: :**0.1**
