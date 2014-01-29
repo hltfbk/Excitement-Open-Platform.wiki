@@ -12,7 +12,7 @@ At the end of the procedure the created artifacts will be available from the EOP
 2. [Creating the Resources Archive File](#Creating_the_Resources_Archive File)
 3. [Creating the Documentation Release](#Creating_the_Documentation_Release)
 4. [Release Numbering Policy](#Release_Numbering_Policy)
-
+5. [Fixing discovered bugs](#Fixing_discovered_bugs)
 
 ## 1. <a name="Creating_a_New_Code_Release"></a> Creating a New Code Release
 
@@ -326,3 +326,38 @@ Most projects have rules about what kinds of changes are allowed into a release 
 Some projects like the Linux Kernel Project, use the parity of the minor number component to indicate the stability of the software: even means stable, odd means unstable. This applies only to the minor number, not the major and micro numbers. Increments in the micro number still indicate bug fixes (no new features), and increments in the major number still indicate big changes, new feature sets, etc.
 
 In the EOP, we are also going to follow the same policies which are mentioned for the ARP and the Linux Kernel projects for our distribution release numbering.
+
+
+## 5. <a name="Fixing_Discovered_Bugs"></a>Fixing_Discovered_Bugs
+
+Despite the test passing it could happen to find a bug after shipping a release. To address such bugs we create a maintenance branch off of release, fix the bugs by the needed commits. As soon as the fix is complete, it is merged into both release and master, and release is then tagged with an updated version number. For example suppose finding bug_15 in release 1.1.0:
+
+```
+> git checkout -b issue-#15 release
+# Fix the bug, i.e. do the needed commits
+> git checkout release
+> git merge issue-#15
+> git push origin release
+> git tag -a 1.1.1 -m "v1.1.1" release
+> git push origin --tags 
+```
+
+Maintenance branch (i.e. issue-#15) contain important updates that need to be included in master, so we need to do that merge too. Finally we can remove the maintenance branch:
+
+```
+> git checkout master
+> git merge issue-#15
+> git push origin master
+> git branch -d issue-#15
+```
+
+The updated code as well as the created release is located on your server-side copy on GitHub. Before making these changes available from the EOP upstream we need to merge the changes into the upstream itself by doing a pull request:
+  * a pull request to merge from your **master** branch into the EOP upstream one
+  * a pull request to merge from your **release** branch into the EOP upstream one  
+
+  Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
+  * Select **releases** from the menu bar on top of the GitHub web interface
+  * Press the **Draft a new release** button
+  * Choose the tag version (e.g. v1.1.0)
+  * Set Release title (e.g. Release 1.1.0)
+  * Press the **Publish release** button
