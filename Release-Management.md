@@ -361,6 +361,6 @@ Please not that a pull request does not include tags. To assign a tag to the cre
 
 * Select **releases** from the menu bar on top of the GitHub web interface
 * Press the **Draft a new release** button
-* Choose the tag version (e.g. v1.1.0)
-* Set Release title (e.g. Release 1.1.0)
+* Choose the tag version (e.g. v1.1.1)
+* Set Release title (e.g. Release 1.1.1)
 * Press the **Publish release** button
