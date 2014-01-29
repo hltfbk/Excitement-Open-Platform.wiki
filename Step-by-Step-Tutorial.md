@@ -109,15 +109,15 @@ This is the distribution for users who want to use EOP via ![cli][cli_image].
   where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
   * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
-```
-> cp Excitement-Open-Platform-{version}.tar.gz ~/programs/
-```
+  ```
+  > cp Excitement-Open-Platform-{version}.tar.gz ~/programs/
+  ```
 
   * Go into the programs directory and extract/unpack it, i.e.
-```
-> cd ~/programs/
-> tar -xvzf Excitement-Open-Platform-{version}.tar.gz
-```
+  ```
+  > cd ~/programs/
+  > tar -xvzf Excitement-Open-Platform-{version}.tar.gz
+  ```
 
 It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
 
@@ -159,15 +159,17 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
 
 * Copy the archive file into the **EOP-{_version_}** directory created in the previous point, e.g.
-```
-> cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
-```
+
+  ```
+  > cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
+  ```
 
 * From the **EOP-{_version_}** directory where the archive file has been saved, extract/unpack it, i.e.
-```
-> cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
-> tar -xvzf eop-resources-{version}.tar.gz
-```
+
+  ```
+  > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
+  > tar -xvzf eop-resources-{version}.tar.gz
+  ```
 
 It will create the directory **eop-resources-{_version_}** containing all the needed files.
 
@@ -211,15 +213,17 @@ You will see an example on how to use these dependencies in Section [Hello World
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz
 
 * Copy it just next to your programs directory into your home would be fine, e.g. 
-```
-> cp eop-resources-{version}.tar.gz ~/programs/
-```
+
+  ```
+  > cp eop-resources-{version}.tar.gz ~/programs/
+  ```
 
 * extract/unpack it, i.e.
-```
-> cd  ~/programs/
-> tar -xvzf eop-resources-{version}.tar.gz
-```
+
+  ```
+  > cd  ~/programs/
+  > tar -xvzf eop-resources-{version}.tar.gz
+  ```
 
 It will create the directory **eop-resources-{_version_}** containing all the needed files.
 
@@ -245,14 +249,16 @@ build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in
 **Using the ant tool to download and install TreeTagger:**
 
 * Move into the directory containing the build.xml file (e.g. the tmp directory), e.g.
-``` 
-> cd /tmp/
-```
+
+  ``` 
+  > cd /tmp/
+  ```
 
 * Run the installation script by calling ANT build tool, i.e. 
-```
-> ant local-maven 
-```
+
+  ```
+  > ant local-maven 
+  ```
 
 This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (on your computer, only). It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
 
@@ -293,14 +299,16 @@ whereas when you decided to use it via ![cli][cli_image] you have to uncomment t
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies
 
 * Go into the Excitement-Open-Platform-{_version_} directory, i.e.
-```
-> cd Excitement-Open-Platform-{version}
-```
+
+  ```
+  > cd Excitement-Open-Platform-{version}
+  ```
 
 * Then, build the code as usual by using the maven command, i.e.
-```
-> mvn package assembly:assembly
-```
+
+  ```
+  > mvn package assembly:assembly
+  ```
 
 
 
@@ -354,7 +362,7 @@ This section shows, with minimal code, how to annotate entailment relation via !
 ![eclipse_image10](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
-```
+  ```
 import java.io.File;
 import org.apache.log4j.BasicConfigurator;
 import org.apache.log4j.Level;
@@ -441,7 +449,7 @@ public class Ex0
         System.out.println("Run complete: EDA returned decision: " + decision.getDecision().toString());
     }
 }
-```
+  ```
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
 ![eclipse_image12](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg)  
