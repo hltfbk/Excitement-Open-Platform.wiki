@@ -232,7 +232,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
 
-The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so you don't need to install TreeTagger to do them. However TreeTagger produces additional annotation then OpenNLP (i.e. lemma) and this could be necessary for others experiments when for example you want to use external resources like Wordnet.
+The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so that installing TreeTagger is not necessary. However TreeTagger can produce additional information then OpenNLP (i.e. lemma) and this can be required for example when you want to exploit external resources like Wordnet.
 
 If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
