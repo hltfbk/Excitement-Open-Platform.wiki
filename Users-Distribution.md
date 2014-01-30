@@ -41,7 +41,7 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
   <dependency>
     <groupId>eu.excitementproject</groupId>
     <artifactId>core</artifactId>
-    <version>1.1.0</version>
+    <version>{version}</version>
   </dependency>
 </dependencies>
 ```
