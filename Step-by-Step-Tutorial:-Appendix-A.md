@@ -1,4 +1,4 @@
-Running the experiments reported in this section requires that the TreeTagger tool has been already installed as described in the Step by Step tutorial.
+Running the experiments reported in this section requires that the TreeTagger tool has been already installed as described in the Step by Step Tutorial.
 
 1. [Example: Preprocessing data sets](#Example Preprocessing data sets)
 2. [Example: Annotating by using pre-trained models](#Example Annotating by using pre-trained models)
