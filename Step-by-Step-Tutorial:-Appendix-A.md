@@ -1,3 +1,5 @@
+Running the experiments reported in this section requires that the TreeTagger tool has been already installed as described in the Step by Step tutorial.
+
 1. [Example: Preprocessing data sets](#Example Preprocessing data sets)
 2. [Example: Annotating by using pre-trained models](#Example Annotating by using pre-trained models)
 3. [Example: Training new models](#Example Training new models)
