@@ -682,6 +682,7 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
      -test
      -text "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft."
      -hypothesis "Baikalfinansgroup was sold to Rosneft."
+     -output ./eop-resources-{version}/results/
 ```
 
 where:
@@ -689,7 +690,7 @@ where:
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **text** the text portion of the text/hypothesis entailment pair.
 - **hypothesis** the hypothesis portion of the text/hypothesis entailment pair.
-
+- **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
 
 
 
