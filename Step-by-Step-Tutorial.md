@@ -761,8 +761,8 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
    -train
-   -trainFile ./eop-resources-{version}/configuration-files/data-set/English_dev.xml
-   -trainDir /tmp/training/
+   -trainFile ./eop-resources-{version}/data-set/English_dev.xml
+   -trainDir /tmp/EN/dev/
 ```
 
 where:
