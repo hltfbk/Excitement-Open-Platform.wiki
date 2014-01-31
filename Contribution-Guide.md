@@ -38,9 +38,9 @@ EOP is stored in a GitHub repository. GitHub offers free accounts for users and 
 Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should at least:  
   * Check for syntax errors and warnings. Administrators don't accepts code that doesn't compile or that generates warnings in the upstream. Preparing Junit tests for testing the code and using software environments like Eclipse IDE for development could help you prevent them.
   * EOP is maven project and as a result it is very simple to test it from Eclipse as well as the command line, e.g.:  
-  ```
-  > mvn test
-  ```
+    ```
+    > mvn test
+    ```
   * Check for missing Javadoc comments (that is for public classes and methods).
   * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting. If the report shows errors or significant warnings, administrators could ask you to fix the code and resubmit.
 
