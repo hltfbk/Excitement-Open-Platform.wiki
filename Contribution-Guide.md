@@ -13,7 +13,7 @@ This page describes the contribution process for the EOP Project. This process i
 
 Administrators are the people who have the right to merge code contributions back to EOP upstream. You can find the current list of administrators in the _Project Team_ Section available from the right menu.
 
-More specifically administrators are responsible for the following two main issues:
+In addition they are responsible for:
 * Appropriateness of a contribution.  
 * Quality of a contribution: correctness, and coding style. 
 
@@ -26,10 +26,10 @@ This section focuses on the contributing side of the process.
 The most obvious thing to work on is a bug or enhancement about which you are passionate. In addition a list of available projects may be found in the _Get Involved_ Section.
 
 2. Discuss your contribution  
-Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it.
+Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it. Developers can be reached by their mailing list: see _Get Involved_ Section.
 
 3. Work with your sponsor  
-If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), please contact the administrators. They will check if there is a person working for the project who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, administrators will push your contribution into the EOP upstream.
+If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), administrators will check if there is a developer who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, administrators will push your contribution into the EOP upstream.
 
 4. Register on GitHub  
 EOP is stored in a GitHub repository. GitHub offers free accounts for users and organizations working on open source projects. Creating your personal account on GitHub is one of the first thing to do when you want to contribute to EOP.
@@ -37,12 +37,12 @@ EOP is stored in a GitHub repository. GitHub offers free accounts for users and 
 5. Submit your code  
 Your code must be built and tested on all EOP supported platforms before submission. To help the administrators check your code, before committing your contribution, you should at least:  
   * Check for syntax errors and warnings. Administrators don't accepts code that doesn't compile or that generates warnings in the upstream. Preparing Junit tests for testing the code and using software environments like Eclipse IDE for development could help you prevent them.
-  * EOP is maven project and as a result it is very simple to test it from Eclipse ot from the command line, e.g.:  
+  * EOP is maven project and as a result it is very simple to test it from Eclipse as well as the command line, e.g.:  
   ```
   > mvn test
   ```
-  * Check for missing Javadoc comments (public classes and methods).
-  * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting. If the report shows errors, administrators will ask you to fix the code and resubmit.
+  * Check for missing Javadoc comments (that is for public classes and methods).
+  * We use Jenkins for continuous integration. Take a look at the report prepared for your server-side copy of code before submitting. If the report shows errors or significant warnings, administrators could ask you to fix the code and resubmit.
 
 
 ## <a name="Contributing_to_the_code"></a> Contributing to the Code
