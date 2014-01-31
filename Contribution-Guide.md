@@ -96,9 +96,9 @@ git push origin master
 ```
 
 
-### Contributing to the project  
+### Sharing your contribution 
 
-When you want to contribute to the original fork (i.e. EOP repository), you have to send to the administrators a pull request (click on the Pull request button available from the GitHub web page).
+When you want to contribute to the original fork (i.e. EOP repository), you have to send the administrators a pull request (click on the Pull request button available from the GitHub web page).
 
 
 ## <a name="contributing_to_the_documentation"></a> Contributing to the Documentation
