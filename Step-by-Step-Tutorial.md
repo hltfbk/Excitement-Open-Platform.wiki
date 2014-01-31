@@ -721,7 +721,7 @@ try {
   LAPAccess ttLap = new OpenNLPTaggerEN();
   Prepare input file, and output directory.
   File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
-  File outputDir = new File("/tmp/training/"); // as written in configuration!
+  File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
   }
