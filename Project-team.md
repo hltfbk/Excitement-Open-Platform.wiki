@@ -17,7 +17,7 @@ The team is comprised of Members and Contributors. Members have direct access to
 | Tae-Gil&nbsp;Noh* | noh@cl.uni-heidelberg.de | https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. | https://www.cl.uni-heidelberg.de/ | architect <br> developer |
 | Britta&nbsp;Zeller | zeller@cl.uni-heidelberg.de | | Heidelberg University | http://www.cl.uni-heidelberg.de | developer |
 
-* Administrators
+&#42;Administrators
 
 
 ## Contributors
