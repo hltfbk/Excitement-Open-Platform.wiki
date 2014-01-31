@@ -1,4 +1,4 @@
-### [to be reviewed]
+### [under developing]
 
 MaxEntClassificationEDA is an Entailment Decision Algorithm (EDA) based on a prototype system called TIE (Textual Inference Engine), which is developed and maintained by [[Rui Wang|http://www.coli.uni-saarland.de/~rwang/]] and his colleagues in the [[Language Technology (LT) lab of DFKI GmbH|http://www.dfki.de/lt/]].
 
