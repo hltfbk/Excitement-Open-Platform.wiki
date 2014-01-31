@@ -1,4 +1,5 @@
-### [under development]
+### [to be reviewed: ask developers to add their information in case they are missing]
+
 
 A successful project requires many people to play many roles. Some members write code or documentation, while others are valuable as testers, submitting patches and suggestions.
 
