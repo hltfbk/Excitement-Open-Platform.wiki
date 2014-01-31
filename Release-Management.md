@@ -306,37 +306,6 @@ has been created before
 * Update the html pages of the EOP web site that are in the site directory in the EOP code to include a link to the repository of the new release. 
 
 
-### How to add new images into the wiki pages
-
-If you would like to put images in the wiki pages, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch):  https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
-
-To commit new images into the gh-pages branch:
-
-```
-> git checkout gh-pages
-```
-
-then copy your files into the wiki_pages directory and after that:
-
-```
-> git add your_files
-> git commit
-> git push origin HEAD:gh-pages 
-> git checkout master
-```
-
-Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
-
-```
-> git branch -a
-```
-
-If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
-
-```
-> git checkout -b gh-pages origin/gh-pages
-```
-
 
 ## 4. <a name="Release_Numbering_Policy"></a> Release Numbering Policy 
 
