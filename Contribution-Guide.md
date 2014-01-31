@@ -116,3 +116,36 @@ With the wiki editor you can both create new pages (by the _New Page_ button) or
 ![wiki_editor_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/wiki_editor_1.jpg)
 
 Before creating a new documentation release its pages need to be reviewed. To let reviewers easily look for new pages or for pages that have been changed we used to putting a label on top of the page in case a new page is created or changed. **[under development]** is the label to let reviewers see that you are working on it whereas **[to be reviewed]** is the label when you finish it. 
+
+
+#### How to add new images into the wiki pages
+
+If you would like to put images in the wiki pages, please commit them to the wiki-images directory that resides in the EOP distribution's Git repository (in the gh-pages branch):  https://github.com/hltfbk/Excitement-Open-Platform/tree/gh-pages/wiki-images/.
+
+To commit new images into the gh-pages branch:
+
+```
+> git checkout gh-pages
+```
+
+then copy your files into the wiki_pages directory and after that:
+
+```
+> git add your_files
+> git commit
+> git push origin HEAD:gh-pages 
+> git checkout master
+```
+
+Please note that when you do a fetch that brings down new remote branches (like gh-pages could be), you don’t automatically have local, editable copies of them. In other words you don’t have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you can’t modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
+
+```
+> git branch -a
+```
+
+If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
+
+```
+> git checkout -b gh-pages origin/gh-pages
+```
+
