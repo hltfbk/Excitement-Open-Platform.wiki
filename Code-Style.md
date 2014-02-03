@@ -83,7 +83,7 @@ Most of the open-source projects like EOP have their own style guide that are a 
 * Make sure your code has no compilation warnings. Compilation warnings are a good tool for avoiding bugs. A code that contains warning makes them unusable.
 
 * It is strongly recommended that every class will contain all of its "public" constructors / method and fields together. Putting all of the public stuff at the beginning of the class, with a clear comment separator between public and non-public part, makes the class easier to understand and use.
-   1. It's convenient to change eclipse's settings to place new generated private methods at the bottom of the class.
+   * It is convenient to change eclipse's settings to place new generated private methods at the bottom of the class.
 
 * Use constants. Numbers and strings should not be hard coded in the code itself, but as constants.
 Put all the constants together at the beginning of the class, and make them "final".
