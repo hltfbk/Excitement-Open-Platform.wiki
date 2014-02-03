@@ -21,9 +21,9 @@ The most obvious thing to work on is a bug or enhancement about which you are pa
 Before you invest significant time it may be worth discussing what you're trying to do with other developers working on the same code. They can offer comments and suggestions and announcing that you're working on a particular item can also help to avoid wasting time in case someone else is already working on it. Developers can be reached by their mailing list: see _Get Involved_ Section.
 
 3. Work with your sponsor  
-If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), administrators will check if there is a developer who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, EOP administrators will push your contribution into the EOP upstream. The administrators are the people who have the right to merge code contributions back to EOP upstream. You can find the current list of administrators in the _Project Team_ Section available from the right menu.
+If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), administrators will check if there is a developer who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, the platform administrators will push your contribution into the EOP upstream. Here with administrators we mean those developers who have the right to merge code contributions back to the upstream. You can find the current list of the current administrators in the _Project Team_ Section available from the right menu.
 
-  In addition they are responsible for:
+  In addition the administrators are responsible for:
     * Appropriateness of a contribution.  
     * Quality of a contribution: correctness, and coding style. 
 
