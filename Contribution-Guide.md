@@ -22,9 +22,9 @@ Before you invest significant time it may be worth discussing what you're trying
 3. Work with your sponsor  
 If you are a developer who belongs to one of the institutions involved in the Excitement Project, the person of your institute is your sponsor. If you are an external developer (who does not belong to one of the above four institutes), administrators will check if there is a developer who can sponsor your. If such a sponsor exists that person will take ownership of that work. He/She will be your sponsor who evaluates your work for correctness, performance, and coding style and if all goes well, after doing a pull request, EOP administrators will push your contribution into the EOP upstream. The administrators are the people who have the right to merge code contributions back to EOP upstream. You can find the current list of administrators in the _Project Team_ Section available from the right menu.
 
-In addition they are responsible for:
-* Appropriateness of a contribution.  
-* Quality of a contribution: correctness, and coding style. 
+  In addition they are responsible for:
+    * Appropriateness of a contribution.  
+    * Quality of a contribution: correctness, and coding style. 
 
 
 4. Register on GitHub  
