@@ -1,6 +1,6 @@
 * [[Home | Home]]
 
-
+***
 
 * <a href="http://hlt-services4.fbk.eu/eop/index.php" target="_blank">Demo</a>
 * [[Licence | Platform license]]
@@ -17,7 +17,7 @@
 * [[Issues | issues]]
 * [[EOP Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
 
-
+***
 
 Development
 * [[Get Involved | get involved]]
