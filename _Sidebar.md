@@ -1,4 +1,3 @@
-### Getting Started
 
 
 * [[Home | Home]]
