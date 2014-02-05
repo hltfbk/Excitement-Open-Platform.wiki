@@ -366,21 +366,25 @@ This section shows, with minimal code, how to annotate entailment relation via !
 public class Ex0 {
 	
   public static void main( String[] args ) {
+
     // init logs
     BasicConfigurator.resetConfiguration();
     BasicConfigurator.configure();
     Logger.getRootLogger().setLevel(Level.WARN);
+
     System.out.println( "Hello World!" );
-    // Here's T-H of this welcome code.
+
+    // Here's T-H of this Hello World code.
     String text = "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment.";
     String hypothesis = "The students must have learned quite a lot about Textual Entailment.";
+    
     // Minimal "running" example for Excitement open platform EDAs (Entailment Decision Algorithms)
     // Basically, it is 3 steps:
     // 1. Doing pre-processing by calling a LAP
     // 2. Initialize an EDA with configuration & pre-trained model
     // 3. Annotating entailment relations with the selected EDA
-    //
-    //
+    
+    
     // 1) Do pre-processing, via an LAP.
     // Here, it runs one pipeline based on OpenNLPTaggerEN.
     System.out.println( "Running LAP for the T-H pair." );
@@ -393,13 +397,17 @@ public class Ex0 {
             System.err.print(e.getMessage());
             System.exit(1);
     }
-    //
+    
+
     // 2) Initialize an EDA with a configuration (& corresponding model)
     // (Model path is given in the configuration file.)
     System.out.println("Initializing the EDA.");
     EDABasic<ClassificationTEDecision> eda = null;
     try {
-            File configFile = new File("~/programs/eop-resources-{version}/configuration-files//configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
+            //Make sure that the path of the model in the configuration file below refers to:
+            //the directory where the models are: ~/programs/eop-resources-{version}/models/
+            File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
+
             CommonConfig config = new ImplCommonConfig(configFile);
             eda = new MaxEntClassificationEDA();
             eda.initialize(config);
@@ -407,7 +415,8 @@ public class Ex0 {
             System.err.print(e.getMessage());
             System.exit(1);         
     }
-    //
+    
+
     // 3) Now, one input data is ready, and the EDA is also ready.
     // Call the EDA.
     System.out.println("Calling the EDA for decision.");
