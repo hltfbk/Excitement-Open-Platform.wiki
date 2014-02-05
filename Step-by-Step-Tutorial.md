@@ -301,7 +301,7 @@ where _20130228.0_ is for example the version of the artifact _de.tudarmstadt.uk
 20130228.0
 ```
 
-20130228.0 is really the vesrion of de.tudarmstadt.ukp.dkpro.core.treetagger-bin whereas _20101115.0_ is the version of the Italian model, i.e.
+20130228.0 is really the version of de.tudarmstadt.ukp.dkpro.core.treetagger-bin whereas _20101115.0_ is the version of the Italian model, i.e.
 ```
 > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
 20101115.0
