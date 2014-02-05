@@ -13,10 +13,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
 3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
 
-
 ```
-package package org.excitement;
-
 import java.io.File;
 
 import org.apache.log4j.BasicConfigurator;
@@ -40,8 +37,6 @@ import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
 * This heavily commented code introduces the Linguistic Analysis Pipeline
 * (LAP) of EXCITEMENT open platform. Check EX1 exercise sheet first, and proceed
 * with this example code.
-*
-* @author Gil
 */
 public class Ex1 {
 
@@ -60,7 +55,9 @@ public class Ex1 {
             // ex1_4();
         }
         
+
         /**
+         * ex1_1();
          * This code introduces LAPAccess.generateSingleTHPairCAS
          * [URL]
          */
@@ -78,7 +75,7 @@ public class Ex1 {
                 
                 // LAPs (all implement LAPAccess) basically support 3 types of common methods.
         
-                //// First interface: generateSingleTHPair
+                // First interface: generateSingleTHPair
                 // LAPs can generate a specific data format that can be
                 // accepted by EOP Entailment Decision Algorithms (EDAs). This is supported
                 // by the LAPAccess.generateSingleTHPairCAS.
@@ -118,6 +115,7 @@ public class Ex1 {
         }
         
         /**
+         * ex1_2()
          * This code introduces LAPAccess.processRawInputFormat
          */
         public static void ex1_2()
@@ -135,8 +133,8 @@ public class Ex1 {
                 }
                 
                 // Prepare input file, and output directory.
-                File f = new File("./src/main/resources/RTE3-dataset/English_dev.xml");
-                File outputDir = new File("./target/");
+                File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+                File outputDir = new File("/tmp/EN/dev/");
                 
                 // Call LAP method for file processing.
                 // This takes some time. RTE data has 800 cases in it.
@@ -150,7 +148,7 @@ public class Ex1 {
                 }
         
                 // TODO Task1_2: now all RTE3 training data is annotated and stored in
-                // output dir ( Excitement-Open-Platform/fallschool/target/ )
+                // output dir ( /tmp/EN/dev/ )
                 // a. Check the files are really there.
                 // b. Open up one XMI file to get impression that how the CAS content is
                 // stored into XML-based file.
@@ -158,6 +156,7 @@ public class Ex1 {
         }
         
         /**
+         * ex1_3()
          * This code introduces LAPAccess.addAnnotationOn
          */
         public static void ex1_3()
@@ -166,11 +165,9 @@ public class Ex1 {
                 // , including Entailment Pair annotation, and so on
                 
                 // But what if, if you simply wants to annotate a sentence, or something
-                // like that. E.g. no Entailment pair, just a single text document
-                // annotation.
+                // like that. E.g. no Entailment pair, just a single text document annotation.
                 
-                // All LAP has addAnnotationOn() method is there to give you this
-                // capability.
+                // All LAP has addAnnotationOn() method is there to give you this capability.
                 // The following code shows you how you can do that.
                 
                 // first, prepare Malt parser based LAP
@@ -207,6 +204,7 @@ public class Ex1 {
         }
         
         /**
+         * ex1_4()
          * This code introduces how you can iterate over added annotations
          * within a JCas.
          */
