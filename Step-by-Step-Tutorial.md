@@ -363,6 +363,31 @@ This section shows, with minimal code, how to annotate entailment relation via !
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
   ```
+import java.io.File;
+
+import org.apache.log4j.BasicConfigurator;
+import org.apache.log4j.Level;
+import org.apache.log4j.Logger;
+import org.apache.uima.cas.CASException;
+import org.apache.uima.jcas.JCas;
+import org.uimafit.util.JCasUtil;
+
+import de.tudarmstadt.ukp.dkpro.core.api.segmentation.type.Token;
+import de.tudarmstadt.ukp.dkpro.core.api.syntax.type.dependency.Dependency;
+
+import eu.excitementproject.eop.lap.LAPAccess;
+import eu.excitementproject.eop.lap.LAPException;
+import eu.excitementproject.eop.lap.PlatformCASProber;
+import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
+import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
+
+/**
+* Hello World to introduce a minimal "running" example for EOP. It consists of 3 steps:
+* 1. Doing pre-processing by calling a LAP
+* 2. Initialize an EDA with configuration & pre-trained model
+* 3. Annotating entailment relations with the selected EDA
+*/
+
 public class Ex0 {
 	
   public static void main( String[] args ) {
