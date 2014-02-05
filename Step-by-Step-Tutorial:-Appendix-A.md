@@ -13,6 +13,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
 3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
 
+**Java code:**
 ```
 import java.io.File;
 
