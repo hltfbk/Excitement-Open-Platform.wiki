@@ -323,7 +323,8 @@ import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
 
 /**
-* This example code shows how you can train a new model on a new data set.
+* This example code shows how you can train a new model on a new data set. We
+* will use external resources like WordNet and VerbOcean.
 */
 
 public class Ex3 {
@@ -351,7 +352,9 @@ public class Ex3 {
                 // We will load a configuration file first.                 
                 CommonConfig config = null;
                 try {
-                        // the configuration uses WordNet and VerbOcean as external resources
+                        // The configuration uses WordNet and VerbOcean as external resources.
+                        // Make sure that the path of the model in the following configuration files
+                        // refers to the directory: ~programs/eop-resources-{version}/model/
                         File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
                         config = new ImplCommonConfig(configFile);
                 }
@@ -422,26 +425,6 @@ public class Ex3 {
                 }   
 
                 System.out.print("Training completed.");
-
-                // TODO task ex3_1_b
-                // Go to "modelFile" path and check that the newly trained model
-                // has been generated.
-
-                // TODO task ex3_1_c
-                // modify ex3_1 to use this configuration and its newly trained model.
-                // Check it actually works.
-
-                // TODO [OPTIONAL] task ex3_1_d
-                // (You can skip optional tasks without affecting the final mini project)
-                //
-                // The best configuration known for current EOP-TIE EDA is
-                // "MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.xml"
-                // Try to train a model based on this configuration.
-                // You can find the configuration in Excitement-Open-Platform/config/
-                //
-                // You have to edit the configuration to update file paths,
-                // output dir, etc.
-                // you also need to provide the proper LAP pre-processing.
         }                
 }
 ```
@@ -478,7 +461,7 @@ import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
 
 /**
 * This example code shows how you can initiate and use an EDA to annotate entailment
-* relations by using a pre-trained model.
+* relations by using the model created in the section above.
 *
 * @author Gil
 *
@@ -519,7 +502,7 @@ public class Ex2 {
                         // To start "process mode" we need to initialize the EDA.
                         // We have some TIE configurations in configuration-files
                         // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
-                        //it uses external resources like WordNet and VerbOcean
+                        // it uses external resources like WordNet and VerbOcean
                         File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
 
                         CommonConfig config = new ImplCommonConfig(configFile);
