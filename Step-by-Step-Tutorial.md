@@ -22,11 +22,11 @@ Questions about EOP should be directed to the EOP mailing list.
 
 1. [Basic Installation](#Basic Installation)
 2. [Hello World! Example](#Hello World! Example)
-3. [Advanced Installation](#Advanced Installation)
-4. [Preprocessing data sets](#Preprocessing data sets)
-5. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
-6. [Training new models](#Training new models)
-7. [Evaluating the results](#Evaluating the results)
+3. [Preprocessing data sets](#Preprocessing data sets)
+4. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
+5. [Training new models](#Training new models)
+6. [Evaluating the results](#Evaluating the results)
+7. [Advanced Installation](#Advanced Installation)
 
 Appendix A: [[Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
 Appendix B: [[Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
@@ -45,8 +45,6 @@ Installation, main steps:
 
   1a. [Installing tools and environments](#Installing tools and environments)  
   1b. [Obtaining the EOP code and installing it](#Obtaining the EOP code and installing it)  
-  1c. [Installing TreeTagger](#Installing TreeTagger)  
-
 
 ### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
 
@@ -55,7 +53,6 @@ EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upg
 This is the list of the tools and environments needed by EOP:
 
 * Java 1.7 ![api][api_image] ![cli][cli_image]
-* Ant (1.8.x or later) ![api][api_image] ![cli][cli_image]
 * Eclipse + m2e Maven plugin (Juno or later) ![api][api_image]
 * Maven tool (3.x or later) ![cli][cli_image]
 
@@ -69,14 +66,6 @@ There are two ways of installing Java in Ubuntu:
   * IBM JDK (http://www.ibm.com/developerworks/java/jdk/index.html)
   * OpenJDK (http://openjdk.java.net/)
   * Oracle JDK  (http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-
-
-**Installing Ant:** Apache Ant is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other. The main known usage of Ant is the build of Java applications. We use Ant to install the TreeTagger (i.e. a tool for annotating text with part-of-speech and lemma information) that can be used to pre-process data sets.
-
-There are two ways of installing Ant in Ubuntu:
-  * Using Ubuntu Software Center
-  * Download Git and then install manually (http://ant.apache.org/)
-
 
 
 **Installing Eclipse:** Installing Eclipse is relatively easy, but does involve a few steps and software from at least two different sources. Eclipse is a Java-based application and, as such, requires a Java runtime environment (JRE) in order to run. 
@@ -227,125 +216,6 @@ http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop
 
 It will create the directory **eop-resources-{_version_}** containing all the needed files.
 
-
-### 1c.  <a name="Installing TreeTagger"></a>Installing TreeTagger
-
-TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
-
-The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so that installing TreeTagger is not necessary. However TreeTagger can produce additional information then OpenNLP (i.e. lemma) and this can be required for example when you want to exploit external resources like Wordnet.
-We will see these kind of examples in Appendix-A.
-
-If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
-Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
-
-1. Making a copy the build.xml file
-2. Using the ant tool to download and install TreeTagger
-3. Adding the TreeTagger Maven dependency
-
-
-**Making a copy the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
-
-* Move into the home directory of your project (e.g. myProject) e.g.
-
-  ``` 
-  > cd ~/programs/myProject/
-  ```
-
-* Create the new directory treetagger, i.e.
-  ```
-  > mkdir -p src/scripts/treetagger/
-  ```
-
-* In this directory create a new file called build.xml with your favourite text editor. Then copy and paste the content of build.xml that we reported in Appendix B into the new file.
-
-
-**Using the ant tool to download and install TreeTagger:**
-
-* Move into the treetagger directory, i.e.
-
-  ``` 
-  > cd ~/programs/myProject/scripts/treetagger/
-  ```
-
-* Run the installation script by calling ANT build tool, i.e. 
-
-  ```
-  > ant local-maven 
-  ```
-
-This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (i.e. ~/.m2/).
-
-TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
-
-
-**Adding the TreeTagger maven dependency:**
-
-If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project:  
-```
-<!-- TreeTagger related dependencies -->
-        <!-- You need to install TreeTagger -->
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-bin</artifactId>
-                <version>20130228.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-de</artifactId>
-                <version>20121207.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-en</artifactId>
-                <version>20111109.0</version>
-        </dependency>
-        <dependency>
-                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
-                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-it</artifactId>
-                <version>20101115.0</version>
-        </dependency>
-        <!-- end of TreeTagger related dependencies -->
-```
-
-where **20130228.0** is the version of the artifact **treetagger-bin** that has been installed. To know the version of the software that has been installed on your machine you have to take a look at the  artifact installed in your maven local repository in the .m2 directory, i.e.
-
-```
-> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
-20130228.0
-```
-
-**20130228.0** is really the version of the artifact that has been installed and this is the version that has to be reported as part of the dependency information. **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
-```
-> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
-20101115.0
-```
-
-The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
-
-
-If you decided to use EOP via ![cli][cli_image] you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
-
-* Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies.
-
-* Check if the TreeTagger dependency versions (e.g. **20130228.0**) reported in the pom file really correspond to the artifacts installed in your local maven repository in the .m2 directory. To do that we can follow the procedure that has also been reported when using EOP via API, e.g.
-
- ```
-> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
-20130228.0
- ```
-
-* Go into the Excitement-Open-Platform-{_version_} directory, i.e.
-
-  ```
-  > cd Excitement-Open-Platform-{version}
-  ```
-
-* Then, build the code as usual by using the maven command, i.e.
-
-  ```
-  > mvn package assembly:assembly
-  ```
 
 
 
@@ -532,17 +402,7 @@ where:
 
 
 
-## 3. <a name="Advanced Installation"></a>Advanced Installation
-
-The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. This installation requires a minimal amount of RAM of 5GB and this is the installation needed by the BIUTEE EDA to run. Before continuing with the next steps be sure that the basic installation has been already done.
-
-* step1
-* step2
-
-
-
-
-## 4. <a name="Preprocessing data sets"></a>Preprocessing data sets
+## 3. <a name="Preprocessing data sets"></a>Preprocessing data sets
 
 All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like sentence splitting, Part-of-Speech tagging, tokenization and dependency parsing.
 
@@ -639,7 +499,9 @@ where:
 - **trainFile** is the RTE-formatted data for the English development set.
 
 
-## 5. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
+
+
+## 4. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
 
 
 #### Application Program Interface (![api][api_image])
@@ -737,7 +599,8 @@ where:
 
 
 
-## 6. <a name="Training new models"></a>Training new models
+
+## 5. <a name="Training new models"></a>Training new models
 
 
 #### Application Program Interface (![api][api_image])
@@ -816,7 +679,8 @@ where:
 
 
 
-## 7. <a name="Evaluating the results"></a>Evaluating the results
+
+## 6. <a name="Evaluating the results"></a>Evaluating the results
 
 The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer. 
 
@@ -859,5 +723,146 @@ where:
 - **ResultsFile** is the file containing the annotated entailment relations.
 
 The results are saved in a file having the same ResultsFile's name but with extension .xml.
+
+
+
+
+## 7. <a name="Advanced Installation"></a>Advanced Installation
+
+The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. TreeTagger is a part-of-speech tagger that is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing: the examples reported in Appendix A require to have TreeTager installed. BIUTEE is instead the most powerful EDA in EOP and installing it needs to have at least 5GB of RAM. Before continuing with the next steps be sure that the basic installation has been already done.
+
+  1a. [Installing TreeTagger](#Installing TreeTagger)
+  1b. [Installing BIUTEE](#Installing BIUTEE)  
+
+
+### 1a.  <a name="Installing TreeTagger"></a>Installing TreeTagger
+
+TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
+
+The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so that installing TreeTagger is not necessary. However TreeTagger can produce additional information then OpenNLP (i.e. lemma) and this can be required for example when you want to exploit external resources like Wordnet.
+
+
+If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
+Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
+
+1 Installing ant
+2. Making a copy the build.xml file
+3. Using the ant tool to download and install TreeTagger
+4. Adding the TreeTagger Maven dependency
+
+
+** Installing ant**:
+Apache Ant is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other. The main known usage of Ant is the build of Java applications. We use Ant to install the TreeTagger whereas Ant 1.8.x or later is required.
+
+There are two ways of installing Ant in Ubuntu:
+  * Using Ubuntu Software Center
+  * Download Git and then install manually (http://ant.apache.org/)
+
+
+**Making a copy the build.xml file**:
+build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
+
+* Move into the home directory of your project (e.g. myProject) e.g.
+
+  ``` 
+  > cd ~/programs/myProject/
+  ```
+
+* Create the new directory treetagger, i.e.
+  ```
+  > mkdir -p src/scripts/treetagger/
+  ```
+
+* In this directory create a new file called build.xml with your favourite text editor. Then copy and paste the content of build.xml that we reported in Appendix B into the new file.
+
+
+**Using the ant tool to download and install TreeTagger:**
+
+* Move into the treetagger directory, i.e.
+
+  ``` 
+  > cd ~/programs/myProject/scripts/treetagger/
+  ```
+
+* Run the installation script by calling ANT build tool, i.e. 
+
+  ```
+  > ant local-maven 
+  ```
+
+This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (i.e. ~/.m2/).
+
+TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
+
+
+**Adding the TreeTagger maven dependency:**
+
+If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project:  
+```
+<!-- TreeTagger related dependencies -->
+        <!-- You need to install TreeTagger -->
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-bin</artifactId>
+                <version>20130228.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-de</artifactId>
+                <version>20121207.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-en</artifactId>
+                <version>20111109.0</version>
+        </dependency>
+        <dependency>
+                <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
+                <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-model-it</artifactId>
+                <version>20101115.0</version>
+        </dependency>
+        <!-- end of TreeTagger related dependencies -->
+```
+
+where **20130228.0** is the version of the artifact **treetagger-bin** that has been installed. To know the version of the software that has been installed on your machine you have to take a look at the  artifact installed in your maven local repository in the .m2 directory, i.e.
+
+```
+> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
+20130228.0
+```
+
+**20130228.0** is really the version of the artifact that has been installed and this is the version that has to be reported as part of the dependency information. **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
+```
+> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
+20101115.0
+```
+
+The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
+
+
+If you decided to use EOP via ![cli][cli_image] you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
+
+* Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies.
+
+* Check if the TreeTagger dependency versions (e.g. **20130228.0**) reported in the pom file really correspond to the artifacts installed in your local maven repository in the .m2 directory. To do that we can follow the procedure that has also been reported when using EOP via API, e.g.
+
+ ```
+> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
+20130228.0
+ ```
+
+* Go into the Excitement-Open-Platform-{_version_} directory, i.e.
+
+  ```
+  > cd Excitement-Open-Platform-{version}
+  ```
+
+* Then, build the code as usual by using the maven command, i.e.
+
+  ```
+  > mvn package assembly:assembly
+  ```
+
+
 
 
