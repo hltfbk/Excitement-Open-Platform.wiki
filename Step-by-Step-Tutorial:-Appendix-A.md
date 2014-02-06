@@ -11,7 +11,7 @@ Below we reported a Java code consisting of 4 code fragments. Users should proce
 
 1. Create a new Java class with Eclipse and name it as Ex1.
 2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
-3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create add a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
+3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
 
 ```
 import java.io.File;
@@ -297,8 +297,8 @@ public class Ex1 {
 
 ### 2. <a name="Example Training new models"></a>Example: Training new models
 
-1. Create a new Java class with Eclipse and name it as Ex3.
-2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
+1. Create a new Java class with Eclipse and name it as Ex2.
+2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
 
 ```
 import java.io.File;
@@ -327,7 +327,7 @@ import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
 * will use external resources like WordNet and VerbOcean.
 */
 
-public class Ex3 {
+public class Ex2 {
 
         public static void main(String[] args) {
 
@@ -336,14 +336,14 @@ public class Ex3 {
             BasicConfigurator.configure();
             Logger.getRootLogger().setLevel(Level.INFO);
 
-            ex3_1(); // start_training() of EDA
+            ex2_1(); // start_training() of EDA
         }
 
         /**
          * This method shows how to train a EDA, with a given configuration & training data.
          * It could take several minutes.
          */
-        public static void ex3_1()
+        public static void ex2_1()
         {
                 // The other mode of the EDA is training mode. Let's check how this is done
                 // with one training example.
@@ -364,7 +364,7 @@ public class Ex3 {
                         System.exit(1);
                 }
 
-                // TODO task ex3_1_a
+                // TODO task ex2_1_a
                 // Check the above configuration XML file by opening and reading it.
                 // Check the following values under the section
                 // "eu.excitementproject.eop.core.MaxEntClassificationEDA" (last section).
@@ -432,8 +432,8 @@ public class Ex3 {
 
 ### 3. <a name="Example Annotating by using pre-trained models"></a>Example: Annotating by using pre-trained models
 
-1. Create a new Java class with Eclipse and name it as Ex2.
-2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
+1. Create a new Java class with Eclipse and name it as Ex3.
+2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
 
 ```
 package package org.excitement;
@@ -462,12 +462,9 @@ import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
 /**
 * This example code shows how you can initiate and use an EDA to annotate entailment
 * relations by using the model created in the section above.
-*
-* @author Gil
-*
 */
 
-public class Ex2 {
+public class Ex3 {
 
         public static void main(String[] args) {
 
@@ -478,14 +475,14 @@ public class Ex2 {
 
             // read and each of the code sections, one by one.
             
-        ex2_1(); // initialize() and process() of EDA
+        ex3_1(); // initialize() and process() of EDA
         
         }
         
         /**
          * This method shows initializing an EDA with one existing (already trained) model.
          */
-        public static void ex2_1() {
+        public static void ex3_1() {
 
                 // All EDAs are implementing EDABasic interface. Here, we will visit
                 // "process mode" of an EDA.
