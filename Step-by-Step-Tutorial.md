@@ -732,7 +732,8 @@ The results are saved in a file having the same ResultsFile's name but with exte
 The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. TreeTagger is a part-of-speech tagger that is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing: the examples reported in Appendix A require to have TreeTager installed. BIUTEE is instead the most powerful EDA in EOP and installing it needs to have at least 5GB of RAM. Before continuing with the next steps be sure that the basic installation has been already done. Please note that TreeTagger installation and BIUTEE installation are completely independent of each other.
 
   7a. [Installing TreeTagger](#Installing TreeTagger)  
-  7b. [Installing BIUTEE](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
+  7b. [Installing BIUTEE](#Installing BIUTEE)
+
 
 ### 7a.  <a name="Installing TreeTagger"></a>Installing TreeTagger
 
@@ -863,5 +864,7 @@ If you decided to use EOP via ![cli][cli_image] you have to uncomment the above 
   ```
 
 
+### 7a.  <a name="Installing BIUTEE"></a>Installing BIUTEE
 
+BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP). This EDA requires a specific LAP, provided as part of its package. To install BIUTEE we refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
 
