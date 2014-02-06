@@ -317,7 +317,7 @@ This example reports how to train new models on RTE-3 data set.
   ```   
   File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
   ```
-  To let the selected EDA read the pre-processed data set the EDA configuration file has to report that directory as the directory where to data set is.
+  To let the selected EDA read the pre-processed data set the EDA configuration file has to report that directory as the directory where the data set is.
 6. Navigate to Ex2.java > Run As > Java Application to run the code.
 
 ```
