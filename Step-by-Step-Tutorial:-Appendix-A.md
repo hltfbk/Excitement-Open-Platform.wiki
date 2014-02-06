@@ -391,7 +391,7 @@ public class Ex2 {
                 try {
                         LAPAccess ttLap = new TreeTaggerEN();
                         // Prepare input file, and output directory.
-                        File f = new File("/home/zanoli/Excitement-Open-Platform-V1.1.0-Test/Excitement-Open-Platform-1.1.0/target/EOP-1.1.0/eop-resources-1.1.0/data-set/English_dev.xml");
+                        File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
                         File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
                         if (!outputDir.exists())
                         {
