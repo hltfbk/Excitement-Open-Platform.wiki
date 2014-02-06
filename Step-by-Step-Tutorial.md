@@ -864,7 +864,7 @@ If you decided to use EOP via ![cli][cli_image] you have to uncomment the above 
   ```
 
 
-### 7a.  <a name="Installing BIUTEE"></a>Installing BIUTEE
+### 7b.  <a name="Installing BIUTEE"></a>Installing BIUTEE
 
 BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP). This EDA requires a specific LAP, provided as part of its package. To install BIUTEE we refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
 
