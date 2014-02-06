@@ -1,4 +1,4 @@
-Running the experiments reported in this section requires that the TreeTagger tool has already been installed as described in the Step by Step Tutorial. In fact this section reports experiments using resources like WordNet and VerbOcean requiring using the lemma of the words in T/H pairs as produced by TreeTagger.  
+Running the experiments reported in this section requires that the TreeTagger tool has already been installed as described in the Step by Step Tutorial. In fact this section reports experiments using resources like WordNet and VerbOcean requiring using the lemma of the words of T/H pairs as produced by TreeTagger.  
 
 1. [Example: Preprocessing data sets](#Example Preprocessing data sets)
 2. [Example: Training new models](#Example Training new models)
