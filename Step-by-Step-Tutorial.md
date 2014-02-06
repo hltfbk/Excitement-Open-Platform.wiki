@@ -294,18 +294,21 @@ If you have decided to use EOP via ![api][api_image] you have to add the followi
         <!-- end of TreeTagger related dependencies -->
 ```
 
-where _20130228.0_ is for example the version of the artifact _de.tudarmstadt.ukp.dkpro.core.treetagger-bin_ that has been installed. To know the version of the software that has been installed you have to take a look at the maven local repository in your .m2 directory, e.g.
+where **20130228.0** is the version of the artifact **treetagger-bin** that has been installed. To know the version of the software that has been installed on your machine you have to take a look at the  artifact installed in your maven local repository in the .m2 directory, i.e.
 
 ```
 > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
 20130228.0
 ```
 
-20130228.0 is really the version of de.tudarmstadt.ukp.dkpro.core.treetagger-bin whereas _20101115.0_ is the version of the Italian model, i.e.
+**20130228.0** is really the version of the artifact that has been installed and this is the version that has to be reported as part of the dependency information. **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
 ```
 > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
 20101115.0
 ```
+
+The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
+
 
 If you decided to use it via ![cli][cli_image] you have to uncomment the above dependencies in the pom.xml file of the LAP module and rebuild the code:
 
