@@ -7,7 +7,7 @@ Running the experiments reported in this section requires that the TreeTagger to
 
 ### 1. <a name="Example Preprocessing data sets"></a>Example: Preprocessing data sets
 
-Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
+Below we reported a Java code consisting of 4 code fragments (i.e. ex1_1(), ex1_2(), ex1_3(), ex1_4()) Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. As usual we will use Eclipse to write and run the code. 
 
 1. Create a new Java class with Eclipse and name it as Ex1.
 2. Copy the following code into the new class 
@@ -301,8 +301,24 @@ public class Ex1 {
 
 ### 2. <a name="Example Training new models"></a>Example: Training new models
 
+This example reports how to train new models on RTE-3 data set.
+
 1. Create a new Java class with Eclipse and name it as Ex2.
-2. Copy the following code into the page of the created class and navigate to Ex2.java > Run As > Java Application to run the code.
+2. Copy the following code into the new created class
+3. Be sure that the path of the English data set (i.e. English_dev.xml) in the code refers to the path of that data set on your file system, e.g.
+  ```
+  File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+  ```
+4. Be sure that the path of the EDA configuration file (i.e. MaxEntClassificationEDA_Base+WN+VO_EN.xml) in the code refers to the path of that configuration file on your file system, e.g.
+  ```
+  File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  ```
+5. The data set is processed by the selected LAP and the output put in this directory:
+  ```   
+  File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
+  ```
+  To let the selected EDA read the pre-processed data set the EDA configuration file has to report that directory as the directory where to data set is.
+6. Navigate to Ex2.java > Run As > Java Application to run the code.
 
 ```
 import java.io.File;
