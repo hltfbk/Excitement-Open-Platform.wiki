@@ -310,9 +310,16 @@ where **20130228.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-If you decided to use it via ![cli][cli_image] you have to uncomment the above dependencies in the pom.xml file of the LAP module and rebuild the code:
+If you decided to use EOP via ![cli][cli_image] you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
 
-* Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies
+* Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies.
+
+* Check if the TreeTagger dependency versions (e.g. **20130228.0**) reported in the pom file really correspond to the artifacts installed in your local maven repository in the .m2 directory. To do that we can follow the procedure that has also been reported when using EOP via API, e.g.
+
+ ```
+> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
+20130228.0
+ ```
 
 * Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
