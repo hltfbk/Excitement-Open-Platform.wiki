@@ -233,6 +233,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
 
 The rest of this page contain examples where OpenNLP can be used as an alternative to TreeTagger so that installing TreeTagger is not necessary. However TreeTagger can produce additional information then OpenNLP (i.e. lemma) and this can be required for example when you want to exploit external resources like Wordnet.
+We will see these kind of examples in Appendix-A.
 
 If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
@@ -243,15 +244,28 @@ Actual installation is almost automated with a script. (The script will force yo
 
 
 **Making a copy the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger. We reported the content of this file in Appendix B. You can copy and paste its content into a new file build.xml that you can create on your PC. (e.g. the tmp directory).
+build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
+
+* Move into the home directory of your project (e.g. myProject) e.g.
+
+  ``` 
+  > cd ~/programs/myProject/
+  ```
+
+* Create the new directory treetagger, i.e.
+  ```
+  > mkdir -p src/scripts/treetagger/
+  ```
+
+* In this directory create a new file called build.xml with your favourite text editor. Then copy and paste the content of build.xml that we reported in Appendix B into the new file.
 
 
 **Using the ant tool to download and install TreeTagger:**
 
-* Move into the directory containing the build.xml file (e.g. the tmp directory), e.g.
+* Move into the treetagger directory, i.e.
 
   ``` 
-  > cd /tmp/
+  > cd ~/programs/myProject/scripts/treetagger/
   ```
 
 * Run the installation script by calling ANT build tool, i.e. 
@@ -260,7 +274,7 @@ build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in
   > ant local-maven 
   ```
 
-This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (on your computer, only). It will take some time. If you face some error, like "MD5SUM mismatch", please see the last section of this document. 
+This command will download and wrap the binary and models as Maven modules, and install it on your local Maven repository (i.e. ~/.m2/).
 
 TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
 
