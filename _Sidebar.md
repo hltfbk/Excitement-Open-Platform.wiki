@@ -6,16 +6,20 @@
 * [[Licence | Platform license]]
 * [[Requirements | Hardware Requirements]]
 * [[Download | Users Distribution]]
-* Documentation
- * [[Quick Start (by use cases) | quick start]]
- * [[Step by Step Tutorial | step by step tutorial]]
- * [[Components Description | components description]]
- * [[Configuration | configuration files]]
 * [[Sharing your Results | Sharing your results]]
 * [[FAQ | Frequently asked questions]]
 * [[Mailing List | Mailing List]]
 * [[Issues | issues]]
 * [[EOP Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
+
+***
+
+#### Documentation
+
+* [[Quick Start (by use cases) | quick start]]
+* [[Step by Step Tutorial | step by step tutorial]]
+* [[Components Description | components description]]
+* [[Configuration | configuration files]]
 
 ***
 
