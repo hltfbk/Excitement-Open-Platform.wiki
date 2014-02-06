@@ -234,7 +234,7 @@ We will propose this example by ![api][api_image] and ![cli][cli_image].
 
 This section shows, with minimal code, how to annotate entailment relation via ![api][api_image]. We will use Eclipse IDE to write and run the code.
 
-1. Open Eclipse IDE
+1. Open Eclipse IDE  
 2. In Eclipse, navigate to File > New > Other… in order to start the project creation wizard.  
 <p>
 ![eclipse_image1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
@@ -255,67 +255,53 @@ This section shows, with minimal code, how to annotate entailment relation via !
 <p>
 ![eclipse_image4](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image4.jpg)
 </p>
-7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. Now we have to specify these dependencies in the pom.xml file:
-  * the EOP dependencies and the repository where they are into the pom.xml file they are in Section: EOP maven artifacts distribution.  
+7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. Now we have to specify the EOP dependencies and the repository where they are into the pom.xml file.  
 <p>
- ![eclipse_image6](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image6.jpg)
-</p>
-  * the TreeTagger dependencies as described in Section: Installing TreeTagger.  
-<p>
-![eclipse_image](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image7.jpg)
-</p>
+![eclipse_image6](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image6.jpg)
 8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as Ex0.  
 <p>
 ![eclipse_image10](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg)
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
-  ```
-import java.io.File;
 
+ ```
+import java.io.File;
 import org.apache.log4j.BasicConfigurator;
 import org.apache.log4j.Level;
 import org.apache.log4j.Logger;
 import org.apache.uima.cas.CASException;
 import org.apache.uima.jcas.JCas;
 import org.uimafit.util.JCasUtil;
-
 import de.tudarmstadt.ukp.dkpro.core.api.segmentation.type.Token;
 import de.tudarmstadt.ukp.dkpro.core.api.syntax.type.dependency.Dependency;
-
 import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.PlatformCASProber;
 import eu.excitementproject.eop.lap.dkpro.MaltParserEN;
 import eu.excitementproject.eop.lap.dkpro.TreeTaggerEN;
-
 /**
 * Hello World to introduce a minimal "running" example for EOP. It consists of 3 steps:
 * 1. Doing pre-processing by calling a LAP
 * 2. Initialize an EDA with configuration & pre-trained model
 * 3. Annotating entailment relations with the selected EDA
 */
-
 public class Ex0 {
-	
+
   public static void main( String[] args ) {
 
     // init logs
     BasicConfigurator.resetConfiguration();
     BasicConfigurator.configure();
     Logger.getRootLogger().setLevel(Level.WARN);
-
     System.out.println( "Hello World!" );
-
     // Here's T-H of this Hello World code.
     String text = "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment.";
     String hypothesis = "The students must have learned quite a lot about Textual Entailment.";
-    
     // Minimal "running" example for Excitement open platform EDAs (Entailment Decision Algorithms)
     // Basically, it is 3 steps:
     // 1. Doing pre-processing by calling a LAP
     // 2. Initialize an EDA with configuration & pre-trained model
     // 3. Annotating entailment relations with the selected EDA
-    
     
     // 1) Do pre-processing, via an LAP.
     // Here, it runs one pipeline based on OpenNLPTaggerEN.
@@ -330,7 +316,6 @@ public class Ex0 {
             System.exit(1);
     }
     
-
     // 2) Initialize an EDA with a configuration (& corresponding model)
     // (Model path is given in the configuration file.)
     System.out.println("Initializing the EDA.");
@@ -348,7 +333,6 @@ public class Ex0 {
             System.exit(1);         
     }
     
-
     // 3) Now, one input data is ready, and the EDA is also ready.
     // Call the EDA.
     System.out.println("Calling the EDA for decision.");
@@ -362,7 +346,7 @@ public class Ex0 {
     System.out.println("Run complete: EDA returned decision: " + decision.getDecision().toString());
   }
 }
-  ```
+ ```
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
 ![eclipse_image12](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg)  
