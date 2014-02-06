@@ -751,8 +751,7 @@ Actual installation is almost automated with a script. (The script will force yo
 4. Adding the TreeTagger Maven dependency
 
 
-** Installing ant**:
-Apache Ant is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other. The main known usage of Ant is the build of Java applications. We use Ant to install the TreeTagger whereas Ant 1.8.x or later is required.
+**Installing ant**: Apache Ant is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other. The main known usage of Ant is the build of Java applications. We use Ant to install the TreeTagger whereas Ant 1.8.x or later is required.
 
 There are two ways of installing Ant in Ubuntu:
   * Using Ubuntu Software Center
