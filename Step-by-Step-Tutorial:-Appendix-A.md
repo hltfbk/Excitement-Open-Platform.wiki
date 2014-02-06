@@ -440,8 +440,6 @@ public class Ex2 {
 2. Copy the following code into the page of the created class and navigate to Ex3.java > Run As > Java Application to run the code.
 
 ```
-package package org.excitement;
-
 import java.io.File;
 
 import org.apache.log4j.BasicConfigurator;
