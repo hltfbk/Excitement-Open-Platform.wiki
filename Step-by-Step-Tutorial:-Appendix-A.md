@@ -10,9 +10,13 @@ Running the experiments reported in this section requires that the TreeTagger to
 Below we reported a Java code consisting of 4 code fragments. Users should proceed with each fragments. First run each fragment, and follow the code comments to understand what happens there. At the end of each code fragment, there is one small task to be resolved. Try to resolve each. As usual we will use Eclipse to write and run the code. 
 
 1. Create a new Java class with Eclipse and name it as Ex1.
-2. Copy the following code into the page of the created class and navigate to Ex1.java > Run As > Java Application to run the code.
-3. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
-
+2. Copy the following code into the new class 
+3. Be sure that the path of the English data set (i.e. English_dev.xml) in the code refers to the path of that data set on your file system, e.g.
+  ```
+  File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+  ```
+4. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
+5. Navigate to Ex1.java > Run As > Java Application to run the code.
 ```
 import java.io.File;
 
