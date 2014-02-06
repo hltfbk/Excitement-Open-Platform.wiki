@@ -732,10 +732,9 @@ The results are saved in a file having the same ResultsFile's name but with exte
 The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. TreeTagger is a part-of-speech tagger that is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing: the examples reported in Appendix A require to have TreeTager installed. BIUTEE is instead the most powerful EDA in EOP and installing it needs to have at least 5GB of RAM. Before continuing with the next steps be sure that the basic installation has been already done. Please note that TreeTagger installation and BIUTEE installation are completely independent of each other.
 
   7a. [Installing TreeTagger](#Installing TreeTagger)  
-  7b. [Installing BIUTEE](#Installing BIUTEE)  
+  7b. [Installing BIUTEE](#https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE]]
 
-
-### 1a.  <a name="Installing TreeTagger"></a>Installing TreeTagger
+### 7a.  <a name="Installing TreeTagger"></a>Installing TreeTagger
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing. Excitement Open platform cannot ship TreeTagger given that it has its own license, which is not compatible with the EOP one. 
 
@@ -745,7 +744,7 @@ The rest of this page contain examples where OpenNLP can be used as an alternati
 If you have decided to install TreeTagger, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
 
-1 Installing ant
+1. Installing ant
 2. Making a copy the build.xml file
 3. Using the ant tool to download and install TreeTagger
 4. Adding the TreeTagger Maven dependency
