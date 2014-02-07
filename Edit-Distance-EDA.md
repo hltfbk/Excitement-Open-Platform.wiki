@@ -76,9 +76,9 @@ This section contains the parameters of EditDistanceEDA. They include the direct
 | measure | The measure to be optimized: accuracy vs f1. |
 | components | The component used by the EditDistanceEDA for distance computations. The components may require themselves additional parameters, which are specified in sections specific to each of them.  These sections are identified through the name of the component provided as value through this XML tag. These components are available: FixedWeightTokenEditDistance and FixedWeightLemmaEditDistance |
 | weights | These are real valued weights for each string edit operation, used by the distance computation component. Levenshtein distance can be obtained setting the weights of deletion, insertion and substitution operations to 1. Hamming distance, setting to 1 substitution and to a much more higher value deletion and insertion (e.g. 1000). Episode distance, setting to 1 insertion and to a much more higher value deletion and substitution (e.g. 1000). |
-| maxIteration | The max number of iteration of PSO. |
+| maxIteration | The max number of iterations of PSO. |
 | errorTolerance | When the error tollerance is satisfied, PSO stops. |
-| maxIterationWithoutChanges | PSO stops when the max number of iteration is reached that is without any changes in the results. |
+| maxIterationWithoutChanges | PSO stops when the max number of iterations is reached that is without any changes in the results. |
 | swarmSize | The swarm size (i.e. the number of particles). |
 | processors | The number of processors to be used to run PSO. |
 | deleteValuesRange | The range of values of the delete edit distance operation that PSO has to select a value from. |
@@ -355,8 +355,8 @@ a configuration file means allowing other users to replicate the same experiment
 		
 		<!-- Particle Swarm Optimization (PSO) Section -->
 		
-		<!-- The following 3 parameters determines when PSO stops -->
-		<!-- max number of iteration -->
+		<!-- The following 3 parameters determine when PSO stops -->
+		<!-- max number of iterations -->
 		<property name="maxIteration">20</property>
 		<!-- minimum error criteria -->
 		<property name="errorTolerance">0.1</property>
