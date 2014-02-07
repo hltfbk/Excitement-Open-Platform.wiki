@@ -1,4 +1,4 @@
-### [to be reviewed]
+### [under reviewing]
 ### [its code has been already tested]
 
 These quick start guides are intended to provide you with some examples (i.e. use cases) that you can follow to install and use EOP in few minutes. No advanced installation options are discussed here - just the basics that will work for most of the users who want to get started.
