@@ -13,7 +13,7 @@ into H, where each edit operation has a cost associated with it. Different costs
 
 Given a certain configuration, the Edit Distance EDA can be trained over a specific data set in order to optimize its performance. In the training phase this class produces a distance model for the data set, which includes a distance threshold that best separates the positive and negative examples in the training data. During the test phase it applies the calculated threshold, so that pairs resulting in a distance below the threshold are classified as ENTAILMENT, while pairs above the threshold are classified as NONENTAILMENT.
 
-As it has also been described in other sections of the present documentation EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations. In the rest of the section we will see what the available Edit Distance EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
+As it has also been described in other sections of the present documentation, EDAs are algorithms designed to take a decision (i.e. entailment/non-entailment) whereas components are instead algorithms calculating measures that are used by EDAs to predict entailment/non-entailment relations. In the rest of the section we will see what the available Edit Distance EDAs are, the distance components that can be used with and the configuration files needed to run those EDAs. 
 
 
 ### Available Edit Distance EDAs
@@ -38,7 +38,7 @@ Both the components can be set to work with different weights of the distance ed
 
 ### Configuration File
 
-Configuration files are used to create and use a particular instance of an EDA. With them is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. With the platform we provide 3 configuration files for EditDistanceEDA and other 3 for EditDistancePSOEDA.
+Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. With the platform we provide 3 configuration files for EditDistanceEDA and other 3 for EditDistancePSOEDA.
 
 **EditDistanceEDA files**:
 
@@ -52,12 +52,12 @@ Configuration files are used to create and use a particular instance of an EDA. 
 • EditDistancePSOEDA_EN.xml (configuration file for English language)  
 • EditDistancePSOEDA_IT.xml (configuration file for Italian language)  
 
-All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
+All these file are distributed as part of the eop-resources package and they can be seen as the starting point to work with Edit Distance EDA. The structure and values in these configuration files are explained in the table below, whereas Appendix A and Appendix B report an example of configuration file for Edit Distance EDA and EditDistancePSO EDA.
 
-Configuration files could contain different sections. In the specific case of Edit Distance there is a global section (i.e. PlatformConfiguration) shared among all components and EDAs a section (i.e. EditDistanceEDA) containing the parameter specific for setting the Edit Distance EDA, a section reserved to the edit distance components use by EditDistanceEDA (i.e. FixedWeightEditDistance) and a section containing the model learnt during the training phase of the EDA (i.e. model).
+Configuration files could contain different sections. In the specific case of Edit Distance there is a global section (i.e. PlatformConfiguration), shared among all components and EDAs, a section (i.e. EditDistanceEDA) containing the parameter specific for setting the Edit Distance EDA, a section reserved to the edit distance components use by EditDistanceEDA (i.e. FixedWeightEditDistance) and a section containing the model learned during the training phase of the EDA (i.e. model).
 
 #### Section: PlatformConfiguration  
-This section refers to the global information of the platform. _activatedEDA_ and _activatedLAP_ information are basically used by the Runner class (it is in the _util_ package) to call both the needed LAP and the EDA itself. When the EDA is used without the Runner class this information can be useful to see which pipeline has been used or can be used for preprocessing the data set. _language_ is instead used by the EDA to set its configuration.  
+This section refers to the global information of the platform. _activatedEDA_ and _activatedLAP_ information are basically used by the Runner class (it is in the _util_ package) to call both the needed LAP and the EDA itself. When the EDA is used without the Runner class, this information can be useful to see which pipeline has been used or can be used for preprocessing the data set. _language_ is instead used by the EDA to set its configuration.  
 
 | Property | Value |
 | :-------------: | :----- |
@@ -66,7 +66,7 @@ This section refers to the global information of the platform. _activatedEDA_ an
 | activatedLAP | The linguistic analysis pipeline needed to produce input for the EDA. |
 
 #### Section: EditDistanceEDA  
-This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. _trainDir_) and the path of the data set (i.e. _testDir_) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter _measure_ is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the training phase of the EDA. The configuration file of EditDistancePSOEDA can contain additional parameters specific of the PSO algorithm (e.g. _maxIteration_) used for the weights optimization.
+This section contains the parameters of EditDistanceEDA. They include the directory where the data set for training the EDA is (i.e. _trainDir_) and the path of the data set (i.e. _testDir_) to be annotated (currently the information about the test data set is not used by the EDA). With the parameter _measure_ it is instead possible to specify the measure (e.g. accuracy) that has to be optimized during the training phase of the EDA. The configuration file of EditDistancePSOEDA can contain additional parameters specific of the PSO algorithm (e.g. _maxIteration_) used for the weights optimization.
 
 
 | Property | Value |
@@ -96,7 +96,7 @@ This section is about the parameters of the edit distance components that can be
 | wikipedia | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used. | 
 
 ### Section: model
-This section refers to the model. The value of the parameters in the section have been learnt by the EDA automatically during the training phase. They do not have been changed by users. 
+This section refers to the model. The value of the parameters in the section have been learned by the EDA automatically during the training phase. They do not have been changed by users. 
 
 
 ### Appendix A: EditDistanceEDA_EN.xml
