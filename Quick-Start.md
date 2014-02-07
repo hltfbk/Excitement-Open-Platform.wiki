@@ -63,7 +63,7 @@ It will create the directory Excitement-Open-Platform-{_version_} containing the
 
 ### Building the EOP code
 
-To compile the source code and "assembly" the produced files, directories and the needed dependencies, the maven tool needs to be used:
+To compile the source code and "assemble" the produced files, directories and the needed dependencies, the Maven tool needs to be used:
 
 From your home directory go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
@@ -71,13 +71,13 @@ From your home directory go into the Excitement-Open-Platform-{_version_} direct
 > cd Excitement-Open-Platform-{version}
 ```
 
-Then, build the EOP code using the maven command, i.e.
+Then, build the EOP code using the Maven command, i.e.
 
 ```
 > mvn package assembly:assembly
 ```
 
-It creates a directory called target directory in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
+It creates a directory called target in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
 
 Go into the target directory, i.e.
 
@@ -97,7 +97,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 
 ### Downloading and installing the file of the resources
 
-Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
+Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be downloaded and unpacked before using it:
 
 * Follow this link to download the archive file of the resources:  
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
@@ -152,19 +152,19 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 ```
 
 where:
-- **EditDistanceEDA_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **test** means that the selected EDA has to make its annotation by using a pre-trained model.
+- **EditDistanceEDA_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
+- **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
 - **text** is the text.
 - **hypothesis** is the hypothesis.
 - **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
 
-The prediction is saved in the results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
+The prediction is saved in the results.xml file in the eop-resources-{_version_}/results/ directory and you can take a look at it using the following command:
 
 ```
 > cat eop-resources-{version}/results/results.xml
 ```
 
-Below we reported an example of the results.xml file:
+Below we report an example of the results.xml file:
 
 ```
 <entailment-corpus lang="null">
@@ -192,7 +192,7 @@ Main steps:
 * pre-processing the data set of text/hypothesis pairs by the needed linguistic pipeline
 * annotating the data set with Edit Distance EDA 
 
-The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
+The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
 Go into the EOP-{_version_} directory, i.e.
 
@@ -210,8 +210,8 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 ```
 
 where:
-- **EditDistanceEDA_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **test** means that the selected EDA has to make its annotation by using a pre-trained model.
+- **EditDistanceEDA_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
+- **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (EditDistanceEDA_EN.xml_results.xml) containing the predictions has to be stored. 
 
@@ -254,7 +254,7 @@ Main steps:
  * pre-processing the English RTE-3 test set by the needed linguistic pipeline
  * testing the new model on the RTE-3 test data set
 
-The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task. We will use the EOPRunner class both for training the EDA and for testing the learned model on the test data set. 
+The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task. We will use the EOPRunner class both for training the EDA and for testing the learned model on the test data set. 
 
 
 
@@ -279,12 +279,12 @@ where:
 - **train** means that the selected EDA has to be trained on the specified training data set.
 - **trainFile** is the data set of the text/hypothesis pairs that has to be used to train the EDA.
 
-A the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory. With TIE when a user uses a model file with the same name as an existing one, e.g., myModelFIle,  then the old myModelFile will be overwritten. In order to be on a save side, actually the existing old myModelFile is copied to myModelFile_old and stored in the same directory before it is overwritten.
+At the end of this phase the new model MaxEntClassificationEDAModel_Base+OpenNLP_EN should be available from the eop-resources-{_version_}/model/ directory. With TIE when a user uses a model file with the same name as an existing one, e.g., myModelFIle,  then the old myModelFile will be overwritten. In order to be on the safe side, actually the existing old myModelFile is copied to myModelFile_old and stored in the same directory before it is overwritten.
 
 
 ### Testing the learned model on the test data set
 
-In this phase the model learn in the previous phase is used to annotate the test data set. EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
+In this phase the model learned in the previous phase is used to annotate the test data set. EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with the needed parameters as reported below:
 
 ```
 java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
