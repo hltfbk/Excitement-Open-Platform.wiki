@@ -15,7 +15,7 @@ The EOP library contains several components for preprocessing data and for annot
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples is on the line of the material used in the Fall School class for Textual Entailment in Heidelberg; see their web site for further information and code updates: http://fallschool2013.cl.uni-heidelberg.de/. A basic Maven project containing the _Hello World_ example as well as the examples contained in Appendix A can also be downloaded from: http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/java_examples/myProject.tar.gz
 
-We assume some familiarity with Unix-like command-line shells such as bash for Linux and the referenced operating system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
+We assume some familiarity with Unix-like command-line shells such as bash for Linux and the reference operating system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
 Questions about EOP should be directed to the EOP mailing list.
 
