@@ -27,3 +27,4 @@ The team is comprised of Members and Contributors. Members have direct access to
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | Günter&nbsp;Neumann | neumann@dfki.de | http://www.dfki.de/~neumann/ | DFKI GmbH | http://www.dfki.de/ | release manager |
 | Amir&nbsp;H.&nbsp;Moin | amir.moin@dfki.de | http://www.amirhmoin.com | DFKI GmbH | http://www.dfki.de/ | release manager |
+| An&nbsp;N.&nbsp;P.&nbsp;Vo | ngoc@fbk.eu | http://hlt.fbk.eu/people/profile/ngoc | Fondazione Bruno Kessler | http://www.fbk.eu/ | beta tester |
