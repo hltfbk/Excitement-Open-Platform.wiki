@@ -16,7 +16,7 @@ The team is comprised of Members and Contributors. Members have direct access to
 | Ofer&nbsp;Bronstein | oferbr@gmail.com | http://lnkd.in/kEHKyP | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
 | Erel&nbsp;Segal&#8209;haLevi | erelsgl@gmail.com | http://tora.us.fm/erelsgl | Bar Ilan University | http://www.biu.ac.il/ | architect <br> developer |
 | Tae-Gil&nbsp;Noh* | noh@cl.uni-heidelberg.de | https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. | https://www.cl.uni-heidelberg.de/ | architect <br> developer |
-| Britta&nbsp;Zeller | zeller@cl.uni-heidelberg.de | | Heidelberg University | http://www.cl.uni-heidelberg.de | developer |
+| Britta&nbsp;Zeller | zeller@cl.uni-heidelberg.de | http://www.cl.uni-heidelberg.de/~zeller | Heidelberg University | http://www.cl.uni-heidelberg.de | developer |
 
 &#42;Administrators
 
