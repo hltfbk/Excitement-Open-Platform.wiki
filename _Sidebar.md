@@ -1,4 +1,4 @@
-[[Home | Home]]  <a href="http://hlt-services4.fbk.eu/eop/index.php" target="_blank">Demo</a> [[Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
+*[[Home | Home]]  *<a href="http://hlt-services4.fbk.eu/eop/index.php" target="_blank">Demo</a> *[[Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
 
 ***
 
