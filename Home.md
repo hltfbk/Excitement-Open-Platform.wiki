@@ -15,7 +15,7 @@ The EXCITEMENT Open Platform (EOP) is an open source software platform containin
 
 _given two text fragments, one named text and the other named hypothesis, the task consists in recognizing whether the hypothesis can be inferred from the text._  
 
-Written in Java, EOP is a main product of the project <a href="http://www.excitement-project.eu/" target="_blank">EXploring Customer Interactions through Textual EntailMENT</a>  which is funded by the European Commission under the European Union's Seventh Framework Programme (FP7). EOP is designed to be efficient and extendable. Highlights include:  
+Written in Java, EOP is one of the main outcomes of the project <a href="http://www.excitement-project.eu/" target="_blank">EXploring Customer Interactions through Textual EntailMENT</a>  which is funded by the European Commission under the European Union's Seventh Framework Programme (FP7). EOP is designed to be efficient and extendable. Highlights include:  
 
 * Separation between Linguistic Analysis Pipelines and Entailment Components
 * Supporting modularity and interoperability among Components
