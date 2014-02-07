@@ -1,4 +1,4 @@
-## [to be reviewed]
+## [under reviewing]
 
 Edit distance EDA casts textual entailment as the problem of mapping the whole
 content of H into the content of T. Mappings are performed as sequences of editing
