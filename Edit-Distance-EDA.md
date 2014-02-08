@@ -10,6 +10,8 @@
        <td>seconda cella</td>
        <td>terza cella</td>
       <td>quarta cella</td>
+        <td>quinta quinta1</td>
+      <td>sesta sesta1</td>
    </tr>
  
    <tr>
