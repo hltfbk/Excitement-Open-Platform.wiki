@@ -10,6 +10,27 @@
       <td>terza cella</td>
       <td>quarta cella</td>
    </tr>
+
+   <tr>
+      <td>terza cella</td>
+      <td>quarta cella</td>
+   </tr>
+
+  <tr>
+      <td>terza cella</td>
+      <td>quarta cella</td>
+   </tr>
+
+   <tr>
+      <td>terza cella</td>
+      <td>quarta cella</td>
+   </tr>
+
+  <tr>
+      <td>terza cella</td>
+      <td>quarta cella</td>
+   </tr>
+
 </table>
 
 Edit distance EDA casts textual entailment as the problem of mapping the whole
