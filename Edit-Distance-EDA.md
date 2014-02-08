@@ -4,6 +4,12 @@
     <tr>
        <td>prima cella</td>
        <td>seconda cella</td>
+       <td>terza cella</td>
+      <td>quarta cella</td>
+       <td>prima cella</td>
+       <td>seconda cella</td>
+       <td>terza cella</td>
+      <td>quarta cella</td>
    </tr>
  
    <tr>
