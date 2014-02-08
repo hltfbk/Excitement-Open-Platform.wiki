@@ -12,6 +12,7 @@
       <td>quarta cella</td>
         <td>quinta quinta1</td>
       <td>sesta sesta1</td>
+      <td>settima settima1</td>
    </tr>
  
    <tr>
