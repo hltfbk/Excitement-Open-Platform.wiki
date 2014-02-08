@@ -1,6 +1,6 @@
 ## [under reviewing]
 
-<table border="1">
+<table width=”75%” border=”1″ align=”center” bgcolor=”#00FF00″>
     <tr>
        <td>prima cella</td>
        <td>seconda cella</td>
