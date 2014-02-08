@@ -1,47 +1,5 @@
 ## [under reviewing]
 
-<table width=”100%” border=”1″ align=”center” bgcolor=”#00FF00″>
-    <tr>
-       <td>prima cella</td>
-       <td>seconda cella</td>
-       <td>terza cella</td>
-      <td>quarta cella</td>
-       <td>prima cella</td>
-       <td>seconda cella</td>
-       <td>terza cella</td>
-      <td>quarta cella</td>
-        <td>quinta quinta1</td>
-      <td>sesta sesta1</td>
-      <td>settima settima1</td>
-   </tr>
- 
-   <tr>
-      <td>terza cella</td>
-      <td>quarta cella</td>
-   </tr>
-
-   <tr>
-      <td>terza cella</td>
-      <td>quarta cella</td>
-   </tr>
-
-  <tr>
-      <td>terza cella</td>
-      <td>quarta cella</td>
-   </tr>
-
-   <tr>
-      <td>terza cella</td>
-      <td>quarta cella</td>
-   </tr>
-
-  <tr>
-      <td>terza cella</td>
-      <td>quarta cella</td>
-   </tr>
-
-</table>
-
 Edit distance EDA casts textual entailment as the problem of mapping the whole
 content of H into the content of T. Mappings are performed as sequences of editing
 operations (i.e. insertion, deletion, substitution of text portions) needed to transform T
