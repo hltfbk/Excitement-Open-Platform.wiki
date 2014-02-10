@@ -747,7 +747,7 @@ Actual installation is almost automated with a script. (The script will force yo
 
 There are two ways of installing Ant in Ubuntu:
   * Using Ubuntu Software Center
-  * Download Git and then install manually (http://ant.apache.org/)
+  * Download ant and then install manually (http://ant.apache.org/)
 
 
 **Making a copy the build.xml file**:
