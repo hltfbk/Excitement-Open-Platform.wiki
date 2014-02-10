@@ -9,7 +9,7 @@
 
 ***
 
-### [under reviewing - Alberto]
+### [reviewed - Alberto]
 
 The EXCITEMENT Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing texual entailment relations:  
 
@@ -23,7 +23,7 @@ Written in Java, EOP is one of the main outcomes of the project <a href="http://
 * Pre-trained models for different languages (i.e. English, German, Italian)
 * Trainable with new sample data
 * Detailed documentation to understand the structure and implementation of EOP
-* Quick Start documentation to start using EOP from now
-* Archive of configurations and results to share with the other EOP users.
+* Quick Start documentation to start using EOP immediately
+* Archive of results and corresponding configuration files to be shared with the other EOP users.
     
 Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli: Design and Realization of a Modular Architecture for Textual Entailment. To appear in Natural Language Engineering. Copyright Cambridge University Press, 2013.
