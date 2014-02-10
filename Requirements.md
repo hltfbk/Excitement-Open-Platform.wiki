@@ -33,8 +33,7 @@ Please note that running BIUTEE EDA requires the advanced installation.
 
 ## 2. <a name="Software_Requirements"></a>Software Requirements
 
-EOP contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing for example allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible both via Application Program Interface (api) and Command Line Interface (cli).
-
+EOP contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing for example allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. With EOP each of these facilities is accessible both via Application Program Interface (![api][api_image]) and Command Line Interface (![cli][cli_image]) and this involves additional software to be installed, i.e.
 
 | | ![cli][cli_image] | ![api][api_image] |
 |:---------:|:----------:|:----------:|
