@@ -47,6 +47,8 @@ EOP contains several components for preprocessing data and for annotating textua
 (1) optional  
 (2) for developers only
 
+The software above can be obtained both from its web site or when Ubuntu is used by Ubuntu Software Center that is a high-level graphical front end for the APT/dpkg package management system.
+
 
 ## 3. <a name="Supported_Operative_Systems"></a>Supported Operative Systems
 
