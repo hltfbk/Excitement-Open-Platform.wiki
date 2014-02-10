@@ -21,3 +21,7 @@ The resources described here were generated with the distsim package. They provi
 ===Corpus===
 
 The resources described in this section were built from a corpus of Italian Wikipedia pages, parsed with [[TextPro|http://textpro.fbk.eu/home.html]].
+
+===Resources===
+
+The resources are available for download from the Artifactory repository -- [[Italian Redis DBs|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/italian/distsim/redis_ita_1.tar.gz]].
