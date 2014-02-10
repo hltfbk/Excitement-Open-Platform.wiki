@@ -25,13 +25,13 @@ These values were assigned by a group of software testing people with medium com
 
 Goal: downloading and installing EOP by using the .tar.gz (gzip) archive file of its distribution.
 
-Prerequisite: [[EOP hardware and software requirements | https://github.com/hltfbk/EOP-1.0.2/wiki/Hardware-Requirements]] have been meet.
+Prerequisite: [[EOP hardware and software requirements | https://github.com/hltfbk/EOP-1.0.2/wiki/Hardware-Requirements]] are met.
 
 Main steps:
 
 1. downloading the .tar.gz (gzip) archive file
 3. building the code
-2. downloading and installing the file of the resources (i.e. configuration files, models and lexical resources) needed to use the platform.
+2. downloading and installing the files of the resources (i.e. configuration files, models and lexical resources) needed to use the platform.
 
 
 
@@ -44,7 +44,7 @@ https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.ta
 
 where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
-* Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your home directory:
+* Copy the archive file from the directory where it has been saved into the directory where you want to use it, e.g. your home directory:
 
   ```
   > cp Excitement-Open-Platform-{version}.tar.gz  ~/
@@ -77,7 +77,7 @@ Then, build the EOP code using the Maven command, i.e.
 > mvn package assembly:assembly
 ```
 
-It creates a directory called target in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
+The command creates a directory called target in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
 
 Go into the target directory, i.e.
 
@@ -97,7 +97,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 
 ### Downloading and installing the file of the resources
 
-Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be downloaded and unpacked before using it:
+Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separate archive file that has to be downloaded and unpacked before using it:
 
 * Follow this link to download the archive file of the resources:  
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
@@ -124,7 +124,7 @@ It will create the directory eop-resources-{_version_} containing all the needed
 
 ## 2. <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
 
-Goal: Given two text fragments, one named text and the other named hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
+Goal: Given two text fragments, one named Text and the other named Hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of Edit Distance EDA.
 
 Prerequisite: EOP has to be already installed.
 
