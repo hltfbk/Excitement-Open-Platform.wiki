@@ -1,5 +1,7 @@
 ### [to be reviewed]
 
+To communicate with the people already involved with EOP to report bugs, suggestions or a personal interest in contributing to the project we provide two different mailing lists both available from this web page: the first one (i.e. Users) is thought for users who would like to use the platform as it is, whereas the second one (i.e. Developers) is for people who would like to give their contribution.
+
 ### Users
 This list is the general users mailing list and is for posting most relevant questions. If you are not sure of which list you should use, post here first.
 
