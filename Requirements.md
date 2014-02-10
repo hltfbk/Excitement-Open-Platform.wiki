@@ -2,6 +2,17 @@
 
 EOP provides for several installation scenarios and this page describes the hardware and software requirements for EOP in each of these scenarios.
 
+
+| |Right align|Center align|
+|:---------:|:----------:|:----------:|
+|This|This|This|
+|column|column|column|
+|will|will|will|
+|be|be|be|
+|left|right|center|
+|aligned|aligned|aligned|
+
+
 ### Contents:
 
 1. [Hardware Requirements](#Hardware_Requirements)
