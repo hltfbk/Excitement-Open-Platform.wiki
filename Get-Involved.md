@@ -16,7 +16,7 @@ To communicate with the people already involved with EOP to report bugs, suggest
 
 ## 2. <a name="Sharing_your_results"></a>Sharing your results
 
-EOP allows users <a href="Sharing your results">to share their configuration files and results with the other EOP users</a>. This allows people to replicate already performed experiments under the same conditions and to avoid doing experiments that have already been done.
+EOP allows users [to share their configuration files and results with the other EOP users](Sharing your results). This allows people to replicate already performed experiments under the same conditions and to avoid doing experiments that have already been done.
 
 
 
