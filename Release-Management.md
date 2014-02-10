@@ -156,9 +156,9 @@ At the end of the procedure the new release should be available from the release
 [[http://hlt-services4.fbk.eu:8080/artifactory/simple/releases/eu/excitementproject/]]
 Note about the Release Numbering Policy can be found in: [Release Numbering Policy](#Release_Numbering_Policy) whereas the following figures depict the main git operations of the proposed procedure:
 
-![git_automatic_procedure_1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_1.jpg)
+![git_automatic_procedure_1](../blob/gh-pages/wiki-images/git_automatic_procedure_1.jpg?raw=true)
 
-![git_automatic_procedure_2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/git_automatic_procedure_2.jpg)
+![git_automatic_procedure_2](../blob/gh-pages/wiki-images/git_automatic_procedure_2.jpg?raw=true)
 
 
 
@@ -256,7 +256,7 @@ Add new resources or update the existing ones
 
 For each new release, after the creation of the code release, the release managers should also upgrade the EOP website. The EOP website consists of 1+_N_ different web sites with _N_ depending of the releases number. The first one (i.e http://hltfbk.github.io/Excitement-Open-Platform/) is the entry point containing the static information of the web site (e.g. the project description). Here for static information we mean something that we think doesn't change frequently. It is build by the GitHub Automatic Page Generator and is shared among the different _N_ EOP releases. The other _N_ web sites (i.e. https://github.com/hltfbk/EOP-1.0.2/wiki), a web site for each of the _N_ releases, contain instead the documentation that belongs to the specific releases. They are created by the GitHub wikis new editor and they are reachable by a link from the entry point web site. The picture below reports such a structure and the mechanism we used to manage it:
 
-![eop_documentation_repositor](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/eop_documentation_repository.jpg)
+![eop_documentation_repositor](../blob/gh-pages/wiki-images/eop_documentation_repository.jpg?raw=true)
 
 **EOP web site (a):** We used the Automatic Page Generator available in GitHub to quickly create the EOP web site. This web site should contain general information about the EOP platform that is common to all the releases and that doesn’t change frequently (e.g. the project description) whereas it definitely contains the links to the EOP GitHub repository, the last EOP release and the previous ones. The EOP web site is available at: http://hltfbk.github.io/Excitement-Open-Platform/. 
 
