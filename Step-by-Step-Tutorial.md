@@ -30,12 +30,13 @@ Questions about EOP should be directed to the EOP mailing list.
 6. [Evaluating the results](#Evaluating the results)
 7. [Advanced Installation](#Advanced Installation)
 
-Appendix A: [[Code examples | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-A]]  
-Appendix B: [[Utility code | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step-Tutorial:-Appendix-B]]  
+Appendix A: [TreeTagger Installation](TreeTagger-Installation:-Appendix-A) 
+Appendix B: [Code Examples](Step-by-Step-Tutorial:-Appendix-B)
+Appendix C: [Utility Code](Step-by-Step-Tutorial:-Appendix-C)  
 
-Appendix C: Create your own knowledge resources
-* [Distributional similarity](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Distributional-similarity)
-* [Wikipedia lexical miner](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-step-tutorial,--Wikipedia-lexical-miner)
+Appendix D: Create your own knowledge resources
+* [Distributional similarity](Step-by-step-tutorial,--Distributional-similarity)
+* [Wikipedia lexical miner](Step-by-step-tutorial,--Wikipedia-lexical-miner)
 
 
 
