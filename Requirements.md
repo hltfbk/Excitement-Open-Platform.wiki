@@ -15,7 +15,7 @@ These links are available anywhere in the document
 End
 --> 
 
-EOP provides for several installation scenarios and this page describes the hardware and software requirements for EOP in each of these scenarios.
+EOP provides for different installation scenarios and this page describes the hardware and software requirements for EOP in each of these scenarios.
 
 
 ### Contents:
