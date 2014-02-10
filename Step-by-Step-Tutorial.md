@@ -722,5 +722,5 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 ## 7. <a name="Advanced Installation"></a>Advanced Installation
 
-The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. In this section we will see how to install BIUTEE that is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP). This EDA requires a specific LAP, provided as part of its package. To install BIUTEE we refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
+The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. Advanced installation is required to run BIUTEE that is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP). This EDA requires a specific LAP, provided as part of its package. We refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
 
