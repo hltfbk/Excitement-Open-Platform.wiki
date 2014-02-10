@@ -1,4 +1,4 @@
-### [under reviewing - Alberto]
+### [reviewed - Alberto]
 
 The EOP platform is developed by the members of the Excitement project and by volunteers and is always looking for new contributors to work on all parts of the project. Every contribution is welcome and can be anything from fixing typos in the documentation to developing new components and/or modifying existing ones. In addition we report a list of already identified projects that may be the subject of undergraduate or graduate theses, or class projects. Before you start to contribute to the project we suggest you join the user and development mailing lists.
 
@@ -16,7 +16,7 @@ To communicate with the people already involved with EOP to report bugs, suggest
 
 ## 2. <a name="Sharing_your_results"></a>Sharing your results
 
-EOP allows users <a href="Sharing your results">to share their configuration files and results with the other EOP users</a>. That is to let people replicate the experiments under the same condition or avoid doing experiments that have already been done.
+EOP allows users <a href="Sharing your results">to share their configuration files and results with the other EOP users</a>. This allows people to replicate already performed experiments under the same conditions and to avoid doing experiments that have already been done.
 
 
 
