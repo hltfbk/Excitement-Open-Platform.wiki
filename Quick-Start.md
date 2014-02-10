@@ -1,4 +1,4 @@
-### [under reviewing]
+### [under reviewing - Alberto]
 ### [its code has been already tested]
 
 These quick start guides are intended to provide you with some examples (i.e. use cases) that you can follow to install and use EOP in few minutes. No advanced installation options are discussed here - just the basics that will work for most of the users who want to get started.
@@ -133,7 +133,7 @@ Main steps:
 * pre-processing the text/hypothesis pair by the needed linguistic pipeline
 * annotating the pair with Edit Distance EDA 
 
-The EOPRunner class is an utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
+The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
 
 Go into the EOP-{_version_} directory, i.e.
 
