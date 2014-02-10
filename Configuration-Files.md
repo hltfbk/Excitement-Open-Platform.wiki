@@ -44,8 +44,8 @@ Note that,
 
 A small note on configuration value names and PlatformConfiguration (Global) region:
 * PlatformConfiguration section: This global section of the common configuration holds some
-configuration data that will be shared among all components and EDAs. For the first prototypes, only two values are present: (i) 'activatedEDA' holds the name of the EDA that is selected in this
-configuration (ii) 'language' holds the language of the current configuration.
+configuration data that will be shared among all components and EDAs. For the first prototypes, only two values are present: (i) **activatedEDA** holds the name of the EDA that is selected in this
+configuration (ii) **language** holds the language of the current configuration.
 * Default configuration: Each EDA implementer must provide a suitable default configuration, so the
 user can start using the EDA with relative ease.
 * Names within a section (component): Each name within each component configuration section is
