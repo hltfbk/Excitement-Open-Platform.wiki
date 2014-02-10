@@ -1,10 +1,18 @@
+#### EOP
+
 * [[Licence | Platform license]]
-* [[Requirements | Hardware Requirements]]
+* [[Requirements | Requirements]]
 * [[Download | Download]]
-* [[Sharing your Results | Sharing your results]]
 * [[FAQ | Frequently asked questions]]
-* [[Mailing Lists | Mailing Lists]]
 * [[Issues | issues]]
+
+***
+
+#### Get Involved
+
+* [[Mailing Lists | Mailing Lists]]
+* [[Sharing your Results | Sharing your results]]
+* [[Available Projects | Available Projects]]
 
 ***
 
@@ -19,7 +27,6 @@
 
 #### Development
 
-* [[Get Involved | get involved]]
 * [[Repository Structure | Repository Structure]]
 * [[Continuous Integration | Continuous Integration]]
 * [[Code Structure | Code Structure]]
