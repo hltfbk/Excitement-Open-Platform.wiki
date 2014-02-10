@@ -4,17 +4,17 @@ The EOP project has been created as a Maven project. Eclipse with m2e plugin (ht
 
 * From the File menu in Eclipse select import  
 <p>
-![eclipse_open_project_image1](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg)
+![eclipse_open_project_image1](../blob/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image1.jpg?raw=true)
 </p>
 * Select Maven and then Exiting Maven Project and Click the next button  
 <p>
-![eclipse_open_project_image2](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg)  
+![eclipse_open_project_image2](../blob/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image2.jpg?raw=true)
 </p>
 * Select the root directory containing the pom.xml file; in this case: Excitement-Open-Platform. Click the finish button
 <p>
-![eclipse_open_project_image4](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg)  
+![eclipse_open_project_image4](../blob/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image4.jpg?raw=true)
 </p>
 * The project is loaded and it should appear like in the picture below:
 <p>
-![eclipse_open_project_image5](https://raw.github.com/hltfbk/Excitement-Open-Platform/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg)  
+![eclipse_open_project_image5](../blob/gh-pages/wiki-images/developers_distribution/eclipse_open_project_image5.jpg?raw=true)
 </p>
