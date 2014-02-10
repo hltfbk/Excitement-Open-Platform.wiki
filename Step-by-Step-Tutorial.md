@@ -30,9 +30,9 @@ Questions about EOP should be directed to the EOP mailing list.
 6. [Evaluating the results](#Evaluating the results)
 7. [Advanced Installation](#Advanced Installation)
 
-Appendix A: [TreeTagger Installation](TreeTagger Installation: Appendix-A)  
-Appendix B: [Code Examples](Step-by-Step-Tutorial: Appendix-B)  
-Appendix C: [Utility Code](Step-by-Step-Tutorial: Appendix-C)    
+Appendix A: [TreeTagger Installation](Step-by-Step-Tutorial: TreeTagger Installation)  
+Appendix B: [Code Examples](Step-by-Step-Tutorial: Code Examples)  
+Appendix C: [Utility Code](Step-by-Step-Tutorial: Utility Code)    
 
 Appendix D: Create your own knowledge resources
 * [Distributional similarity](Step-by-step-tutorial,--Distributional-similarity)
