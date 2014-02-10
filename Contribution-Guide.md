@@ -46,7 +46,7 @@ Your code must be built and tested on all EOP supported platforms before submiss
 
 Differently to other git workflows, like the centralized workflow, in the adopted forking workflow when new developers want to start working on the project, they do not clone the official repository but create a personal copy of that repository by forking it. In this way they have a server-side copy, whereas to have a copy of the repository on their local machine they have to clone the repository (i.e. this is simply done by the git clone command). 
 
-![Forking-Workflow](..blob/gh-pages/wiki-images/forking-workflow-50p.jpg?raw=true)
+![Forking-Workflow](../blob/gh-pages/wiki-images/forking-workflow-50p.jpg?raw=true)
 
 The fork is called _origin_ (that it because it is the origin of your local development repository) whereas the canonical project repository is called _upstream_ (because it is upstream from _origin_).
 The developers work on their local copy of the software and then push their local commits to origin to update their own repository on GitHub with the changes. Finally, they do a pull request to let the maintainer of the platform know that a contribution is ready to be integrated. In turn, the maintainer checks the update to be sure that the changes do not break the project and merge it into the master branch.
@@ -106,7 +106,7 @@ To write the documentation the new GitHub wiki editor is used. It is available f
 * Full-page preview.
 * Revert capabilities.
 
-![wiki_editor_2](..blob/gh-pages/wiki-images/wiki_editor_2.jpg?raw=true)
+![wiki_editor_2](../blob/gh-pages/wiki-images/wiki_editor_2.jpg?raw=true)
 
 With the wiki editor you can both create new pages (by the _New Page_ button) or edit an existing one (by the _Edit Page_ button).
 
