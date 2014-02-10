@@ -1,6 +1,6 @@
-### [under reviewing]
+### [under reviewing - Alberto]
 
-Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. This section first outlines the adopted XML configuration format with an example. Then, it iterates a few issues around configuration names and GLOBAL section (PlatformConfiguration).  
+Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. In this section we first outline the adopted XML configuration format with an example. Then, we focus on a few issues around configuration names and GLOBAL section (PlatformConfiguration).  
 
 Let's first see an example file that follows the proposed file format. It has a few sections (components)
 within it. Each name-value is represented with a property element. The element has one attribute
@@ -44,9 +44,8 @@ Note that,
 
 A small note on configuration value names and PlatformConfiguration (Global) region:
 * PlatformConfiguration section: This global section of the common configuration holds some
-configuration data that will be shared among all components and EDAs. For the first prototypes,
-we will only adopt two values. activatedEDA holds the name of the EDA that is selected in this
-configuration. language holds the language of the current configuration.
+configuration data that will be shared among all components and EDAs. For the first prototypes, only two values are present: (i) 'activatedEDA' holds the name of the EDA that is selected in this
+configuration (ii) 'language' holds the language of the current configuration.
 * Default configuration: Each EDA implementer must provide a suitable default configuration, so the
 user can start using the EDA with relative ease.
 * Names within a section (component): Each name within each component configuration section is
