@@ -124,7 +124,7 @@ It will create the directory eop-resources-{_version_} containing all the needed
 
 ## 2. <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
 
-Goal: Given two text fragments, one named Text and the other named Hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of <a href="https://github.com/hltfbk/EOP-1.0.2/wiki/Edit-Distance-EDA">Edit Distance EDA</a> (for details about the EOP architecture and the available modules, visit the page <a href="https://github.com/hltfbk/EOP-1.0.2/wiki/Components-Description">Components Description</a>).
+Goal: Given two text fragments, one named Text and the other named Hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of [Edit Distance EDA](#Edit-Distance-EDA) for details about the EOP architecture and the available modules, visit the page [Components-Description](#Components Description)).
 
 Prerequisite: EOP has to be already installed.
 
