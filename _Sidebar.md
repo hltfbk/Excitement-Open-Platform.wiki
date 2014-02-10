@@ -10,6 +10,7 @@
 
 #### Get Involved
 
+* [[Introduction | Get Involved]]
 * [[Mailing Lists | Mailing Lists]]
 * [[Sharing your Results | Sharing your results]]
 * [[Available Projects | Available Projects]]
