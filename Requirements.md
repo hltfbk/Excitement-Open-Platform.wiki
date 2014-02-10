@@ -22,18 +22,18 @@ EOP provides for different installation scenarios and this page describes the ha
 
 1. [Hardware Requirements](#Hardware_Requirements)
 2. [Software Requirements](#Software_Requirements)
-3. [Supported Operative Systems](#Supported_Operative_Systems)
+3. [Supported Operating Systems](#Supported_Operating_Systems)
 
 
 ### 1. <a name="Hardware Requirements"></a>Hardware Requirements
 
 With EOP two different installations are possible depending on the hardware installed on your computer and the options chosen during the installation process. The first one (i.e. basic installation) is for machines with 4GB of RAM, whereas the second one (i.e. advanced installation) requires at least 5GB of RAM.
-Please note that running BIUTEE EDA requires the advanced installation as described in the Step by Step Tutorial.
+Please note that running BIUTEE EDA requires the advanced installation as described in the [Step by Step Tutorial[(#Step-by-Step-Tutorial).
 
 
 ### 2. <a name="Software_Requirements"></a>Software Requirements
 
-EOP contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing for example allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. With EOP each of these facilities is accessible both via Application Program Interface (![api][api_image]) and Command Line Interface (![cli][cli_image]) and this involves additional software to be installed, i.e.
+EOP contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing for example allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models and then using them to annotate entailment relations in new data. With EOP each of these facilities is accessible both via Application Program Interface (![api][api_image]) and Command Line Interface (![cli][cli_image]) and this involves additional software to be installed, i.e.
 
 | | ![cli][cli_image] | ![api][api_image] |
 |:---------:|:----------:|:----------:|
@@ -47,10 +47,10 @@ EOP contains several components for preprocessing data and for annotating textua
 (1) optional  
 (2) for developers only
 
-The software above can be obtained both from its web site or when Ubuntu is used by Ubuntu Software Center that is a high-level graphical front end for the APT/dpkg package management system.
+The software above can be obtained either from their web sites or, when Ubuntu is used, by Ubuntu Software Center that is a high-level graphical front end for the APT/dpkg package management system.
 
 
-### 3. <a name="Supported_Operative_Systems"></a>Supported Operative Systems
+### 3. <a name="Supported_Operating_Systems"></a>Supported Operating Systems
 
 The platform has been tested on Ubuntu (12.04) LTS 64 bits. However, it might be possible to port it to other operating systems given that most of the code is written in Java.
 
