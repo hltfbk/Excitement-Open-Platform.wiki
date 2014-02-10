@@ -31,7 +31,7 @@ Questions about EOP should be directed to the EOP mailing list.
 7. [Advanced Installation](#Advanced Installation)
 
 Appendix A: [TreeTagger Installation](TreeTagger-Installation:-Appendix-A)  
-Appendix B: [Code Examples](Step-by-Step-Tutorial:-Appendix-B)  
+Appendix B: [Code Examples](Step-by-Step-Tutorial:-Appendix-B)
 Appendix C: [Utility Code](Step-by-Step-Tutorial:-Appendix-C)    
 
 Appendix D: Create your own knowledge resources
