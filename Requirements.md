@@ -44,7 +44,7 @@ EOP contains several components for preprocessing data and for annotating textua
 | [treetagger][treetagger](1) | YES | YES |
 | [git][git](2) | |
 
-(1) optional
+(1) optional  
 (2) for developers only
 
 
