@@ -1,11 +1,3 @@
-* [[Home | Home]]
-
-***
-
-* <a href="http://hlt-services4.fbk.eu/eop/index.php" target="_blank">Demo</a>
-
-***
-
 * [[Licence | Platform license]]
 * [[Requirements | Hardware Requirements]]
 * [[Download | Users Distribution]]
@@ -13,7 +5,6 @@
 * [[FAQ | Frequently asked questions]]
 * [[Mailing Lists | Mailing Lists]]
 * [[Issues | issues]]
-* [[EOP Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
 
 ***
 
