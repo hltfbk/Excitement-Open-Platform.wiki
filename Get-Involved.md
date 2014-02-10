@@ -9,9 +9,9 @@ The EOP platform is developed by the members of the Excitement project and by vo
 3. [Projects](#Projects)
 
 
-## 1. <a name="Mailing_List"></a>Mailing List
+## 1. <a name="Mailing_Lists"></a>Mailing Lists
 
-To communicate with the people already involved with EOP to report bugs, suggestions or a personal interest in contributing to the project we provide two different mailing lists both available from this web page: the first one (i.e. Users) is thought for users who would like to use the platform as it is whereas the second one (i.e. Developers) is for people who would like to give their contribution.
+To communicate with the people already involved with EOP to report bugs, suggestions or a personal interest in contributing to the project we provide two different mailing lists both available from <a href="Mailing Lists">this web page</a>: the first one (i.e. Users) is thought for users who would like to use the platform as it is, whereas the second one (i.e. Developers) is for people who would like to give their contribution.
 
 
 ## 2. <a name="Sharing_your_results"></a>Sharing your results

@@ -11,7 +11,7 @@
 * [[Download | Users Distribution]]
 * [[Sharing your Results | Sharing your results]]
 * [[FAQ | Frequently asked questions]]
-* [[Mailing List | Mailing List]]
+* [[Mailing Lists | Mailing Lists]]
 * [[Issues | issues]]
 * [[EOP Web Site | http://hltfbk.github.io/Excitement-Open-Platform/]]
 
