@@ -20,7 +20,7 @@ Written in Java, EOP is one of the main outcomes of the project <a href="http://
 * Separation between Linguistic Analysis Pipelines and Entailment Components
 * Supporting modularity and interoperability among Components
 * Java API with source code
-* Pre-trained multi-lingual models (i.e. English, German, Italian)
+* Pre-trained models for different languages (i.e. English, German, Italian)
 * Trainable with new sample data
 * Detailed documentation to understand the structure and implementation of EOP
 * Quick Start documentation to start using EOP from now
