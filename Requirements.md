@@ -28,7 +28,7 @@ EOP provides for different installation scenarios and this page describes the ha
 ## 1. <a name="Hardware Requirements"></a>Hardware Requirements
 
 With EOP two different installations are possible depending on the hardware installed on your computer and the options chosen during the installation process. The first one (i.e. basic installation) is for machines with 4GB of RAM, whereas the second one (i.e. advanced installation) requires at least 5GB of RAM.
-Please note that BIUTEE EDA installation is part of the advanced installation.
+Please note that running BIUTEE EDA requires the advanced installation.
 
 
 ## 2. <a name="Software_Requirements"></a>Software Requirements
