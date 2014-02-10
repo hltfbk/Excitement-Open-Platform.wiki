@@ -1,6 +1,6 @@
 * [[Licence | Platform license]]
 * [[Requirements | Hardware Requirements]]
-* [[Download | Users Distribution]]
+* [[Download | Download]]
 * [[Sharing your Results | Sharing your results]]
 * [[FAQ | Frequently asked questions]]
 * [[Mailing Lists | Mailing Lists]]
