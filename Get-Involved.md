@@ -4,7 +4,7 @@ The EOP platform is developed by the members of the Excitement project and by vo
 
 ### Contents:
 
-1. [Mailing List](#Mailing_List)
+1. [Mailing Lists](#Mailing_Lists)
 2. [Sharing your Results](#Sharing_your_results)
 3. [Projects](#Projects)
 
@@ -16,7 +16,7 @@ To communicate with the people already involved with EOP to report bugs, suggest
 
 ## 2. <a name="Sharing_your_results"></a>Sharing your results
 
-EOP allows users to share their configuration files and results with the other EOP users. That is to let people replicate the experiments under the same condition or avoid doing experiments that have already been done.
+EOP allows users <a href="Sharing your results">to share their configuration files and results with the other EOP users</a>. That is to let people replicate the experiments under the same condition or avoid doing experiments that have already been done.
 
 
 
