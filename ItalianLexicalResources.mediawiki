@@ -8,13 +8,16 @@ Currently the EXCITEMENT platform provides functionality that uses the Italian v
 
 Entailment rules for Italian nouns were extracted from a corpus of Italian Wikipedia articles, as described in [[Shnarch et al., 2009|http://aclweb.org/anthology/P/P09/P09-1051.pdf]]. The rule extraction relies on linking nouns based on various indicators -- redirects, hyperlinks, categories, parenthesis at the title, inference from term definition, category network, article text (in particular the first sentence, considered as a definition). The rules are scores based on the indicators used to identify them. 
 
-Currently, this resource is distributed as a(n archived) MySQL database. To use, download the [[archive|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/WikiDB-Ita/1.09.13/WikiDB-Ita-1.09.13.bz2]]. After unpacking the resource, install it in MySQL by running the command:
+Currently, this resource is distributed as a(n archived) MySQL database. It contains approximately 7 million rules. To use, download the [[archive|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/WikiDB-Ita/1.09.13/WikiDB-Ita-1.09.13.bz2]]. After unpacking the resource, install it in MySQL by running the command:
 
-
-
+```
+> mysql -u username -p < resource
+```
 
 ==Similarity scores from distributional representations==
 
+The resources described here were generated with the distsim package. They provide similarity scores between words computed based on the words' distributional representation built from a parsed corpus.
+
 ===Corpus===
 
-The resources described in this section were built from a 
+The resources described in this section were built from a corpus of Italian Wikipedia pages, parsed with [[TextPro|http://textpro.fbk.eu/home.html]].
