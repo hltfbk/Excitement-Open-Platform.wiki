@@ -1,16 +1,30 @@
 ### [under reviewing - Alberto]
 
+<!---
+These links are available anywhere in the document
+--> 
+[api_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true
+[cli_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true
+[java]: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+[maven]: http://apache.mirror.digionline.de/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz
+[git]: http://git-scm.com/
+[eclipse]: http://www.eclipse.org/juno/
+[ant]: http://ant.apache.org/
+<!---
+End
+--> 
+
 EOP provides for several installation scenarios and this page describes the hardware and software requirements for EOP in each of these scenarios.
 
 
-| |Right align|Center align|
+| | ![cli][cli_image] | ![api][api_image] |
 |:---------:|:----------:|:----------:|
-|This|This|This|
-|column|column|column|
-|will|will|will|
-|be|be|be|
-|left|right|center|
-|aligned|aligned|aligned|
+| [Java Development Kit (JDK) 1.7][java] | YES | YES |
+| [Apache Maven 3.0.x][maven]  | YES | NO |
+| [Eclipse + m2e Maven plugin (Juno or later)][eclipse] | NO | YES |
+| [git][git] | will | will |
+| [ant][ant] |right|center|
+
 
 
 ### Contents:
