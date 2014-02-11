@@ -87,19 +87,41 @@ The resources are available for download from the Artifactory repository -- [[It
 | 443374
 | 13M
 
-|
+|-
 |  
 | similarity-r2l.rdb 
 | 443121
 | 13M
 
-|}
----|---|---
-  DIRT| similarity-l2r.rdb | 1700
----|---|---
-  LIN proximity | similarity-l2r.rdb | 454964
-    | similarity-r2l.rdb | 454964
-  LIN dependency | similarity-l2r.rdb | 443374
-    | similarity-r2l.rdb | 443374
+|-
+| DIRT
+| similarity-l2r.rdb 
+| 1700
+| 4k
 
+|- 
+| LIN proximity 
+| similarity-l2r.rdb 
+| 454964
+| 13M
+
+|-
+|    
+| similarity-r2l.rdb 
+| 454964
+| 13M
+
+|-
+|  LIN dependency
+| similarity-l2r.rdb 
+| 443374
+| 13M
+
+|-
+|    
+| similarity-r2l.rdb 
+| 443374
+| 13M
+
+|}
 
