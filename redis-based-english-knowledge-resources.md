@@ -22,7 +22,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 <td>BAP (Directional Similarity)</td><td><b>BAP</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]</td><td>111 MB</td>
 </tr>
 <tr>
-<td>Lin Similarity</td><td><b>LIN_DEPENDENCY_ORIGINAL,LIN_PROXIMITY_ORIGINAL</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]]</td><td>236 MB</td> 
+<td>Lin Similarity</td><td><b>LIN_DEPENDENCY_ORIGINAL<br>LIN_PROXIMITY_ORIGINAL</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]]</td><td>236 MB</td> 
 </tr>
 <tr>
 <td>Original DIRT</td><td><b>ORIG_DIRT</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]]</td><td>55 MB
