@@ -34,4 +34,5 @@ arch:architect, dev:developer, adm:administrator
 ## Beta tester
 
 | Name | Contact | Organization |
+|:--------------------:|:----------:|:----------:|
 | An&nbsp;N.&nbsp;P.&nbsp;Vo <br> beta tester | ngoc@fbk.eu <br> http://hlt.fbk.eu/people/profile/ngoc | FBK <br> http://www.fbk.eu/ |
