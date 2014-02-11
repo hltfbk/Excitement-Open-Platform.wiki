@@ -1,12 +1,13 @@
-
-##Lexical
-###Distributional Similarity
+##Distributional Similarity
 
 Distribution
 * Redis database files
-* Java interface: SimilarityStorageBasedLexicalResource
 * License: MIT license
 * Download: http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english
+
+###Lexical
+
+Java interface: SimilarityStorageBasedLexicalResource
 
 ####Lin proximity-based
 
@@ -33,32 +34,17 @@ Directional similarity rules for English nouns, adjectives, adverbs, and verbs (
 
 About 21M rules for left side, and about 33M rules for right side.
 
-2.1.1.2	Wikipedia
+### Syntactic
 
-Entailment rules for English nouns. The rules were extracted from Wikipedia, based on various indications – redirects, hyperlinks, categories, parenthesis at the title, inference from term definition, as described in Section 1.1. 
+Java interface:	SimilarityStorageBasedDIRTSyntacticResource
 
-Distribution
-•	MySQL tables
-•	Java interfaces: WikiLexicalResource
-•	About 11M rules
-•	License: MIT License
-
-2.1.2	Syntactic
-2.1.2.1	DIRT, Reuters, Redis-based
+#### DIRT, Reuters, Redis-based
 
 Distributional similarity rules for English dependency paths (which appear at least 100 times in the corpus). The similarities were calculated by applying the DIRT method [Lin 1998] on the Reuters RCV1 and RCV2 corpora. Top 1000 similarities were selected for each element.
 
-Distribution
-•	Redis database file
-•	Java interface:	SimilarityStorageBasedDIRTSyntacticResource
-•	About 10M rules.
-•	License: MIT license
+About 10M rules.
 
-2.1.2.2	Distributional Similarity with Global Constraints (Reverb), Redis-based
+####Distributional Similarity with Global Constraints (Reverb), Redis-based
 
 Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
 
-Distribution
-•	Redis database file
-•	Java interface:	SimilarityStorageBasedDIRTSyntacticResource
-•	License: MIT license
