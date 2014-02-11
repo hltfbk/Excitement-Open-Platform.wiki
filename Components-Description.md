@@ -11,6 +11,15 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 
 
 ### Supported Entailment Decision Algorithms (EDAs):
+
+| EDA                       | Language                | Description                        | 
+| --------------------------| :---------------------: | :--------------------------------: |
+| BIUTEE                    | English                 | [[link | BIUTEE]]                  |
+| DKPro                     |                         | [[link | DKPro EDA]]               |
+| Edit Distance             | English,German,Italian  | [[link | Edit Distance EDA]]       |
+| TIE(MaxEntClassification) | German,Italian          | [[link | MaxEntClassificationEDA]] |
+
+
 * 1. [[BIUTEE EDA | BIUTEE]]
 * 2. [[DKPro EDA | DKPro EDA]]
 * 3. [[Edit Distance EDA | Edit Distance EDA]]
