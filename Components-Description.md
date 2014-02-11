@@ -19,8 +19,3 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 | Edit Distance             | English,German,Italian  | [[link | Edit Distance EDA]]       |
 | TIE(MaxEntClassification) | German,Italian          | [[link | MaxEntClassificationEDA]] |
 
-
-### Lexical Resources:
-* 1. [[English knowledge resources | BIUTEE#db-based-knowledge-resources]]
-* 2. [[Italian knowledge resources | ItalianLexicalResources]]
-* 3. [[German knowledge resources | GermanLexicalResources]]
