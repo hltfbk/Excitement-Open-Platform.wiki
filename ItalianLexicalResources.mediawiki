@@ -28,6 +28,24 @@ Currently, this resource is distributed as a(n archived) MySQL database. It cont
 > mysql -u username -p < resource
 ```
 
+Then add a section in the configuration file that describes how to access the resource. The name of the database is "wikilesresita". Apart from the database name, the dbconnection, dbuser and dbpasswd should reflect your installation of MySQL:
+
+```
+<subsection name="wikipedia">
+	<!-- connection to the Wikipedia data base -->
+	<property name="dbconnection">jdbc:mysql://nathrezim:3306/wikilexresita</property>
+	<property name="dbuser">username</property>
+	<property name="dbpasswd">password</property>
+</subsection>
+```
+
+To indicate to the platform to use this resource, in the chosen component in the configuration file, insert the line:
+
+```
+<property name="instances">wikipedia</property>
+```
+
+
 ==Similarity scores from distributional representations==
 
 The resources described here were generated with the distsim package. They provide similarity scores between words computed based on the words' distributional representation built from a parsed corpus.
