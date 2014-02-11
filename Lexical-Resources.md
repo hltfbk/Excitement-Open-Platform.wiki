@@ -4,11 +4,11 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 
 ### Content:
-1. [Available Resources](#Section_1)
+1. [Resources Index](#Section_1)
 2. [Resources Creation](#Section_2)
 
 
-## 1. <a name="Section_1"></a>Available Resources
+## 1. <a name="Section_1"></a>Resources Index
 
 The table below reports the available resources, which language they can be used with and if they are ready for use or have to be installed. When the resources have to be installed, _Prerequisite_ refers to the tools you need to have already installed to do that.
 
