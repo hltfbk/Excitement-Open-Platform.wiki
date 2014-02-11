@@ -10,7 +10,7 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 ## 1. <a name="Section_1"></a>Available Resources
 
-The table below reports the available resources, for which language they can be used with and if they have to be installed. When the resources have to be installed, Prerequisite refers to the needed tools.  
+The table below reports the available resources, for which language they can be used with and if they have to be installed. When the resources have to be installed, Prerequisite refers to the tools you need to have installed to use them.
 
 | Resource               | Language | To Install | Prerequisite     |   Description                  | 
 | ---------------------- | :------: | :--------: | :--------------: | :----------------------------: |
