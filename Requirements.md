@@ -1,4 +1,4 @@
-### [under reviewing - Alberto]
+### [reviewed - Alberto]
 
 <!---
 These links are available anywhere in the document
