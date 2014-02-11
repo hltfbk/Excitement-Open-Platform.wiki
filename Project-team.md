@@ -7,21 +7,19 @@ The team is comprised of Members and Contributors. Members have direct access to
 
 
 ## Members
-| Name | Email | Url | Organization | Organization Url | Roles |
+| Name | Email | Url | Organization |
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-| Asher&nbsp;Stern* <br> arch, dev | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
-| Vivi&nbsp;Nastase | nastase@fbk.eu | http://hlt.fbk.eu/people/nastase | FBK | http://hlt.fbk.eu | developer |
-| Meni&nbsp;Adler | meni.adler@gmail.com | http://www.cs.bgu.ac.il/~adlerm | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
-| Rui&nbsp;Wang | ruiwang@dfki.de | http://www.coli.uni-saarland.de/~rwang/ | DFKI GmbH | http://www.dfki.de/ | architect <br> developer |
-| Roberto&nbsp;Zanoli* | zanoli@fbk.eu | http://hlt.fbk.eu/people/zanoli | Fondazione Bruno Kessler | http://www.fbk.eu/ | architect <br> developer |
-| Ofer&nbsp;Bronstein | oferbr@gmail.com | http://lnkd.in/kEHKyP | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
-| Erel&nbsp;Segal&#8209;haLevi | erelsgl@gmail.com | http://tora.us.fm/erelsgl | Bar Ilan University | http://www.biu.ac.il/ | architect <br> developer |
-| Tae-Gil&nbsp;Noh* | noh@cl.uni-heidelberg.de | https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. | https://www.cl.uni-heidelberg.de/ | architect <br> developer |
-| Britta&nbsp;Zeller | zeller@cl.uni-heidelberg.de | http://www.cl.uni-heidelberg.de/~zeller | Heidelberg University | http://www.cl.uni-heidelberg.de | developer |
-| Julia&nbsp;Kreutzer  | kreutzer@cl.uni-heidelberg.de | | Heidelberg University | http://www.cl.uni-heidelberg.de | developer |
+| Asher&nbsp;Stern <br> arch,dev,adm | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University <br> http://www.biu.ac.il |
+| Vivi&nbsp;Nastase <br> dev | nastase@fbk.eu | http://hlt.fbk.eu/people/nastase | FBK <br> http://hlt.fbk.eu |
+| Meni&nbsp;Adler <br> arch,dev | meni.adler@gmail.com | http://www.cs.bgu.ac.il/~adlerm | Bar Ilan University <br> http://www.biu.ac.il |
+| Rui&nbsp;Wang <br> arch,dev | ruiwang@dfki.de | http://www.coli.uni-saarland.de/~rwang/ | DFKI GmbH <br> http://www.dfki.de/ |
+| Roberto&nbsp;Zanoli | zanoli@fbk.eu | http://hlt.fbk.eu/people/zanoli | FBK <br> http://www.fbk.eu/ |
+| Ofer&nbsp;Bronstein <br> arch,dev | oferbr@gmail.com | http://lnkd.in/kEHKyP | Bar Ilan University <br> http://www.biu.ac.il |
+| Erel&nbsp;Segal&#8209;haLevi <br> arch,dev | erelsgl@gmail.com | http://tora.us.fm/erelsgl | Bar Ilan University <br> http://www.biu.ac.il/ |
+| Tae-Gil&nbsp;Noh <br> arch,dev,adm | noh@cl.uni-heidelberg.de | https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. <br> https://www.cl.uni-heidelberg.de/ |
+| Britta&nbsp;Zeller <be> dev | zeller@cl.uni-heidelberg.de | http://www.cl.uni-heidelberg.de/~zeller | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
+| Julia&nbsp;Kreutzer  <br> dev | kreutzer@cl.uni-heidelberg.de | | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
 
-
-&#42;Administrators
 
 
 ## Contributors
