@@ -5,9 +5,9 @@ A successful project requires many people to play many roles. Some members write
 
 The team is comprised of Members and Contributors. Members have direct access to the source of a project and actively evolve the code-base. Contributors improve the project through submission of patches and suggestions to the Members. The number of Contributors to the project is unbounded. Get involved today. All contributions to the project are greatly appreciated.
 
-arch:architect, dev:developer, adm:administrator
 
 ## Members
+arch:architect, dev:developer, adm:administrator
 | Name | Email | Url | Organization |
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | Asher&nbsp;Stern <br> arch,dev,adm | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University <br> http://www.biu.ac.il |
