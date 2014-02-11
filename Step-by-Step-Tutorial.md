@@ -34,11 +34,6 @@ Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)
 Appendix B: [Code Examples](Step-by-Step, Code-Examples)  
 Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
 
-Appendix D: Create your own knowledge resources
-* [Distributional similarity](Step-by-Step,--Distributional-similarity)
-* [Wikipedia lexical miner](Step-by-Step,--Wikipedia-lexical-miner)
-
-
 
 ## 1. <a name="Basic Installation"></a>Basic Installation
 
