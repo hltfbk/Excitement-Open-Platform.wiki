@@ -1,4 +1,5 @@
 #### EOP
+
 * [[Licence | Platform license]]
 * [[Requirements | Requirements]]
 * [[Download | Download]]
@@ -8,6 +9,7 @@
 ***
 
 #### Get Involved
+
 * [[Introduction | Get Involved]]
 * [[Mailing Lists | Mailing Lists]]
 * [[Sharing your Results | Sharing your results]]
