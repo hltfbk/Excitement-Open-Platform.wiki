@@ -14,7 +14,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 *  Make sure user **db_readonly** has read (**SELECT**) privileges to all of the tables in the imported schemas.
 * Define an [[BIUTEE#defining-environment-variables|environment variable]] named **MYSQL** with a value referring to the MySQL server address (name or IP address) and port. For example: **dbsql.cs.biu.ac.il:3306**.
 
-<table>
+<table border="1">
 <tr>
 <td>Schema Name</td><td>Knowledge Resources in Configuration</td><td>Schema Download</td><td>File Size (Compressed)</td>
 <td>BAP (Directional Similarity)</td><td>**BAP**</td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]</td><td>111 MB</td>
