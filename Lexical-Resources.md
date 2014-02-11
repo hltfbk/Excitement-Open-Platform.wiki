@@ -5,5 +5,5 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 | Resource               | Language |   To Install        | Description                     | 
 | ---------------------- | :------: | :-----------------: | :-----------------------------: |
 | resource 1             | English  |     NO              | link 1                          |
-| resource 2             | German   |YES:[mySql](#mySql)  | link 2                          |
-| resource 3             | Italian  |YES:[redis](#redis)  | [link](#GermanLexicalResources) |
+| resource 2             | German   |YES:[mySql](mySql)   | link 2                          |
+| resource 3             | Italian  |YES:[redis](redis)   | [link](GermanLexicalResources) |
