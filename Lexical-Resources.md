@@ -21,6 +21,11 @@ The table below reports the available resources, which language they can be used
 
 Lexical resources available by language:
 
+* [[English knowledge resources | BIUTEE#db-based-knowledge-resources]]
+* [[Italian knowledge resources | ItalianLexicalResources]]
+* [[German knowledge resources | GermanLexicalResources]]
+
+
 
 ## 2. <a name="Section_2"></a>Resources Creation
 
