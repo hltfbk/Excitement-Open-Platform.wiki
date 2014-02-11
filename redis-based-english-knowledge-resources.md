@@ -16,14 +16,21 @@ Some knowledge resources are stored as MySQL tables, provided as compressed <tt>
 
 
 |Schema Name | Knowledge Resources in Configuration | Schema Download | File Size (Compressed)|
-| BAP (Directional Similarity) | <tt>BAP</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]] | 111 MB|
-| Lin Similarity | <tt>LIN_DEPENDENCY_ORIGINAL</tt>, <tt>LIN_PROXIMITY_ORIGINAL</tt> |[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]] | 236 MB
-| Original DIRT | <tt>ORIG_DIRT</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]] | 55 MB
-| Wikipedia Knowledge Resource | <tt>WIKIPEDIA</tt> | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3/wikikb-3.bz2]] | 214 MB
-| Binary Lin, Dependency Reuters | <tt>BINARY_LIN</tt>, <tt>LIN_DEPENDENCY_REUTERS</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]] | 2.4 GB
-| Framenet | <tt>FRAMENET</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/framenet-2.4.1-2012_05_31.sql.bz2]] | 228 KB
-| Geo (Geographical Knowledge Resource) | <tt>GEO</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/geo-2.4.1-2012_05_31.sql.bz2]] | 1.4 MB
-| ReVerb (Distributional Similarity with Global Constraints) | <tt>REVERB</tt> | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]] | 161 MB
+|--- | --- | ---|
+| BAP (Directional Similarity) | **BAP** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]] | 111 MB|
+
+| Lin Similarity | **LIN_DEPENDENCY_ORIGINAL**, **LIN_PROXIMITY_ORIGINAL** |[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]] | 236 MB |
+
+| Original DIRT | **ORIG_DIRT** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]] | 55 MB
+| Wikipedia Knowledge Resource | **WIKIPEDIA** | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3/wikikb-3.bz2]] | 214 MB|
+
+| Binary Lin, Dependency Reuters | **BINARY_LIN**, **LIN_DEPENDENCY_REUTERS** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]] | 2.4 GB|
+
+| Framenet | **FRAMENET** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/framenet-2.4.1-2012_05_31.sql.bz2]] | 228 KB|
+
+| Geo (Geographical Knowledge Resource) | **GEO** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/geo-2.4.1-2012_05_31.sql.bz2]] | 1.4 MB |
+
+| ReVerb (Distributional Similarity with Global Constraints) | **REVERB** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]] | 161 MB|
 
 ##Redis-based Resources
 
