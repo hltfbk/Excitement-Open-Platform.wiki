@@ -294,7 +294,7 @@ java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPR
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file 
