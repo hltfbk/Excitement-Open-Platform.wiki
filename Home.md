@@ -24,4 +24,4 @@ Written in Java, EOP is one of the main outcomes of the project <a href="http://
 * Quick Start documentation to start using EOP immediately
 * Archive of results and corresponding configuration files to be shared with the other EOP users.
     
-Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli: Design and Realization of a Modular Architecture for Textual Entailment. To appear in Natural Language Engineering. Copyright Cambridge University Press, 2013.
+Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli: [Design and Realization of a Modular Architecture for Textual Entailment.](http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9115155&fulltextType=RA&fileId=S1351324913000351) Natural Language Engineering. Copyright Cambridge University Press, 2014.
