@@ -17,7 +17,7 @@ For a sample configuration file which initializes these resources, please see [h
 ## <a name="transdm"></a>TransDM (core.component.lexicalknowledge.transDm.GermanTransDmResource)
 ### Introduction 
 
-Added in version 1.0.2.
+Added in version 1.1.
 
 This multilingual resource contains syntax-based distributional information. It is motivated by the 
 fact that available corpora for English are still larger than for other languages, and syntactic analysis 
