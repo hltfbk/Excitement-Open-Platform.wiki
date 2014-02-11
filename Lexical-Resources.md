@@ -22,8 +22,8 @@ The table below reports the available resources, which language they can be used
 #### Resources available by language:
 
 * [[English resources | BIUTEE#db-based-knowledge-resources]]
-* [[Italian resources | ItalianLexicalResources]]
 * [[German resources | GermanLexicalResources]]
+* [[Italian resources | ItalianLexicalResources]]
 
 
 
