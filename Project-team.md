@@ -9,7 +9,7 @@ The team is comprised of Members and Contributors. Members have direct access to
 ## Members
 | Name | Email | Url | Organization | Organization Url | Roles |
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-| Asher&nbsp;Stern* | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
+| Asher&nbsp;Stern* <br> architect, developer | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
 | Vivi&nbsp;Nastase | nastase@fbk.eu | http://hlt.fbk.eu/people/nastase | FBK | http://hlt.fbk.eu | developer |
 | Meni&nbsp;Adler | meni.adler@gmail.com | http://www.cs.bgu.ac.il/~adlerm | Bar Ilan University | http://www.biu.ac.il | architect <br> developer |
 | Rui&nbsp;Wang | ruiwang@dfki.de | http://www.coli.uni-saarland.de/~rwang/ | DFKI GmbH | http://www.dfki.de/ | architect <br> developer |
