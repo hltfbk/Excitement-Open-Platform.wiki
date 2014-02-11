@@ -18,9 +18,9 @@ The table below reports the available resources, which language they can be used
 | resource 2             | English  |         |                               |     [link](English-Knowledge-Resources)|
 | resource 3             | English  |         |                               |     [link](English-Knowledge-Resources)|
 | resource 4             | German   |     NO     |                  | [link](GermanLexicalResources) |
-| resource 5             |          |     NO     |                  |     link                       |
-| resource 6             |          |     NO     |                  |     link                       |
-| resource 7             |          |     NO     |                  |     link                       |
+| resource 5             | German   |     NO     |                  |     link                       |
+| resource 6             | Italian  |     NO     |                  |     link                       |
+| resource 7             | Italian  |     NO     |                  |     link                       |
 
 #### Resources available by language:
 
