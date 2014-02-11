@@ -29,5 +29,5 @@ The table below reports the available resources, which language they can be used
 
 ## 2. <a name="Section_2"></a>Resources Creation
 
-* [Distributional similarity](Step-by-Step,--Distributional-similarity)
-* [Wikipedia lexical miner](Step-by-Step,--Wikipedia-lexical-miner)
+* [Distributional similarity](Distributional-similarity)
+* [Wikipedia lexical miner](Wikipedia-lexical-miner)
