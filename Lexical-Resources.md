@@ -15,8 +15,8 @@ The table below reports the available resources, which language they can be used
 | Resource               | Language | To Install | Prerequisite     |   Description                  | 
 | ---------------------- | :------: | :--------: | :--------------: | :----------------------------: |
 | resource 1             | English  |     NO     | none             |     link                       |
-| resource 2             | Italian  |     YES    | [MySQL](MySQL)   |     link                       |
-| resource 3             | German   |     YES    | [Redis](Redis)   | [link](GermanLexicalResources) |
+| resource 2             | German   |     YES    | [Redis](Redis)   | [link](GermanLexicalResources) |
+| resource 3             | Italian  |     YES    | [MySQL](MySQL)   |     link                       |
 
 
 #### Resources available by language:
