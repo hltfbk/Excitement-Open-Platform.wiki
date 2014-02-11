@@ -12,7 +12,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
  * Create a user named **db_readonly**, with password **BIUTEE**: ''Users and Privileges --> Add Account''
  * Import the schema files to the database: ''Data Import/Restore --> Import from Dump Project Folder --> (input folder path containing uncompressed **.sql** files) --> Load Folder Contents --> (select all required schemas) --> Start Import''
  * Make sure user **db_readonly** has read (**SELECT**) privileges to all of the tables in the imported schemas.
-* Define an [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE#wiki-defining-environment-variables|environment variable]] named **MYSQL** with a value referring to the MySQL server address (name or IP address) and port. For example: **dbsql.cs.biu.ac.il:3306**.
+* Define an [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE|environment variable]] named **MYSQL** with a value referring to the MySQL server address (name or IP address) and port. For example: **dbsql.cs.biu.ac.il:3306**.
 
 <table border="1">
 <tr>
