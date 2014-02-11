@@ -10,7 +10,7 @@ The team is comprised of Members and Contributors. Members have direct access to
 arch:architect, dev:developer, adm:administrator
 
 | Name | Contact | Organization |
-|:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+|:--------------------:|:----------:|:----------:|
 | Asher&nbsp;Stern <br> arch,dev,adm | astern7@gmail.com <br> http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University <br> http://www.biu.ac.il |
 | Vivi&nbsp;Nastase <br> dev | nastase@fbk.eu <br> http://hlt.fbk.eu/people/nastase | FBK <br> http://hlt.fbk.eu |
 | Meni&nbsp;Adler <br> arch,dev | meni.adler@gmail.com <br> http://www.cs.bgu.ac.il/~adlerm | Bar Ilan University <br> http://www.biu.ac.il |
@@ -20,7 +20,7 @@ arch:architect, dev:developer, adm:administrator
 | Erel&nbsp;Segal&#8209;haLevi <br> arch,dev | erelsgl@gmail.com <br> http://tora.us.fm/erelsgl | Bar Ilan University <br> http://www.biu.ac.il/ |
 | Tae-Gil&nbsp;Noh <br> arch,dev,adm | noh@cl.uni-heidelberg.de <br> https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. <br> https://www.cl.uni-heidelberg.de/ |
 | Britta&nbsp;Zeller <br> dev | zeller@cl.uni-heidelberg.de <br> http://www.cl.uni-heidelberg.de/~zeller | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
-| Julia&nbsp;Kreutzer <br> dev | kreutzer@cl.uni-heidelberg.de | | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
+| Julia&nbsp;Kreutzer <br> dev | kreutzer@cl.uni-heidelberg.de | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
 
 
 
