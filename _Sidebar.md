@@ -22,7 +22,8 @@
 * [[Quick Start (by use cases) | quick start]]
 * [[Step by Step Tutorial | step by step tutorial]]
 * [[Components Description | components description]]
-* [[Configuration | configuration files]]
+* [[Lexical Resources | Lexical Resources]]
+* [[Configuration Files | configuration files]]
 
 ***
 
