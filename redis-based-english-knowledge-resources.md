@@ -1,50 +1,50 @@
-##Distributional Similarity
+###Distributional Similarity
 
 Distribution
 * Redis database files
 * License: MIT license
 * Download: http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english
 
-###Lexical
+####Lexical
 
 Java interface: SimilarityStorageBasedLexicalResource
 
-####Lin proximity-based
+#####Lin proximity-based
 
 Distributional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying Lin's method [Lin 1998] on the Reuters RCV1 and RCV2 corpora, without dependency-based features. Top 1000 similarities were selected for each element.
 
 About 28M rules.
 
 
-####Lin dependency-based
+#####Lin dependency-based
 
 Distributional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying Lin's method [Lin 1998] on the Reuters RCV1 and RCV2 corpora, with dependency-based features. Top 1000 similarities were selected for each element.
 
 About 20M rules.
 
-####Directional similarities, Reuters
+#####Directional similarities, Reuters
 
 Directional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying the balanced AP (bap) measure [Kotlerman et al. 2009, Kotlerman et al. 2010] on the Reuters RCV1 and RCV2 corpora, with dependency-based features. Top 1000 similarities were selected for each element.
 
 About 10M rules for left side, and about 15M rules for right side.
 
-#### Directional similarities, UkWAC
+##### Directional similarities, UkWAC
 
 Directional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying the balanced AP (bap) measure [Kotlerman et al. 2009, Kotlerman et al. 2010] on the English UKWac corpus, with dependency-based features. Top 1000 similarities were selected for each element.
 
 About 21M rules for left side, and about 33M rules for right side.
 
-### Syntactic
+#### Syntactic
 
 Java interface:	SimilarityStorageBasedDIRTSyntacticResource
 
-#### DIRT, Reuters, Redis-based
+##### DIRT, Reuters, Redis-based
 
 Distributional similarity rules for English dependency paths (which appear at least 100 times in the corpus). The similarities were calculated by applying the DIRT method [Lin 1998] on the Reuters RCV1 and RCV2 corpora. Top 1000 similarities were selected for each element.
 
 About 10M rules.
 
-####Distributional Similarity with Global Constraints (Reverb), Redis-based
+#####Distributional Similarity with Global Constraints (Reverb), Redis-based
 
 Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
 
