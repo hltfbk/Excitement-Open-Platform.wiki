@@ -19,7 +19,7 @@ The table below reports the available resources, for which language they can be 
 
 
 
-## 1. <a name="Section_2"></a>Resources Creation
+## 2. <a name="Section_2"></a>Resources Creation
 
 * [Distributional similarity](Step-by-Step,--Distributional-similarity)
 * [Wikipedia lexical miner](Step-by-Step,--Wikipedia-lexical-miner)
