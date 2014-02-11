@@ -26,10 +26,10 @@ Excitement Open Platform has a clear goal policy on inclusion of a code in the E
 Practically, consult one of the Administrators and ask him/her about adding a module/component in EOP. 
 
 
-### Improving existing codes: To whom should I discuss?  
+### Improving existing codes: With whom should I discuss?  
 
-- If you are improving something in CLC: coordinate this with one of the administrator. If the issue is not simple, the administrator will discuss the issue with other administrators, to make a concrete decision. 
-- If you are improving something not in CLC, but in a module provided by EOP code base: you have to discuss this with the module owner. Each of the module has one or more owners, basically noted in the JavaDoc. Module owners can decline your propose. If module owner is unclear, simply contact one of the administrators. 
+- If you are improving something in CLC: coordinate your activity with one of the administrators. If the issue is not simple, the administrator will discuss the issue with other administrators, to make a concrete decision. 
+- If you are improving something not in CLC, but in a module provided by EOP code base: you have to discuss this with the module owner. Each of the modules has one or more owners, basically noted in the JavaDoc. Module owners can decline your proposal. If the module owner is unclear, simply contact one of the administrators. 
 
 In both cases, contacting an administrator as soon as possible and declare your intention and goal is a sound idea. This will make things much clearer for your contribution to be included in EOP. 
 
