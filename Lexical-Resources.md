@@ -14,14 +14,14 @@ The table below reports the available resources, which language they can be used
 
 | Resource               | Language | To Install | Prerequisite     |   Description                  | 
 | ---------------------- | :------: | :--------: | :--------------: | :----------------------------: |
-| resource 1             | English  |     NO     | none             |     link                       |
+| resource 1             | English  |     NO     | none             |     [link](English-Knowledge-Resources)|
 | resource 2             | German   |     YES    | [Redis](Redis)   | [link](GermanLexicalResources) |
 | resource 3             | Italian  |     YES    | [MySQL](MySQL)   |     link                       |
 
 
 #### Resources available by language:
 
-* [[English resources | BIUTEE#db-based-knowledge-resources]]
+* [[English resources |English-Knowledge-Resources]]
 * [[German resources | GermanLexicalResources]]
 * [[Italian resources | ItalianLexicalResources]]
 
