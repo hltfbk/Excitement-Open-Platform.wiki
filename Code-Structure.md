@@ -4,12 +4,12 @@ EOP has been developed as a Maven multi-modules project whereas all the modules 
 
 ### Contents:
 
-1. [Main Modules](#EOP_main_modules)
+1. [EOP Main Modules](#EOP_main_modules)
 2. [Modules Layout](#modules_layout)
 
 
 
-## 1. <a name="EOP_main_modules"></a>Main Modules
+## 1. <a name="EOP_main_modules"></a>EOP Main Modules
 
 EOP has been developed as a Maven multi-modules project that is a particular type of project composed of several other projects known as modules. When you run a command on the project, it will execute it on all of its children projects. Even better, Maven is able to discover the correct execution order and to detect circular dependencies. The main modules in EOP are:
 
