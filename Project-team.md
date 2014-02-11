@@ -18,7 +18,7 @@ arch:architect, dev:developer, adm:administrator
 | Roberto&nbsp;Zanoli <be> arch,dev,adm | zanoli@fbk.eu <br> http://hlt.fbk.eu/people/zanoli | FBK <br> http://www.fbk.eu/ |
 | Ofer&nbsp;Bronstein <br> arch,dev | oferbr@gmail.com <br> http://lnkd.in/kEHKyP | Bar Ilan University <br> http://www.biu.ac.il |
 | Erel&nbsp;Segal&#8209;haLevi <br> arch,dev | erelsgl@gmail.com <br> http://tora.us.fm/erelsgl | Bar Ilan University <br> http://www.biu.ac.il/ |
-| Tae-Gil&nbsp;Noh <br> arch,dev,adm | noh@cl.uni-heidelberg.de <br> https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University, Computer Linguistics Dept. <br> https://www.cl.uni-heidelberg.de/ |
+| Tae-Gil&nbsp;Noh <br> arch,dev,adm | noh@cl.uni-heidelberg.de <br> https://www.cl.uni-heidelberg.de/~noh/ | Heidelberg University <br> https://www.cl.uni-heidelberg.de/ |
 | Britta&nbsp;Zeller <br> dev | zeller@cl.uni-heidelberg.de <br> http://www.cl.uni-heidelberg.de/~zeller | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
 | Julia&nbsp;Kreutzer <br> dev | kreutzer@cl.uni-heidelberg.de | Heidelberg University <br> http://www.cl.uni-heidelberg.de |
 
@@ -26,8 +26,8 @@ arch:architect, dev:developer, adm:administrator
 
 ## Contributors
 
-| Name | Email | Url | Organization | Organization Url | Roles |
-|:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-| Günter&nbsp;Neumann | neumann@dfki.de | http://www.dfki.de/~neumann/ | DFKI GmbH | http://www.dfki.de/ | release manager |
-| Amir&nbsp;H.&nbsp;Moin | amir.moin@dfki.de | http://www.amirhmoin.com | DFKI GmbH | http://www.dfki.de/ | release manager |
-| An&nbsp;N.&nbsp;P.&nbsp;Vo | ngoc@fbk.eu | http://hlt.fbk.eu/people/profile/ngoc | Fondazione Bruno Kessler | http://www.fbk.eu/ | beta tester |
+| Name | Contact | Organization |
+|:--------------------:|:----------:|:----------:|
+| Günter&nbsp;Neumann <br> release manager| neumann@dfki.de <br> http://www.dfki.de/~neumann/ | DFKI GmbH <br> http://www.dfki.de/ |
+| Amir&nbsp;H.&nbsp;Moin <br> release manager | amir.moin@dfki.de <br> http://www.amirhmoin.com | DFKI GmbH <br> http://www.dfki.de/ |
+| An&nbsp;N.&nbsp;P.&nbsp;Vo <br> beta tester | ngoc@fbk.eu <br> http://hlt.fbk.eu/people/profile/ngoc | FBK <br> http://www.fbk.eu/ |
