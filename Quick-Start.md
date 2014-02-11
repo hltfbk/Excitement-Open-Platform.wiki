@@ -124,7 +124,7 @@ It will create the directory eop-resources-{_version_} containing all the needed
 
 ## 2. <a name="Annotating_a_single text/hypothesis_pair_by_using_a_pre-trained_model"></a>Annotating a single text/hypothesis pair by using a pre-trained model
 
-Goal: Given two text fragments, one named Text and the other named Hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of [Edit Distance EDA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Edit-Distance-EDA) (for details about the EOP architecture and the available modules, visit the page [Components-Description](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components Description)).
+Goal: Given two text fragments, one named Text and the other named Hypothesis, the Entailment task consists in recognizing whether the hypothesis can be inferred from the text. The purpose of this section consists in annotating a single text/hypothesis pair (i.e. predicting if the hypothesis can be inferred from the text) by using one of the pre-trained models of [Edit Distance EDA](Edit-Distance-EDA) (for details about the EOP architecture and the available modules, visit the page [Components-Description](Components Description)).
 
 Prerequisite: EOP has to be already installed.
 
@@ -241,7 +241,7 @@ The first and the second column report the T/H pairs ID and the annotation as re
 
 ## 4. <a name="Creating_testing_and_evaluating_a_new_model"></a>Creating, testing and evaluating a new model
 
-Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using [TIE EDA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA) to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
+Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using [TIE EDA](MaxEntClassificationEDA) to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
 
 Prerequisite: EOP has to be already installed.
 
