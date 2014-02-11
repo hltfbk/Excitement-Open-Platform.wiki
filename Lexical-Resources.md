@@ -19,11 +19,11 @@ The table below reports the available resources, which language they can be used
 | resource 3             | German   |     YES    | [Redis](Redis)   | [link](GermanLexicalResources) |
 
 
-Lexical resources available by language:
+#### Resources available by language:
 
-* [[English knowledge resources | BIUTEE#db-based-knowledge-resources]]
-* [[Italian knowledge resources | ItalianLexicalResources]]
-* [[German knowledge resources | GermanLexicalResources]]
+* [[English resources | BIUTEE#db-based-knowledge-resources]]
+* [[Italian resources | ItalianLexicalResources]]
+* [[German resources | GermanLexicalResources]]
 
 
 
