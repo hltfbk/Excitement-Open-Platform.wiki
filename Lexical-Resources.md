@@ -20,7 +20,7 @@ The table below reports the available resources, which language they can be used
 | resource 4             | German   |     NO     |                  | [link](GermanLexicalResources) |
 | resource 5             | German   |     NO     |                  |     link                       |
 | resource 6             | Italian  |     NO     |                  |     link                       |
-| resource 7             | Italian  |     NO     |                  |     link                       |
+| resource N             | Italian  |     NO     |                  |     link                       |
 
 #### Resources available by language:
 
