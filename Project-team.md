@@ -28,7 +28,6 @@ arch:architect, dev:developer, adm:administrator
 | Name | Contact | Organization |
 |:--------------------:|:----------:|:----------:|
 | Günter&nbsp;Neumann <br> release manager| neumann@dfki.de <br> http://www.dfki.de/~neumann/ | DFKI GmbH <br> http://www.dfki.de/ |
-| Amir&nbsp;H.&nbsp;Moin <br> release manager | amir.moin@dfki.de <br> http://www.amirhmoin.com | DFKI GmbH <br> http://www.dfki.de/ |
 
 
 ## Beta tester
@@ -36,3 +35,10 @@ arch:architect, dev:developer, adm:administrator
 | Name | Contact | Organization |
 |:--------------------:|:----------:|:----------:|
 | An&nbsp;N.&nbsp;P.&nbsp;Vo <br> beta tester | ngoc@fbk.eu <br> http://hlt.fbk.eu/people/profile/ngoc | FBK <br> http://www.fbk.eu/ |
+
+
+## Previous members
+
+| Name | Contact | Organization |
+|:--------------------:|:----------:|:----------:|
+| Amir&nbsp;H.&nbsp;Moin <br> release manager | amir.moin@dfki.de <br> http://www.amirhmoin.com | DFKI GmbH <br> http://www.dfki.de/ |
