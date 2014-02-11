@@ -19,6 +19,8 @@ The table below reports the available resources, which language they can be used
 | resource 3             | German   |     YES    | [Redis](Redis)   | [link](GermanLexicalResources) |
 
 
+Lexical resources available by language:
+
 
 ## 2. <a name="Section_2"></a>Resources Creation
 
