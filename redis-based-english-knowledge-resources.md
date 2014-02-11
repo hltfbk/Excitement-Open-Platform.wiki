@@ -16,26 +16,34 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 
 <table border="1">
 <tr>
-<b><td>Schema Name</td><td>Knowledge Resources in Configuration</td><td>Schema Download</td><td>File Size (Compressed)</td></b>
+<td><b>Schema Name</b></td><td><b>Knowledge Resources in Configuration</b></td><td><b>Schema Download</b></td><td><b>File Size (Compressed)</b></td>
 </tr>
 <tr>
 <td>BAP (Directional Similarity)</td><td><b>BAP</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]</td><td>111 MB</td>
 </tr>
+<tr>
+<td>Lin Similarity</td><td><b>LIN_DEPENDENCY_ORIGINAL,LIN_PROXIMITY_ORIGINAL</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]]</td><td>236 MB</td> 
+</tr>
+<tr>
+<td>Original DIRT</td><td><b>ORIG_DIRT</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]]</td><td>55 MB
+</td>
+</tr>
+<tr>
+<td>Wikipedia Knowledge Resource</td><td><b>WIKIPEDIA</b></td><td>[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3/wikikb-3.bz2]]</td><td>214 MB</td>
+</tr>
+<tr>
+<td>Binary Lin, Dependency Reuters</td><td><b>BINARY_LIN,LIN_DEPENDENCY_REUTERS</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]]</td><td>2.4 GB</td>
+</tr>
+<tr>
+<td>Framenet</td><td><b>FRAMENET</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/framenet-2.4.1-2012_05_31.sql.bz2]]</td><td>228 KB</td>
+</tr>
+<tr>
+<td>Geo (Geographical Knowledge Resource)</td><td><b>GEO</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/geo-2.4.1-2012_05_31.sql.bz2]]</td><td>1.4 MB</td>
+</tr>
+<tr>
+<td>ReVerb (Distributional Similarity with Global Constraints)</td><td><b>REVERB</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]]</td><td>161 MB</td>
+</tr>
 </table>
-
-| Lin Similarity | **LIN_DEPENDENCY_ORIGINAL**, **LIN_PROXIMITY_ORIGINAL** |[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]] | 236 MB |
-
-| Original DIRT | **ORIG_DIRT** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]] | 55 MB
-| Wikipedia Knowledge Resource | **WIKIPEDIA** | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3/wikikb-3.bz2]] | 214 MB|
-
-| Binary Lin, Dependency Reuters | **BINARY_LIN**, **LIN_DEPENDENCY_REUTERS** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]] | 2.4 GB|
-
-| Framenet | **FRAMENET** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/framenet-2.4.1-2012_05_31.sql.bz2]] | 228 KB|
-
-| Geo (Geographical Knowledge Resource) | **GEO** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/geo-2.4.1-2012_05_31.sql.bz2]] | 1.4 MB |
-
-| ReVerb (Distributional Similarity with Global Constraints) | **REVERB** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]] | 161 MB|
-
 
 ##Redis-based Resources
 
