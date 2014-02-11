@@ -9,9 +9,9 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 * Install its administration tool [[MySQL Workbench|http://dev.mysql.com/downloads/tools/workbench/]].
 * Run the server.
 * Connect to the server via MySQL Workbench, and in it:
-** Create a user named **db_readonly**, with password **BIUTEE**: ''Users and Privileges --> Add Account''
-** Import the schema files to the database: ''Data Import/Restore --> Import from Dump Project Folder --> (input folder path containing uncompressed **.sql** files) --> Load Folder Contents --> (select all required schemas) --> Start Import''
-** Make sure user **db_readonly** has read (**SELECT**) privileges to all of the tables in the imported schemas.
+*     Create a user named **db_readonly**, with password **BIUTEE**: ''Users and Privileges --> Add Account''
+*    Import the schema files to the database: ''Data Import/Restore --> Import from Dump Project Folder --> (input folder path containing uncompressed **.sql** files) --> Load Folder Contents --> (select all required schemas) --> Start Import''
+*    Make sure user **db_readonly** has read (**SELECT**) privileges to all of the tables in the imported schemas.
 * Define an [[BIUTEE#defining-environment-variables|environment variable]] named **MYSQL** with a value referring to the MySQL server address (name or IP address) and port. For example: **dbsql.cs.biu.ac.il:3306**.
 
 <table border="1">
