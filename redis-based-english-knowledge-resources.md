@@ -1,18 +1,18 @@
-==SQL-Based Resources
+##SQL-Based Resources
 
 @TODO: The links for downloading the resources refer now to the old BIUTEE webpage. Refer to new Maven repository.
 
 Some knowledge resources are stored as MySQL tables, provided as compressed <tt>.sql</tt> files. In order to use them:
 
-# Download the resources from the links in the table below. Each file represents one MySQL schema, and may contain several knowledge resources. Note that you don't need to download them all, you may download only the schema files containing the resources you wish to use.
-# Install the free SQL server [[MySQL|http://www.mysql.com]].
-# Install its administration tool [[MySQL Workbench|http://dev.mysql.com/downloads/tools/workbench/]].
-# Run the server.
-# Connect to the server via MySQL Workbench, and in it:
-## Create a user named <tt>db_readonly</tt>, with password <tt>BIUTEE</tt>: ''Users and Privileges --> Add Account''
-## Import the schema files to the database: ''Data Import/Restore --> Import from Dump Project Folder --> (input folder path containing uncompressed <tt>.sql</tt> files) --> Load Folder Contents --> (select all required schemas) --> Start Import''
-## Make sure user <tt>db_readonly</tt> has read (<tt>SELECT</tt>) privileges to all of the tables in the imported schemas.
-# Define an [[BIUTEE#defining-environment-variables|environment variable]] named <tt>MYSQL</tt> with a value referring to the MySQL server address (name or IP address) and port. For example: <tt>dbsql.cs.biu.ac.il:3306</tt>.
+*Download the resources from the links in the table below. Each file represents one MySQL schema, and may contain several knowledge resources. Note that you don't need to download them all, you may download only the schema files containing the resources you wish to use.
+*Install the free SQL server [[MySQL|http://www.mysql.com]].
+*Install its administration tool [[MySQL Workbench|http://dev.mysql.com/downloads/tools/workbench/]].
+*Run the server.
+*Connect to the server via MySQL Workbench, and in it:
+* Create a user named <tt>db_readonly</tt>, with password <tt>BIUTEE</tt>: ''Users and Privileges --> Add Account''
+* Import the schema files to the database: ''Data Import/Restore --> Import from Dump Project Folder --> (input folder path containing uncompressed <tt>.sql</tt> files) --> Load Folder Contents --> (select all required schemas) --> Start Import''
+* Make sure user <tt>db_readonly</tt> has read (<tt>SELECT</tt>) privileges to all of the tables in the imported schemas.
+*Define an [[BIUTEE#defining-environment-variables|environment variable]] named <tt>MYSQL</tt> with a value referring to the MySQL server address (name or IP address) and port. For example: <tt>dbsql.cs.biu.ac.il:3306</tt>.
 
 
 {|
