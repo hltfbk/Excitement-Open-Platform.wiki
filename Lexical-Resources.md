@@ -1,4 +1,4 @@
-Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created by training the platform on the data sets and the data sets themselves are distributed in a separate archive file. 
+EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make their calculation. Some of these resources are distributed with EOP and ready for use whereas others like Wikipedia have to be installed.
 
 ### Lexical Resources:
 * 1. [[English knowledge resources | BIUTEE#db-based-knowledge-resources]]
