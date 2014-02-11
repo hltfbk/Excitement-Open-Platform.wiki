@@ -8,6 +8,7 @@ The team is comprised of Members and Contributors. Members have direct access to
 
 ## Members
 arch:architect, dev:developer, adm:administrator
+
 | Name | Email | Url | Organization |
 |:--------------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | Asher&nbsp;Stern <br> arch,dev,adm | astern7@gmail.com | http://www.cs.biu.ac.il/~sterna3 | Bar Ilan University <br> http://www.biu.ac.il |
