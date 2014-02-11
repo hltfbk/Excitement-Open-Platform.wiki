@@ -3,7 +3,7 @@
 EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make their calculation. Some of these resources are distributed with EOP and ready for use whereas others have to be installed before using them. 
 
 
-#### Content:
+### Content:
 1. [Available Resources](#Section_1)
 2. [Resources Creation](#Section_2)
 
