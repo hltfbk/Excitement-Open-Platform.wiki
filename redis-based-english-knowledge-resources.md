@@ -16,11 +16,8 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 
 <table>
 <tr>
-<td>
-|Schema Name | Knowledge Resources in Configuration | Schema Download | File Size (Compressed)|
-|--- | --- | ---|
-| BAP (Directional Similarity) | **BAP** | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]] | 111 MB|
-</td>
+<td>Schema Name</td><td>Knowledge Resources in Configuration</td><td>Schema Download</td><td>File Size (Compressed)</td>
+<td>BAP (Directional Similarity)</td><td>**BAP**</td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]</td><td>111 MB</td>
 </tr>
 </table>
 
