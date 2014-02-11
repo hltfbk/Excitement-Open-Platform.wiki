@@ -2,7 +2,21 @@ This page provides information about the resources available for Italian languag
 
 ==Italian WordNet==
 
-Currently the EXCITEMENT platform provides functionality that uses the Italian version of WordNet, available by request from [[FBK|http://multiwordnet.fbk.eu/english/home.php]]. Compared to previous releases, we now provide a version that is compatible with the Princeton WordNet's Java API. Using the resource is therefore similar to using the Princeton WordNet: download the resource in a local directory, and provide the access path in the configuration file.
+Currently the EXCITEMENT platform provides functionality that uses the Italian version of WordNet, available by request from [[FBK|http://multiwordnet.fbk.eu/english/home.php]]. Compared to previous releases, we now provide a version that is compatible with the Princeton WordNet's Java API. Using the resource is therefore similar to using the Princeton WordNet: download the resource in a local directory, and provide the access path in the configuration file:
+
+```
+<subsection name="wordnet">
+	<!-- path of the WordNet files -->
+	<property name="path">/tmp/wnita</property>
+</subsection>
+```
+
+In the configuration file you must indicate that the platform should use the "wordnet" section you just defined, by adding the following line to the components section:
+
+```
+<property name="instances">wordnet</property>
+```
+
 
 ==Inference rules from Italian Wikipedia==
 
