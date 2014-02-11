@@ -5,7 +5,7 @@ A successful project requires many people to play many roles. Some members write
 
 The team is comprised of Members and Contributors. Members have direct access to the source of a project and actively evolve the code-base. Contributors improve the project through submission of patches and suggestions to the Members. The number of Contributors to the project is unbounded. Get involved today. All contributions to the project are greatly appreciated.
 
-<table border="10" cellspacing="10" cellpadding="20">
+<table border="0" cellspacing="0" cellpadding="0">
 <tr>
 <td> Erel&nbsp;Segal&#8209;haLevi </td><td> erelsgl@gmail.com </td><td> http://tora.us.fm/erelsgl </td><td> Bar Ilan University </td><td> http://www.biu.ac.il/ </td><td> architect <br> developer </td>
 </tr><tr>
