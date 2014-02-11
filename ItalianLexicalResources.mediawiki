@@ -53,7 +53,7 @@ To indicate to the platform to use this resource, in the chosen component in the
 ```
 
 
-Further information about configuration files can be found [[here|Configuration Files]].
+Further information about configuration files can be found [[Configuration Files|here]].
 
 The EOP package corresponding to using this resource is:
 
@@ -64,7 +64,7 @@ eu.excitementproject.eop.core.component.lexicalknowledge.wordnet
 
 ==Similarity scores from distributional representations==
 
-The resources described here were generated with the distsim package. They provide similarity scores between words computed based on the words' distributional representation built from a parsed corpus. Read more about the [[resource generation process|Distributional similarity]].
+The resources described here were generated with the distsim package. They provide similarity scores between words computed based on the words' distributional representation built from a parsed corpus. Read more about the [[Distributional similarity|resource generation process]].
 
 ===Corpus===
 
@@ -74,10 +74,26 @@ The resources described in this section were built from a corpus of Italian Wiki
 
 The resources are available for download from the Artifactory repository -- [[Italian Redis DBs|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/italian/distsim/redis_ita_1.tar.gz]]. The archive contains 7 Redis database files, which contain rules as directed similarity scores between pairs of words:
 
-  Model | File | Nr. of rules
----|---|---
-  BAP| similarity-l2r.rdb | 443374
-    | similarity-r2l.rdb | 443121
+{|
+|-
+! Model 
+! File 
+! Nr. of rules
+! File size
+
+|-
+|  BAP
+| similarity-l2r.rdb 
+| 443374
+| 13M
+
+|
+|  
+| similarity-r2l.rdb 
+| 443121
+| 13M
+
+|}
 ---|---|---
   DIRT| similarity-l2r.rdb | 1700
 ---|---|---
