@@ -13,7 +13,7 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 The table below reports the available resources, which language they can be used with and if they are ready for use or have to be installed. When the resources have to be installed, _Prerequisite_ refers to the tools you need to have already installed to do that.
 
 | Resource               | Language | To Install | Prerequisite     |       EDA      | Description | 
-| ---------------------- | :------: | :--------: | :--------------: | :---------:    | :---------: |
+|----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
 | resource 2             | EN       |         |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | EN  |         |                               |     | [link](English-Knowledge-Resources)|
