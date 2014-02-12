@@ -14,7 +14,7 @@ The table below reports the available resources (Resource), which language they 
 
 | Resource               | LG | INSTL | P     |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
-| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE,TIE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
 | resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 4             | GER   |     NO     |                 |    | [link](GermanLexicalResources) |
