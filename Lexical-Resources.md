@@ -15,8 +15,8 @@ The table below reports the available resources (Resource), which language they 
 | Resource               | LG | INSTL | P     |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE,TIE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
-| resource 2             | ENG       |         |                               |     | [link](English-Knowledge-Resources)|
-| resource 3             | ENG  |         |                               |     | [link](English-Knowledge-Resources)|
+| resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
+| resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 4             | GER   |     NO     |                 |    | [link](GermanLexicalResources) |
 | resource 5             | GER   |     NO     |                 |   |     link                       |
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
