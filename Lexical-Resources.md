@@ -20,7 +20,9 @@ The table below reports the available resources (Resource), which language they 
 | resource 4             | GER   |     NO     |                 |    | [link](GermanLexicalResources) |
 | resource 5             | GER   |     NO     |                 |   |     link                       |
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
-| resource N             | ITA  |     NO     |                 |  EDITS |     link                       |
+| resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
+
+* The resource is available for this EDA only. Other EDAs cannot use it. 
 
 #### Resources available by language:
 
