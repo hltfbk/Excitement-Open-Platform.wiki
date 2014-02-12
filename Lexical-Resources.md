@@ -12,15 +12,15 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 The table below reports the available resources, which language they can be used with and if they are ready for use or have to be installed. When the resources have to be installed, _Prerequisite_ refers to the tools you need to have already installed to do that.
 
-| Resource               | Language | To Install | Prerequisite     |   Description                  | 
-| ---------------------- | :------: | :--------: | :--------------: | :----------------------------: |
-| resource 1             | English  |     Yes | [MySQL](MySQL),[Redis](Redis)|     [link](English-Knowledge-Resources)|
-| resource 2             | English  |         |                               |     [link](English-Knowledge-Resources)|
-| resource 3             | English  |         |                               |     [link](English-Knowledge-Resources)|
-| resource 4             | German   |     NO     |                  | [link](GermanLexicalResources) |
-| resource 5             | German   |     NO     |                  |     link                       |
-| resource 6             | Italian  |     NO     |                  |     link                       |
-| resource N             | Italian  |     NO     |                  |     link                       |
+| Resource               | Language | To Install | Prerequisite     |       EDA      | Description | 
+| ---------------------- | :------: | :--------: | :--------------: | :---------:    | :---------: |
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE <br> EDITS | [link](English-Knowledge-Resources)|
+| resource 2             | EN       |         |                               |     | [link](English-Knowledge-Resources)|
+| resource 3             | EN  |         |                               |     | [link](English-Knowledge-Resources)|
+| resource 4             | German   |     NO     |                 |    | [link](GermanLexicalResources) |
+| resource 5             | German   |     NO     |                 |   |     link                       |
+| resource 6             | Italian  |     NO     |                  |  |     link                       |
+| resource N             | Italian  |     NO     |                 |   |     link                       |
 
 #### Resources available by language:
 
