@@ -10,9 +10,9 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 ## 1. <a name="Section_1"></a>Resources Index
 
-The table below reports the available resources (Resource), which language they can be used with (LG) and if they are ready for use or have to be installed (Install). When the resources have to be installed, prerequisite (P) refers to the tools you need to have already installed to do that. EDAs that are using that resources are reported to (EDA).
+The table below reports the available resources (Resource), which language they can be used with (LG) and if they are ready for use or have to be installed (INSTL). When the resources have to be installed, prerequisite (P) refers to the tools you need to have already installed to do that. EDAs that are using that resources are reported to (EDA).
 
-| Resource               | LG | Install | P     |       EDA      | Desc | 
+| Resource               | LG | INSTL | P     |       EDA      | Desc | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE,TIE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
 | resource 2             | ENG       |         |                               |     | [link](English-Knowledge-Resources)|
