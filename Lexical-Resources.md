@@ -17,8 +17,11 @@ The table below reports the available resources (Resource), which language they 
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
 | resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
-| resource 4             | GER   |     NO     |                 |    | [link](GermanLexicalResources) |
-| resource 5             | GER   |     NO     |                 |   |     link                       |
+Knowledge-Resources)|
+| GermaNet | GER |  NO | GermaNet XML files <br>must be installed | TIE  | [link](GermanLexicalResources) |
+| TransDM | GER  |  YES | -  | TIE  | [link](GermanLexicalResources) |
+| DErivBase | GER | YES | -  | TIE  | [link](GermanLexicalResources) |
+| DewakDistributional | GER | YES | - | TIE | [link](GermanLexicalResources) |
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
 
