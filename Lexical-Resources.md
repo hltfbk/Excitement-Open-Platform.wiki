@@ -18,8 +18,7 @@ The table below reports the available resources (Resource), which language they 
 | resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
 Knowledge-Resources)|
-| GermaNet | GER |  NO | GermaNet XML files <br>must be installed | TIE  | [link](GermanLexicalResources) |
-| TransDM | GER  |  YES | -  | TIE  | [link](GermanLexicalResources) |
+| GermaNet | GER |  NO | GermaNet XML<br> files installed | TIE  | [link](GermanLexicalResources) |
 | DErivBase | GER | YES | -  | TIE  | [link](GermanLexicalResources) |
 | DewakDistributional | GER | YES | - | TIE | [link](GermanLexicalResources) |
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
