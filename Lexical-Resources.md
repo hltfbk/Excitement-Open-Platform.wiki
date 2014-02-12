@@ -14,7 +14,7 @@ The table below reports the available resources, which language they can be used
 
 | Resource               | Language | To Install | Prerequisite     |       EDA      | Description | 
 | ---------------------- | :------: | :--------: | :--------------: | :---------:    | :---------: |
-| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE <br> EDITS | [link](English-Knowledge-Resources)|
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
 | resource 2             | EN       |         |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | EN  |         |                               |     | [link](English-Knowledge-Resources)|
 | resource 4             | German   |     NO     |                 |    | [link](GermanLexicalResources) |
