@@ -22,7 +22,7 @@ The table below reports the available resources (Resource), which language they 
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
 
-* The resource is available for this EDA only. Other EDAs cannot use it. 
+* The resource is available for this EDA only. Other EDAs cannot use it. It could be due to the fact that the resources does not implement the expected interface and as a result the other EDAs cannot deal with it.
 
 #### Resources available by language:
 
