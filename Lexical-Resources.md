@@ -23,7 +23,8 @@ The table below reports the available resources (Resource), which language they 
 |Geo| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
 |Reverb| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
-| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
+| Lin similarity (proximity, dependency)| ENG <br> ITA <br> GER| NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS<br> BIUTEE,TIE, EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link]()<br> [link]()|
+| Directional similarity | ENG <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link]()<br> [link]()|
 | resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
 Knowledge-Resources)|
