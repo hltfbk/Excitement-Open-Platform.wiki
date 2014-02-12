@@ -14,6 +14,15 @@ The table below reports the available resources (Resource), which language they 
 
 | Resource               | LG | INSTL | P     |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
+| Original Lin similarity (proximity, dependency)| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+| Original DIRT| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+| Binary Lin, Dependency Reuters| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+| Binary Lin, Dependency Reuters| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+|BAP| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+|FrameNet| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+|Geo| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+|Reverb| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
 | resource 2             | ENG       |  NO       |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | ENG  |  NO       |                               |     | [link](English-Knowledge-Resources)|
