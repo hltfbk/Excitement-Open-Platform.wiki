@@ -17,10 +17,10 @@ The table below reports the available resources, which language they can be used
 | Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL),[Redis](Redis) <br>  [MySQL](MySQL),[Redis](Redis) |  BIUTEE <br> EDITS | [link](English-Knowledge-Resources) <br> [link]()|
 | resource 2             | EN       |         |                               |     | [link](English-Knowledge-Resources)|
 | resource 3             | EN  |         |                               |     | [link](English-Knowledge-Resources)|
-| resource 4             | German   |     NO     |                 |    | [link](GermanLexicalResources) |
-| resource 5             | German   |     NO     |                 |   |     link                       |
-| resource 6             | Italian  |     NO     |                  |  |     link                       |
-| resource N             | Italian  |     NO     |                 |   |     link                       |
+| resource 4             | GER   |     NO     |                 |    | [link](GermanLexicalResources) |
+| resource 5             | GER   |     NO     |                 |   |     link                       |
+| resource 6             | ITA  |     NO     |                  |  |     link                       |
+| resource N             | ITA  |     NO     |                 |   |     link                       |
 
 #### Resources available by language:
 
