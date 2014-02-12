@@ -10,7 +10,7 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 ## 1. <a name="Section_1"></a>Resources Index
 
-The table below reports the available resources (Resource), which language they can be used with (LG) and if they are ready for use or have to be installed (INSTL). When the resources have to be installed, prerequisite (P) refers to the tools you need to have already installed to do that. EDAs that are using those resources are reported too (EDA) whereas the filed description (DESC) contains links to the resource pages. 
+The table below reports the available resources (Resource), which language they can be used with (LG) and if they are ready for use or have to be installed  (INSTL; "YES" if it needs to be installed, "NO" otherwise). When the resources have to be installed, prerequisite (P) refers to the tools you need to have already installed to do that. EDAs that are using those resources are reported too (EDA) whereas the filed description (DESC) contains links to the resource pages. 
 
 | Resource               | LG | INSTL | P     |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
@@ -27,9 +27,9 @@ The table below reports the available resources (Resource), which language they 
 | Directional| ENG (Reuters,UKWac) <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link]()<br> [link]()|
 | DIRT| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
 | Reverb| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
-| GermaNet | GER |  NO | GermaNet XML<br> files installed | TIE  | [link](GermanLexicalResources) |
-| DErivBase | GER | YES | -  | TIE  | [link](GermanLexicalResources) |
-| DewakDistributional | GER | YES | - | TIE | [link](GermanLexicalResources) |
+| GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
+| DErivBase | GER | NO | -  | TIE  | [link](GermanLexicalResources) |
+| DewakDistributional | GER | NO | - | TIE | [link](GermanLexicalResources) |
 | resource 6             | ITA  |     NO     |                  |  |     link                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
 
