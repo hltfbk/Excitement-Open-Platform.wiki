@@ -291,48 +291,48 @@ Before creating a release documentation the new created pages or those that have
   * [under reviewing] --> reviewers are reviewing it. Developers can't change it during this phase.
   * [reviewed] --> the page has been reviewed. Comments and suggestions can be added by reviewers, e.g. [reviewed: _this section is well written however subsection "How to prepare it" would need to make more explicit_]. After that a page has been reviewed no other changes are possible. When all the pages have been reviewed (all of them have the label [reviewed] then we can move to the next step.
 
-* Create a new project in GitHub (e.g. https://github.com/hltfbk/EOP-1.1.0) to store the documentation of the new release (e.g. v1.1.0).
+* Create a new repository in GitHub (e.g. https://github.com/hltfbk/EOP-1.1.0) to store the documentation of the new release (e.g. v1.1.0).
 
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
 has been created before
 
- 1. get a clone of the Wiki of the EOP GitHub central repository
- ```
- > mkdir Wiki-Pages-Project
- > cd Wiki-Pages-Project
- > git clone https://github.com/hltfbk/Excitement-Open-Platform.wiki.git
- ```
- 2. From the web page of the new GitHub project, create a dummy Home.md Wiki page for  (basically double click on the Wiki item)
- 3. clone the Wiki of of the new created project
- ```
- > git clone git@github.com:hltfbk/EOP-1.1.0.wiki.git
- ```
- 5. copy all Wiki pages of the EOP GitHub central repository into the new one
- ```
- > cp -r Excitement-Open-Platform.wiki/* EOP-1.1.0.wiki/
- ```
- 6. add and commit all files to the new repository
- ```
- > cd EOP-1.1.0.wiki/
- > git add .
- > git commit -m 'Wiki for EOP-1.1.0 release'
- ```
- 7. Finally push everything
- ```
- > git push -u origin master
- ```
+1. get a clone of the Wiki of the EOP GitHub central repository
+  ```
+  > mkdir Wiki-Pages-Project
+  > cd Wiki-Pages-Project
+  > git clone https://github.com/hltfbk/Excitement-Open-Platform.wiki.git
+  ```
+2. From the web page of the new GitHub repository, create a dummy Home.md Wiki page for  (basically double click on the Wiki item)
+3. clone the Wiki of of the new repository
+  ```
+  > git clone git@github.com:hltfbk/EOP-1.1.0.wiki.git
+  ```
+5. copy all the Wiki pages of the EOP GitHub central repository into the new repository
+  ```
+  > cp -r Excitement-Open-Platform.wiki/* EOP-1.1.0.wiki/
+  ```
+6. add and commit all files to the new repository
+  ```
+  > cd EOP-1.1.0.wiki/
+  > git add .
+  > git commit -m 'Wiki for EOP-1.1.0 release'
+  ```
+7. Finally push everything into the new repository
+  ```
+  > git push -u origin master
+  ```
 
-* Wiki contains links to images that are in the gh-pages of the EOP GitHub central repository so that we need to copy that branch too. 
- 1. Getting a clone of the EOP GitHub central repository
- ```
- > cd Wiki-Pages-Project
- > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
- ```
- 2. Pushing the gh-pages branch of the EOP GitHub central repository
- ```
- > cd Excitement-Open-Platform
- > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
- ``` 
+* The Wiki pages in the new repository contains links to images that are in the gh-pages branch of the EOP GitHub central repository so that we need to copy that branch too. 
+1. Getting a clone of the EOP GitHub central repository
+  ```
+  > cd Wiki-Pages-Project
+  > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
+  ```
+2. Pushing the gh-pages branch of the EOP GitHub central repository
+  ```
+  > cd Excitement-Open-Platform
+  > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
+  ``` 
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
 * Remove the _development_ section from the menu on the right. 
