@@ -330,7 +330,7 @@ has been created before
   * Push the gh-pages branch of the EOP GitHub central repository
   ```
   > cd Excitement-Open-Platform
-  > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
+  > git push git@github.com:hltfbk/EOP-1.1.0.git gh-pages
   ``` 
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
