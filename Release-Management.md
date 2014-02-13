@@ -298,9 +298,9 @@ has been created before
 
 1. get a clone of the Wiki of the EOP GitHub central repository
   ```
-  > mkdir Wiki-Pages-Project
-  > cd Wiki-Pages-Project
-  > git clone https://github.com/hltfbk/Excitement-Open-Platform.wiki.git
+  > mkdir Wiki-Pages-Project  
+  > cd Wiki-Pages-Project  
+  > git clone https://github.com/hltfbk/Excitement-Open-Platform.wiki.git  
   ```
 2. From the web page of the new GitHub repository, create a dummy Home.md Wiki page for  (basically double click on the Wiki item)
 3. clone the Wiki of of the new repository
@@ -313,9 +313,9 @@ has been created before
   ```
 6. add and commit all files to the new repository
   ```
-  > cd EOP-1.1.0.wiki/
-  > git add .
-  > git commit -m 'Wiki for EOP-1.1.0 release'
+  > cd EOP-1.1.0.wiki/  
+  > git add .  
+  > git commit -m 'Wiki for EOP-1.1.0 release'  
   ```
 7. Finally push everything into the new repository
   ```
@@ -325,13 +325,13 @@ has been created before
 * The Wiki pages in the new repository contains links to images that are in the gh-pages branch of the EOP GitHub central repository so that we need to copy that branch too. 
 1. Getting a clone of the EOP GitHub central repository
   ```
-  > cd Wiki-Pages-Project
-  > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
+  > cd Wiki-Pages-Project  
+  > git clone git@github.com:hltfbk/Excitement-Open-Platform.git  
   ```
 2. Pushing the gh-pages branch of the EOP GitHub central repository
   ```
-  > cd Excitement-Open-Platform
-  > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
+  > cd Excitement-Open-Platform  
+  > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages  
   ``` 
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
