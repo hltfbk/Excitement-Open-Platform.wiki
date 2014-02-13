@@ -295,7 +295,7 @@ Before creating a release documentation the new created pages or those that have
 
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
 has been created before
-  * get a clone of the Wiki of the EOP GitHub central repository
+  * Get a clone of the Wiki of the EOP GitHub central repository
   ```
   > mkdir Wiki-Pages-Project
   > cd Wiki-Pages-Project
@@ -306,7 +306,7 @@ has been created before
   ```
   > git clone git@github.com:hltfbk/EOP-1.1.0.wiki.git
   ```
-  * copy all the Wiki pages of the EOP GitHub central repository into the new repository
+  * Copy all the Wiki pages of the EOP GitHub central repository into the new repository
   ```
   > cp -r Excitement-Open-Platform.wiki/* EOP-1.1.0.wiki/
   ```
@@ -322,12 +322,12 @@ has been created before
   ```
 
 * The Wiki pages in the new repository contains links to images that are in the gh-pages branch of the EOP GitHub central repository so that we need to copy that branch too. 
-  * Getting a clone of the EOP GitHub central repository
+  * Get a clone of the EOP GitHub central repository
   ```
   > cd Wiki-Pages-Project
   > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
   ```
-  * Pushing the gh-pages branch of the EOP GitHub central repository
+  * Push the gh-pages branch of the EOP GitHub central repository
   ```
   > cd Excitement-Open-Platform
   > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
