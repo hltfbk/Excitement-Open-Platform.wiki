@@ -3,3 +3,6 @@ Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules
 | Pipeline               | LG | INSTL |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :---------: | :---------: |
 | TextPro | ENG,ITA | YES | EDITS | http://textpro.fbk.eu/ |
+| Pipeline N| ITA | YES | EDITS* |  |
+
+\* The resource is available for this EDA only. Other EDAs cannot use it. It could be due to the fact that the resource does not implement the expected interface yet and so the other EDAs cannot deal with it.
