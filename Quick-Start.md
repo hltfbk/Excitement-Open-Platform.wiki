@@ -100,7 +100,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separate archive file that has to be downloaded and unpacked before using it:
 
 * Follow this link to download the archive file of the resources:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{version}.tar/eop-resources-{version}.tar.gz 
+http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz 
 
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
