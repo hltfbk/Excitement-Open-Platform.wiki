@@ -1,5 +1,4 @@
-
-Pages are marked with one of these labels:
+These are the wiki pages of the next EOP release. Pages are marked with one of these labels:
 
 * **under development** --> developers are writing it. 
 * **to be reviewed** --> the page is finished. Developers use this mark to let reviewers know that they can start reviewing it.
