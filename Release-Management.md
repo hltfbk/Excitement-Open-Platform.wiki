@@ -334,7 +334,10 @@ has been created before
   ``` 
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
-* Remove the _development_ section from the menu on the right. 
+* Remove the _development_ section from the menu on the right and add a link to the EOP GitHub Central repository: 
+```
+#### [[EOP Central Repository | https://github.com/hltfbk/Excitement-Open-Platform]]
+```
 * Add a link to the code of this release that is in the EOP GitHub central repository.
 * Update the html pages of the EOP web site that are in the site directory in the EOP code to include a link to the repository of the new release. 
 
