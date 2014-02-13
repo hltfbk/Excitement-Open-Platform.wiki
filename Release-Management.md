@@ -323,15 +323,15 @@ has been created before
 
 * The Wiki pages in the new repository contains links to images that are in the gh-pages branch of the EOP GitHub central repository so that we need to copy that branch too. 
   * Getting a clone of the EOP GitHub central repository
-    ```
-    > cd Wiki-Pages-Project
-    > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
-    ```
+  ```
+  > cd Wiki-Pages-Project
+  > git clone git@github.com:hltfbk/Excitement-Open-Platform.git
+  ```
   * Pushing the gh-pages branch of the EOP GitHub central repository
-    ```
+  ```
   > cd Excitement-Open-Platform
   > git push git@github.com:hltfbk/EOP-1.1.1.git gh-pages
-    ``` 
+  ``` 
 
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
 * Remove the _development_ section from the menu on the right. 
