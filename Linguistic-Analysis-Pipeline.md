@@ -1,4 +1,4 @@
-Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules that provide linguistic annotation of the input at various levels. The table below reports the available pipelines (Pipeline), which language they can be used with (LG) and if they are ready for use or have to be installed  (INSTL; "YES" if it needs to be installed, "NO" otherwise). EDAs that are using those pipelines are reported too (EDA) whereas the filed description (DESC) contains links to the pipeline pages. 
+Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules that provide linguistic annotation of the input at various levels. The table below reports the available pipelines (Pipeline), which language they can be used with (LG) and if they are ready for use or have to be installed  (INSTL; "YES" if it needs to be installed, "NO" otherwise). EDAs that are currently using those pipelines are reported too (EDA) whereas the field description (DESC) contains links to the pipeline pages. 
 
 | Pipeline               | LG | INSTL |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :---------: | :---------: |
