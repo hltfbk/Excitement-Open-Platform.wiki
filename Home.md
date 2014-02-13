@@ -1,4 +1,3 @@
-# Documentation Under Review!
 
 * **under development** --> developers are writing it. 
 * **to be reviewed** --> the page is finished. Developers use this mark to let reviewers know that they can start reviewing it.
