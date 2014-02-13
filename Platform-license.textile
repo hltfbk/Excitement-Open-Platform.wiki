@@ -1,6 +1,6 @@
 [to be reviewed ]
 
-EXCITEMENT Open Platform is released under the terms of [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]].
+EOP is released under the terms of [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]].
 
 ***
 
