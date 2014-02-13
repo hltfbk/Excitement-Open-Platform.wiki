@@ -71,8 +71,7 @@ eop-resources/{_version_}.tar/eop-resources-{version}.tar.gz
 
 where _version_ is the EOP release version the resources file is referring to. For example this is the link to download the EOP resources file in case EOP release 1.1.0 is used:  
 
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
-eop-resources/1.1.0.tar/eop-resources-1.1.0.tar.gz
+http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-1.1.0.tar.gz
 
 
 A specific EOP distribution should always be used with a correspondent version of the file of the resources. For example if EOP release **1.1.0** is installed, eop-resources-**1.1.0**.tar.gz has to be used with. Using a combination of different version for EOP and the file of the resources could produce errors or unexpected results.
