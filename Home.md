@@ -1,7 +1,3 @@
-##### This repository contains both the code and the wiki pages of the next Excitement Open Platform (EOP) release. In addition the Development section available from the right menu reports information for developers who want to contribute to EOP.  
-
-***
-
 The EXCITEMENT Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing texual entailment relations:  
 
 _given two text fragments, one named Text and the other named Hypothesis, the task consists in recognizing whether the hypothesis can be inferred from the text._  
