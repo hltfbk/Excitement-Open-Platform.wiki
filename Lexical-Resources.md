@@ -22,15 +22,15 @@ The table below reports the available resources (Resource), which language they 
 |FrameNet| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
 |Geo| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
 |Reverb| ENG | YES| [MySQL](MySQL)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources)|
-| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link]()|
-| Lin similarity (proximity, dependency)| ENG <br> ITA <br> GER| NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS<br> BIUTEE,TIE, EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link]()<br> [link]()|
-| Directional| ENG (Reuters,UKWac) <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS <br> BIUTEE,TIE, EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link]()<br> [link]()|
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [MySQL](MySQL)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-sql-based-resources) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWikipedia)|
+| Lin similarity (proximity, dependency)| ENG <br> ITA <br> GER| NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE<br> BIUTEE,TIE | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources)<br> [link]()|
+| Directional| ENG (Reuters,UKWac) <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources)<br> [link]()|
 | DIRT| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
 | Reverb| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
 | GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
 | DErivBase | GER | NO | -  | TIE  | [link](GermanLexicalResources) |
 | DewakDistributional | GER | NO | - | TIE | [link](GermanLexicalResources) |
-| resource 6             | ITA  |     NO     |                  |  |     link                       |
+| Italian WordNet  | ITA  |  NO  | - | EDITS |  [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWordNet)                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
 
 \* The resource is available for this EDA only. Other EDAs cannot use it. It could be due to the fact that the resource does not implement the expected interface yet and so the other EDAs cannot deal with it.
