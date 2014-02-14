@@ -233,7 +233,7 @@ Here is an example of such a file:
 509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The first and the second column report the T/H pairs ID and the annotation as reported in the gold standard. The third column contains the prediction made by the EDA whereas the last is the confidence level of the prediction. 
+The first and the second column report the T/H pairs ID and the annotation as reported in the gold standard. The third column contains the prediction made by the EDA whereas the last is the confidence level of the prediction (i.e. how much EDA is sure about its decision).
 
 ***
 
