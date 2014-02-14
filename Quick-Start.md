@@ -168,7 +168,7 @@ Below we report an example of the results.xml file:
 
 ```
 <entailment-corpus lang="null">
-  <pair id="1" entailment="Entailment" benchmark="N/A" score="1" confidence="0.24084249084248882" task="EOP test">
+  <pair id="1" entailment="Entailment" benchmark="N/A" confidence="0.24084249084248882" task="EOP test">
     <t>Hubble is a telescope</t>
     <h>Hubble is an instrument</h>
   </pair>
