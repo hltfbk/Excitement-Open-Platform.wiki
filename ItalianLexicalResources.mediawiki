@@ -1,5 +1,6 @@
 This page provides information about the resources available for Italian language processing.
 
+##### Italian WordNet
 ==Italian WordNet==
 
 Currently the EXCITEMENT platform provides functionality that uses the Italian version of WordNet, available by request from [[FBK|http://multiwordnet.fbk.eu/english/home.php]]. Compared to previous releases, we now provide a version that is compatible with the Princeton WordNet's Java API. Using the resource is therefore similar to using the Princeton WordNet: download the resource in a local directory, and provide the access path in the configuration file. In EditDistanceEDA's configuration file, this would look like this:
@@ -24,6 +25,8 @@ The EOP package corresponding to using this resource is:
 ```
 eu.excitementproject.eop.core.component.lexicalknowledge.wordnet
 ```
+
+##### Italian Wikipedia
 
 ==Inference rules from Italian Wikipedia==
 
@@ -61,6 +64,7 @@ The EOP package corresponding to using this resource is:
 eu.excitementproject.eop.core.component.lexicalknowledge.wordnet
 ```
 
+##### Distributional resources
 
 ==Similarity scores from distributional representations==
 
