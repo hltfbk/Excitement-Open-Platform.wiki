@@ -1,4 +1,4 @@
-##### This repository contains both the code and the wiki pages of the next EOP release.
+##### This repository contains both the code and the wiki pages of the next Excitement Open Platform (EOP) release. In addition the Development section available from the right menu reports information for developers who want to contribute to EOP.  
 
 ***
 
