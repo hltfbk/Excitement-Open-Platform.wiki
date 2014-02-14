@@ -1,4 +1,4 @@
-##### The EOP GitHub central repository contains both the code and the wiki pages of the next EOP release.
+##### This repository contains both the code and the wiki pages of the next EOP release.
 
 ***
 
