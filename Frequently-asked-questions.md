@@ -17,7 +17,8 @@ HowToAddANewLAP outlines the basic knowledge needed for this. It first introduce
 @TODO
 
 ### <a name="How_to_use_EOP_as_a_library_and_make_my_code_to_use_the_EDAs"></a> How to use EOP as a library and make my code to use the EDAs
-@TODO
+
+A number of EOP functionalities are accessible both via the EOP Application Program Interface (API) and Command Line Interface (CLI). The step by step tutorial teaches you how to do that by concrete examples too. 
 
 
 ### What kind of code can be part of EOP? 
