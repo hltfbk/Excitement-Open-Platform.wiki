@@ -23,9 +23,9 @@ https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.0.zip
 The following procedure lists the steps for cloning the latest release of EOP; in the example we assume that the _git_ tool is already installed on your machine.
 
 ```
-1. mkdir excitement_open_platform-git
-2. cd excitement_open_platform-git
-3. git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v{_version_}
+> mkdir excitement_open_platform-git
+> cd excitement_open_platform-git
+> git clone https://github.com/hltfbk/Excitement-Open-Platform/tree/v{_version_}
 ```
 
 where _version_ is the EOP release version to be downloaded, e.g. 1.1.0
@@ -65,8 +65,9 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
 ### <a name="Getting_the_resources_and_the_configuration_files"></a> Configuration Files, Models and Resources
 Resources like WordNet and Wikipedia as well as the configuration files of the platform, the pre-trained models created by training the platform on the data sets and the data sets themselves are distributed in a separate archive file. The archive contains internal/external libraries and resources whose licence is compatible with [[General Public License (GPL) version 3 | http://www.gnu.org/licenses/gpl.html]]. Libraries and resources with GPL 3.0 incompatible licenses have to be downloaded and installed separately from their own web sites. The file containing the resources can be downloaded from:
 
+```
 http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz
-
+```
 
 where _version_ is the EOP release version the resources file is referring to. For example this is the link to download the EOP resources file in case EOP release 1.1.0 is used:  
 
