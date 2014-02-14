@@ -2,4 +2,5 @@ Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules
 
 | Pipeline               | LG | INSTL |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :---------: | :---------: |
+| OpnNLP | ENG,ITA,GER | NO | BIUTEE,EDITS,TIE | https://opennlp.apache.org/ |
 | TextPro | ITA | YES | EDITS | http://textpro.fbk.eu/ |
