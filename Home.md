@@ -1,4 +1,4 @@
-##### These wiki pages are the wiki pages that developers are writing for the next EOP release.
+##### The EOP GitHub central repository contains both the code and the wiki pages of the next EOP release.
 
 ***
 
