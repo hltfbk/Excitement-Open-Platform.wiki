@@ -5,4 +5,4 @@ Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules
 | OpnNLP | ENG,ITA,GER | NO | BIUTEE,EDITS,TIE | https://opennlp.apache.org/ |
 | TextPro | ITA | YES | EDITS | http://textpro.fbk.eu/ |
 
-* We use this marker when a pipeline is available a specific EDA only. Other EDAs cannot use it. It could be due to the fact that the pipeline does not implement the expected interface yet.
+\* We use this marker (i.e. \*) when a pipeline is available a specific EDA only. Other EDAs cannot use it. It could be due to the fact that the pipeline does not implement the expected interface yet.
