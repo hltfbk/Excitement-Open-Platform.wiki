@@ -12,14 +12,14 @@
 
 * [[Introduction | Get Involved]]
 * [[Mailing Lists | Mailing Lists]]
-* [[Sharing your Results | Sharing your results]]
 * [[Available Projects | Available Projects]]
+* [[Results Archive | Results Archive]]
 
 ***
 
 #### Documentation
 
-* [[Quick Start (by use cases) | quick start]]
+* [[Quick Start | quick start]]
 * [[Step by Step Tutorial | step by step tutorial]]
 * [[Components Description | components description]]
 * [[Lexical Resources | Lexical Resources]]
