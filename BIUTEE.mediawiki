@@ -1,10 +1,10 @@
-BIUTEE is a [[transformation-based EDA]], provided now as part of the Excitement Open Platform ([https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP EOP]).
+BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform ([https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP EOP]).
 This [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EDA EDA] requires a specific [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#LAP LAP], provided as part of the as well.
 This page describes how to run these LAP and EDA.
 An older (and now obsolete) stand-alone version of these components can be found here:
 [[http://cs.biu.ac.il/~nlp/downloads/biutee]].
 
-BIUTEE is provided with a folder called the [[BIUTEE Environment]], containing its configuration, proprietary working folder, file-based resources, and more. It is also provided with very large [[BIUTEE#db-based-knowledge-resources|DB-based]] resources, downloaded and handled separately.
+BIUTEE is provided with a folder called the BIUTEE Environment, containing its configuration, proprietary working folder, file-based resources, and more. It is also provided with very large [[BIUTEE#db-based-knowledge-resources|DB-based]] resources, downloaded and handled separately.
 
 This guide explains how to download and run BIUTEE. All steps mentioned here are an expansion of the [[Detailed-manual-for-novice-users|general EOP detailed manual]]
 
@@ -239,8 +239,6 @@ To improve JVM efficiency, it is recommended to run it with these JVM parameters
 In order to specify JVM parameters, put them as a concatenated value of the environment variable MAVEN_OPTS. More details in one of the notes [[Detailed-manual-for-novice-users#run-it-using-the-maven-exec-plugin | here]].
 
 ==Configuration File==
-IMPORTANT NOTE: A copy of the BIUTEE configuration file is available next to the sample configuration files of the other [[EDA]]s of the [[EOP]] in the config directory. Also, another copy is available next to the sample configuration files of the other [[EDA]]s of the [[EOP]] in the [[EOP Resources archive | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EOP-Resources-package]]. However, neither of these copies are effective at the moment. Therefore, please do not edit them. Instead, please apply changes to the original copy, which resides in the workdir directory of the BIUTEE_Environment directory of the [[EOP Resources archive | https://github.com/hltfbk/Excitement-Open-Platform/wiki/EOP-Resources-package]].
-
 A key element in the BIUTEE environment is the configuration file, found at <tt>$BIUTEE/workdir/biutee.xml</tt>.
 
 Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
