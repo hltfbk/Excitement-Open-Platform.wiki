@@ -1,6 +1,4 @@
-### [to be reviewed]
-
-Most of the open-source projects like EOP have their own style guide that are a set of conventions about how to write the code for that project. In fact large codebase is easier to understand when all the code in it is in a consistent style. This page reports the conventions adopted in EOP.
+Most open-source projects like EOP have their own style guide, which are a set of conventions about how to write code for that project. In fact, a large codebase is easier to understand when all the code in it is in a consistent style. This page reports the conventions adopted in EOP.
 
 ### Contents:
 
