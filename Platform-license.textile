@@ -10,6 +10,8 @@ The platform can be configured to use different pipelines to process the data se
 
 Lib=library, Resource=additional resources (knowledge resources, parsers, tools, etc.)
 
+Lib=library, Resource=additional resources (knowledge resources, parsers, tools, etc.)
+
 Table 1: GPL-v3-incompatible ones:
 
 {background:#ddd}. |_. No. |_. Item |_. Lib/Resource |_. License |_. Usecase/Comments |
