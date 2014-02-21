@@ -188,20 +188,26 @@ Notice that the German lexical resources, [[Detailed-manual-for-novice-users#wik
 
 |-
 | <tt>BagOfLexesScoring</tt>
+| <tt>DerivBaseResource</tt>
+| It indicates the usage of the German derivational resource. Further settings can be found [[GermanLexicalResources#wiki-derivbase|here]].
+| It is only triggered when <tt>withPOS</tt> is turned on.
+
+|-
+| <tt>BagOfLexesScoring</tt>
 | <tt>GermanDistSim</tt>
-| It indicates the usage of the German distributional similarity resource. Further settings can be found [[GermanLexicalResources#wiki-DEWakDistributional_corecomponentlexicalknowledgedewakdistributionalGermanDistSim|here]].
+| Also called <tt>DewakDistributional</tt>. It indicates the usage of the German distributional similarity resource. Further information can be found [[GermanLexicalResources#wiki-dewak|here]].
 | N/A
 
 |-
 | <tt>BagOfLexesScoring</tt>
 | <tt>GermaNetWrapper</tt>
-| It indicates the usage of the GermaNet. The value indicates the relations used, separated by comma. The default value is the relations related to entailment, i.e., <tt>Causes, Entails, Has_Hypernym, Has_Synonym</tt>. Further settings can be found [[GermanLexicalResources#wiki-GermaNetWrapper_corecomponentlexicalknowledgegermanetGermaNetWrapper|here]].
-| [[Detailed-manual-for-novice-users#wiki-GermaNet|GermaNet]] should be properly installed and the path should be correctly specified.
+| It indicates the usage of the GermaNet. The value indicates the relations used, separated by comma. The default value is the relations related to entailment, i.e., <tt>Causes, Entails, Has_Hypernym, Has_Synonym</tt>. Further settings can be found [[GermanLexicalResources#wiki-germanet|here]].
+| [[Detailed-manual-for-novice-users#wiki-GermaNet|GermaNet]] should be properly installed and the path should be correctly specified. Can be used both with and without <tt>withPOS</tt> being turned on.
 
 |-
 | <tt>BagOfLexesScoring</tt>
-| <tt>DerivBaseResource</tt>
-| It indicates the usage of the German derivational resource. Further settings can be found [[GermanLexicalResources#wiki-DerivBase_corecomponentlexicalknowledgederivbaseDerivBaseResource|here]].
-| It is only triggered when <tt>withPOS</tt> is turned on.
+| <tt>GermanTransDmResource</tt>
+| It indicates the usage of the German transDM resource, a distributional similarity resource on a translated, syntactic space. Further information can be found [[GermanLexicalResources#wiki-transdm|here]].
+| Can be used both with and without <tt>withPOS</tt> being turned on.
 
 |}
