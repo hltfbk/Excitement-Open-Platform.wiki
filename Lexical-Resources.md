@@ -27,10 +27,10 @@ The table below reports the available resources (Resource), which language they 
 | Directional| ENG (Reuters,UKWac) <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources)<br> [link]()|
 | DIRT| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
 | Reverb| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
-| GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
 | DErivBase | GER | NO | -  | TIE  | [link](GermanLexicalResources) |
-| TransDM | GER | NO |- | TIE | [link](GermanLexicalResources) |
 | DewakDistributional | GER | NO | - | TIE | [link](GermanLexicalResources) |
+| GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
+| TransDM | GER | NO |- | TIE | [link](GermanLexicalResources) |
 | Italian WordNet  | ITA  |  NO  | - | EDITS |  [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWordNet)                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
 
