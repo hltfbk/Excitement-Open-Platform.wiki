@@ -29,6 +29,7 @@ The table below reports the available resources (Resource), which language they 
 | Reverb| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wiki-distributional-similarity)|
 | GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
 | DErivBase | GER | NO | -  | TIE  | [link](GermanLexicalResources) |
+| TransDM | GER | NO |- | TIE | [link](GermanLexicalResources) |
 | DewakDistributional | GER | NO | - | TIE | [link](GermanLexicalResources) |
 | Italian WordNet  | ITA  |  NO  | - | EDITS |  [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWordNet)                       |
 | resource N             | ITA  |     NO     |                 |  EDITS* |     link                       |
