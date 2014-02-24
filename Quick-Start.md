@@ -71,7 +71,7 @@ From your home directory go into the Excitement-Open-Platform-{_version_} direct
 Then, build the EOP code using the Maven command. Before that ensure JAVA_HOME is correctly set. 
 
 ```
-> mvn package assembly:assembly
+> mvn clean package assembly:assembly
 ```
 
 The command creates a directory called target in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
