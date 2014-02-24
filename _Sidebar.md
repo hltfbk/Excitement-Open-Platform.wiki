@@ -4,7 +4,6 @@
 * [[Requirements | Requirements]]
 * [[Download | Download]]
 * [[FAQ | Frequently asked questions]]
-* [[Issues | issues]]
 
 ***
 
