@@ -1,5 +1,3 @@
-### [under development]
-
 <!---
 These links are available anywhere in the document
 --> 
@@ -91,7 +89,7 @@ EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_ima
 This is the distribution for users who want to use EOP via ![cli][cli_image].
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:  
-  https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
+  `https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz`
 
   where version refers to the EOP release version you want to install (e.g. 1.1.0).
 
@@ -143,7 +141,7 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz
+`http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz`
 
 * Copy the archive file into the **EOP-{_version_}** directory created in the previous point, e.g.
 
@@ -197,7 +195,7 @@ You will see an example on how to use these dependencies in Section [Hello World
 **Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Follow this link to download the archive file of the resources:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz
+`http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz`
 
 * Copy it just next to your programs directory into your home would be fine, e.g. 
 
@@ -439,7 +437,7 @@ try {
 }
 ```
 
-The whole example is reported in Appendix A.
+The whole example is reported in Appendix B.
 
 
 
@@ -553,7 +551,7 @@ We can call process() multiple times as much as you like. Once all is done, we s
 eda.shutdown();
 ```
 
-The whole example is reported in Appendix A.
+The whole example is reported in Appendix B.
 
 
 
@@ -717,5 +715,4 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 ## 7. <a name="Advanced Installation"></a>Advanced Installation
 
-The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. Advanced installation is required to run BIUTEE that is a transformation-based EDA, provided now as part of the Excitement Open Platform (EOP). This EDA requires a specific LAP, provided as part of its package. We refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
-
+The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. Advanced installation is required to run BIUTEE EDA implementing transformation-based algorithm. This EDA requires a specific LAP, provided as part of its package. We refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
