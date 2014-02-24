@@ -26,7 +26,7 @@ EOP provides for different installation scenarios and this page describes the ha
 ### 1. <a name="Hardware Requirements"></a>Hardware Requirements
 
 With EOP two different installations are possible depending on the hardware installed on your computer and the options chosen during the installation process. The first one (i.e. basic installation) is for machines with 4GB of RAM, whereas the second one (i.e. advanced installation) requires at least 5GB of RAM.
-Please note that running BIUTEE EDA requires the advanced installation as described in the [Step by Step Tutorial](Step-by-Step-Tutorial).
+The advanced installation is required when the transformation based algorithm is used as it has been described in the [Step by Step Tutorial](Step-by-Step-Tutorial).
 
 
 ### 2. <a name="Software_Requirements"></a>Software Requirements
@@ -51,4 +51,3 @@ The software above can be obtained either from their web sites or, when Ubuntu i
 ### 3. <a name="Supported_Operating_Systems"></a>Supported Operating Systems
 
 The platform has been tested on Ubuntu (12.04) LTS 64 bits. However, it might be possible to port it to other operating systems given that most of the code is written in Java.
-
