@@ -1,5 +1,3 @@
-### [reviewed - Alberto]
-
 Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use (e.g. WordNet), the data set to be annotated and so on. In this section we first outline the adopted XML configuration format with an example. Then, we focus on a few issues around configuration names and GLOBAL section (PlatformConfiguration).  
 
 Let's first see an example file that follows the proposed file format. It has a few sections (components)
