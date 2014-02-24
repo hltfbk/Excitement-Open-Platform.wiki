@@ -1,7 +1,4 @@
-### [under reviewing - Alberto]
-### [its code has been already tested]
-
-These quick start guides are intended to provide you with some examples (i.e. use cases) that you can follow to install and use EOP in few minutes. No advanced installation options are discussed here - just the basics that will work for most of the users who want to get started.
+These quick start guides are intended to provide you with some steps that you can follow to become more confident with EOP. The steps have to be completed in the same order as they are shown in the section whereas no advanced installation options are discussed here; just the basics that will work for most of the users who want to get started.
 
 ### Contents:
 
@@ -25,7 +22,7 @@ These values were assigned by a group of software testing people with medium com
 
 Goal: downloading and installing EOP by using the .tar.gz (gzip) archive file of its distribution.
 
-Prerequisite: [[EOP hardware and software requirements | https://github.com/hltfbk/EOP-1.0.2/wiki/Hardware-Requirements]] are met.
+Prerequisite: [[EOP hardware and software requirements | https://github.com/hltfbk/EOP-1.1.1/wiki/Requirements]] to use EOP via Command Line Interface are meet.
 
 Main steps:
 
@@ -40,7 +37,7 @@ Main steps:
 EOP provides different distributions for users. In the running example we will use the source code in the .tar.gz (gzip) archive file that has to be downloaded and unpacked before using it.
 
 * Download the Excitement Open Platform archive file from:  
-https:&zwnj;//github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
+`https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz`
 
 where _version_ refers to the EOP release version you want to install (e.g. 1.1.0).
 
@@ -71,7 +68,7 @@ From your home directory go into the Excitement-Open-Platform-{_version_} direct
 > cd Excitement-Open-Platform-{version}
 ```
 
-Then, build the EOP code using the Maven command, i.e.
+Then, build the EOP code using the Maven command. Before that ensure JAVA_HOME is correctly set. 
 
 ```
 > mvn package assembly:assembly
@@ -100,13 +97,13 @@ It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separate archive file that has to be downloaded and unpacked before using it:
 
 * Follow this link to download the archive file of the resources:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz 
+`http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz` 
 
 
 * Copy the archive file into the EOP-{_version_} directory created in the previous point, e.g.
 
   ```
-  > cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
+  > cp eop-resources-{version}.tar.gz   ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
   ```
 
 * From the EOP-{_version_} directory where the archive file has been saved, extract/unpack it, i.e.
@@ -133,7 +130,7 @@ Main steps:
 * pre-processing the text/hypothesis pair by the needed linguistic pipeline
 * annotating the pair with Edit Distance EDA 
 
-The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
+The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment decision algorithm (EDA). It is the simplest way to run EOP.
 
 Go into the EOP-{_version_} directory, i.e.
 
@@ -175,7 +172,7 @@ Below we report an example of the results.xml file:
 </entailment-corpus>
 ```
 
-The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text: Hubble is a telescope and the hypothesis: Hubble is an instrument.
+The prediction made by the EDA (i.e. **entailment="Entailment"**) means that for Edit Distance EDA there is a relation of Entailment between the text: Hubble is a telescope and the hypothesis: Hubble is an instrument. Eventually confidence value (i.e. 0.2408424908424888) refers to how much EDA is sure about its decision.
 
 ***
 
@@ -192,9 +189,7 @@ Main steps:
 * pre-processing the data set of text/hypothesis pairs by the needed linguistic pipeline
 * annotating the data set with Edit Distance EDA 
 
-The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task.
-
-Go into the EOP-{_version_} directory, i.e.
+To do this task we will use the EOPRunner class. Go into the EOP-{_version_} directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -241,7 +236,7 @@ The first and the second column report the T/H pairs ID and the annotation as re
 
 ## 4. <a name="Creating_testing_and_evaluating_a_new_model"></a>Creating, testing and evaluating a new model
 
-Goal: Supervised learning takes a known set of input data and known responses to the data, and seeks to build a predictor model that generates reasonable predictions for the response to new data. The purpose of this section consists in using [TIE EDA](MaxEntClassificationEDA) to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set: we want to use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis can be inferred from the text.
+Goal: The purpose of this section consists in using [TIE EDA](MaxEntClassificationEDA) to create a new model on the English RTE-3 development data set to be tested on the English RTE-3 test data set.More specifically we we will use the multiple pairs in the training data set to build a model that can predict, that is for each of the pairs in the test data set, if the hypothesis _H_ can be inferred from the text _T_.
 
 Prerequisite: EOP has to be already installed.
 
@@ -254,9 +249,7 @@ Main steps:
  * pre-processing the English RTE-3 test set by the needed linguistic pipeline
  * testing the new model on the RTE-3 test data set
 
-The EOPRunner class is a utility class provided with EOP that is able to call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA). It is the simplest way to perform the proposed task. We will use the EOPRunner class both for training the EDA and for testing the learned model on the test data set. 
-
-
+Also for doing this task we will use the EOPRunner class as described below.
 
 ### Training TIE on the training data set
 
