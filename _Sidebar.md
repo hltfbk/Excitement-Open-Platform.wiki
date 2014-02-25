@@ -22,6 +22,7 @@
 * [[Step by Step Tutorial | step by step tutorial]]
 * [[Components Description | components description]]
 * [[Lexical Resources | Lexical Resources]]
+* [[Linguistic Analysis Pipeline | Linguistic Analysis Pipeline]]
 * [[Configuration Files | configuration files]]
 
 ***
