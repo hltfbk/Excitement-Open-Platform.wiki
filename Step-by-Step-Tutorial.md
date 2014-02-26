@@ -86,7 +86,7 @@ EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_ima
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
 
-This is the distribution for users who want to use EOP via ![cli][cli_image].
+This is the distribution for users who want to use EOP via ![cli][cli_image]. We provide a shell script for installing EOP automatically (this is described in the Quick Start page) however here we will see the needed steps to install EOP manually.
 
   * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:  
   `https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz`
