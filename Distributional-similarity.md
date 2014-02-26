@@ -2,7 +2,7 @@ The _distsim_ project implements a distributional similarity tool. The input of 
 
 The _distsim_ project can be downloaded from the [Git repository](https://github.com/hltfbk/Excitement-Open-Platform) of the Excitement open Platform.
 
-A demonstration of the tool, with an executable jar, can be downloaded from the [[artifactory repository|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/exci-dist-sim/4/]]
+A demonstration of the tool, with an executable jar, can be downloaded from the [[artifactory repository|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/exci-dist-sim/6/demo.rar]]
 
 For details on distributional similarity methods and a guide to the tool and its options see the [[user guide|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide]]. The rest of this paper, describes the steps for generating the basic and common models for the EOP - Lin (proximity and dependency), balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
 
