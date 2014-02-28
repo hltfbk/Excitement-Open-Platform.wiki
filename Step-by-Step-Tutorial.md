@@ -607,13 +607,29 @@ try {
 }
 ```
 
-The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+The EDA is ready now. Let's pre-process the T-H pairs:
+```
+try {
+  //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
+  LAPAccess ttLap = new OpenNLPTaggerEN();
+  Prepare input file, and output directory.
+  File f = new File("~/programs/eop-resources-{version}/data-set/English_test.xml");
+  File outputDir = new File("/tmp/EN/test/");
+  if (!outputDir.exists()) {
+    outputDir.mkdirs();
+  }
+  ttLap.processRawInputFormat(f, outputDir);
+} catch (LAPException e) {
+  System.out.println("Training data annotation failed: " + e.getMessage());                         
+  System.exit(1);
+}
+```
+
+Now we can annotate the data set to be annotated:
 
 ```
-File testDir = new File("./src/test/resources/data-set/ITA/test/");
-
 try {
-  for (File xmi : (testDir.listFiles())) {
+  for (File xmi : (outputDir.listFiles())) {
     if (!xmi.getName().endsWith(".xmi")) {
       continue;
     }
