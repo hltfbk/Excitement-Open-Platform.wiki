@@ -587,7 +587,7 @@ where:
 
 
 
-## 5. <a name="Annotating T/H pairs from file by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
+## 5. <a name="Annotating T/H pairs from files by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
 
 
 #### Application Program Interface (![api][api_image])
