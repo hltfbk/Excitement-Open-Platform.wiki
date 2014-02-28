@@ -23,10 +23,11 @@ Questions about EOP should be directed to the EOP mailing list.
 1. [Basic Installation](#Basic Installation)
 2. [Hello World! Example](#Hello World! Example)
 3. [Preprocessing data sets](#Preprocessing data sets)
-4. [Annotating by using pre-trained models](#Annotating by using pre-trained models)
-5. [Training new models](#Training new models)
-6. [Evaluating the results](#Evaluating the results)
-7. [Advanced Installation](#Advanced Installation)
+4. [Annotating a single T/H pair by using pre-trained models](#Annotating a single T/H pair by using pre-trained models)
+5. [Annotating multiple T/H pairs by using pre-trained models](#Annotating multiple T/H pairs by using pre-trained models)
+6. [Training new models](#Training new models)
+7. [Evaluating the results](#Evaluating the results)
+8. [Advanced Installation](#Advanced Installation)
 
 Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
 Appendix B: [Code Examples](Step-by-Step, Code-Examples)  
@@ -487,7 +488,7 @@ where:
 
 
 
-## 4. <a name="Annotating by using pre-trained models"></a>Annotating by using pre-trained models
+## 4. <a name="Annotating a single T/H pair by using pre-trained models"></a>Annotating a single T/H pair by using pre-trained models
 
 
 #### Application Program Interface (![api][api_image])
@@ -582,6 +583,81 @@ where:
 - **text** the text portion of the text/hypothesis entailment pair.
 - **hypothesis** the hypothesis portion of the text/hypothesis entailment pair.
 - **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
+
+
+
+
+## 5. <a name="Annotating multiple T/H pairs by using pre-trained models"></a>Annotating multiple T/H pairs by using pre-trained models
+
+
+#### Application Program Interface (![api][api_image])
+
+First we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+
+```
+EDABasic eda = null;
+try {
+  eda = new MaxEntClassificationEDA();
+  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  CommonConfig config = new ImplCommonConfig(configFile);
+  eda.initialize(config);
+} catch (Exception e) {
+  System.out.println("Failed to init the EDA: "+ e.getMessage());
+  System.exit(1);
+}
+```
+
+The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+
+```
+File testDir = new File("./src/test/resources/data-set/ITA/test/");
+
+try {
+  for (File xmi : (testDir.listFiles())) {
+    if (!xmi.getName().endsWith(".xmi")) {
+      continue;
+    }
+    // The annotated pair has been added into the CAS. Call process() method to get Entailment decision.
+    // Entailment decisions are represented with "TEDecision" class.
+    JCas cas = PlatformCASProber.probeXmi(xmi, null);
+    TEDecision decision = eda.process(cas);
+    DecisionLabel r = decision.getDecision();
+    System.out.println("The result is: " + r.toString());
+  }
+  eda.shutdown();
+} catch (Exception e) {
+  System.err.print("EDA reported exception" + e.getMessage());
+  System.exit(1);
+}
+	
+```
+
+
+#### Command line interface (![cli][cli_image])
+
+Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
+
+Go into the **EOP-{_version_}** directory, i.e.
+
+```
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
+```
+
+EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with either of the following sets of parameters:
+
+```
+> java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner
+       -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
+       -test -testFile ./eop-resources-{version}/data-set/English_test.xml
+       -output ./eop-resources-{version}/results/
+```
+
+where:
+- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
+- **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
+- **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
+- **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
+
 
 
 
