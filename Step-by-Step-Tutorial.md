@@ -324,8 +324,8 @@ public class Ex0 {
     EDABasic<ClassificationTEDecision> eda = null;
     try {
             //Make sure that the path of the model in the configuration file below refers to:
-            //the directory where the models are: ~/programs/eop-resources-{version}/models/
-            File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
+            //the directory where the models are: /home/user_name/programs/eop-resources-{version}/models/
+            File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
 
             CommonConfig config = new ImplCommonConfig(configFile);
             eda = new MaxEntClassificationEDA();
@@ -423,7 +423,7 @@ try {
 Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
 
 ```
-File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
+File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
 File outputDir = new File("/tmp/");
 ```
 
@@ -499,7 +499,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -695,7 +695,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -711,7 +711,7 @@ try {
   //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
   LAPAccess ttLap = new OpenNLPTaggerEN();
   Prepare input file, and output directory.
-  File f = new File("~/programs/eop-resources-{version}/data-set/English_dev.xml");
+  File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
   File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
