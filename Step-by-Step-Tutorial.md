@@ -771,7 +771,7 @@ The annotation produced by EDAs can be evaluated in terms of accuracy, Precision
 
 #### Application Program Interface (![api][api_image])
 
-EDAScorer is the class implementing the scorer. The annotated data set needs to be in a particular format to be evaluate by EDAScorer. Here is an example of such a file:
+EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluate by EDAScorer. Here is an example of such a file:
 
 ```
 747     NONENTAILMENT   NonEntailment   0.2258241758241779
@@ -783,9 +783,10 @@ EDAScorer is the class implementing the scorer. The annotated data set needs to 
 509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The first columns is the pair id, the second is the annotation of the cold standard, the third is the annotation by the EDA and the last one is the confidence assigned by the EDA.
+The first columns is the pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation.
+To produce that file we need to revise a little bit the code in Section 5. We Suppose that the data set has been already processed by LAPs.
 
-To produce that file we need to revise a little bit the code in Section 5. Supposing that the data set has been already processed:
+The first thing to do is to add an additional dependency to your project. Open the pom.xml file of your project and add this dependency:
 
 ```
 <dependency>
@@ -795,6 +796,8 @@ To produce that file we need to revise a little bit the code in Section 5. Suppo
 </dependency> 
 ```
 
+Then you would need to import this classes into your class:
+
 ```
 import org.apache.uima.cas.FSIterator;
 import org.apache.uima.jcas.cas.TOP;
@@ -802,9 +805,12 @@ import eu.excitement.type.entailment.Pair;
 import eu.excitementproject.eop.util.eval.EDAScorer; 
 ```
 
+Take the portion of code you used in Section 5 to get the decision value and change it as follow:
+
 ```
 Writer writer = null;
 try {
+  //this is the file needed by EDAScorer containing the EDA prediction as well as the gold standard annotation.
   writer = new BufferedWriter(new OutputStreamWriter(
       new FileOutputStream("/home/user_name/programs/eop-resources-{version}/results/myResults.txt"),"utf-8"));
   //loading the pre-processed files
@@ -815,8 +821,12 @@ try {
     // The annotated pair has been added into the CAS.
     JCas cas = PlatformCASProber.probeXmi(xmi, null);
     // Call process() method to get Entailment decision.
-    TEDecision decision = eda.process(cas);
     // Entailment decisions are represented with "TEDecision" class.
+    TEDecision decision = eda.process(cas);
+    // the file needed by EDAScorer is produced. 
+    // getGoldLabel (i.e. returns the gold standard annotation) and 
+    // getPairID (i.e.  returns the pairID of the T-H pair) are methods whose
+    // implementation is given below.
     writer.write(getPairID(cas) + "\t" + getGoldLabel(cas) + "\t"  + decision.getDecision().toString() + "\t" + decision.getConfidence() + "\n");
     System.out.println("The result is: " + decision.getDecision().toString());
   }
@@ -830,20 +840,18 @@ try {
 /**
 * @param aCas
 * the <code>JCas</code> object
-* @return return the pairID of the T-H pair
+* @return returns the pairID of the T-H pair
 */
 String getPairID(JCas aCas) {
   FSIterator<TOP> pairIter = aCas.getJFSIndexRepository().getAllIndexedFS(Pair.type);
   Pair p = (Pair) pairIter.next();
   return p.getPairID();
 }
-```
-	
-```
+
 /**
 * @param aCas
 * the <code>JCas</code> object
-* @return if the T-H pair contains the gold answer, return it; otherwise, return null
+* @return if the T-H pair contains the gold answer, returns it; otherwise, returns null
 */
 String getGoldLabel(JCas aCas) {
   FSIterator<TOP> pairIter = aCas.getJFSIndexRepository().getAllIndexedFS(Pair.type);
@@ -856,18 +864,14 @@ String getGoldLabel(JCas aCas) {
 }
 ```
 
+Finally EDAScorer can be called.
 
 ```
-/*
-* @param inputFile is the name of the file containing the annotation to be evaluated
-* @param outputFile is the name of the file containing the produced results
-*/
-public void scoreResults(String inputFile, String outputFile) {
-
-    EDAScorer.score(new File(inputFile), outputFile);
-
-}
+EDAScorer.score(new File(/home/user_name/programs/eop-resources-{version}/results/myResults.txt), /home/user_name/programs/eop-resources-{version}/results/myResults.eval);
 ```
+
+where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set.
+
 
 
 #### Command line interface (![cli][cli_image])
