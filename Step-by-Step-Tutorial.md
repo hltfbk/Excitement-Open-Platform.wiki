@@ -771,7 +771,91 @@ The annotation produced by EDAs can be evaluated in terms of accuracy, Precision
 
 #### Application Program Interface (![api][api_image])
 
-EDAScorer is the class implementing the scorer. It can be used as in the example below:
+EDAScorer is the class implementing the scorer. The annotated data set needs to be in a particular format to be evaluate by EDAScorer. Here is an example of such a file:
+
+```
+747     NONENTAILMENT   NonEntailment   0.2258241758241779
+795     ENTAILMENT      Entailment      0.5741758241758221
+60      ENTAILMENT      Entailment      0.24084249084248882
+546     NONENTAILMENT   NonEntailment   0.15309690309690516
+.....................
+.....................
+509     ENTAILMENT      Entailment      0.07417582417582214
+```
+
+The first columns is the pair id, the second is the annotation of the cold standard, the third is the annotation by the EDA and the last one is the confidence assigned by the EDA.
+
+To produce that file we need to revise a little bit the code in Section 5. Supposing that the data set has been already processed:
+
+```
+<dependency>
+  <groupId>eu.excitementproject</groupId>
+  <artifactId>util</artifactId>
+  <version>1.1.1</version>
+</dependency> 
+```
+
+```
+import org.apache.uima.cas.FSIterator;
+import org.apache.uima.jcas.cas.TOP;
+import eu.excitement.type.entailment.Pair;
+import eu.excitementproject.eop.util.eval.EDAScorer; 
+```
+
+```
+Writer writer = null;
+try {
+  writer = new BufferedWriter(new OutputStreamWriter(
+      new FileOutputStream("/home/user_name/programs/eop-resources-{version}/results/myResults.txt"),"utf-8"));
+  //loading the pre-processed files
+  for (File xmi : (outputDir.listFiles())) {
+    if (!xmi.getName().endsWith(".xmi")) {
+      continue;
+    }
+    // The annotated pair has been added into the CAS.
+    JCas cas = PlatformCASProber.probeXmi(xmi, null);
+    // Call process() method to get Entailment decision.
+    TEDecision decision = eda.process(cas);
+    // Entailment decisions are represented with "TEDecision" class.
+    writer.write(getPairID(cas) + "\t" + getGoldLabel(cas) + "\t"  + decision.getDecision().toString() + "\t" + decision.getConfidence() + "\n");
+    System.out.println("The result is: " + decision.getDecision().toString());
+  }
+  writer.close();
+} catch ( Exception e ) {
+   e.printStackTrace();
+}
+```
+
+```
+/**
+* @param aCas
+* the <code>JCas</code> object
+* @return return the pairID of the T-H pair
+*/
+String getPairID(JCas aCas) {
+  FSIterator<TOP> pairIter = aCas.getJFSIndexRepository().getAllIndexedFS(Pair.type);
+  Pair p = (Pair) pairIter.next();
+  return p.getPairID();
+}
+```
+	
+```
+/**
+* @param aCas
+* the <code>JCas</code> object
+* @return if the T-H pair contains the gold answer, return it; otherwise, return null
+*/
+String getGoldLabel(JCas aCas) {
+  FSIterator<TOP> pairIter = aCas.getJFSIndexRepository().getAllIndexedFS(Pair.type);
+  Pair p = (Pair) pairIter.next();
+  if (null == p.getGoldAnswer() || p.getGoldAnswer().equals("") || p.getGoldAnswer().equals("ABSTAIN")) {
+    return null;
+  } else {
+  return p.getGoldAnswer();
+  }
+}
+```
+
 
 ```
 /*
