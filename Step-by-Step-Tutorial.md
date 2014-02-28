@@ -407,7 +407,7 @@ In EOP, all pipelines are provided with the same set of “access methods”. Th
 
 #### Application Program Interface (![api][api_image])
 
-LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP for the English language based on TreeTagger:
+LAPs implement the interface LAPAccess and the first step to pre-process data consists in initializing a LAP; in the current example we will see how to instantiate and use a LAP for the English language based on OpenNLP tagger:
 
 ```
 LAPAccess ttLap = null;
@@ -508,7 +508,7 @@ try {
 }
 ```
 
-The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration TreeTaggerEN Annotations.  
+The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration uses OpenNLP tagger annotations.  
 
 ```
 String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
