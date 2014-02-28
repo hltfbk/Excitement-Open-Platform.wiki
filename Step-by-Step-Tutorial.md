@@ -640,7 +640,6 @@ try {
     DecisionLabel r = decision.getDecision();
     System.out.println("The result is: " + r.toString());
   }
-  eda.shutdown();
 } catch (Exception e) {
   System.err.print("EDA reported exception" + e.getMessage());
   System.exit(1);
@@ -648,6 +647,11 @@ try {
 	
 ```
 
+Th last thing to do is to call the method shutdown():
+
+```
+eda.shutdown();
+```
 
 #### Command line interface (![cli][cli_image])
 
