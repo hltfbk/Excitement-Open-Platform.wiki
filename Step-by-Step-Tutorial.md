@@ -24,7 +24,7 @@ Questions about EOP should be directed to the EOP mailing list.
 2. [Hello World! Example](#Hello World! Example)
 3. [Preprocessing data sets](#Preprocessing data sets)
 4. [Annotating a single T/H pair by using pre-trained models](#Annotating a single T/H pair by using pre-trained models)
-5. [Annotating multiple T/H pairs by using pre-trained models](#Annotating multiple T/H pairs by using pre-trained models)
+5. [Annotating T/H pairs from files by using pre-trained models](#Annotating T/H pairs from files by using pre-trained models)
 6. [Training new models](#Training new models)
 7. [Evaluating the results](#Evaluating the results)
 8. [Advanced Installation](#Advanced Installation)
@@ -587,7 +587,7 @@ where:
 
 
 
-## 5. <a name="Annotating multiple T/H pairs by using pre-trained models"></a>Annotating multiple T/H pairs by using pre-trained models
+## 5. <a name="Annotating T/H pairs from file by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
 
 
 #### Application Program Interface (![api][api_image])
@@ -598,7 +598,7 @@ First we need an instance of an EDA (i.e. TIE EDA) and then we have to initializ
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA();
-  File configFile = new File("~/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
   eda.initialize(config);
 } catch (Exception e) {
@@ -613,7 +613,7 @@ try {
   //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
   LAPAccess ttLap = new OpenNLPTaggerEN();
   Prepare input file, and output directory.
-  File f = new File("~/programs/eop-resources-{version}/data-set/English_test.xml");
+  File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_test.xml");
   File outputDir = new File("/tmp/EN/test/");
   if (!outputDir.exists()) {
     outputDir.mkdirs();
@@ -629,14 +629,16 @@ Now we can annotate the data set to be annotated:
 
 ```
 try {
+  //loading the pre-processed files
   for (File xmi : (outputDir.listFiles())) {
     if (!xmi.getName().endsWith(".xmi")) {
       continue;
     }
-    // The annotated pair has been added into the CAS. Call process() method to get Entailment decision.
-    // Entailment decisions are represented with "TEDecision" class.
+    // The annotated pair has been added into the CAS.
     JCas cas = PlatformCASProber.probeXmi(xmi, null);
+    // Call process() method to get Entailment decision.
     TEDecision decision = eda.process(cas);
+    // Entailment decisions are represented with "TEDecision" class.
     DecisionLabel r = decision.getDecision();
     System.out.println("The result is: " + r.toString());
   }
@@ -652,6 +654,7 @@ Th last thing to do is to call the method shutdown():
 ```
 eda.shutdown();
 ```
+
 
 #### Command line interface (![cli][cli_image])
 
