@@ -792,9 +792,11 @@ The first thing to do is to add an additional dependency to your project. Open t
 <dependency>
   <groupId>eu.excitementproject</groupId>
   <artifactId>util</artifactId>
-  <version>1.1.1</version>
+  <version>{version}</version>
 </dependency> 
 ```
+
+where version is the EOP release (e.g. 1.1.0).
 
 Then you would need to import this classes into your class:
 
@@ -805,7 +807,7 @@ import eu.excitement.type.entailment.Pair;
 import eu.excitementproject.eop.util.eval.EDAScorer; 
 ```
 
-Take the portion of code you used in Section 5 to get the decision value and change it as follow:
+After that take the portion of code we used in Section 5 to get the decision value and change it as follow to write the file containing the annotations. 
 
 ```
 Writer writer = null;
@@ -835,6 +837,8 @@ try {
    e.printStackTrace();
 }
 ```
+
+here is the implementation of the getPairID and getGoldLabel methods:
 
 ```
 /**
