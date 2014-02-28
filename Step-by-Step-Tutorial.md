@@ -662,7 +662,7 @@ where:
 
 
 
-## 5. <a name="Training new models"></a>Training new models
+## 6. <a name="Training new models"></a>Training new models
 
 
 #### Application Program Interface (![api][api_image])
@@ -742,7 +742,7 @@ where:
 
 
 
-## 6. <a name="Evaluating the results"></a>Evaluating the results
+## 7. <a name="Evaluating the results"></a>Evaluating the results
 
 The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer. 
 
@@ -789,6 +789,6 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 
 
-## 7. <a name="Advanced Installation"></a>Advanced Installation
+## 8. <a name="Advanced Installation"></a>Advanced Installation
 
 The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. Advanced installation is required to run BIUTEE EDA implementing transformation-based algorithm. This EDA requires a specific LAP, provided as part of its package. We refer you to this link for further information: https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE
