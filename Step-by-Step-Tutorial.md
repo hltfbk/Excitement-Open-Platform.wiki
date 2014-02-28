@@ -592,7 +592,7 @@ where:
 
 #### Application Program Interface (![api][api_image])
 
-First we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+As we did in the above Section first we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
 
 ```
 EDABasic eda = null;
@@ -771,7 +771,7 @@ The annotation produced by EDAs can be evaluated in terms of accuracy, Precision
 
 #### Application Program Interface (![api][api_image])
 
-EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluate by EDAScorer. Here is an example of such a file:
+EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluate. Here is an example of such a file:
 
 ```
 747     NONENTAILMENT   NonEntailment   0.2258241758241779
@@ -783,10 +783,10 @@ EDAScorer is the class implementing the scorer for evaluating annotation results
 509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The first columns is the pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation.
-To produce that file we need to revise a little bit the code in Section 5. We Suppose that the data set has been already processed by LAPs.
+The first columns is the T/H pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation.
+To produce that file we need to revise a little bit the code in Section 5. In the rest of the section we Suppose that the data set has been already processed by LAPs.
 
-The first thing to do is to add an additional dependency to your project. Open the pom.xml file of your project and add this dependency:
+The first thing to do is to add an additional EOP dependency containing the EDAScorer to your project. Open the pom.xml file of your project and add this dependency:
 
 ```
 <dependency>
@@ -798,7 +798,7 @@ The first thing to do is to add an additional dependency to your project. Open t
 
 where version is the EOP release (e.g. 1.1.0).
 
-Then you would need to import this classes into your class:
+Then you would need to import this classes into your java code:
 
 ```
 import org.apache.uima.cas.FSIterator;
@@ -807,7 +807,7 @@ import eu.excitement.type.entailment.Pair;
 import eu.excitementproject.eop.util.eval.EDAScorer; 
 ```
 
-After that take the portion of code we used in Section 5 to get the decision value and change it as follow to write the file containing the annotations. 
+After that we would need to process the data set to be annotated to produce the file containing the annotations needed by EDAScorer. To do that we reuse the code reported in Section 5 with some changes: the annotation will be written into a file instead of the standard output as we did in Section 5.
 
 ```
 Writer writer = null;
@@ -838,7 +838,7 @@ try {
 }
 ```
 
-here is the implementation of the getPairID and getGoldLabel methods:
+here is the implementation of the getPairID and getGoldLabel methods that you have to add into your Java code:
 
 ```
 /**
@@ -874,7 +874,7 @@ Finally EDAScorer can be called.
 EDAScorer.score(new File(/home/user_name/programs/eop-resources-{version}/results/myResults.txt), /home/user_name/programs/eop-resources-{version}/results/myResults.eval);
 ```
 
-where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set.
+where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set whereas myResults.txt is the file produced with the code above.
 
 
 
