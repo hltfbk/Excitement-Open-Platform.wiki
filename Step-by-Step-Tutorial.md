@@ -704,6 +704,8 @@ where:
 
 ## 6. <a name="Training new models"></a>Training new models
 
+This step shows how to train an EDAs to build a new model. 
+
 
 #### Application Program Interface (![api][api_image])
 
@@ -712,6 +714,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
+  //This is the configuration file to be used
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
@@ -726,13 +729,14 @@ Before calling start_training() we have to provide pre-processed training data. 
 ```     
 try {
   //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
-  LAPAccess ttLap = new OpenNLPTaggerEN();
+  LAPAccess ttLap = new OpenNLPTaggerEN(); ((The OpenNLP tagger
   Prepare input file, and output directory.
   File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
   File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
   if (!outputDir.exists()) {
     outputDir.mkdirs();
   }
+  //data set pre-processing.
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
   System.out.println("Training data annotation failed: " + e.getMessage());                         
@@ -740,12 +744,14 @@ try {
 }
 ```
 
-RTE3 should have been tagged and stored in the trainDir. Let's ask EDA to train itself.
+RTE-3 should have been tagged and stored in the trainDir. Let's ask EDA to train itself.
 
 ```
 try {
   EDABasic eda = null;
+  //creating an instance of TIE EDA
   eda = new MaxEntClassificationEDA();
+  //EDA initialization and start training
   eda.startTraining(config); // This *MAY* take a some time.
 } catch (Exception e) {
   System.out.println("Failed to do the training: "+ e.getMessage());
