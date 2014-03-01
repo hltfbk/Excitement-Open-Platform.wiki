@@ -830,12 +830,13 @@ import eu.excitement.type.entailment.Pair;
 import eu.excitementproject.eop.util.eval.EDAScorer; 
 ```
 
-After that we would need to process the data set to be annotated to produce the file containing the annotations needed by EDAScorer. To do that we reuse the code reported in Section 5 with some changes: the annotation will be written into a file instead of the standard output as we did in Section 5.
+After that we would need to process the data set to be annotated to produce the file containing the annotations needed by EDAScorer. To do that we reuse the code reported in Section 5 with some changes: the annotation will be written into a file instead of the standard output.
 
 ```
 Writer writer = null;
 try {
-  //this is the file needed by EDAScorer containing the EDA prediction as well as the gold standard annotation.
+  //this is the file needed by EDAScorer containing the EDA prediction 
+  //as well as the gold standard annotation.
   writer = new BufferedWriter(new OutputStreamWriter(
       new FileOutputStream("/home/user_name/programs/eop-resources-{version}/results/myResults.txt"),"utf-8"));
   //loading the pre-processed files
@@ -861,12 +862,11 @@ try {
 }
 ```
 
-here is the implementation of the getPairID and getGoldLabel methods that you have to add into your Java code:
+here is the implementation of the getPairID and getGoldLabel methods that we used in the code above and that you have to add into your Java code:
 
 ```
 /**
 * @param aCas
-* the <code>JCas</code> object
 * @return returns the pairID of the T-H pair
 */
 String getPairID(JCas aCas) {
@@ -877,7 +877,6 @@ String getPairID(JCas aCas) {
 
 /**
 * @param aCas
-* the <code>JCas</code> object
 * @return if the T-H pair contains the gold answer, returns it; otherwise, returns null
 */
 String getGoldLabel(JCas aCas) {
