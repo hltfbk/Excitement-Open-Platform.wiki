@@ -221,7 +221,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Basic Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing that T/H pair and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
 1. Pre-processing a given T/H pair by calling a LAP
-2. Initialize an EDA with configuration & pre-trained model
+2. Initialize an EDA with its configuration and pre-trained model
 3. Using the selected EDA to see if an entailment relations exists between T and H
 
 We will propose this example by ![api][api_image] and ![cli][cli_image].
@@ -279,7 +279,7 @@ import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
 /**
 * Hello World to introduce a minimal "running" example for EOP. It consists of 3 steps:
 * 1. Doing pre-processing by calling a LAP
-* 2. Initialize an EDA with configuration & pre-trained model
+* 2. Initialize an EDA with its configuration and pre-trained model
 * 3. Annotating entailment relations with the selected EDA
 */
 public class Ex0 {
@@ -391,7 +391,7 @@ where:
 
 ## 3. <a name="Preprocessing data sets"></a>Preprocessing data sets
 
-All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like sentence splitting, Part-of-Speech tagging, tokenization and dependency parsing.
+All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like tokenization, sentence splitting, Part-of-Speech tagging, and dependency parsing.
 
 EOP standardizes linguistic analysis modules in two ways: 
 
@@ -413,21 +413,23 @@ LAPs implement the interface LAPAccess and the first step to pre-process data co
 LAPAccess ttLap = null;
 try {
   //ttLap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
-  ttLap = new OpenNLPTaggerEN();
+  ttLap = new OpenNLPTaggerEN(); //the OpenNLP tagger
 } catch (LAPException e) {
   System.out.println("Unable to initiated LAP: " + e.getMessage());   
   System.exit(1);                   
 }
 ```
 
-Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file whereas the output directory is the _tmp_ directory: 
+Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file while the output directory is the _tmp_ directory: 
 
 ```
+//the English RTE data set
 File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
+//the output directory
 File outputDir = new File("/tmp/");
 ```
 
-After that we call the method for file processing. This could take some time given that RTE data contains 800 T/H pairs. Each case, will be first annotated as a CAS, and then it will be serialized into one XMI file.  
+After that we call the method for file processing. This could take some time given that RTE data contains 800 T/H pairs. Each case, will be first annotated as a UIMA CAS, and then it will be serialized into one XMI file.  
 
 ```
 try {
@@ -490,17 +492,21 @@ where:
 
 ## 4. <a name="Annotating a single T/H pair by using pre-trained models"></a>Annotating a single T/H pair by using pre-trained models
 
+This step involves annotating a single T/H pair by using a pre-trained model.  
 
 #### Application Program Interface (![api][api_image])
 
-First we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+First we need to create an instance of EDA (i.e. TIE EDA) and then we need to initialize it:
 
 ```
 EDABasic eda = null;
 try {
+  //creating an instance of TIE EDA
   eda = new MaxEntClassificationEDA();
+  //this is the configuration file we want to use with TIE
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
+  //EDA initialization
   eda.initialize(config);
 } catch (Exception e) {
   System.out.println("Failed to init the EDA: "+ e.getMessage());
@@ -508,26 +514,28 @@ try {
 }
 ```
 
-The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), current configuration uses OpenNLP tagger annotations.  
+The EDA is ready now. Let's prepare one T-H pair and use it. Note that (as written in the configuration file), the current configuration uses OpenNLP tagger for preprocessing the data set.  
 
 ```
+//T
 String text = "The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft.";
-
+//H
 String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
         
 JCas thPair = null;
 try {
   //LAPAccess lap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
-  LAPAccess lap = new OpenNLPTaggerEN();
-  thPair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
+  LAPAccess lap = new OpenNLPTaggerEN(); //OpenNLP tagger
+  //T/H preprocessing.
+  thPair = lap.generateSingleTHPairCAS(text, hypothesis);
 } catch (LAPException e) {
   System.err.print("LAP annotation failed:" + e.getMessage());
   System.exit(1);
 }
 ```
 
-The annotated pair has been added into the CAS. Call process() method to get Entailment decision.
-Entailment decisions are represented with "TEDecision" class.  
+The annotated pair has been added into the UIMA CAS. Call process() method to get Entailment decision.
+Entailment decisions are represented with TEDecision class.  
 
 ```
 TEDecision decision = null;
@@ -549,6 +557,7 @@ System.out.println("The result is: " + r.toString());
 We can call process() multiple times as much as you like. Once all is done, we should call the _shutdown_ method. 
 
 ```
+//shutdown
 eda.shutdown();
 ```
 
@@ -589,17 +598,20 @@ where:
 
 ## 5. <a name="Annotating T/H pairs from files by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
 
+Differently to the previuos step when a single T/H pair has been annotated, this step involves annotating multiple T/H pairs in a file by using a pre-trained model.
 
 #### Application Program Interface (![api][api_image])
 
-As we did in the above Section first we need an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+A<s usual we first need to create an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
 
 ```
 EDABasic eda = null;
 try {
-  eda = new MaxEntClassificationEDA();
+  eda = new MaxEntClassificationEDA(); //TIE EDA
+  //the configuration file to be used
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   CommonConfig config = new ImplCommonConfig(configFile);
+  //EDA initialization
   eda.initialize(config);
 } catch (Exception e) {
   System.out.println("Failed to init the EDA: "+ e.getMessage());
@@ -607,17 +619,21 @@ try {
 }
 ```
 
-The EDA is ready now. Let's pre-process the T-H pairs:
+The EDA is ready now. Let's pre-process the T/H pairs:
 ```
 try {
-  //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
-  LAPAccess ttLap = new OpenNLPTaggerEN();
-  Prepare input file, and output directory.
+  //LAPAccess ttLap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
+  LAPAccess ttLap = new OpenNLPTaggerEN(); //the OpenNLP tagger
+  //Set the input file containing the T/H pairs, and the output directory where to
+  //store the processed pairs.
+  //RTE-3 English test data set
   File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_test.xml");
+  //the output directory
   File outputDir = new File("/tmp/EN/test/");
   if (!outputDir.exists()) {
     outputDir.mkdirs();
   }
+  //file pre-processing
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
   System.out.println("Training data annotation failed: " + e.getMessage());                         
@@ -625,7 +641,7 @@ try {
 }
 ```
 
-Now we can annotate the data set to be annotated:
+Now we can annotate the test data set to be annotated:
 
 ```
 try {
@@ -634,7 +650,7 @@ try {
     if (!xmi.getName().endsWith(".xmi")) {
       continue;
     }
-    // The annotated pair has been added into the CAS.
+    // The annotated pair has been added into the UIMA CAS.
     JCas cas = PlatformCASProber.probeXmi(xmi, null);
     // Call process() method to get Entailment decision.
     TEDecision decision = eda.process(cas);
@@ -652,6 +668,7 @@ try {
 Th last thing to do is to call the method shutdown():
 
 ```
+//shutdown
 eda.shutdown();
 ```
 
