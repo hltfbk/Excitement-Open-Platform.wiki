@@ -630,7 +630,7 @@ try {
   //the OpenNLP tagger
   LAPAccess ttLap = new OpenNLPTaggerEN();
   //Set the input file containing the T/H pairs (i.e. RTE-3 English test data set), and 
-  //the output directory where to store the processed pairs.
+  //the output directory where to store the pre-processed pairs.
   File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_test.xml");
   //the output directory where to store the serialized annotated files
   File outputDir = new File("/tmp/EN/test/");
@@ -804,7 +804,7 @@ The annotation produced by EDAs can be evaluated in terms of accuracy, Precision
 
 #### Application Program Interface (![api][api_image])
 
-EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluated. Here is an example of such a file:
+EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluated by EDAScorer. Here is an example of such a file:
 
 ```
 747     NONENTAILMENT   NonEntailment   0.2258241758241779
@@ -819,7 +819,7 @@ EDAScorer is the class implementing the scorer for evaluating annotation results
 The first columns is the T/H pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation.
 To produce that file we need to revise a little bit the code in Section 5. In the rest of the section we suppose that the data set has been already processed by LAPs.
 
-The first thing to do is to add an additional EOP dependency containing the EDAScorer to your project. Open the pom.xml file of your project and add this dependency:
+The first thing to do when one wants to use EDAScorer is to add an additional EOP dependency into your project. Open the pom.xml file of your project and add this dependency:
 
 ```
 <dependency>
@@ -831,7 +831,7 @@ The first thing to do is to add an additional EOP dependency containing the EDAS
 
 where version is the EOP release (e.g. 1.1.0).
 
-Then you would need to import this classes into your java code:
+Then you would need to import this classes into your java code too:
 
 ```
 import org.apache.uima.cas.FSIterator;
@@ -840,7 +840,7 @@ import eu.excitement.type.entailment.Pair;
 import eu.excitementproject.eop.util.eval.EDAScorer; 
 ```
 
-After that we would need to process the data set to be annotated and to save the produced annotation into a file. That is in a format compatible with EDAScorer. To do that we reuse the code reported in Section 5 with some changes: the annotation will be written into a file instead of the standard output.
+After that we would need to process the data set to be annotated and to save the produced annotation into a file. In fact EDAScorer evaluates annotated T/H pairs from files. To do that we reuse the code also used in Section 5 with some changes done: the annotation are written into a file instead of the standard output.
 
 ```
 Writer writer = null;
@@ -859,7 +859,7 @@ try {
     // Call process() method to get Entailment decision.
     // Entailment decisions are represented with "TEDecision" class.
     TEDecision decision = eda.process(cas);
-    // the file needed by EDAScorer is produced. 
+    // the file containing the annotated T/H pairs needed by EDAScorer is produced. 
     // getGoldLabel (i.e. returns the gold standard annotation) and 
     // getPairID (i.e.  returns the pairID of the T-H pair) are methods whose
     // implementation is given below.
@@ -906,7 +906,7 @@ Finally EDAScorer can be called.
 EDAScorer.score(new File(/home/user_name/programs/eop-resources-{version}/results/myResults.txt), /home/user_name/programs/eop-resources-{version}/results/myResults.eval);
 ```
 
-where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set whereas myResults.txt is the file produced with the code above.
+where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set while myResults.txt is the file containing the annotated T/H pairs produced with the code above.
 
 
 
