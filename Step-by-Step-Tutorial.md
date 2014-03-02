@@ -218,10 +218,10 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ## 2. <a name="Hello World! Example"></a>Hello World! Example
 
-We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Basic Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing that T/H pair and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
+We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Basic Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
 1. Pre-processing a given T/H pair by calling a LAP
-2. Initialize an EDA with its configuration and pre-trained model
+2. Initialize an EDA with its configuration file and pre-trained model
 3. Using the selected EDA to see if an entailment relations exists between T and H
 
 We will propose this example by ![api][api_image] and ![cli][cli_image].
@@ -279,7 +279,7 @@ import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
 /**
 * Hello World to introduce a minimal "running" example for EOP. It consists of 3 steps:
 * 1. Doing pre-processing by calling a LAP
-* 2. Initialize an EDA with its configuration and pre-trained model
+* 2. Initialize an EDA with its configuration file and pre-trained model
 * 3. Annotating entailment relations with the selected EDA
 */
 public class Ex0 {
@@ -297,29 +297,25 @@ public class Ex0 {
     String text = "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment.";
     String hypothesis = "The students must have learned quite a lot about Textual Entailment.";
     //
-    // Minimal "running" example for Excitement open platform EDAs (Entailment Decision Algorithms)
-    // Basically, it is 3 steps:
-    // 1. Doing pre-processing by calling a LAP
-    // 2. Initialize an EDA with configuration & pre-trained model
-    // 3. Annotating entailment relations with the selected EDA
-    //
-    //
-    // 1) Do pre-processing, via an LAP.
-    // Here, it runs one pipeline based on OpenNLPTaggerEN.
+    // 1) Do pre-processing, via a LAP.
+    // Here, it runs one pipeline based on OpenNLP tagger for the English language
     System.out.println( "Running LAP for the T-H pair." );
     JCas annotated_THpair = null;
     try {
-            LAPAccess lap = new OpenNLPTaggerEN(); // make a new OpenNLP based LAP
-            //LAPAccess lap = new MaltParserEN(); // make a new MaltParser based LAP 
-            annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
+            // make a new OpenNLP based LAP
+            LAPAccess lap = new OpenNLPTaggerEN();
+            // make a new MaltParser based LAP 
+            //LAPAccess lap = new MaltParserEN(); 
+            // ask it to process this T-H.
+            annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis);
     } catch (LAPException e) {
             System.err.print(e.getMessage());
             System.exit(1);
     }
     //
     //
-    // 2) Initialize an EDA with a configuration (& corresponding model)
-    // (Model path is given in the configuration file.)
+    // 2) Initialize an EDA with a configuration file (& corresponding model)
+    // (the model path is given in the configuration file)
     System.out.println("Initializing the EDA.");
     EDABasic<ClassificationTEDecision> eda = null;
     try {
@@ -328,7 +324,9 @@ public class Ex0 {
             File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
 
             CommonConfig config = new ImplCommonConfig(configFile);
+            //creating an instance of TIE EDA
             eda = new MaxEntClassificationEDA();
+            //EDA initialization
             eda.initialize(config);
     } catch (Exception e) {
             System.err.print(e.getMessage());
@@ -336,10 +334,11 @@ public class Ex0 {
     }
     //
     //
-    // 3) Now, one input data is ready, and the EDA is also ready.
-    // Call the EDA.
+    // 3) Now, the input data is ready, and the EDA is also ready.
+    // Calling the EDA.
     System.out.println("Calling the EDA for decision.");
-    TEDecision decision = null; // the generic type that holds Entailment decision result
+    // the generic type that holds Entailment decision result
+    TEDecision decision = null;
     try {
             decision = eda.process(annotated_THpair);
     } catch (Exception e) {
@@ -505,6 +504,7 @@ try {
   eda = new MaxEntClassificationEDA();
   //this is the configuration file we want to use with TIE
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  //Loading the configuration file
   CommonConfig config = new ImplCommonConfig(configFile);
   //EDA initialization
   eda.initialize(config);
@@ -524,9 +524,11 @@ String hypothesis = "Baikalfinansgroup was sold to Rosneft.";
         
 JCas thPair = null;
 try {
-  //LAPAccess lap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
-  LAPAccess lap = new OpenNLPTaggerEN(); //OpenNLP tagger
-  //T/H preprocessing.
+  //this requires to have TreeTagger already installed
+  //LAPAccess lap = new TreeTaggerEN(); 
+  //OpenNLP tagger
+  LAPAccess lap = new OpenNLPTaggerEN(); 
+  // T/H pair preprocessed by LAP
   thPair = lap.generateSingleTHPairCAS(text, hypothesis);
 } catch (LAPException e) {
   System.err.print("LAP annotation failed:" + e.getMessage());
@@ -598,18 +600,19 @@ where:
 
 ## 5. <a name="Annotating T/H pairs from files by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
 
-Differently to the previuos step when a single T/H pair has been annotated, this step involves annotating multiple T/H pairs in a file by using a pre-trained model.
+Differently to the previuos step when a single T/H pair has been annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model.
 
 #### Application Program Interface (![api][api_image])
 
-A<s usual we first need to create an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+As usual we first need to create an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
 
 ```
 EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA(); //TIE EDA
-  //the configuration file to be used
+  //the configuration file to be used with the selected EDA
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  //Loading the configuration file
   CommonConfig config = new ImplCommonConfig(configFile);
   //EDA initialization
   eda.initialize(config);
@@ -622,13 +625,14 @@ try {
 The EDA is ready now. Let's pre-process the T/H pairs:
 ```
 try {
-  //LAPAccess ttLap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
-  LAPAccess ttLap = new OpenNLPTaggerEN(); //the OpenNLP tagger
-  //Set the input file containing the T/H pairs, and the output directory where to
-  //store the processed pairs.
-  //RTE-3 English test data set
+  //this requires to have TreeTagger already installed
+  //LAPAccess ttLap = new TreeTaggerEN();
+  //the OpenNLP tagger
+  LAPAccess ttLap = new OpenNLPTaggerEN();
+  //Set the input file containing the T/H pairs (i.e. RTE-3 English test data set), and 
+  //the output directory where to store the processed pairs.
   File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_test.xml");
-  //the output directory
+  //the output directory where to store the serialized annotated files
   File outputDir = new File("/tmp/EN/test/");
   if (!outputDir.exists()) {
     outputDir.mkdirs();
@@ -704,7 +708,7 @@ where:
 
 ## 6. <a name="Training new models"></a>Training new models
 
-This step shows how to train an EDAs to build a new model. 
+This step shows how to train an EDAs on a new data set and build a new model. 
 
 
 #### Application Program Interface (![api][api_image])
@@ -714,7 +718,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  //This is the configuration file to be used
+  //This is the configuration file to be used with the selected EDA (i.e. TIE EDA).
   File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
@@ -728,11 +732,17 @@ Before calling start_training() we have to provide pre-processed training data. 
 
 ```     
 try {
-  //LAPAccess ttLap = new TreeTaggerEN();//this requires to have TreeTagger already installed
-  LAPAccess ttLap = new OpenNLPTaggerEN(); ((The OpenNLP tagger
+  //this requires to have TreeTagger already installed
+  //LAPAccess ttLap = new TreeTaggerEN();
+  //The OpenNLP tagger is used for pre-processing the data set (i.e. RTE-3 train data set)
+  LAPAccess ttLap = new OpenNLPTaggerEN(); 
   Prepare input file, and output directory.
+  //RTE-3 train data set
   File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
-  File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
+  //The pre-processed data set is stored in the following directory. The resulted files will be read
+  //by the EDA from this directory and so you have to be sure that this is the train input directory 
+  //also set in the EDA configuration file.
+  File outputDir = new File("/tmp/EN/dev/"); 
   if (!outputDir.exists()) {
     outputDir.mkdirs();
   }
@@ -744,7 +754,7 @@ try {
 }
 ```
 
-RTE-3 should have been tagged and stored in the trainDir. Let's ask EDA to train itself.
+RTE-3 should have been tagged and stored in the outputDir directory. Let's ask EDA to train itself.
 
 ```
 try {
