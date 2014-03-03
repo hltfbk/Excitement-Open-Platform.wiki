@@ -17,7 +17,7 @@ There are two ways of installing Ant in Ubuntu:
 
 
 **Making a copy the build.xml file**:
-build.xml is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
+[[build.xml |  https://github.com/hltfbk/EOP-1.1.1/wiki/Step-by-Step,%20Utility-Code#wiki-build.xml]] is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
 
 * Move into the home directory of your project (e.g. myProject) e.g.
 
