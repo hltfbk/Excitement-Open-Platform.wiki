@@ -709,7 +709,7 @@ where:
 
 ## 6. <a name="Training new models"></a>Training new models
 
-This step shows how to train an EDAs on a new data set and build a new model. 
+This step shows how to train an EDAs on a new data set and build a new model. TIE EDA will be used for this purpose.
 
 
 #### Application Program Interface (![api][api_image])
