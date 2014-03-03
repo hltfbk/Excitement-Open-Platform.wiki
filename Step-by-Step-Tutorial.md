@@ -403,6 +403,7 @@ EOP has borrowed one powerful abstraction that is called CAS (Common Analysis St
 * Common access interfaces 
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
 
+In this example we will use OpeNLP tagger to pre-process all the T/H pairs of the RTE-3 English data set. The annotation will include tokenization, sentence splitting and Part-Of-Speech tagging.
 
 #### Application Program Interface (![api][api_image])
 
@@ -491,7 +492,7 @@ where:
 
 ## 4. <a name="Annotating a single T/H pair by using pre-trained models"></a>Annotating a single T/H pair by using pre-trained models
 
-This step involves annotating a single T/H pair by using a pre-trained model.  
+This step involves annotating a single T/H pair with an entailment relation by using a pre-trained model. To do that we will use TIE EDA.  
 
 #### Application Program Interface (![api][api_image])
 
@@ -600,7 +601,7 @@ where:
 
 ## 5. <a name="Annotating T/H pairs from files by using pre-trained models"></a>Annotating T/H pairs from files by using pre-trained models
 
-Differently to the previuos step when a single T/H pair has been annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model.
+Differently to the previuos step when a single T/H pair was annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model. Also in this case we will work with TIE EDA.
 
 #### Application Program Interface (![api][api_image])
 
