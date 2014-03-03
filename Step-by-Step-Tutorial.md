@@ -403,7 +403,7 @@ EOP has borrowed one powerful abstraction that is called CAS (Common Analysis St
 * Common access interfaces 
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
 
-In this example we will use OpeNLP tagger to pre-process all the T/H pairs of the RTE-3 English data set. The annotation will include tokenization, sentence splitting and Part-Of-Speech tagging.
+In this example we will use OpeNLP tagger to pre-process all the T/H pairs of the RTE-3 English training data set. The annotation will include tokenization, sentence splitting and Part-Of-Speech tagging.
 
 #### Application Program Interface (![api][api_image])
 
