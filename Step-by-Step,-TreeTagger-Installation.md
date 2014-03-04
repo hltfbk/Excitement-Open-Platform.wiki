@@ -54,7 +54,7 @@ This command will download and wrap the binary and models as Maven modules, and 
 TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
 
 The TreeTagger installation depends on the fact that users want to use EOP via the Application Program Interface ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) or via the Command Line Interface ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true).
-Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality.
+Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality: ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) vs ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true).
 
 ### Adding the TreeTagger maven dependency into your own project
 
