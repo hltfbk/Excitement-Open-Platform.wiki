@@ -66,7 +66,7 @@ The TreeTagger installation depends on the fact that users want to use EOP via t
 Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality: ![api][api_image] vs ![cli][cli_image].
 
 
-### via ![api][api_image]: Adding the TreeTagger maven dependency into your own project
+### via API: Adding the TreeTagger maven dependency into your own project
 
 If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project:  
 ```
@@ -110,7 +110,7 @@ where **20131118.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-### via ![cli][cli_image]: Enable the TreeTagger maven dependency in the EOP project
+### via CLI: Enable the TreeTagger maven dependency in the EOP project
 
 If you decided to use EOP via ![cli][cli_image] you have to uncomment TreeTagger dependencies (i.e. the dependency that has also been reported in the previous section) in the pom.xml file of the LAP module and rebuild the code:
 
