@@ -123,11 +123,11 @@ If you decided to use EOP via ![cli][cli_image] you have to uncomment TreeTagger
 20131118.0
  ```
 
-**20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
-```
-> ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
-20101115.0
-```
+ **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
+ ```
+ > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
+ 20101115.0
+ ```
 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
