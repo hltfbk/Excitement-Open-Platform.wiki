@@ -129,7 +129,7 @@ If you decided to use EOP via ![cli][cli_image] you have to uncomment TreeTagger
  20101115.0
  ```
 
-The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
+ The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 * Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
