@@ -109,7 +109,7 @@ where **20131118.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-### via CLI: Enable the TreeTagger maven dependency in the EOP project
+### via CLI: Enabling the TreeTagger maven dependency in the EOP project
 
 If you decided to use EOP via ![cli][cli_image] you have to uncomment TreeTagger dependencies (i.e. the dependency that has also been reported in the previous section) in the pom.xml file of the LAP module and rebuild the code:
 
