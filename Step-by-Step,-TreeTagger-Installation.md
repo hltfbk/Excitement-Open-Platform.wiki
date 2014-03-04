@@ -1,3 +1,12 @@
+<!---
+These links are available anywhere in the document
+--> 
+[api_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true
+[cli_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true
+<!---
+End
+--> 
+
 ## We are checking the code reported in this page as well as rewriting the page content!
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing: the examples reported in Appendix B require to have TreeTagger installed. Excitement Open platform cannot ship this tool given that it has its own license, which is not compatible with the EOP one. 
@@ -53,10 +62,11 @@ This command will download and wrap the binary and models as Maven modules, and 
 
 TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
 
-The TreeTagger installation depends on the fact that users want to use EOP via the Application Program Interface ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) or via the Command Line Interface ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true).
-Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality: ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) vs ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true).
+The TreeTagger installation depends on the fact that users want to use EOP via the Application Program Interface (![api][api_image]) or via the Command Line Interface (![cli][cli_image]).
+Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality: (![api][api_image]) vs (![cli][cli_image]).
 
-### Adding the TreeTagger maven dependency into your own project
+
+### via (![api][api_image]): Adding the TreeTagger maven dependency into your own project
 
 If you have decided to use EOP via ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) you have to add the following dependencies into the pom.xml file of your project:  
 ```
@@ -100,7 +110,7 @@ where **20131118.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-### Enable the TreeTagger maven dependency in the EOP project
+### via (![cli][cli_image]): Enable the TreeTagger maven dependency in the EOP project
 
 If you decided to use EOP via ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true) you have to uncomment TreeTagger dependencies (i.e. the dependency that has also been reported in the previous section) in the pom.xml file of the LAP module and rebuild the code:
 
