@@ -51,8 +51,10 @@ This command will download and wrap the binary and models as Maven modules, and 
 
 TreeTagger Installation will take sometime (about 1 minute). If it works successfully, it will output “BUILD SUCCESSFUL”. 
 
+The TreeTagger installation depends on the fact that users want to use EOP via the Application Program Interface ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) or via the Command Line Interface ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true).
+Above we saw some steps of the installation procedure that are in common between the two modalities whereas below different steps have to be done according to the selected modality.
 
-**Adding the TreeTagger maven dependency:**
+**Adding the TreeTagger maven dependency into your own project ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true)**
 
 If you have decided to use EOP via ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) you have to add the following dependencies into the pom.xml file of your project:  
 ```
@@ -97,6 +99,8 @@ where **20130228.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
+**Enable the TreeTagger maven dependency in the EOP project ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true)**
+
 If you decided to use EOP via ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true) you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
 
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies.
@@ -117,5 +121,5 @@ If you decided to use EOP via ![cli](../blob/gh-pages/wiki-images/step-by-step-t
 * Then, build the code as usual by using the maven command, i.e.
 
   ```
-  > mvn package
+  > mvn package assembly:assembly
   ```
