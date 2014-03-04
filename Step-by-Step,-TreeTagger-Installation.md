@@ -54,7 +54,7 @@ TreeTagger Installation will take sometime (about 1 minute). If it works success
 
 **Adding the TreeTagger maven dependency:**
 
-If you have decided to use EOP via ![api][api_image] you have to add the following dependencies into the pom.xml file of your project:  
+If you have decided to use EOP via ![api](../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true) you have to add the following dependencies into the pom.xml file of your project:  
 ```
 <!-- TreeTagger related dependencies -->
         <!-- You need to install TreeTagger -->
@@ -97,7 +97,7 @@ where **20130228.0** is the version of the artifact **treetagger-bin** that has 
 The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-If you decided to use EOP via ![cli][cli_image] you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
+If you decided to use EOP via ![cli](../blob/gh-pages/wiki-images/step-by-step-tutorial/cli_image.jpg?raw=true) you have to uncomment the above TreeTagger dependencies in the pom.xml file of the LAP module and rebuild the code:
 
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory **Excitement-Open-Platform-{_version_}/lap/** and uncomment the TreeTagger dependencies.
 
