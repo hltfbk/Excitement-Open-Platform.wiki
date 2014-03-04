@@ -7,7 +7,6 @@ These links are available anywhere in the document
 End
 --> 
 
-## We are checking the code reported in this page as well as rewriting the page content!
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for EOP German Linguistic processing pipelines, and also needed for some of English pre-processing: the examples reported in Appendix B require to have TreeTagger installed. Excitement Open platform cannot ship this tool given that it has its own license, which is not compatible with the EOP one. 
 
