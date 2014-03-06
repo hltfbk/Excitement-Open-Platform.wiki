@@ -45,6 +45,12 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 </tr>
 </table>
 
+### New Wikipedia resource
+
+The third version of the Wikipedia resource is based on the new [[Wikipedia lexical miner|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Wikipedia-lexical-miner]] tool.
+
+The resource can be found [[here|]].
+
 ###Redis-based Resources
 
 ####Distributional Similarity
