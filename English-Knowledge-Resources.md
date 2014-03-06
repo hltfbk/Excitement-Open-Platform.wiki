@@ -49,7 +49,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 
 The third version of the Wikipedia resource is based on the new [[Wikipedia lexical miner|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Wikipedia-lexical-miner]] tool.
 
-The resource can be found [[here|]].
+The resource can be found [[here|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3]].
 
 ###Redis-based Resources
 
