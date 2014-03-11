@@ -341,6 +341,22 @@ For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
 * The JVM parameter <tt>-Xmx</tt> must be set according to the number of threads to allow a heap that is large enough. '''If this is not set as required, your system may work very slow, and might crash.''' Usually, 4GB suffices for a single thread, plus 1GB for any additional thread.
 
 |-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>gap_hybrid_mode</tt>
+| true or false, indicating whether hybrid mode is active or not (default = false).
+* Hybrid mode is a mode in which on the fly transformations are not performed. Instead, the system uses only
+reliable transformations, but not always reaches a complete proof. The gap between the partial proof result and
+the hypothesis is also counted in the confidence calculation.
+* See also the next parameter: collapse-mode
+
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>collapse-mode</tt>
+| true or false, indicating whether all the text is treated as one parse-tree, which includes all its sentences as subtrees (default = false).
+* The common practice is to set the same value to gap_hybrid_mode and collapse-mode.
+
+
+|-
 | <tt>transformations</tt>
 | <tt>knowledge_resources</tt>
 | A comma-separated list of knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, GEO, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, ORIG_DIRT, REVERB, BINARY_LIN, FRAMENET, SYNTACTIC, REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP, REDIS_DIRT, REDIS_REVERB''
