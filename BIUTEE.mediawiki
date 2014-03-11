@@ -452,7 +452,14 @@ These knowledge resources are stored as MySQL tables, provided as compressed <tt
 
 ===REDIS knowledge resources===
 
-These resources are stored as REDIS databases.
+These resources are stored as REDIS databases. To use them:
+
+# Download the resources from <a href="http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/distsim-eng-redis.tar.gz">http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/distsim-eng-redis.tar.gz</a>
+# Extract that compressed file into some location in your file system. We will refer to this location as $REDISDATA
+# Define a new environment variable with the name REDISDATA, and set its value to the full path of $REDISDATA - the directory into which you have extracted the resources.
+
+By doing that, you can include the resources REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP, REDIS_DIRT, REDIS_REVERB in the "knowledge_resources" parameter, and REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP in the "multiword_resources" parameter. See above for more information about these parameters.
+
 
 ==Log File==
 The system uses the log4j platform for logging. A log4j properties file is automatically created under <tt>$BIUTEE/workdir/log4j.properties</tt> with recommended values. If a file under that name already exists, the system uses it instead of creating a new one. There is no need to change any of the definitions in the file, but you may do so if you wish to change logging behavior. You may be assisted by the [[log4j Manual|http://logging.apache.org/log4j/2.x/manual/index.html]].
