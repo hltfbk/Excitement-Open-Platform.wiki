@@ -343,7 +343,7 @@ For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
 |-
 | <tt>transformations</tt>
 | <tt>knowledge_resources</tt>
-| A comma-separated list of knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, GEO, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, ORIG_DIRT, REVERB, BINARY_LIN, FRAMENET, SYNTACTIC''
+| A comma-separated list of knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, GEO, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, ORIG_DIRT, REVERB, BINARY_LIN, FRAMENET, SYNTACTIC, REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP, REDIS_DIRT, REDIS_REVERB''
 <BR><BR>
 These are all values from the enum: <poem><tt>'''eu.excitementproject.eop.
 transformations.
@@ -353,7 +353,7 @@ KnowledgeResource'''</tt></poem>
 |-
 | <tt>transformations</tt>
 | <tt>multiword_resources</tt>
-| A comma-separated list of '''lexical''' knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN''.
+| A comma-separated list of '''lexical''' knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP''.
 * Values are from to the same enum with <tt>true</tt> in their last parameter, except for ''GEO'' (which must not be used here).
 * For these resources, the system shall handle multi-word expressions.
 
