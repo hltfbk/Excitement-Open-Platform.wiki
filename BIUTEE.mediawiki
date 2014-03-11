@@ -344,16 +344,14 @@ For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
 | <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
 | <tt>gap_hybrid_mode</tt>
 | true or false, indicating whether hybrid mode is active or not (default = false).
-* Hybrid mode is a mode in which on the fly transformations are not performed. Instead, the system uses only
-reliable transformations, but not always reaches a complete proof. The gap between the partial proof result and
-the hypothesis is also counted in the confidence calculation.
+* Hybrid mode is a mode in which on the fly transformations are not performed. Instead, the system uses only reliable transformations, but not always reaches a complete proof. The gap between the partial proof result and the hypothesis is also counted in the confidence calculation.
 * See also the next parameter: collapse-mode
 
 |-
 | <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
 | <tt>collapse-mode</tt>
 | true or false, indicating whether all the text is treated as one parse-tree, which includes all its sentences as subtrees (default = false).
-* The common practice is to set the same value to gap_hybrid_mode and collapse-mode.
+* The common practice is to set the same value to gap_hybrid_mode and collapse-mode (i.e., when gap_hybrid_mode is true, then collapse-mode should be true as well. When gap_hybrid_mode is false, then collapse-mode should be false as well).
 
 
 |-
