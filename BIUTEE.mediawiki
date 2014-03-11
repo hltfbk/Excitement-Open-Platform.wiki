@@ -374,7 +374,7 @@ If you wish to use the tool, perform these steps:
 
 Some knowledge resources are stored in Data-Bases. Older versions of the resources are provided as MySql databases, while their new versions are provided as REDIS databases.
 
-<b>Note:</b> The two versions are not identical. Rule appear in an old version of a database might not appear in the new version, and vice versa.
+<b>Note:</b> The two versions are <b>not</b> identical. Rule included in an old version of a database might not appear in the new version, and vice versa.
 Hence, experiments performed with different versions are not comparable.
 
 The user can choose each of these two alternatives, and configure the configuration file accordingly.
