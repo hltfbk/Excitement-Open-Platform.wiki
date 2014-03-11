@@ -38,7 +38,7 @@ You may use these external tutorials for defining environment variables [[in Win
 BIUTEE can be run via two interfaces:
 # <a name="interface_eop">EOP Interface</a>, accessing LAP and EDA. Currently this entire interface is provided via the class <tt>'''eu.excitementproject.eop.biutee.rteflow.systems.excitement.BiuteeMain'''</tt>.
 
-# <a name="interface_stand_alone">Legacy Interface</a>, accessing proprietary classes for preprocessing, training and testing.
+# <a name="interface_stand_alone">Stand-alone Interface</a>, accessing proprietary classes for preprocessing, training and testing.
 	
 BIUTEE can be run on these kinds of input:
 # <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the common kind of input, if you are not sure what to use - use this kind.
@@ -69,7 +69,7 @@ For further details regarding running EOP in general via command line, see [[Det
 
 |-
 ! scope="row" | 2
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_sum">Sum</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
 | Perform indexing
 | Refer to [[http://cs.biu.ac.il/~nlp/downloads/biutee]]
 | * To perform this step, please download BIUTEE's previous version and follow the required steps on the user guide (Section 1.7 and Section 3).
@@ -107,7 +107,7 @@ excitement.BiuteeMain'''
 
 |-
 ! scope="row" | 6
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_pairs">Pairs</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
 | Preprocess training data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -119,7 +119,7 @@ rtepairs.RTEPairsPreProcessor'''
 
 |-
 ! scope="row" | 7
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_pairs">Pairs</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
 | Train
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -131,7 +131,7 @@ RTEPairsETETrainer'''
 
 |-
 ! scope="row" | 8
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_sum">Sum</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
 | Preprocess training data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -143,7 +143,7 @@ preprocess.RTESumPreProcessor'''
 
 |-
 ! scope="row" | 9
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_sum">Sum</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
 | Train
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -177,7 +177,7 @@ excitement.BiuteeMain'''
 
 |-
 ! scope="row" | 12
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_pairs">Pairs</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
 | Preprocess testing data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -189,7 +189,7 @@ rtepairs.RTEPairsPreProcessor'''
 
 |-
 ! scope="row" | 13
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_pairs">Pairs</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
 | Test
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -201,7 +201,7 @@ RTEPairsETETester'''
 
 |-
 ! scope="row" | 14
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_sum">Sum</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
 | Preprocess testing data
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
@@ -213,7 +213,7 @@ preprocess.RTESumPreProcessor'''
 
 |-
 ! scope="row" | 15
-! scope="row" | <a href="#interface_stand_alone">Legacy</a> + <a href="#input_sum">Sum</a>
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
 | Test
 | <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
 -Dexec.mainClass=
