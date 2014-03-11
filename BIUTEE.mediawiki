@@ -371,9 +371,16 @@ If you wish to use the tool, perform these steps:
 
 
 ==DB-Based Knowledge Resources==
+
+Some knowledge resources are stored in Data-Bases. Older versions of the resources are provided as MySql databases, while their new versions are provided as REDIS databases.
+
+The user can choose each of these two alternatives, and configure the configuration file accordingly.
+
+===MySql knowledge resources===
+
 @TODO: The links for downloading the resources refer now to the old BIUTEE webpage. Refer to new Maven repository.
 
-Some knowledge resources are stored as MySQL tables, provided as compressed <tt>.sql</tt> files. In order to use them:
+These knowledge resources are stored as MySQL tables, provided as compressed <tt>.sql</tt> files. In order to use them:
 
 # Download the resources from the links in the table below. Each file represents one MySQL schema, and may contain several knowledge resources. Note that you don't need to download them all, you may download only the schema files containing the resources you wish to use.
 # Install the free SQL server [[MySQL|http://www.mysql.com]].
@@ -443,6 +450,9 @@ Some knowledge resources are stored as MySQL tables, provided as compressed <tt>
 
 |}
 
+===REDIS knowledge resources===
+
+These resources are stored as REDIS databases.
 
 ==Log File==
 The system uses the log4j platform for logging. A log4j properties file is automatically created under <tt>$BIUTEE/workdir/log4j.properties</tt> with recommended values. If a file under that name already exists, the system uses it instead of creating a new one. There is no need to change any of the definitions in the file, but you may do so if you wish to change logging behavior. You may be assisted by the [[log4j Manual|http://logging.apache.org/log4j/2.x/manual/index.html]].
