@@ -244,7 +244,7 @@ A key element in the BIUTEE environment is the configuration file, found at <tt>
 Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
 
 
-{| style="width: 75%" overflow:auto
+{| overflow-y:scroll
 |+
 ! Section
 ! Property
