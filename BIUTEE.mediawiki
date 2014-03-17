@@ -245,11 +245,10 @@ Most values in the configuration file can stay exactly as provided. We bring her
 
 
 {|
-|-
+|+
 ! Section
 ! Property
 ! Value
-
 |-
 | <tt>rte_pairs_preprocess</tt>
 | <tt>training_data</tt>
