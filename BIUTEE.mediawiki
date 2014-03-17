@@ -353,6 +353,17 @@ For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
 | true or false, indicating whether all the text is treated as one parse-tree, which includes all its sentences as subtrees (default = false).
 * The common practice is to set the same value to gap_hybrid_mode and collapse-mode (i.e., when gap_hybrid_mode is true, then collapse-mode should be true as well. When gap_hybrid_mode is false, then collapse-mode should be false as well).
 
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>classifier-optimization</tt>
+| An optional parameter. The value can be one of the following strings:
+"ignore_dataset_and_optimize_accuracy" or "ignore_dataset_and_optimize_f1".
+<br>
+This parameter controls whether the learning algorithm optimizes for accuracy or for F1.
+<br>
+If the parameter is not set then the optimization follows the nature of the dataset. For RTE-pairs datasets
+the default is to optimize for accuracy, while for RTE-sum the default is to optimize for F1.
+
 
 |-
 | <tt>transformations</tt>
