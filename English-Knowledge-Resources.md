@@ -61,7 +61,7 @@ Java interface: SimilarityStorageBasedLexicalResource
 
 Distributional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying Lin's method [Lin 1998] on the Reuters RCV1 and RCV2 corpora, without dependency-based features. Top 1000 similarities were selected for each element.
 
-About 28M rules.
+About 57M rules.
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-proximity.tar.gz]]
 
@@ -69,7 +69,7 @@ About 28M rules.
 
 Distributional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying Lin's method [Lin 1998] on the Reuters RCV1 and RCV2 corpora, with dependency-based features. Top 1000 similarities were selected for each element.
 
-About 20M rules.
+About 58M rules.
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-dependency.tar.gz]]
 
@@ -77,7 +77,7 @@ About 20M rules.
 
 Directional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying the balanced AP (bap) measure [Kotlerman et al. 2009, Kotlerman et al. 2010] on the Reuters RCV1 and RCV2 corpora, with dependency-based features. Top 1000 similarities were selected for each element.
 
-About 10M rules for left side, and about 15M rules for right side.
+About 53M rules for left side, and about 43M rules for right side.
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap.tar.gz]]
 
