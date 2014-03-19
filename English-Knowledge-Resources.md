@@ -52,7 +52,6 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 Distribution
 * Redis database files
 * License: MIT license
-* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english]]
 
 #####Lexical
 
@@ -64,6 +63,7 @@ Distributional similarity rules for English nouns, adjectives, adverbs, and verb
 
 About 28M rules.
 
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-proximity.tar.gz]]
 
 ######Lin dependency-based
 
@@ -71,17 +71,23 @@ Distributional similarity rules for English nouns, adjectives, adverbs, and verb
 
 About 20M rules.
 
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-dependency.tar.gz]]
+
 ######Directional similarities, Reuters
 
 Directional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying the balanced AP (bap) measure [Kotlerman et al. 2009, Kotlerman et al. 2010] on the Reuters RCV1 and RCV2 corpora, with dependency-based features. Top 1000 similarities were selected for each element.
 
 About 10M rules for left side, and about 15M rules for right side.
 
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap.tar.gz]]
+
 ###### Directional similarities, UkWAC
 
 Directional similarity rules for English nouns, adjectives, adverbs, and verbs (which appear at least 10 times in the corpus). The similarities were calculated by applying the balanced AP (bap) measure [Kotlerman et al. 2009, Kotlerman et al. 2010] on the English UKWac corpus, with dependency-based features. Top 1000 similarities were selected for each element.
 
 About 21M rules for left side, and about 33M rules for right side.
+
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/ukwac-bap.tar.gz]]
 
 ##### Syntactic
 
@@ -93,14 +99,17 @@ Distributional similarity rules for English dependency paths (which appear at le
 
 About 10M rules.
 
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt.tar.gz]]
+
 ######Distributional Similarity with Global Constraints (Reverb), Redis-based
 
 Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
 
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
 
 ####Wikipedia
 
 Distribution
 * Redis database file
 * License: MIT license
-* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wikipedia]]
+* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wikipedia.tar.gz]]
