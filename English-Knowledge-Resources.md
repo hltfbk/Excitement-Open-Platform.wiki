@@ -29,7 +29,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 </td>
 </tr>
 <tr>
-<td>Wikipedia Knowledge Resource</td><td><b>WIKIPEDIA</b></td><td>[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/2.4.1/wikikb-2.4.1.bz2]]</td><td>214 MB</td>
+<td>Wikipedia Knowledge Resource</td><td><b>WIKIPEDIA</b></td><td>[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3]]</td><td>214 MB</td>
 </tr>
 <tr>
 <td>Binary Lin, Dependency Reuters</td><td><b>BINARY_LIN<br>LIN_DEPENDENCY_REUTERS</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]]</td><td>2.4 GB</td>
@@ -44,12 +44,6 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 <td>ReVerb (Distributional Similarity with Global Constraints)</td><td><b>REVERB</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]]</td><td>161 MB</td>
 </tr>
 </table>
-
-### New Wikipedia resource
-
-The third version of the Wikipedia resource is based on the new [[Wikipedia lexical miner|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Wikipedia-lexical-miner]] tool.
-
-The resource can be found [[here|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3]].
 
 ###Redis-based Resources
 
@@ -103,3 +97,10 @@ About 10M rules.
 
 Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
 
+
+####Wikipedia
+
+Distribution
+* Redis database file
+* License: MIT license
+* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wikipedia]]
