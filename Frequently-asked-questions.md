@@ -1,6 +1,4 @@
-### [under development]
 
-### Contents
 * [How to add a new Linguistic Analysis Pipeline (LAP)](#How_to_add_a_new_Linguistic_Analysis_Pipeline)
 * [How to add a new Entailment Decision Algorithm (EDA)](#How_to_add_a_new_Entailment_Decision_Algorithm)
 * [How to add new algorithms to the existing ones](#How_to_add_new_algorithms_to_the_existing_ones)
