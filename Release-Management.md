@@ -122,24 +122,21 @@ What is the new development version for "common"? (eu.excitementproject:common) 
 
  Please note that, when you do a fetch that brings down new remote branches (like release could be), you do not automatically have local, editable copies of them. In other words you do not have a new release branch; what you have is only an origin/release pointer that you cannot modify. If you want your own release branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the release branch already exists:
 
-```
-> git branch -a
-```
+ ```
+ > git branch -a
+ ```
 
-If you can see the remotes/origin/release branch but not the local release one you have to base it off:
+ If you can see the remotes/origin/release branch but not the local release one you have to base it off:
 
-```
-> git checkout -b release origin/release
-```
+ ```
+ > git checkout -b release origin/release
+ ```
 
-then run the git command to see that the release branch now exists:
+ then run the following git command to see that such a branch has been created:
 
-```
-> git branch -a
-```
-
-you should see it and that you are really inside it.
-
+ ```
+ > git branch -a
+ ```
 
 7. Merge the version back into release but the tagged version instead of the tmp/v0.1 HEAD:
  ```
