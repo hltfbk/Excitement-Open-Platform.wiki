@@ -33,6 +33,11 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
     <artifactId>core</artifactId>
     <version>{version}</version>
   </dependency>
+    <dependency>
+    <groupId>eu.excitementproject</groupId>
+    <artifactId>lap</artifactId>
+    <version>{version}</version>
+  </dependency> 
 </dependencies>
 ```
 
