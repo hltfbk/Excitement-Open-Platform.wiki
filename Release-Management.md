@@ -313,7 +313,7 @@ Before creating a release documentation the new created pages or those that have
 
 * Clone the wiki pages that are in the EOP GitHub central repository and copy them into the repository that
 has been created before
-  * Get a clone of the Wiki of the EOP GitHub central repository
+  * Get a clone of the Wiki of the EOP GitHub central repository; move into the tmp directory (i.e. cd /tmp/) and run the following commands:
   ```
   > mkdir Wiki-Pages-Project
   > cd Wiki-Pages-Project
