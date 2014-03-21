@@ -149,7 +149,7 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 where:
 - **EditDistanceEDA_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
 - **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
-- **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
+- **testFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file (EditDistanceEDA_EN.xml_results.xml) containing the predictions has to be stored. 
 
 The annotations are saved in the EditDistanceEDA_EN.xml_results.txt file in the eop-resources-{_version_}/results/ directory and you can take a look at it by the following command:
@@ -231,7 +231,7 @@ java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPR
 where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
-- **textFile** is the data set of the text/hypothesis pairs that has to be annotated.
+- **testFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **output** is the directory where the result file 
 (MaxEntClassificationEDA_Base+OpenNLP_EN.xml_results.txt) containing the predictions has to be stored. 
 
