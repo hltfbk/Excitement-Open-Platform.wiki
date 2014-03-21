@@ -242,7 +242,9 @@ BIUTEE_Environment is stored in the artifactory under version 0.0.0, which Bar-I
 
 * Downloading the Environment from:
  
- http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
+ ```
+ http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/biutee_env/0.0.0
+ ```
 
 * Unzip the archive file into eop-resources-{version}:
 
