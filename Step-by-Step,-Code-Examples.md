@@ -15,7 +15,7 @@ Below we reported a Java code consisting of 4 code fragments (i.e. ex1_1(), ex1_
   ```
   File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
   ```
-4. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix B. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix B into the new one.
+4. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix C. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix C into the new one.
 5. Navigate to Ex1.java > Run As > Java Application to run the code.
 ```
 import java.io.File;
