@@ -351,6 +351,19 @@ has been created before
   > git push git@github.com:hltfbk/EOP-1.1.0.git gh-pages
   ``` 
 
+  Please note that, when you do a fetch that brings down new remote branches (like gh-pages could be), you do not automatically have local, editable copies of them. In other words you do not have a new  gh-pages branch; what you have is only an origin/gh-pages pointer that you cannot modify. If you want your own gh-pages branch that you can work with, you need base it off your remote branch. Before running the command listed above check if the gh-pages branch already exists:
+
+  ```
+  > git branch -a
+  ```
+
+  If you can see the remotes/origin/gh-pages branch but not the local gh-pages one you have to base it off:
+
+  ```
+  > git checkout -b gh-pages origin/gh-pages
+  ```
+
+
 * Browse all the cloned wiki pages and remove the label [reviewed] on top of them.
 * Remove the _development_ section from the menu on the right and add a new item containing a link to the EOP GitHub Central repository: 
   ```
