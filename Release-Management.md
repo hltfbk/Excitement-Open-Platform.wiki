@@ -193,9 +193,9 @@ However it should be noticed that the archive must contain internal/external lib
 To create a new resources file we start from the resources file of the previous release version. Let us to call the version of the previous release _previous-version_ in contrast to _version_ that is the new version to be produced.
 
 * Downloading it from the artifactory repository:  
-http:&zwnj;//hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/
-eop-resources/{_previous-version_}.tar/eop-resources-{previous-version}.tar.gz
-
+ ```
+http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/eop-resources-{previous-version}.tar.gz
+ ```
 
 * From the directory where the file has been downloaded, unzip it:
 
