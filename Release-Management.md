@@ -369,7 +369,7 @@ has been created before
   ```
   * [[EOP Central Repository | https://github.com/hltfbk/Excitement-Open-Platform]]
   ```
-* Add a link to the code of this release that is in the EOP GitHub central repository.
+* Add a direct link (in the Download wiki page) to the code of this release that is in the EOP GitHub central repository.
 * Update the html pages of the EOP web site that are in the site directory in the EOP code to include a link to the repository of the new release. 
 
 
