@@ -167,6 +167,7 @@ What is the new development version for "common"? (eu.excitementproject:common) 
   * Press the **Draft a new release** button
   * Choose the tag version (e.g. v1.1.0)
   * Set Release title (e.g. Release 1.1.0)
+  * Set the branch where the code is: **release**
   * Press the **Publish release** button
   
 
