@@ -45,8 +45,8 @@ BIUTEE can be run on these kinds of input:
 # <a name="input_sum">RTE Sum</a> - used in RTE 6-7. It is formatted as a folder, with topics, where each topic has documents and hypotheses. To train and test on this input, it must first be indexed (as described later in [[BIUTEE#running-steps | the steps table]]).
 
 In order to run BIUTEE, you can choose between two running options:
-# <a href="#quick_run">Quick Running Option</a> - a single script for the entire system's execution. Recommended for first-time users.
-# Full Running Option - a series of command line executions for running the system in a more fine-grained level.
+# <a href="#quick-running-option">Quick Running Option</a> - a single script for the entire system's execution. Recommended for first-time users.
+# <a href="#full-running-option">Full Running Option</a> - a series of command line executions for running the system in a more fine-grained level.
 
 === Quick Running Option ===
 In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>. Running with <tt>-h</tt> reveals the modes and options:
