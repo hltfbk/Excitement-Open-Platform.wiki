@@ -56,7 +56,6 @@ In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biu
                    test
                    lap_test,test
  
- 
  -i <filename>     raw input file (rte pairs format)
  -s <filename>     serialized input file (saves/loads the preprocessed pairs after LAP)
  -m <dir>          models directory
