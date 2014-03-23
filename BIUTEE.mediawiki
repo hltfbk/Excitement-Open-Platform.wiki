@@ -47,6 +47,7 @@ BIUTEE can be run on these kinds of input:
 === Quick Run ===
 In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biutee.sh</tt>. Running with <tt>-h</tt> reveals the modes and options:
 
+ 
  run_biutee.sh [OPTIONS] MODE
  
  Available modes:  lap_train
