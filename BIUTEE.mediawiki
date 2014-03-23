@@ -44,8 +44,12 @@ BIUTEE can be run on these kinds of input:
 # <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the common kind of input, if you are not sure what to use - use this kind.
 # <a name="input_sum">RTE Sum</a> - used in RTE 6-7. It is formatted as a folder, with topics, where each topic has documents and hypotheses. To train and test on this input, it must first be indexed (as described later in [[BIUTEE#running-steps | the steps table]]).
 
-=== Quick Run ===
-In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biutee.sh</tt>. Running with <tt>-h</tt> reveals the modes and options:
+In order to run BIUTEE, you can choose between two running options:
+# <a href="#quick_run">Quick Running Option</a> - a single script for the entire system's execution. Recommended for first-time users.
+# Full Running Option - a series of command line executions for running the system in a more fine-grained level.
+
+=== Quick Running Option ===
+In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>. Running with <tt>-h</tt> reveals the modes and options:
 
  
  run_biutee.sh [OPTIONS] MODE
@@ -67,7 +71,7 @@ In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biu
 
 The different modes are thoroughly explained in the following section. For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
 
-=== Break-Down of Running Steps ===
+=== Full Running Option ===
 The following table describes how to run BIUTEE via command line, in different scenarios. '''The steps are presented in the order in which they should be run.'''
 
 Note that you must follow '''only one specific scenario'''. For example, if you wish to run via the EOP interface and use RTE Pairs input, follow only the '''EOP+Pairs''' rows (and the '''ALL''' rows, which apply to all scenarios). According to this, you should be running steps: '''1, 3, 4, 5, 10, 11'''.
