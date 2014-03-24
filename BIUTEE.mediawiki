@@ -508,7 +508,7 @@ These knowledge resources are stored as MySQL tables, provided as compressed <tt
 
 These resources are stored as REDIS databases. To use them:
 
-# Download the resources from <a href="http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/distsim-eng-redis.tar.gz">http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/distsim-eng-redis.tar.gz</a>
+# Download the resources from <a href="http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/">http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/</a>
 # Extract that compressed file into some location in your file system. We will refer to this location as $REDISDATA
 # Define a new environment variable with the name REDISDATA, and set its value to the full path of $REDISDATA - the directory into which you have extracted the resources.
 
