@@ -2,7 +2,8 @@ Linguistic Analysis Pipeline (LAP) is essentially a series of annotation modules
 
 | Pipeline               | LG | INSTL |       EDA      | DESC | 
 |----------------------| :------: | :--------: | :---------: | :---------: |
-| OpenNLP | ENG,ITA,GER | NO | BIUTEE,EDITS,TIE | https://opennlp.apache.org/ |
-| TextPro | ITA | YES | EDITS | http://textpro.fbk.eu/ |
+| OpenNLP | ENG,ITA,GER | NO | BIUTEE,EDITS,TIE | <a href="https://opennlp.apache.org/" target="_blank">link</a> |
+| TextPro | ITA | YES | EDITS | <a href="http://textpro.fbk.eu/" target="_blank">link</a> |
+| TreeTagger | ENG,ITA,GER | YES | EDITS,TIE |  <a href="http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/" target="_blank">link</a> |
 
 \* We use an asterisk to highlight those pipelines that are available for a specific EDA only. Other EDAs cannot use it. It could be due to the fact that the pipeline does not implement the expected interface yet.
