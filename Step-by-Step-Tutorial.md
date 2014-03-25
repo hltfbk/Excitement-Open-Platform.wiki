@@ -808,11 +808,11 @@ where:
 
 ## 7. <a name="Evaluating the results"></a>Evaluating the results
 
-The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides an its implementation of such a scorer. 
+The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides a scorer for producing those measures.
 
 #### Application Program Interface (![api][api_image])
 
-EDAScorer is the class implementing the scorer for evaluating annotation results The annotated data set needs to be in a particular format to be evaluated by EDAScorer. Here is an example of such a file:
+EDAScorer is the class implementing the scorer for evaluating annotation results. The annotated data set needs to be in a particular format to be evaluated by EDAScorer. Here is an example of such a file:
 
 ```
 747     NONENTAILMENT   NonEntailment   0.2258241758241779
@@ -839,7 +839,7 @@ The first thing to do when one wants to use EDAScorer is to add an additional EO
 
 where version is the EOP release (e.g. 1.1.0).
 
-Then you would need to import this classes into your java code too:
+Then you would need to import these classes into your java code too:
 
 ```
 import org.apache.uima.cas.FSIterator;
