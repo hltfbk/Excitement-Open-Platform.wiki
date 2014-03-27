@@ -115,13 +115,15 @@ Rules for English predicates, based on the [[FrameNet database|https://framenet.
 
 ####Wikipedia
 
-Distribution
+Distribution:
 * Redis database file
 * License: MIT license
 * Java interface: eu.excitementproject.eop.lexicalminer.redis.RedisBasedWikipediaLexicalResource
 * [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wikipedia.tar.gz]]
 
 ####Geo (Geographical Knowledge Resource)
+
+Distribution:
 * Redis database file
 * License: MIT license
 * Java interface: eu.excitementproject.eop.core.component.lexicalknowledge.geo.RedisBasedGeoLexicalResource
