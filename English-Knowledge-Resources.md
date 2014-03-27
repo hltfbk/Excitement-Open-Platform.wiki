@@ -101,7 +101,7 @@ About 10M rules.
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt.tar.gz]]
 
-######Distributional Similarity with Global Constraints (Reverb), Redis-based
+######Distributional Similarity based on Reverb dataset, Redis-based
 
 Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
 
