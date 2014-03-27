@@ -103,13 +103,13 @@ About 10M rules.
 
 ######Distributional Similarity based on Reverb dataset, Redis-based
 
-Distributional similarity rules for English predicates, based on Reverb extractions [Fader et al. 2011].
+Distributional similarity rules for English predicates, based on Reverb extractions [[Fader et al. 2011|http://aclweb.org/anthology//D/D11/D11-1142.pdf]].
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
 
 ######Framenet, Redis-based
 
-Rules for English predicates, based on the [[FrameNet database|https://framenet.icsi.berkeley.edu/fndrupal/]], extracted by the method of Ben Aharon et al. [ACL 2010|http://u.cs.biu.ac.il/~dagan/publications/Ben%20Aharon-etal_ACL10.pdf].
+Rules for English predicates, based on the [[FrameNet database|https://framenet.icsi.berkeley.edu/fndrupal/]], extracted by the method of [[Ben Aharon et al. 2010|http://u.cs.biu.ac.il/~dagan/publications/Ben%20Aharon-etal_ACL10.pdf]].
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/framenet.tar.gz]]
 
