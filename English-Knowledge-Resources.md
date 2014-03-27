@@ -103,9 +103,15 @@ About 10M rules.
 
 ######Distributional Similarity based on Reverb dataset, Redis-based
 
-Distributional similarity rules for English predicates. The similarities were calculated by applying Berant's global optimization [Berant et al. 2013] on Reverb extractions [Fader et al. 2011].
+Distributional similarity rules for English predicates, based on Reverb extractions [Fader et al. 2011].
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
+
+######Distributional Similarity based on Reverb dataset, Redis-based
+
+Rules for English predicates, based on FrameNet dictionary, extracted by the method of Ben Aharon et al. [ACL 2010|http://u.cs.biu.ac.il/~dagan/publications/Ben%20Aharon-etal_ACL10.pdf].
+
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/framenet.tar.gz]]
 
 ####Wikipedia
 
