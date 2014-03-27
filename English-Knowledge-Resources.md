@@ -107,9 +107,9 @@ Distributional similarity rules for English predicates, based on Reverb extracti
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
 
-######Distributional Similarity based on Reverb dataset, Redis-based
+######Framenet, Redis-based
 
-Rules for English predicates, based on FrameNet dictionary, extracted by the method of Ben Aharon et al. [ACL 2010|http://u.cs.biu.ac.il/~dagan/publications/Ben%20Aharon-etal_ACL10.pdf].
+Rules for English predicates, based on the [[FrameNet database|https://framenet.icsi.berkeley.edu/fndrupal/]], extracted by the method of Ben Aharon et al. [ACL 2010|http://u.cs.biu.ac.il/~dagan/publications/Ben%20Aharon-etal_ACL10.pdf].
 
 [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/framenet.tar.gz]]
 
