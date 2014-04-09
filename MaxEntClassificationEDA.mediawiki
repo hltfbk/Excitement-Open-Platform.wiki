@@ -157,7 +157,7 @@ EnglishWordNet-dict/</tt>.
 |-
 | <tt>VerbOceanLexicalResource</tt>
 | <tt>verbOceanFilePath</tt>
-| The path to the location of WordNet. The default value is <tt>/VerbOcean/
+| The path to the location of VerbOcean. The default value is <tt>/VerbOcean/
 verbocean.unrefined.2004-05-20.txt</tt>.
 | The path needs to be <b>updated</b>.
 
