@@ -40,7 +40,7 @@ DerivBaseResource has two configurable values, indicating if confidence scores f
  Section | Property | Value | Requirement
 ---|---|---|---
  `DerivBaseResource` | `useScores`| Boolean value. Specifies if rule confidence scores should be used (true) or not (false). | N/A
- `DerivBaseResource`| `derivationSteps`| Integer value between 1 and 10. Specifies how many derivation steps are accepted to derive lemma l2 from lemma l1, and to still count this lemma pair as "entailment". Thus, this value influences how many lemma pairs of the DErivBase resource are considered in the EXCITEMENT platform.| Is only effective if `useScores` is set to true.
+ `DerivBaseResource`| `derivationSteps`| Integer value between 1 and 20. Specifies how many derivation steps are accepted to derive lemma l2 from lemma l1, and to still count this lemma pair as "entailment". Thus, this value influences how many lemma pairs of the DErivBase resource are considered in the EXCITEMENT platform.| Is only effective if `useScores` is set to true.
 
 
 
