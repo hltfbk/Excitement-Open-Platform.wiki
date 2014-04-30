@@ -9,10 +9,6 @@ A demonstration of the tool, with an executable jar, can be downloaded from the 
 
 For details on distributional similarity methods and a guide to the tool and its options see the [[user guide|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide]]. The rest of this paper, describes the steps for generating the basic and common models for the EOP - Lin (proximity and dependency), balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
 
-Note: 
-
-The process makes use of a sort option which in not available in Windows. In addition, the current official distribution of Redis does not support Windows (Microsoft develops and maintains a Win32-64 experimental version of&nbsp;Redis), so it is assumed the the process will be applied on a Unix\Linux platform. In case, you problem with this, please let me know.
-
 ##Building distributional similarity model files
 
 
