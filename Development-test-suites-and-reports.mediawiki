@@ -9,7 +9,7 @@ ____
 |-
 |'''English''' (DFKI)
 |
-
+|
 {| class="wikitable collapsible collapsed"
 ! Experiment:
 |* configuration details:
@@ -18,33 +18,14 @@ ____
 |* results
 |* link
 |}
-
+|
 {| class="wikitable collapsible collapsed"
 ! Experiment:
 |}
-
+|
+|}
 |**German** (DFKI)
 |
-
-1. 
-* configuration details:
- * LAP
- * resources
-* results
-* link
-
-2.
-
-**Italian** (DFKI)
-
-1. 
-* configuration details:
- * LAP
- * resources
-* results
-* link
-
-2.
 |}
 
 ### Industrial data
