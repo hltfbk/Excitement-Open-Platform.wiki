@@ -2,21 +2,153 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ***
 
-## TIE
+## TIE (owner: HIE/DFKI)
 
 ### RTE data
 
-**English**
+**English** (DFKI)
+1. 
 * configuration details:
  * LAP
  * resources
 * results
 * link
+2.
 
-**German**
+**German** (DFKI)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
 
-**Italian**
+**Italian** (DFKI)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+### Industrial data
+**NICE (English)** (BIU)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**OMQ (German)** (DFKI-Kathrin)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**ALMA (Italian)** (FBK)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
 
 
+## EditDistanceEDA (owner: FBK)
+### RTE data
+
+**English** (FBK)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**German** (FBK)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**Italian** (FBK)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+### Industrial data
+**NICE (English)** (BIU)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**OMQ (German)** (DFKI-Kathrin)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**ALMA (Italian)** (FBK)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+
+## BIUTEE (owner BIU)
+### RTE data
+
+**English** (BIU)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**German** (?)
+
+**Italian** (?)
+
+### Industrial data
+**NICE (English)** (BIU)
+1. 
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
+2.
+
+**OMQ (German)** (?)
+
+**ALMA (Italian)** (?)
 
 
