@@ -7,14 +7,12 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 ### RTE data
 
 **English** (DFKI)
-
 1. 
- * configuration details:
-  * LAP
-  * resources
- * results
- * link
-
+* configuration details:
+ * LAP
+ * resources
+* results
+* link
 2.
 
 **German** (DFKI)
