@@ -4,20 +4,27 @@ ____
 
 == TIE ==
 '''Owner: HIE/DFKI'''
+{| class="wikitable collapsible collapsed"
+! ==== RTE data ====
+|-
+|'''English''' (DFKI)
+|
 
-==== RTE data ====
+{| class="wikitable collapsible collapsed"
+! Experiment:
+|* configuration details:
+|** LAP
+|** resources
+|* results
+|* link
+|}
 
-'''English''' (DFKI)
+{| class="wikitable collapsible collapsed"
+! Experiment:
+|}
 
-# Experiment:
-#* configuration details:
-#** LAP
-#** resources
-#* results
-#* link
-# Experiment:
-
-**German** (DFKI)
+|**German** (DFKI)
+|
 
 1. 
 * configuration details:
@@ -38,6 +45,7 @@ ____
 * link
 
 2.
+|}
 
 ### Industrial data
 **NICE (English)** (BIU)
