@@ -10,12 +10,11 @@ ____
 '''English''' (DFKI)
 
 # 
-  * configuration details:
-  ** LAP
-  ** resources
-  * results
-  * link
-
+* configuration details:
+** LAP
+** resources
+* results
+* link
 # 
 
 **German** (DFKI)
