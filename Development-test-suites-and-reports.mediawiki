@@ -8,21 +8,20 @@ ____
 ! ==== RTE data ====
 |-
 |'''English''' (DFKI)
-|-
-|-
+
 {| class="wikitable collapsible collapsed"
 ! Experiment:
-|* configuration details:
-|** LAP
-|** resources
-|* results
-|* link
+| * configuration details:
+| ** LAP
+| ** resources
+| * results
+| * link
 |}
-|-
+
 {| class="wikitable collapsible collapsed"
 ! Experiment:
 |}
-|-
+
 |}
 |**German** (DFKI)
 |-
