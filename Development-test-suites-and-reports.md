@@ -8,8 +8,8 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 **English**
 * configuration details:
-* * LAP
-* * resources
+ * LAP
+ * resources
 * results
 * link
 
