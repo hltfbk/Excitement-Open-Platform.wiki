@@ -37,7 +37,7 @@ Experiment 2: '''MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE'''
 :** LAP
 :** resources
 :* results
-:* repository with configuration file, model and results: {{ here | url=http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz }}
+:* repository with configuration file, model and results: [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz here]
 
 Experiment 2:
 
