@@ -9,11 +9,11 @@ ____
 ==== English (DFKI) ====
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
