@@ -19,9 +19,9 @@ Users that would like to share their results with the other EOP members can eith
 | | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | EN |      | 0.62875 | [link](#T1)  |
-| | RTE-3 | EN |      | 0.63125 | [link](#T2)  |
-| | RTE-3 | EN |      | 0.63125 | [link](#T3)  |
+| | RTE-3 | DE |      | 0.62875 | [link](#T1)  |
+| | RTE-3 | DE |      | 0.63125 | [link](#T2)  |
+| | RTE-3 | DE |      | 0.63125 | [link](#T3)  |
 | | RTE-3 | EN |      | 0.64000 | [link](#T4)  |
 | | RTE-3 | EN |      | 0.65250 | [link](#T5)  |
 | | RTE-3 | EN |      | 0.64625 | [link](#T6)  |
