@@ -19,7 +19,7 @@ Experiment 2: '''MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN'''
 :* configuration details:
 :** LAP: MaltParserEN
 :** resources: WordNet(WN) + ... (TP) + ... (TPPos) + ... (TS)
-:* results: 65.25 (accuracy)
+:* results: 0.6525 (accuracy)
 :* link ...
 
 
@@ -34,9 +34,9 @@ Experiment 1: '''baseline'''
 
 Experiment 2: '''MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE'''
 :* configuration details:
-:** LAP
+:** LAP: MaltParserDE
 :** resources
-:* results
+:* results: 0.62875 (accuracy)
 :* repository with configuration file, model and results: [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz here]
 
 Experiment 2:
