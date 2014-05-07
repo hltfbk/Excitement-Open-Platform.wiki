@@ -26,9 +26,9 @@ Users that would like to share their results with the other EOP members can eith
 | | RTE-3 | EN |      | 0.65250 | [link](#T5)  |
 | | RTE-3 | EN |      | 0.64625 | [link](#T6)  |
 
-WN: WordNet
-CV: CatVar
-WP: Wikipedia
+WN: WordNet  
+CV: CatVar  
+WP: Wikipedia  
 
 ***
 
