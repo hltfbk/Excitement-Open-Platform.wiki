@@ -47,6 +47,8 @@ Lexical Resources: none
 <p></p>
 **EXPERIMENT:** <a name="E1"></a>E1
 
+Configuration ID: EditDistanceEDA_DE
+
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: none  
@@ -60,6 +62,8 @@ Contact Information: zanoli [at] fbk.eu
 
 <p></p>
 **EXPERIMENT:** <a name="E2"></a>E2
+
+Configuration ID: EditDistanceEDA_DE_WordNet
 
 Data Set: RTE-3  
 Language: DE  
@@ -75,6 +79,8 @@ Contact Information: zanoli [at] fbk.eu
 <p></p>
 **EXPERIMENT:** <a name="E3"></a>E3
 
+Configuration ID: EditDistanceEDA_EN
+
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: none  
@@ -88,6 +94,8 @@ Contact Information: zanoli [at] fbk.eu
 
 <p></p>
 **EXPERIMENT:** <a name="E4"></a>E4
+
+Configuration ID: EditDistanceEDA_EN_WordNet
 
 Data Set: RTE-3  
 Language: EN  
@@ -103,6 +111,8 @@ Contact Information: zanoli [at] fbk.eu
 <p></p>
 **EXPERIMENT:** <a name="E5"></a>E5
 
+Configuration ID: EditDistanceEDA_IT
+
 Data Set: RTE-3  
 Language: IT   
 Lexical Resources: none  
@@ -116,6 +126,8 @@ Contact Information: zanoli [at] fbk.eu
 
 <p></p>
 **EXPERIMENT:** <a name="E6"></a>E6
+
+Configuration ID: EditDistanceEDA_IT_WordNet
 
 Data Set: RTE-3  
 Language: IT    
@@ -142,8 +154,8 @@ Lexical Resources: --------------
 Results(Accuracy): 0.62875   
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 
@@ -158,8 +170,8 @@ Lexical Resources: -----------
 Results(Accuracy): 0.63125  
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 
@@ -174,8 +186,8 @@ Lexical Resources: none
 Results(Accuracy): 0.63125  
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 
@@ -190,8 +202,8 @@ Lexical Resources: -------------
 Results(Accuracy): 0.64000   
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 
@@ -206,8 +218,8 @@ Lexical Resources: ------------
 Results(Accuracy): 0.6525  
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/IT/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 
@@ -222,8 +234,8 @@ Lexical Resources: ---------------
 Results(Accuracy): 0.64625   
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/TIE/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
 
-Author name: Günter Neumann
-Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
 ***
