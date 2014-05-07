@@ -7,17 +7,17 @@ Users that would like to share their results with the other EOP members can eith
 | EDA | Data | Language | Lexical<br>Resources| Results <br> (F1) | Experiments |
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 | | | | | | |
-| [BIUTEE](#BIUTEE) | RTE-3 | EN | none |       | [BIUTEE](#1) |
+| [BIUTEE](#BIUTEE) | RTE-3 | EN | none |       | [B_1](#1) |
 | | | | | | |
-| [EDITS](#EDITS)   | RTE-3 | DE | none |       | [EDITS](#1)  |
-|                    | RTE-3 | DE | none |       | [EDITS](#2)  |
-|                    | RTE-3 | EN | none |       | [EDITS](#3)  |
-|                    | RTE-3 | EN | none |       | [EDITS](#4)  |
-|                    | RTE-3 | IT | none |       | [EDITS](#5)  |
-|                    | RTE-3 | IT | none |       | [EDITS](#6)  |
+| [EDITS](#EDITS)   | RTE-3 | DE | none |       | [E_1](#1)  |
+|                    | RTE-3 | DE | none |       | [E_2](#2)  |
+|                    | RTE-3 | EN | none |       | [E_3](#3)  |
+|                    | RTE-3 | EN | none |       | [E_4](#4)  |
+|                    | RTE-3 | IT | none |       | [E_5](#5)  |
+|                    | RTE-3 | IT | none |       | [E_6](#6)  |
 | | | | | | |
-| [TIE](#TIE)       | RTE-3 | EN | none |       | [TIE](#1)    |
-|                    | RTE-3 | EN | none |       | [TIE](#2)    |
+| [TIE](#TIE)       | RTE-3 | EN | none |       | [T_1](#1)    |
+|                    | RTE-3 | EN | none |       | [T_2](#2)    |
 
 ***
 
