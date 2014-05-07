@@ -8,7 +8,7 @@ Users that would like to share their results with the other EOP members can eith
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 | | | | | | |
 | [BIUTEE](#BIUTEE) | | | | | |
-| | RTE-3 | EN | none |       | [link](#B_1) |
+| | RTE-3 | EN | WordNet, CatVar |       | [link](#B_1) |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
 | | RTE-3 | DE | none |       | [link](#E_1)  |
@@ -33,14 +33,22 @@ Users that would like to share their results with the other EOP members can eith
 <p></p>
 **EXPERIMENT:** <a name="B1"></a>B1
 
-Author name: Omer Levy	```
-Affiliation: Bar-Ilan University 
-Contact:   
+Configuration ID: biutee_wordnet_catvar
 
-Data set: English RTE-3  
-Lexical Resources: none 
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: WordNet, CatVar  
+Results(Accuracy): ----
+
+Author name: Omer Levy
+Affiliation: Bar-Ilan University 
+Contact:  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/DE/RTE-3/biutee_wordnet_catvar.tgz)
+
 
 ***
+
 
 ### <a name="EDITS"></a>EditDistance EDA
  
