@@ -2,7 +2,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ____
 
-== TIE == '''Owner: HIE/DFKI'''
+=== TIE === '''Owner: HIE/DFKI'''
 
 ==== RTE data ====
 
@@ -18,124 +18,173 @@ Experiment 1:
 Experiment 2:
 
 '''German''' (DFKI)
-{{Collapse bottom}}
 
-### Industrial data
-**NICE (English)** (BIU)
-1. 
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**OMQ (German)** (DFKI-Kathrin)
-1. 
+Experiment 2:
+
+'''Italian''' (DFKI)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**ALMA (Italian)** (FBK)
-1. 
+Experiment 2:
+
+
+==== Industrial data ====
+
+'''NICE (English)''' (BIU)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
+Experiment 2:
 
-## EditDistanceEDA (owner: FBK)
-### RTE data
+'''OMQ (German)''' (DFKI)
 
-**English** (FBK)
-1. 
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**German** (FBK)
-1. 
+Experiment 2:
+
+
+'''ALMA (Italian)''' (FBK)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**Italian** (FBK)
-1. 
+Experiment 2:
+
+
+=== EditDistanceEDA === '''Owner: FBK'''
+
+==== RTE data ====
+
+'''English''' (FBK)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-### Industrial data
-**NICE (English)** (BIU)
-1. 
+Experiment 2:
+
+'''German''' (FBK)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**OMQ (German)** (DFKI-Kathrin)
-1. 
+Experiment 2:
+
+'''Italian''' (FBK)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**ALMA (Italian)** (FBK)
-1. 
+Experiment 2:
+
+
+==== Industrial data ====
+
+'''NICE (English)''' (BIU)
+
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
+Experiment 2:
 
-## BIUTEE (owner BIU)
-### RTE data
+'''OMQ (German)''' (DFKI)
 
-**English** (BIU)
-1. 
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**German** (?)
+Experiment 2:
 
-**Italian** (?)
+'''ALMA (Italian)''' (FBK)
 
-### Industrial data
-**NICE (English)** (BIU)
-1. 
+Experiment 1:
 * configuration details:
- * LAP
- * resources
+** LAP
+** resources
 * results
 * link
-2.
 
-**OMQ (German)** (?)
-
-**ALMA (Italian)** (?)
+Experiment 2:
 
 
+=== BIUTEE === '''Owner BIU'''
+
+
+==== RTE data ====
+
+'''English''' (BIU)
+
+Experiment 1:
+* configuration details:
+** LAP
+** resources
+* results
+* link
+
+Experiment 2:
+
+'''German''' (?)
+
+'''Italian''' (?)
+
+
+==== Industrial data ====
+
+'''NICE (English)''' (BIU)
+
+Experiment 1:
+* configuration details:
+** LAP
+** resources
+* results
+* link
+
+Experiment 2:
+
+'''OMQ (German)''' (?)
+
+'''ALMA (Italian)''' (?)
