@@ -33,7 +33,7 @@
 * [[Continuous Integration | Continuous Integration]]
 * [[Code Structure | Code Structure]]
 * [[Code Style | code style]]
-* [[Development test suites and reports]]
+* [[Development test suites and reports | Test suites and reports]]
 * [[Documentation Style | documentation style]]
 * [[Contribution Guide | Contribution Guide]]
 * [[Specifications/Deliverables | Specifications]]
