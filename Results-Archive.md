@@ -5,7 +5,6 @@ Users that would like to share their results with the other EOP members can eith
 #### Experiments:
 
 | EDA | Data | Language | Lexical<br>Resources| Result(F1) | Experiments |
-
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 |     |      |           |                      |             |             |
 
