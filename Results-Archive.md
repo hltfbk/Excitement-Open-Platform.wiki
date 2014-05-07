@@ -7,7 +7,7 @@ Users that would like to share their results with the other EOP members can eith
 | EDA | Data | Language | Lexical<br>Resources| Result(F1) | Experiments |
 | --- | :--: | :-------: | :------------------: | :---------: | --- |
 |                     |                 |                   |                           |                |
-|[EDITS](#EDITS)| English RTE-3  | none              | 0.615                     | [EXP_1](#1)    |
+| [EDITS](#EDITS) | RTE-3 | ENG | none | 0.615 | [EXP_1](#1) |
 |                     |                 |                   |                           |                |
 | [TIE](#TIE)         | English RTE-3   | none              | 0.615                     | [EXP_2](#2)    |
 |                     |                 |                   |                           |                |
