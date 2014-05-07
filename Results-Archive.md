@@ -19,16 +19,21 @@ Users that would like to share their results with the other EOP members can eith
 | | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | DE |      | 0.62875 | [link](#T1)  |
-| | RTE-3 | DE |      | 0.63125 | [link](#T2)  |
-| | RTE-3 | DE |      | 0.63125 | [link](#T3)  |
-| | RTE-3 | EN |      | 0.64000 | [link](#T4)  |
-| | RTE-3 | EN |      | 0.65250 | [link](#T5)  |
-| | RTE-3 | EN |      | 0.64625 | [link](#T6)  |
+| | RTE-3 | DE |  __Günter__ | 0.62875 | [link](#T1)  |
+| | RTE-3 | DE |  __Günter__ | 0.63125 | [link](#T2)  |
+| | RTE-3 | DE |  __Günter__ | 0.63125 | [link](#T3)  |
+| | RTE-3 | EN | __Günter__  | 0.64000 | [link](#T4)  |
+| | RTE-3 | EN |  __Günter__ | 0.65250 | [link](#T5)  |
+| | RTE-3 | EN |  __Günter__ | 0.64625 | [link](#T6)  |
 
 CV: CatVar  
 WN: WordNet  
-WP: Wikipedia  
+WP: Wikipedia
+DS: __Günter__
+DBPos: __Günter__
+TP:  __Günter__
+TPPos:  __Günter__
+TS:
 
 ***
 
@@ -170,7 +175,7 @@ Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
 
 Data Set: RTE-3  
 Language: DE  
-Lexical Resources: --------------  
+Lexical Resources:   __Günter__
 Results(Accuracy): 0.62875   
 
 Author name: Günter Neumann  
@@ -187,7 +192,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
 
 Data Set: RTE-3  
 Language: DE  
-Lexical Resources: -----------   
+Lexical Resources:  __Günter__
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -204,7 +209,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
 
 Data Set: RTE-3  
 Language: DE   
-Lexical Resources: none  
+Lexical Resources:  __Günter__
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -221,7 +226,7 @@ Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
 
 Data Set: RTE-3  
 Language: EN  
-Lexical Resources: -------------   
+Lexical Resources:   __Günter__
 Results(Accuracy): 0.64000   
 
 Author name: Günter Neumann  
@@ -238,7 +243,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
 
 Data Set: RTE-3  
 Language: EN    
-Lexical Resources: ------------  
+Lexical Resources:  __Günter__
 Results(Accuracy): 0.65250  
 
 Author name: Günter Neumann  
@@ -255,7 +260,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
 
 Data Set: RTE-3  
 Language: EN     
-Lexical Resources: ---------------  
+Lexical Resources:   __Günter__
 Results(Accuracy): 0.64625   
 
 Author name: Günter Neumann  
