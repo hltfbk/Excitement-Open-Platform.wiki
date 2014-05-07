@@ -4,18 +4,18 @@ ____
 
 == TIE ==
 '''Owner: HIE/DFKI'''
-{{Collapse top}}
- ==== RTE data ====
+
+==== RTE data ====
 
 '''English''' (DFKI)
- Experiment:
- * configuration details:
- ** LAP
- ** resources
- * results
- * link
+Experiment 1:
+* configuration details:
+** LAP
+** resources
+* results
+* link
 
-Experiment:
+Experiment 2:
 
 '''German''' (DFKI)
 {{Collapse bottom}}
