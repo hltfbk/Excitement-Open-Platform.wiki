@@ -8,14 +8,20 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ==== English (DFKI) ====
 
-Experiment 1:
+Experiment 1: '''baseline'''
 :* configuration details:
 :** LAP
-:** resources
+:** resources: none
 :* results
 :* link
 
-Experiment 2:
+Experiment 2: '''MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN'''
+:* configuration details:
+:** LAP: MaltParserEN
+:** resources: WordNet(WN) + ... (TP) + ... (TPPos) + ... (TS)
+:* results: 65.25 (accuracy)
+:* link ...
+
 
 ==== German (DFKI) ====
 
