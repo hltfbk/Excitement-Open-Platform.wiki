@@ -8,36 +8,34 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ==== English (DFKI) ====
 
-{{Collapse top}}
 Experiment 1:
 :* configuration details:
 :** LAP
 :** resources
 :* results
 :* link
-{{Collapse bottom}}
 
 Experiment 2:
 
 '''German''' (DFKI)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''Italian''' (DFKI)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -47,22 +45,22 @@ Experiment 2:
 '''NICE (English)''' (BIU)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''OMQ (German)''' (DFKI)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -70,11 +68,11 @@ Experiment 2:
 '''ALMA (Italian)''' (FBK)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -87,33 +85,33 @@ Experiment 2:
 '''English''' (FBK)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''German''' (FBK)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''Italian''' (FBK)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -123,33 +121,33 @@ Experiment 2:
 '''NICE (English)''' (BIU)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''OMQ (German)''' (DFKI)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
 '''ALMA (Italian)''' (FBK)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -162,11 +160,11 @@ Experiment 2:
 '''English''' (BIU)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
@@ -180,11 +178,11 @@ Experiment 2:
 '''NICE (English)''' (BIU)
 
 Experiment 1:
-* configuration details:
-** LAP
-** resources
-* results
-* link
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
 
 Experiment 2:
 
