@@ -4,7 +4,7 @@ Users that would like to share their results with the other EOP members can eith
 
 #### Experiments:
 
-| EDA | Data | Lang | Lexical Resources| Results <br> (accuracy) | Exp |
+| EDA | Data | Lang | Lexical Resources| Results | Exp |
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 | | | | | | |
 | [BIUTEE](#BIUTEE) | | | | | |
