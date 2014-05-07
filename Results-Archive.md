@@ -53,11 +53,12 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: none  
 Results(Accuracy): 0.61250  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
 
 
 <p></p>
@@ -69,11 +70,12 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: WordNet   
 Results(Accuracy): 0.61375  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
 
 
 <p></p>
@@ -85,11 +87,12 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: none  
 Results(Accuracy): 0.62375  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
 
 
 <p></p>
@@ -101,11 +104,12 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: WordNet   
 Results(Accuracy): 0.64375  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
 
 
 <p></p>
@@ -117,11 +121,12 @@ Data Set: RTE-3
 Language: IT   
 Lexical Resources: none  
 Results(Accuracy): 0.60625  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
 
 
 <p></p>
@@ -133,13 +138,16 @@ Data Set: RTE-3
 Language: IT    
 Lexical Resources: WordNet   
 Results(Accuracy): 0.61625  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu 
 
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+
+
 ***
+
 
 ### <a name="TIE"></a>TIE EDA
  
@@ -152,11 +160,12 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: --------------  
 Results(Accuracy): 0.62875   
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
 
 <p></p>
@@ -168,11 +177,12 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: -----------   
 Results(Accuracy): 0.63125  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.tgz)
 
 
 <p></p>
@@ -184,11 +194,12 @@ Data Set: RTE-3
 Language: DE   
 Lexical Resources: none  
 Results(Accuracy): 0.63125  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.tgz)
 
 
 <p></p>
@@ -200,11 +211,12 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: -------------   
 Results(Accuracy): 0.64000   
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
 
 <p></p>
@@ -216,11 +228,12 @@ Data Set: RTE-3
 Language: EN    
 Lexical Resources: ------------
 Results(Accuracy): 0.6525  
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/IT/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/IT/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
 
 
 <p></p>
@@ -232,10 +245,12 @@ Data Set: RTE-3
 Language: EN     
 Lexical Resources: ---------------  
 Results(Accuracy): 0.64625   
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/TIE/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/TIE/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+
 
 ***
