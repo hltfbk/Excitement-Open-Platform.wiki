@@ -11,20 +11,20 @@ Users that would like to share their results with the other EOP members can eith
 | | RTE-3 | EN | WordNet, CatVar |       | [link](#B1) |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
-| | RTE-3 | DE | none    | 0.61250 | [link](#E1)  |
+| | RTE-3 | DE |         | 0.61250 | [link](#E1)  |
 | | RTE-3 | DE | WordNet | 0.61375 | [link](#E2)  |
-| | RTE-3 | EN | none    | 0.62375 | [link](#E3)  |
+| | RTE-3 | EN |         | 0.62375 | [link](#E3)  |
 | | RTE-3 | EN | WordNet | 0.64375 | [link](#E4)  |
-| | RTE-3 | IT | none    | 0.60625 | [link](#E5)  |
+| | RTE-3 | IT |         | 0.60625 | [link](#E5)  |
 | | RTE-3 | IT | WordNet | 0.61625 | [link](#E6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | EN | none | 0.62875 | [link](#T1)  |
-| | RTE-3 | EN | none | 0.63125 | [link](#T2)  |
-| | RTE-3 | EN | none | 0.63125 | [link](#T3)  |
-| | RTE-3 | EN | none | 0.64000 | [link](#T4)  |
-| | RTE-3 | EN | none | 0.65250 | [link](#T5)  |
-| | RTE-3 | EN | none | 0.64625 | [link](#T6)  |
+| | RTE-3 | EN |      | 0.62875 | [link](#T1)  |
+| | RTE-3 | EN |      | 0.63125 | [link](#T2)  |
+| | RTE-3 | EN |      | 0.63125 | [link](#T3)  |
+| | RTE-3 | EN |      | 0.64000 | [link](#T4)  |
+| | RTE-3 | EN |      | 0.65250 | [link](#T5)  |
+| | RTE-3 | EN |      | 0.64625 | [link](#T6)  |
 
 ***
 
