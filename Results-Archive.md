@@ -44,8 +44,8 @@ Language: EN
 Lexical Resources: WordNet, CatVar  
 Results(Accuracy): ----
 
-Author name: Omer Levy
-Affiliation: Bar-Ilan University 
+Author name: Omer Levy  
+Affiliation: Bar-Ilan University  
 Contact:  
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/DE/RTE-3/biutee_wordnet_catvar.tgz)
