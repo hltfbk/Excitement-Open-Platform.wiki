@@ -47,6 +47,7 @@ Configuration ID: biutee_wordnet_catvar
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: WN, CV   
+Preprocessing: 
 Results(Accuracy): ----
 
 Author name: Omer Levy  
@@ -69,6 +70,7 @@ Configuration ID: EditDistanceEDA_DE
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: none  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.61250  
 
 Author name: Roberto Zanoli  
@@ -86,6 +88,7 @@ Configuration ID: EditDistanceEDA_DE_WordNet
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: WN  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.61375  
 
 Author name: Roberto Zanoli  
@@ -103,6 +106,7 @@ Configuration ID: EditDistanceEDA_EN
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: none  
+Preprocessing: TreeTagger
 Results(Accuracy): 0.62375  
 
 Author name: Roberto Zanoli  
@@ -120,6 +124,7 @@ Configuration ID: EditDistanceEDA_EN_WordNet
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: WN  
+Preprocessing: TreeTagger
 Results(Accuracy): 0.64375  
 
 Author name: Roberto Zanoli  
@@ -137,6 +142,7 @@ Configuration ID: EditDistanceEDA_IT
 Data Set: RTE-3  
 Language: IT   
 Lexical Resources: none  
+Preprocessing: TextPro
 Results(Accuracy): 0.60625  
 
 Author name: Roberto Zanoli  
@@ -154,6 +160,7 @@ Configuration ID: EditDistanceEDA_IT_WordNet
 Data Set: RTE-3  
 Language: IT    
 Lexical Resources: WN  
+Preprocessing: TextPro
 Results(Accuracy): 0.61625  
 
 Author name: Roberto Zanoli  
@@ -176,6 +183,7 @@ Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: DS,DBPos,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.62875   
 
 Author name: Günter Neumann  
@@ -193,6 +201,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -210,6 +219,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE   
 Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -227,6 +237,7 @@ Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: VO,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.64000   
 
 Author name: Günter Neumann  
@@ -244,6 +255,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN    
 Lexical Resources: WN,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.65250  
 
 Author name: Günter Neumann  
@@ -261,6 +273,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN     
 Lexical Resources:  WN,VO,TP,TPPos,TS  
+Preprocessing: 
 Results(Accuracy): 0.64625   
 
 Author name: Günter Neumann  
