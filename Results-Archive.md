@@ -28,7 +28,7 @@ Users that would like to share their results with the other EOP members can eith
 
 CV: CatVar  
 WN: WordNet  
-WP: Wikipedia
+WP: Wikipedia  
 DS: __Günter__  
 DBPos: __Günter__  
 TP:  __Günter__  
