@@ -8,23 +8,23 @@ Users that would like to share their results with the other EOP members can eith
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 | | | | | | |
 | [BIUTEE](#BIUTEE) | | | | | |
-| | RTE-3 | EN | WordNet, CatVar |       | [link](#B_1) |
+| | RTE-3 | EN | WordNet, CatVar |       | [link](#B1) |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
-| | RTE-3 | DE | none |       | [link](#E_1)  |
-| | RTE-3 | DE | none |       | [link](#E_2)  |
-| | RTE-3 | EN | none |       | [link](#E_3)  |
-| | RTE-3 | EN | none |       | [link](#E_4)  |
-| | RTE-3 | IT | none |       | [link](#E_5)  |
-| | RTE-3 | IT | none |       | [link](#E_6)  |
+| | RTE-3 | DE | none    | 0.61250 | [link](#E1)  |
+| | RTE-3 | DE | WordNet | 0.61375 | [link](#E2)  |
+| | RTE-3 | EN | none    | 0.62375 | [link](#E3)  |
+| | RTE-3 | EN | WordNet | 0.64375 | [link](#E4)  |
+| | RTE-3 | IT | none    | 0.60625 | [link](#E5)  |
+| | RTE-3 | IT | WordNet | 0.61625 | [link](#E6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | EN | none |       | [link](#T_1)  |
-| | RTE-3 | EN | none |       | [link](#T_2)  |
-| | RTE-3 | EN | none |       | [link](#T_3)  |
-| | RTE-3 | EN | none |       | [link](#T_4)  |
-| | RTE-3 | EN | none |       | [link](#T_5)  |
-| | RTE-3 | EN | none |       | [link](#T_6)  |
+| | RTE-3 | EN | none | 0.62875 | [link](#T1)  |
+| | RTE-3 | EN | none | 0.63125 | [link](#T2)  |
+| | RTE-3 | EN | none | 0.63125 | [link](#T3)  |
+| | RTE-3 | EN | none | 0.64000 | [link](#T4)  |
+| | RTE-3 | EN | none | 0.65250 | [link](#T5)  |
+| | RTE-3 | EN | none | 0.64625 | [link](#T6)  |
 
 ***
 
@@ -235,7 +235,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN    
 Lexical Resources: ------------
-Results(Accuracy): 0.6525  
+Results(Accuracy): 0.65250  
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
