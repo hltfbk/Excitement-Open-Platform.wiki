@@ -17,7 +17,7 @@ Experiment 1:
 
 Experiment 2:
 
-'''German''' (DFKI)
+==== German (DFKI) ====
 
 Experiment 1:
 :* configuration details:
@@ -28,7 +28,7 @@ Experiment 1:
 
 Experiment 2:
 
-'''Italian''' (DFKI)
+==== Italian (DFKI) ====
 
 Experiment 1:
 :* configuration details:
@@ -42,7 +42,7 @@ Experiment 2:
 
 === Industrial data ===
 
-'''NICE (English)''' (BIU)
+==== NICE (English) (BIU) ====
 
 Experiment 1:
 :* configuration details:
@@ -53,58 +53,7 @@ Experiment 1:
 
 Experiment 2:
 
-'''OMQ (German)''' (DFKI)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-
-'''ALMA (Italian)''' (FBK)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-----
-
-=== EditDistanceEDA === '''Owner: FBK'''
-
-==== RTE data ====
-
-'''English''' (FBK)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-'''German''' (FBK)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-'''Italian''' (FBK)
+==== OMQ (German) (DFKI) ====
 
 Experiment 1:
 :* configuration details:
@@ -116,31 +65,7 @@ Experiment 1:
 Experiment 2:
 
 
-==== Industrial data ====
-
-'''NICE (English)''' (BIU)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-'''OMQ (German)''' (DFKI)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-'''ALMA (Italian)''' (FBK)
+==== ALMA (Italian) (FBK) ====
 
 Experiment 1:
 :* configuration details:
@@ -153,29 +78,11 @@ Experiment 2:
 
 ----
 
-=== BIUTEE === '''Owner BIU'''
+== EditDistanceEDA == '''Owner: FBK'''
 
-==== RTE data ====
+=== RTE data ===
 
-'''English''' (BIU)
-
-Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
-
-Experiment 2:
-
-'''German''' (?)
-
-'''Italian''' (?)
-
-
-==== Industrial data ====
-
-'''NICE (English)''' (BIU)
+==== English (FBK) ====
 
 Experiment 1:
 :* configuration details:
@@ -186,7 +93,100 @@ Experiment 1:
 
 Experiment 2:
 
-'''OMQ (German)''' (?)
+==== German (FBK) ====
 
-'''ALMA (Italian)''' (?)
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+==== Italian (FBK) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+
+=== Industrial data ===
+
+==== NICE (English) (BIU) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+==== OMQ (German) (DFKI) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+==== ALMA (Italian) (FBK) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+----
+
+== BIUTEE == '''Owner BIU'''
+
+=== RTE data ===
+
+==== English (BIU) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+==== German (?) ====
+
+==== Italian (?) ====
+
+
+=== Industrial data ===
+
+==== NICE (English) (BIU) ====
+
+Experiment 1:
+:* configuration details:
+:** LAP
+:** resources
+:* results
+:* link
+
+Experiment 2:
+
+==== OMQ (German) (?) ====
+
+==== ALMA (Italian) (?) ====
 ----
