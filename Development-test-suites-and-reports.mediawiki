@@ -8,12 +8,14 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ==== English (DFKI) ====
 
-    Experiment 1:
+{{Collapse top}}
+Experiment 1:
 :* configuration details:
 :** LAP
 :** resources
 :* results
 :* link
+{{Collapse bottom}}
 
 Experiment 2:
 
