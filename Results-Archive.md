@@ -234,7 +234,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
 
 Data Set: RTE-3  
 Language: EN    
-Lexical Resources: ------------
+Lexical Resources: ------------  
 Results(Accuracy): 0.65250  
 
 Author name: Günter Neumann  
