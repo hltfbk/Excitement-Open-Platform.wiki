@@ -8,22 +8,35 @@ Users that would like to share their results with the other EOP members can eith
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 | | | | | | |
 | [BIUTEE](#BIUTEE) | | | | | |
-| | RTE-3 | EN | none |       | [B_1](#1) |
+| | RTE-3 | EN | none |       | [link](#B_1) |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
-| | RTE-3 | DE | none |       | [E_1](#1)  |
-| | RTE-3 | DE | none |       | [E_2](#2)  |
-| | RTE-3 | EN | none |       | [E_3](#3)  |
-| | RTE-3 | EN | none |       | [E_4](#4)  |
-| | RTE-3 | IT | none |       | [E_5](#5)  |
-| | RTE-3 | IT | none |       | [E_6](#6)  |
+| | RTE-3 | DE | none |       | [link](#E_1)  |
+| | RTE-3 | DE | none |       | [link](#E_2)  |
+| | RTE-3 | EN | none |       | [link](#E_3)  |
+| | RTE-3 | EN | none |       | [link](#E_4)  |
+| | RTE-3 | IT | none |       | [link](#E_5)  |
+| | RTE-3 | IT | none |       | [link](#E_6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | EN | none |       | [T_1](#1)    |
-| | RTE-3 | EN | none |       | [T_2](#2)    |
+| | RTE-3 | EN | none |       | [link](#T_1)  |
+| | RTE-3 | EN | none |       | [link](#T_2)  |
 
 ***
 
+### <a name="BIUTEE"></a>BIUTEE EDA
+
+<p></p>
+**EXPERIMENT:** <a name="B1"></a>B1
+
+Author name: Omer Levy	```
+Affiliation: Bar-Ilan University 
+Contact:   
+
+Data set: English RTE-3  
+Lexical Resources: none 
+
+***
 
 ### <a name="EDITS"></a>EditDistance EDA
  
