@@ -2,7 +2,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 
 ----
 
-== TIE == '''Owner: HIE/DFKI'''
+== TIE (MaxEntEDA) == '''Owner: HIE/DFKI'''
 
 === RTE data ===
 
