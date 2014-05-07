@@ -7,16 +7,13 @@ Users that would like to share their results with the other EOP members can eith
 | EDA | Data | Language | Lexical<br>Resources| Result(F1) | Experiments |
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
 |     |      |           |                      |             |             |
-
 | [EDITS](#EDITS) | RTE-3 | DE | none |       | [EXP_1](#1) |
 |                 | RTE-3 | DE | none |       | [EXP_1](#2) |
 |                 | RTE-3 | EN | none |       | [EXP_1](#3) |
 |                 | RTE-3 | EN | none |       | [EXP_1](#4) |
 |                 | RTE-3 | IT | none |       | [EXP_1](#5) |
 |                 | RTE-3 | IT | none |       | [EXP_1](#6) |
-
 |     |      |           |                      |             |             |
-
 | [TIE](#TIE)    | RTE-3 | IT | none |       | [EXP_1](#6) |
 
 
