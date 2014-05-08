@@ -1,3 +1,7 @@
+
+![releases](../blob/gh-pages/wiki-images/releases.jpg?raw=true)
+
+
 The EXCITEMENT Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing texual entailment relations:  
 
 _given two text fragments, one named Text and the other named Hypothesis, the task consists in recognizing whether the hypothesis can be inferred from the text._  
