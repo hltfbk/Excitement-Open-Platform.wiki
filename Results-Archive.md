@@ -29,20 +29,13 @@ Users that would like to share their results with the other EOP users can either
 CV: CatVar  
 WN: WordNet  
 WP: Wikipedia  
-
-VO: VerbOcean
-
-GNPos: GermaNet with POS tags
-
+VO: VerbOcean  
+GNPos: GermaNet with POS tags  
 DS: DewakDistributional  
-
 DBPos: DerivBase with POS tags  
-
-TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence
-
-TPPos:  TreePatterns with POS tags
-
-TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence  
+TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence  
+TPPos:  TreePatterns with POS tags  
+TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence   
 
 ***
 
