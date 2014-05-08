@@ -29,10 +29,10 @@ Users that would like to share their results with the other EOP users can either
 CV: CatVar  
 WN: WordNet  
 WP: Wikipedia  
-DS: Distributional Similarity  
+DS: DewakDistributional  
 DBPos: DerivBase with POS tags  
 TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence
-TPPos:  TreePatterns with pos, i.e., set of dependency relations (head:pos, label, mod:pos) of parsed sentence
+TPPos:  TreePatterns with pos
 TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence  
 
 ***
