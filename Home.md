@@ -17,4 +17,4 @@ Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli:
 <a href="http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9115155&fulltextType=RA&fileId=S1351324913000351" target="_blank">Design and Realization of a Modular Architecture for Textual Entailment</a>. Natural Language Engineering. Cambridge University Press, 2014.
 
 
-![eclipse_image1](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg?raw=true)
+![eclipse_image1](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
