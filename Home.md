@@ -20,5 +20,5 @@ Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli:
 
 ![3](./raw/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
 
-[[include ref=https://github.com/hltfbk/Excitement-Open-Platform/wiki/Home]]
+[[include ref=#Home]]
 
