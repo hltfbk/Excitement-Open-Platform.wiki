@@ -29,11 +29,11 @@ Users that would like to share their results with the other EOP users can either
 CV: CatVar  
 WN: WordNet  
 WP: Wikipedia  
-DS: __Günter, could you report the full name of this resource__  
-DBPos: __Günter,  could you report the full name of this resource__  
-TP:  __Günter,  could you report the full name of this resource__  
-TPPos:  __Günter,  could you report the full name of this resource__  
-TS: __Günter,  could you report the full name of this resource__  
+DS: Distributional Similarity  
+DBPos: DerivBase with POS tags  
+TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence
+TPPos:  TreePatterns with pos, i.e., set of dependency relations (head:pos, label, mod:pos) of parsed sentence
+TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence  
 
 ***
 
