@@ -32,7 +32,7 @@ WP: Wikipedia
 DS: DewakDistributional  
 DBPos: DerivBase with POS tags  
 TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence
-TPPos:  TreePatterns with pos
+TPPos:  TreePatterns with POS tags
 
 TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence  
 
