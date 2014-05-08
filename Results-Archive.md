@@ -1,5 +1,3 @@
-#{ new Date() }
-
 This page reports the experiments did by users and the results they obtained. This allows other users to replicate those experiments under the same condition or avoid doing the experiments that have already been done. 
 
 Users that would like to share their results with the other EOP users can either upload their results into this page directly (a GitHub account is needed) or they can contact the EOP members by the provided mailing lists. 
