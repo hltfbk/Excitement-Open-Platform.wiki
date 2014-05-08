@@ -231,6 +231,10 @@ Note, that this program should be with the EOP's core class path.
 >java -cp ... eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml corpora/eng/106687newsML.xml
 ```
 
+Alternatively, you can apply a simpler test, which check the access to the generated dirt resource, without involving the EOP core. The program lists the left-to-right similarities for a given dependency path (n<xsubj<v:buy:v>dobj>n, for the current case):
+```
+>java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml
+```
 
 ###Scaling to larger corpus
 
