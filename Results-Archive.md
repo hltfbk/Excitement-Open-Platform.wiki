@@ -29,11 +29,11 @@ Users that would like to share their results with the other EOP members can eith
 CV: CatVar  
 WN: WordNet  
 WP: Wikipedia  
-DS: __Günter, could you report the full name of this resource __  
-DBPos: __Günter,  could you report the full name of this resource __ 
-TP:  __Günter,  could you report the full name of this resource __ 
-TPPos:  __Günter,  could you report the full name of this resource __ 
-TS: __Günter,  could you report the full name of this resource __ 
+DS: __Günter, could you report the full name of this resource__ 
+DBPos: __Günter,  could you report the full name of this resource__ 
+TP:  __Günter,  could you report the full name of this resource__ 
+TPPos:  __Günter,  could you report the full name of this resource__ 
+TS: __Günter,  could you report the full name of this resource__ 
 
 ***
 
