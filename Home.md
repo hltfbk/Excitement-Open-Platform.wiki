@@ -16,9 +16,9 @@ Written in Java, EOP is one of the main outcomes of the project <a href="http://
 Reference: S. Pado, T.-G. Noh, A. Stern, R. Wang, R. Zanoli: 
 <a href="http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9115155&fulltextType=RA&fileId=S1351324913000351" target="_blank">Design and Realization of a Modular Architecture for Textual Entailment</a>. Natural Language Engineering. Cambridge University Press, 2014.
 
-![](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
-![](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
-![](/raw/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
+![1](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
+![2](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
+![3](/raw/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg)
 
 
 
