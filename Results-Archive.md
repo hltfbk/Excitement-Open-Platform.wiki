@@ -183,7 +183,7 @@ Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: DS,DBPos,TP,TPPos,TS  
-Preprocessing:   
+Preprocessing: MaltParserDE  
 Results(Accuracy): 0.62875   
 
 Author name: Günter Neumann  
@@ -201,7 +201,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE  
 Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
-Preprocessing:  
+Preprocessing: MaltParserDE  
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -219,7 +219,7 @@ Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
 Data Set: RTE-3  
 Language: DE   
 Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
-Preprocessing:  
+Preprocessing: MaltParserDE  
 Results(Accuracy): 0.63125  
 
 Author name: Günter Neumann  
@@ -237,7 +237,7 @@ Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN  
 Lexical Resources: VO,TP,TPPos,TS  
-Preprocessing:  
+Preprocessing: MaltParserEN  
 Results(Accuracy): 0.64000   
 
 Author name: Günter Neumann  
@@ -255,7 +255,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN    
 Lexical Resources: WN,TP,TPPos,TS  
-Preprocessing:  
+Preprocessing: MaltParserEN  
 Results(Accuracy): 0.65250  
 
 Author name: Günter Neumann  
@@ -273,7 +273,7 @@ Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
 Data Set: RTE-3  
 Language: EN     
 Lexical Resources:  WN,VO,TP,TPPos,TS  
-Preprocessing:  
+Preprocessing: MaltParserEN  
 Results(Accuracy): 0.64625   
 
 Author name: Günter Neumann  
