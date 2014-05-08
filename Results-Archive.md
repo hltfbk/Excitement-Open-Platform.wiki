@@ -42,7 +42,7 @@ TS: __Günter,  could you report the full name of this resource__
 <p></p>
 **EXPERIMENT:** <a name="B1"></a>B1
 
-Configuration ID: biutee_wordnet_catvar
+Configuration ID: BIUTEE_WordNet_CatVar_EN
 
 Data Set: RTE-3  
 Language: EN  
@@ -54,7 +54,7 @@ Author name: Omer Levy
 Affiliation: Bar-Ilan University  
 Contact:  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/EN/RTE-3/biutee_wordnet_catvar.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/EN/RTE-3/BIUTEE_WordNet_CatVar_EN.tgz)
 
 
 ***
