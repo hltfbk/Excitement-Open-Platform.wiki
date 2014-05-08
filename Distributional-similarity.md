@@ -228,7 +228,7 @@ You can test your dirt model by applying the eu.excitementproject.eop.core.compo
 The configuration file of the TestDIRTSimilarity program, defines the file of the model's Redis l2r database  file (l2r-redis-db-file), the number of retrieved rules for each query (top-n-rules), and the name of the resource (resource-name).
 Note, that this program should be with the EOP's core class path.
 ```
->java -cp ... eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml
+>java -cp ... eu.excitementproject.eop.core.component.syntacticknowledge.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml corpora/eng/106687newsML.xml
 ```
 
 
