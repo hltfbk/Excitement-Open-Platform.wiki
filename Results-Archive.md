@@ -33,9 +33,9 @@ VO: VerbOcean
 GNPos: GermaNet with POS tags  
 DS: DewakDistributional  
 DBPos: DerivBase with POS tags  
-TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parsed sentence  
-TPPos:  TreePatterns with POS tags  
-TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence   
+TP:  TreePattern  
+TPPos:  TreePattern with POS tags  
+TS: TreeSkeleton   
 
 
 
