@@ -73,6 +73,7 @@ where user_account is developer's user name on GitHub.
 
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 ```
+cd Excitement-Open-Platform
 git remote add upstream git@github.com:hltfbk/Excitement-Open-Platform.git
 ```
 
