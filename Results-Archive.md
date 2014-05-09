@@ -37,7 +37,7 @@ TP:  TreePatterns, i.e., set of dependency relations (head, label, mod) of parse
 TPPos:  TreePatterns with POS tags  
 TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of parsed sentence   
 
-***
+
 
 ## <a name="BIUTEE"></a>BIUTEE EDA
 
