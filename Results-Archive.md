@@ -39,7 +39,7 @@ TS: TreeSkeleton, i.e., sequence kernel representation of dependency tree of par
 
 ***
 
-### <a name="BIUTEE"></a>BIUTEE EDA
+## <a name="BIUTEE"></a>BIUTEE EDA
 
 <p></p>
 **EXPERIMENT:** <a name="B1"></a>B1
@@ -59,10 +59,9 @@ Contact:
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/EN/RTE-3/BIUTEE_WordNet_CatVar_EN.tgz)
 
 
-***
 
 
-### <a name="EDITS"></a>EditDistance EDA
+## <a name="EDITS"></a>EditDistance EDA
  
 <p></p>
 **EXPERIMENT:** <a name="E1"></a>E1
@@ -172,10 +171,9 @@ Contact Information: zanoli [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
 
 
-***
 
 
-### <a name="TIE"></a>TIE EDA
+## <a name="TIE"></a>TIE EDA
  
 <p></p>
 **EXPERIMENT:** <a name="T1"></a>T1
