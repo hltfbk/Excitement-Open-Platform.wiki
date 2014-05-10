@@ -30,7 +30,7 @@ Questions about EOP should be directed to the EOP mailing list.
 Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
 Appendix B: [Code Examples](Step-by-Step, Code-Examples)  
 Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
-Appendix D: [Advanced Installation](#Advanced Installation)
+Appendix D: [Advanced Installation](#Step-by-Step, Advanced Installation)
 
 
 
@@ -950,7 +950,6 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 ## Step by Step tutorial is finished!
 
-![Complete](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images.jpg?raw=true)
+The Step by Step tutorial is finished; now you could try to travel through again the steps with a different EDA like EditDistance EDA or move to Appendix A to install TreeTagger that allow using additional EDAs' configurations (The EOP Results Archive contains a number of configuration that you can download and use). Finally to exploit the full potential of EOP, Appendix D will teach you how to install BIUTEE EDA. 
 
-Quick Start is finished; now you could try to travel through again the steps with a different EDA like TIE EDA (to do that it is sufficient to follow the steps from 2 to 4 substituting the EditDistanceEDA_EN.xml configuration file with MaxEntClassificationEDA_Base+OpenNLP_EN.xml also available with EOP) or move to the Step by Step Tutorial that will teach you how to exploit the full potential of EOP via its Application Program Interface (api).
 
