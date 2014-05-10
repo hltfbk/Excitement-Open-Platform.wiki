@@ -42,10 +42,10 @@ The basic installation is for users who want to start using EOP from now and it 
 
 Installation, main steps:
 
-  1a. [Installing tools and environments](#Installing tools and environments)  
-  1b. [Obtaining the EOP code and installing it](#Obtaining the EOP code and installing it)  
+  1. [Installing tools and environments](#Installing tools and environments)  
+  2. [Obtaining the EOP code and installing it](#Obtaining the EOP code and installing it)  
 
-### 1a.  <a name="Installing tools and environments"></a>Installing tools and environments
+### 1.  <a name="Installing tools and environments"></a>Installing tools and environments
 
 EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same applies to Apache Maven: EOP requires version 3.0.x and older versions might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: ![api][api_image] vs ![cli][cli_image]. In the following we report the list of the tools required to run EOP whereas a note after the name of the tool (i.e. ![api][api_image] or ![cli][cli_image]) let users know if such tool is necessary for the chosen EOP modality.
 
@@ -79,7 +79,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 **Installing Maven tool:** Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), we use Maven to manage the EOP project's build and test. Maven tool (3.x or later) is required to use EOP and you can download and install it from its web site: http://maven.apache.org/
 
 
-### 1b.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
+### 2.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
 EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
 
@@ -225,7 +225,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ## Step 2. <a name="Testing Hello World! Example"></a>Testing: Hello World!
 
-We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Basic Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
+We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
 1. Pre-processing a given T/H pair by calling a LAP
 2. Initialize an EDA with its configuration file and pre-trained model
@@ -592,8 +592,11 @@ where:
 
 ## Step 5. <a name="Annotating text/hypothesis pairs"></a>Annotating text/hypothesis pairs
 
-### Annotating T/H pairs
+- annotating a single T/H pair.
+- annotating the English RTE-3 data set containing multiple T/H pairs.
 
+
+### Annotating a single T/H pair.
 
 This step involves annotating a single T/H pair with an entailment relation by using a pre-trained model. To do that we will use TIE EDA.  
 
@@ -702,7 +705,7 @@ where:
 
 
 
-### Annotating T/H pairs from files by using pre-trained models
+### Annotating the English RTE-3 data set containing multiple T/H pairs.
 
 Differently to the previuos step when a single T/H pair was annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model. Also in this case we will work with TIE EDA.
 
@@ -945,7 +948,9 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 
 
+## Step by Step tutorial is finished!
 
-## 8. <a name="Advanced Installation"></a>Advanced Installation
+![Complete](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images.jpg?raw=true)
 
-The advanced installation is for users with skills in computer science and that would like to exploit the full potentially of EOP. Advanced installation is required to run BIUTEE EDA implementing transformation-based algorithm. This EDA requires a specific LAP, provided as part of its package. We refer you to the [BIUTEE](BIUTEE) page for further information.
+Quick Start is finished; now you could try to travel through again the steps with a different EDA like TIE EDA (to do that it is sufficient to follow the steps from 2 to 4 substituting the EditDistanceEDA_EN.xml configuration file with MaxEntClassificationEDA_Base+OpenNLP_EN.xml also available with EOP) or move to the Step by Step Tutorial that will teach you how to exploit the full potential of EOP via its Application Program Interface (api).
+
