@@ -1,4 +1,4 @@
- <!--
+<!---
 These links are available anywhere in the document
 --> 
 [api_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true
@@ -22,7 +22,7 @@ Questions about EOP should be directed to the EOP mailing list.
 
 1. [Downloading and Installing EOP](#Downloading and Installing EOP)
 2. [Testing Hello World!](#Testing: Hello World!)
-3. [Preprocessing data sets](#Preprocessing data sets)
+3. [Pre-processing data sets](#Pre-processing data sets)
 4. [Creating new models](#Creating new models)
 5. [Annotating text/hypothesis pairs](#Annotating Annotating text/hypothesis pairs)
 6. [Evaluating the results](#Evaluating the results)
@@ -397,7 +397,7 @@ where:
 
 
 
-## Step 3. <a name="Preprocessing data sets"></a>Preprocessing data sets
+## Step 3. <a name="Pre-processing data sets"></a>Pre-processing data sets
 
 All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like tokenization, sentence splitting, Part-of-Speech tagging, and dependency parsing.
 
