@@ -21,7 +21,7 @@ Questions about EOP should be directed to the EOP mailing list.
 ### Contents:
 
 1. [Downloading and Installing EOP](#Downloading and Installing EOP)
-2. [Testing Hello World!](#Testing: Hello World!)
+2. [Hello World!](#Hello World!)
 3. [Pre-processing data sets](#Pre-processing data sets)
 4. [Creating new models](#Creating new models)
 5. [Annotating text/hypothesis pairs](#Annotating Annotating text/hypothesis pairs)
@@ -223,7 +223,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 
 
-## Step 2. <a name="Testing Hello World! Example"></a>Testing: Hello World!
+## Step 2. <a name="Hello World! Example"></a>Hello World!
 
 We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
