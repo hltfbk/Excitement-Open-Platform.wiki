@@ -1,4 +1,4 @@
- <!---
+ <!--
 These links are available anywhere in the document
 --> 
 [api_image]: ../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true
