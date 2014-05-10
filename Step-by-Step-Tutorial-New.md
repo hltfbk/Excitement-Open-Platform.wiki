@@ -20,20 +20,23 @@ Questions about EOP should be directed to the EOP mailing list.
 
 ### Contents:
 
-1. [Installation](#Installation)
-2. [Hello World!](#Hello World!)
+1. [Downloading and Installing EOP](#Downloading and Installing EOP)
+2. [Testing Hello World!](#Testing: Hello World!)
 3. [Preprocessing data sets](#Preprocessing data sets)
-4. [Training new models](#Training new models)
-5. [Annotating T/H pairs](#Annotating T/H pairs)
+4. [Creating new models](#Creating new models)
+5. [Annotating text/hypothesis pairs](#Annotating Annotating text/hypothesis pairs)
 6. [Evaluating the results](#Evaluating the results)
-7. [Advanced Installation](#Advanced Installation)
 
 Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
 Appendix B: [Code Examples](Step-by-Step, Code-Examples)  
 Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
+Appendix D: [Advanced Installation](#Advanced Installation)
 
 
-## Step 1. <a name="Installation"></a>Installation
+
+
+
+## Step 1. <a name="Downloading and Installing EOP"></a>Downloading and Installing EOP
 
 The basic installation is for users who want to start using EOP from now and it requires PCs with 4GB of RAM installed. The Basic Installation is then the preliminary step for the Advanced Installation.  
 
@@ -220,7 +223,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 
 
-## Step 2. <a name="Hello World! Example"></a>Hello World!
+## Step 2. <a name="Testing Hello World! Example"></a>Testing: Hello World!
 
 We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Basic Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
@@ -495,7 +498,7 @@ where:
 
 
 
-## 4. <a name="Training new models"></a>Training new models
+## 4. <a name="Creating new models"></a>Creating new models
 
 This step shows how to train an EDAs on a new data set and build a new model. TIE EDA will be used for this purpose.
 
@@ -587,7 +590,7 @@ where:
 
 
 
-## 5. <a name="Annotating T/H pairs"></a>Annotating T/H pairs
+## Step 5. <a name="Annotating text/hypothesis pairs"></a>Annotating text/hypothesis pairs
 
 ### Annotating T/H pairs
 
@@ -805,7 +808,7 @@ where:
 
 
 
-## 6. <a name="Evaluating the results"></a>Evaluating the results
+## Step 6. <a name="Evaluating the results"></a>Evaluating the results
 
 The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides a scorer for producing those measures.
 
