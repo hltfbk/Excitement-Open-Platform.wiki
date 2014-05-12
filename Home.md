@@ -1,4 +1,4 @@
-### This is the documentation of the code under development. Users should use the documentation of the released EOP distributions.
+### This is the documentation of the code under development. Users should use the documentation of the released EOP distributions: http://hltfbk.github.io/Excitement-Open-Platform/
 
 ***
 
