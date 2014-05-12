@@ -38,7 +38,7 @@ Appendix D: [Advanced Installation](#Step-by-Step, Advanced Installation)
 
 ## Step 1. <a name="Downloading and Installing EOP"></a>Downloading and Installing EOP
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Installation.jpg
+![Installation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Installation.jpg?raw=true)
 
 The basic installation is for users who want to start using EOP from now and it requires PCs with 4GB of RAM installed. The Basic Installation is then the preliminary step for the Advanced Installation.  
 
@@ -227,7 +227,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ## Step 2. <a name="Hello World! Example"></a>Hello World!
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg
+![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
 We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
@@ -403,7 +403,7 @@ where:
 
 ## Step 3. <a name="Pre-processing data sets"></a>Pre-processing data sets
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Preprocessing.jpg
+![Preprocessing](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Preprocessing.jpg?raw=true)
 
 All textual entailment algorithms requires some level of pre-processing; they are mostly linguistic annotations like tokenization, sentence splitting, Part-of-Speech tagging, and dependency parsing.
 
@@ -506,7 +506,7 @@ where:
 
 ## 4. <a name="Creating new models"></a>Creating new models
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Training.jpg
+![Training](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Training.jpg?raw=true)
 
 This step shows how to train an EDAs on a new data set and build a new model. TIE EDA will be used for this purpose.
 
@@ -600,7 +600,7 @@ where:
 
 ## Step 5. <a name="Annotating text/hypothesis pairs"></a>Annotating text/hypothesis pairs
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Annotation.jpg
+![Annotation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Annotation.jpg?raw=true)
 
 - annotating a single T/H pair.
 - annotating the English RTE-3 data set containing multiple T/H pairs.
@@ -823,7 +823,7 @@ where:
 
 ## Step 6. <a name="Evaluating the results"></a>Evaluating the results
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Evaluation.jpg
+![Evaluation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Evaluation.jpg?raw=true)
 
 The annotation produced by EDAs can be evaluated in terms of accuracy, Precision, Recall, and F1 measure. EOP provides a scorer for producing those measures.
 
@@ -962,7 +962,7 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 ## Step by Step tutorial is finished!
 
-https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline.jpg
+![Pipeline](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline.jpg?raw=true)
 
 The Step by Step tutorial is finished; now you could try to travel through again the steps with a different EDA like EditDistance EDA or move to Appendix A to install TreeTagger that allow using additional EDAs' configurations (The EOP Results Archive contains a number of configuration that you can download and use). Finally to exploit the full potential of EOP, Appendix D will teach you how to install BIUTEE EDA. 
 
