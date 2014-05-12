@@ -91,78 +91,22 @@ EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_ima
 
 #### <a name="EOP archive zip file distribution"></a>EOP archive zip file distribution
 
-This is the distribution for users who want to use EOP via ![cli][cli_image]. We provide a shell script for installing EOP automatically (this is described in the Quick Start page) however here we will see the needed steps to install EOP manually.
+This is the distribution for users who want to use EOP via ![cli][cli_image]. 
 
-  * Download the **Excitement-Open-Platform-{_version_}.tar.gz** archive file from:  
-  `https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz`
+1. Download the code and save it into your home directory:  
+https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.2.tar.gz
 
-  where version refers to the EOP release version you want to install (e.g. 1.1.0).
+2. Download the file of the EOP resources and save it into your home directory:  
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/resources/eop-resources-1.1.2.tar.gz 
 
-  * Copy the archive file from the directory where it has been saved into the directory where you want to have it, e.g. your programs directory under your home:
-  ```
-  > cp Excitement-Open-Platform-{version}.tar.gz ~/programs/
-  ```
+3. Download and and save the installation shell script into your home directory:  
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh
 
-  * Go into the programs directory and extract/unpack it, i.e.
-  ```
-  > cd ~/programs/
-  > tar -xvzf Excitement-Open-Platform-{version}.tar.gz
-  ```
-
-It will create the directory **Excitement-Open-Platform-{_version_}** containing the source code.
-
-
-**Building the EOP code**: To compile the source code and "assemble" the produced files, directories and the needed dependencies, the Maven tool needs to be used:
-
-Go into the Excitement-Open-Platform-{_version_} directory, i.e.
-
-```
-> cd Excitement-Open-Platform-{version}
-```
-
-Then, build the EOP code using the Maven command, i.e.
-
-```
-> mvn clean package assembly:assembly
-```
-
-It creates a directory called target in Excitement-Open-Platform-{_version_} containing a zip file (i.e. eop-{_version_}-bin.zip) of the generated binary code.
-
-Go into the target directory, i.e.
-
-```
-> cd target
-```
-
-and from this directory unzip the new Zip File created before (eop-{_version_}-bin.zip), i.e.
-
-```
-> unzip eop-{version}-bin.zip
-```
-
-It creates a new directory (i.e. EOP-{_version_}) containing the binary files (i.e. jar files) that you have to use to run EOP.
-
-
-**Installing the EOP resources**: Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
-
-* Follow this link to download the archive file of the resources:  
-`http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz`
-
-* Copy the archive file into the **EOP-{_version_}** directory created in the previous point, e.g.
-
-  ```
-  > cp eop-resources-{version}.tar.gz ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/eop-resources-{version}.tar.gz
-  ```
-
-* From the **EOP-{_version_}** directory where the archive file has been saved, extract/unpack it, i.e.
-
-  ```
-  > cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
-  > tar -xvzf eop-resources-{version}.tar.gz
-  ```
-
-It will create the directory **eop-resources-{_version_}** containing all the needed files.
-
+4. From your home directory, install EOP by running the script:  
+ ```
+ > cd ~
+ > ./install.sh 1.1.2
+ ``` 
 
 #### <a name="EOP maven artifacts distribution"></a>EOP maven artifacts distribution
 
