@@ -40,8 +40,6 @@ Appendix D: [Advanced Installation](#Step-by-Step, Advanced Installation)
 
 ![Installation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Installation.jpg?raw=true)
 
-The basic installation is for users who want to start using EOP from now and it requires PCs with 4GB of RAM installed. The Basic Installation is then the preliminary step for the Advanced Installation.  
-
 Installation, main steps:
 
   1. [Installing tools and environments](#Installing tools and environments)  
@@ -154,13 +152,13 @@ You will see an example on how to use these dependencies in Section [Hello World
 * Copy it just next to your programs directory into your home would be fine, e.g. 
 
   ```
-  > cp eop-resources-{version}.tar.gz ~/programs/
+  > cp eop-resources-{version}.tar.gz ~/
   ```
 
 * extract/unpack it, i.e.
 
   ```
-  > cd  ~/programs/
+  > cd  ~/
   > tar -xvzf eop-resources-{version}.tar.gz
   ```
 
@@ -173,7 +171,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
-We dedicated an entire section to an example showing how to annotate a T/H pair with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
+We dedicated an entire section to an example showing how to annotate a text/hypothesis(T/H) pairs with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
 1. Pre-processing a given T/H pair by calling a LAP
 2. Initialize an EDA with its configuration file and pre-trained model
@@ -275,8 +273,8 @@ public class Ex0 {
     EDABasic<ClassificationTEDecision> eda = null;
     try {
             //Make sure that the path of the model in the configuration file below refers to:
-            //the directory where the models are: /home/user_name/programs/eop-resources-{version}/models/
-            File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
+            //the directory where the models are: /home/user_name/eop-resources-{version}/models/
+            File configFile = new File("/home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
 
             CommonConfig config = new ImplCommonConfig(configFile);
             //creating an instance of TIE EDA
@@ -304,8 +302,8 @@ public class Ex0 {
   }
 }
  ```
- Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
-and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/programs/eop-resources-{version}/models/.
+ Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
+and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{version}/models/.
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
 ![eclipse_image12](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg?raw=true)  
@@ -319,7 +317,7 @@ Another way to run the example before is by using a command line standalone Java
 Then, go into the **EOP-{_version_}** directory, i.e.
 
 ```
-> cd  ~/programs/Excitement-Open-Platform-{version}/target/EOP-{version}/
+> cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
 and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]]
@@ -362,7 +360,7 @@ EOP has borrowed one powerful abstraction that is called CAS (Common Analysis St
 * Common access interfaces 
 In EOP, all pipelines are provided with the same set of “access methods”. Thus, regardless of your choice of the pipeline (e.g. tagger only pipeline, or tagging, parsing, and NER pipeline), they all react to the same set of common methods. 
 
-In this example we will use OpeNLP tagger to pre-process all the T/H pairs of the RTE-3 English training data set. The annotation will include tokenization, sentence splitting and Part-Of-Speech tagging.
+In this example we will use OpenNLP tagger to pre-process all the T/H pairs of the RTE-3 English training data set. The annotation will include tokenization, sentence splitting and Part-Of-Speech tagging.
 
 #### Application Program Interface (![api][api_image])
 
@@ -383,7 +381,7 @@ Then we need to prepare the input file containing the T/H pairs and output direc
 
 ```
 //the English RTE data set
-File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
+File f = new File("/home/user_name/eop-resources-{version}/data-set/English_dev.xml");
 //the output directory
 File outputDir = new File("/tmp/");
 ```
@@ -405,46 +403,23 @@ The whole example is reported in Appendix B.
 
 #### Command line interface (![cli][cli_image])
 
-As usual we can use the standalone Java class, serving as a unique entry point to the EOP main included functionalities, to run the preprocessing.
-
 Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
 ```
 
-Call the EOPRunner class with either of the following sets of parameters:
-
-```
- -lap <LAP class>
- -language <the language for the LAP>
- -train|-test (indicate whether you want to do training or testing)
- -trainFile|-testFile <the file for preprocessing>
- -trainDir|-testDir <the directory where the LAP will write the xmi files>
-```
-
-or
-
-```
- -config <configuration file -- make sure the LAP is specified in there>
- -train|-test (indicate whether you want to do training or testing)
- -trainFile|-testFile <the file for preprocessing>
- -trainDir|-testDir <the directory where the LAP will write the xmi files> -- OPTIONAL! (if these are given in the configuration file, no need for specifying them again)
-```
-
-Example:
+and call EOPRunner:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
        -config ./eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
-       -train
        -trainFile ./eop-resources-{version}/data-set/English_dev.xml
 ```
 
 where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **train** indicates that the system will perform training
-- **trainFile** is the RTE-formatted data for the English development set.
+- **trainFile** is the RTE-formatted data to be pre-processed
 
 
 
@@ -463,7 +438,7 @@ Training also requires the configuration file. We will load a configuration file
 CommonConfig config = null;
 try {
   //This is the configuration file to be used with the selected EDA (i.e. TIE EDA).
-  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
@@ -482,7 +457,7 @@ try {
   LAPAccess ttLap = new OpenNLPTaggerEN(); 
   Prepare input file, and output directory.
   //RTE-3 train data set
-  File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_dev.xml");
+  File f = new File("/home/user_name/eop-resources-{version}/data-set/English_dev.xml");
   //The pre-processed data set is stored in the following directory. The resulted files will be read
   //by the EDA from this directory and so you have to be sure that this is the train input directory 
   //also set in the EDA configuration file.
@@ -564,7 +539,7 @@ try {
   //creating an instance of TIE EDA
   eda = new MaxEntClassificationEDA();
   //this is the configuration file we want to use with TIE
-  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   //Loading the configuration file
   CommonConfig config = new ImplCommonConfig(configFile);
   //EDA initialization
@@ -672,7 +647,7 @@ EDABasic eda = null;
 try {
   eda = new MaxEntClassificationEDA(); //TIE EDA
   //the configuration file to be used with the selected EDA
-  File configFile = new File("/home/user_name/programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+  File configFile = new File("/home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   //Loading the configuration file
   CommonConfig config = new ImplCommonConfig(configFile);
   //EDA initialization
@@ -692,7 +667,7 @@ try {
   LAPAccess ttLap = new OpenNLPTaggerEN();
   //Set the input file containing the T/H pairs (i.e. RTE-3 English test data set), and 
   //the output directory where to store the pre-processed pairs.
-  File f = new File("/home/user_name/programs/eop-resources-{version}/data-set/English_test.xml");
+  File f = new File("/home/user_name/eop-resources-{version}/data-set/English_test.xml");
   //the output directory where to store the serialized annotated files
   File outputDir = new File("/tmp/EN/test/");
   if (!outputDir.exists()) {
@@ -817,7 +792,7 @@ try {
   //this is the file needed by EDAScorer containing the EDA prediction 
   //as well as the gold standard annotation.
   writer = new BufferedWriter(new OutputStreamWriter(
-      new FileOutputStream("/home/user_name/programs/eop-resources-{version}/results/myResults.txt"),"utf-8"));
+      new FileOutputStream("/home/user_name/eop-resources-{version}/results/myResults.txt"),"utf-8"));
   //loading the pre-processed files
   for (File xmi : (outputDir.listFiles())) {
     if (!xmi.getName().endsWith(".xmi")) {
@@ -872,7 +847,7 @@ String getGoldLabel(JCas aCas) {
 Finally EDAScorer can be called.
 
 ```
-EDAScorer.score(new File(/home/user_name/programs/eop-resources-{version}/results/myResults.txt), /home/user_name/programs/eop-resources-{version}/results/myResults.eval);
+EDAScorer.score(new File(/home/user_name/eop-resources-{version}/results/myResults.txt), /home/user_name/eop-resources-{version}/results/myResults.eval);
 ```
 
 where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set while myResults.txt is the file containing the annotated T/H pairs produced with the code above.
