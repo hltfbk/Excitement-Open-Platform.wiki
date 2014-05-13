@@ -15,7 +15,7 @@ In the rest of this guide we will report examples for both of these possibilitie
 
 We assume some familiarity with Unix-like command-line shells such as bash for Linux and the reference operating system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
-Questions about EOP should be directed to the EOP mailing list.
+Questions about EOP should be directed to the EOP mailing lists.
 
 
 ### Contents:
@@ -42,10 +42,10 @@ Appendix D: [Advanced Installation](#Step-by-Step, Advanced Installation)
 
 Installation, main steps:
 
-  1. [Installing tools and environments](#Installing tools and environments)  
+  1. [Installing tools and environments](#Installing needed tools and environments)  
   2. [Obtaining the EOP code and installing it](#Obtaining the EOP code and installing it)  
 
-### 1.  <a name="Installing tools and environments"></a>Installing tools and environments
+### 1.  <a name="Installing tools and environments"></a>Installing needed tools and environments
 
 EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same applies to Apache Maven: EOP requires version 3.0.x and older versions might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: ![api][api_image] vs ![cli][cli_image]. In the following we report the list of the tools required to run EOP whereas a note after the name of the tool (i.e. ![api][api_image] or ![cli][cli_image]) let users know if such tool is necessary for the chosen EOP modality.
 
@@ -149,7 +149,7 @@ You will see an example on how to use these dependencies in Section [Hello World
 * Follow this link to download the archive file of the resources:  
 `http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz`
 
-* Copy it just next into your home directory would be fine, e.g. 
+* Copy this file into your home directory, i.e.
 
   ```
   > cp eop-resources-{version}.tar.gz ~/
@@ -314,7 +314,7 @@ and that the model file name written in that configuration file points to the ri
 
 Another way to run the example before is by using a command line standalone Java class, serving as a unique entry point to the EOP main included functionalities. The class that is located in the util package can call both the linguistic analysis pipeline to pre-process the data to be annotated and the selected entailment algorithm (EDA) and it is the simplest way to use EOP.
 
-Then, go into the **EOP-{_version_}** directory, i.e.
+Go into the **EOP-{_version_}** directory, i.e.
 
 ```
 > cd  ~/Excitement-Open-Platform-{version}/target/EOP-{version}/
@@ -332,11 +332,11 @@ and call the EOPRunner class with the needed parameters as shown in the example 
 ```
 
 where:
-- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
-- **test** means that the selected EDA has to make its annotation by using a pre-trained model.
-- **text** is the text.
-- **hypothesis** is the hypothesis.
-- **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
+- **config** the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **test** the selected EDA has to make its annotation by using a pre-trained model.
+- **text** the text.
+- **hypothesis** the hypothesis.
+- **output** the directory where the result file (results.xml) containing the prediction has to be stored. 
 
 ***
 
