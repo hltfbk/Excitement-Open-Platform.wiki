@@ -149,7 +149,7 @@ You will see an example on how to use these dependencies in Section [Hello World
 * Follow this link to download the archive file of the resources:  
 `http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz`
 
-* Copy it just next to your programs directory into your home would be fine, e.g. 
+* Copy it just next into your home directory would be fine, e.g. 
 
   ```
   > cp eop-resources-{version}.tar.gz ~/
@@ -490,8 +490,6 @@ try {
 
 #### Command line interface (![cli][cli_image])
 
-Another way to run EOP by a command line standalone java class.
-
 Go into the **EOP-{_version_}** directory, i.e.
 
 ```
@@ -605,8 +603,6 @@ The whole example is reported in Appendix B.
 
 #### Command line interface (![cli][cli_image])
 
-Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
-
 Go into the **EOP-{_version_}** directory, i.e.
 
 ```
@@ -714,8 +710,6 @@ eda.shutdown();
 
 
 #### Command line interface (![cli][cli_image])
-
-Another way to run EOP by a command line standalone java class, serving as a unique entry point to the EOP main included functionalities. 
 
 Go into the **EOP-{_version_}** directory, i.e.
 
@@ -855,8 +849,6 @@ where myResults.eval will contain the scorer output consisting of the accuracy a
 
 
 #### Command line interface (![cli][cli_image])
-
-Another way to run EOP by a command line standalone java class.
 
 Go into the **EOP-{_version_}** directory, i.e.
 
