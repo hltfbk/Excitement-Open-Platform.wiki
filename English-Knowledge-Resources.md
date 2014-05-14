@@ -63,7 +63,7 @@ Distributional similarity rules for English nouns, adjectives, adverbs, and verb
 
 About 57M rules.
 
-[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-proximity.tar.gz]]
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/euters-proximity-top100.tar.gz]]
 
 ######Lin dependency-based
 
@@ -71,7 +71,7 @@ Distributional similarity rules for English nouns, adjectives, adverbs, and verb
 
 About 58M rules.
 
-[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-dependency.tar.gz]]
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-dependency-top100.tar.gz]]
 
 ######Directional similarities, Reuters
 
@@ -79,7 +79,7 @@ Directional similarity rules for English nouns, adjectives, adverbs, and verbs (
 
 About 53M rules for left side, and about 43M rules for right side.
 
-[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap.tar.gz]]
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
 
 ###### Directional similarities, UkWAC
 
@@ -99,7 +99,7 @@ Distributional similarity rules for English dependency paths (which appear at le
 
 About 10M rules.
 
-[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt.tar.gz]]
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt-top100.tar.gz]]
 
 ######Distributional Similarity based on Reverb dataset, Redis-based
 
