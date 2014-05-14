@@ -12,12 +12,12 @@ The table below reports the available resources (Resource), which language they 
 
 | Resource               | LG | INSTL | P     |       EDA      | DES | 
 |----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
-|Geo| ENG | YES| [Redis](Redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#geo-geographical-knowledge-resource)|
-| Wikipedia              | ENG <br> ITA | YES <br> YES | [Redis](Redis)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wikipedia) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWikipedia)|
 | Lin similarity (proximity, dependency)| ENG <br> ITA <br> GER| NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE<br> BIUTEE,TIE | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#lin-proximity-based) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources)<br> [link]()|
 | Directional| ENG (Reuters,UKWac) <br> ITA <br> GER | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#directional-similarities-reuters) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources)<br> [link]()|
 | DIRT| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#dirt-reuters-redis-based)|
 | Reverb| ENG| NO | [Redis](redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#distributional-similarity-with-global-constraints-reverb-redis-based)|
+| Wikipedia              | ENG <br> ITA | YES <br> YES | [Redis](Redis)<br>[MySQL](MySQL)|  BIUTEE,TIE <br> EDITS | [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wikipedia) <br> [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWikipedia)|
+|Geo| ENG | YES| [Redis](Redis)|  BIUTEE| [link](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#geo-geographical-knowledge-resource)|
 | GermaNet | GER |  YES | GermaNet XML files installed | TIE  | [link](GermanLexicalResources) |
 | DErivBase | GER | NO | -  | TIE  | [link](GermanLexicalResources) |
 | DewakDistributional | GER | NO | - | TIE | [link](GermanLexicalResources) |
