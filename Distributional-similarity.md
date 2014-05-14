@@ -238,7 +238,6 @@ Alternatively, you can apply a simpler test, which check the access to the gener
 
 ###Scaling to larger corpus
 
-
 The current version is based on memory. For the case of English, lexical models based on the huge UkWAC corpus, and DIRT model based on the two CDs of Reuters, were generated with 64G RAM. For the case of German and Italian, 32G RAM seems to be sufficient.
 
 When moving to larger corpus, the memory for the Java programs (in the build-model scripts) should be increased accordingly. 
@@ -246,3 +245,15 @@ When moving to larger corpus, the memory for the Java programs (in the build-mod
 In addition, the number of threads should be set according to the system hardware abilities.
 
 In case, you have a memory problem, there is an option to apply a memory-free map reduce program. Contact us  (meni.adler@gmail.com) for more details.
+
+
+### Low-memory mode of Redis running
+
+The resources are stored in Redis databases.
+As a default, the whole Redis databases are loaded to the memory. 
+In order to use the Redis in a low-memory mode, modified the following properties in the redis/redis.conf file:
+
+vm-enabled yes
+really-use-vm yes
+vm-max-memory 0
+vm-max-threads 0
