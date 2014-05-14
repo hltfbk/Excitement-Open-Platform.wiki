@@ -254,6 +254,9 @@ As a default, the whole Redis databases are loaded to the memory.
 In order to use the Redis in a low-memory mode, modified the following properties in the redis/redis.conf file:
 
 vm-enabled yes
+
 really-use-vm yes
+
 vm-max-memory 0
+
 vm-max-threads 0
