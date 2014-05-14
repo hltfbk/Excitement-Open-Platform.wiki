@@ -119,7 +119,7 @@ Distribution:
 * Redis database file
 * License: MIT license
 * Java interface: eu.excitementproject.eop.lexicalminer.redis.RedisBasedWikipediaLexicalResource
-* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wikipedia.tar.gz]]
+* [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wiki3.redis.tar.gz]]
 
 ####Geo (Geographical Knowledge Resource)
 
