@@ -713,7 +713,7 @@ where:
 - **testDir** is the directory for writing the analysed (LAP processed) T/H pairs (optional if it is provided in the configuration file)
 - **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
 
-To '''test on already preprocessed data''', do not provide the test file (no -testFile option), but make sure that the test directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
+To **test on already preprocessed data**, do not provide the test file (no -testFile option), but make sure that the test directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
@@ -812,7 +812,7 @@ where:
 - **trainFile** the file with training data (in RTE format).
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
-To '''train a new model from already preprocessed data''', do not provide the training file (no -trainFile option), but make sure that the training directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
+To **train a new model from already preprocessed data**, do not provide the training file (no -trainFile option), but make sure that the training directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
 
 ```
 > java -Djava.ext.dirs=../EOP-{version}/ eu.excitementproject.eop.util.runner.EOPRunner 
