@@ -29,7 +29,7 @@ Some knowledge resources are stored as MySQL tables, provided as compressed **.s
 </td>
 </tr>
 <tr>
-<td>Wikipedia Knowledge Resource</td><td><b>WIKIPEDIA</b></td><td>[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/3]]</td><td>214 MB</td>
+<td>Wikipedia Knowledge Resource</td><td><b>WIKIPEDIA</b></td><td>[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/wikikb/2.4.1]]</td><td>214 MB</td>
 </tr>
 <tr>
 <td>Binary Lin, Dependency Reuters</td><td><b>BINARY_LIN<br>LIN_DEPENDENCY_REUTERS</b></td><td>[[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]]</td><td>2.4 GB</td>
