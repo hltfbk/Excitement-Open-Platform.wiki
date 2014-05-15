@@ -561,9 +561,7 @@ The current deliverable contains two implementations for the CooccurrenceExtract
 * **eu.excitementproject.eop.distsim.builders.cooccurrence.NodeBasedPredArgCooccurrenceExtraction**: Extracts co-occurrences composed of predicates and one of their arguments, where the relations specify the type of the arguments (''e.g.'', X, Y, for binary predicates).
 
 * **eu.excitementproject.eop.distsim.builders.cooccurrence.RawTextBasedWordCooccurrenceExtraction**: Extracts co-occurrence, composed of word pairs that appear in a given window, in a given raw text sentence. Required properties:
-
  * window-size: the size of window in which word pairs are taken, e.g., for window-size 2, two words ahead and two words back are candidate pairs for the given word (default, 3).
-
  * stop-words-file: the path to a text file, composed of stop words to be filtered from the model, word per line (default, no stop-word list).
 
 
@@ -584,9 +582,7 @@ The current deliverable contains two implementations for the ElementFeatureExtra
 
 * **eu.excitementproject.eop.distsim.builders.elementfeature.WordPairBasedElementFeatureExtraction**:
 Given a co-occurrence of two items, each composed of a string word, extracts two element-feature pairs where the element is the element is one of the words and the feature is the other word, with no dependency relation. Required configuration properties:
-
  * stop-word-file: the path to a text file, composed of stop words to be filtered from the model features, word per line (default, no stop-word list).
-
  * min-count: the minimal number of occurrences for each element (i.e., a word that occurs less then this minimal number would not form an element).
 Other element-feature definitions can be flexibly added by implementing the ElementFeatureExtraction interface.
 
