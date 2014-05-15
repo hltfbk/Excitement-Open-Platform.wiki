@@ -65,7 +65,7 @@ Where:
 * in sql dump file: the dump file of the SQL db
 * out l2r redis file: a path to the output Redis left-to-right similarities file
 * out r2l redis file: a path to the output Redis right-to-left similarities file
-* number of classifiers: The number of classifiers in the database. **Assumption: the classifier ids are in the range [0, number-1] (can be varified by applying the "select id from classifiers" query).
+* number of classifiers: The number of classifiers in the database. **Assumption: the classifier ids are in the range [0, number-1]** (can be varified by applying the "select id from classifiers" query).
 
 ### How to retrieve rules
 
