@@ -53,12 +53,30 @@ An example of such configuration file is given at: /src/eu/excitementproject/eop
 
 4. The database is now ready to retrieve rules using the offline classifiers.
 
+###Conversion of the SQL database to Redis
+
+In order to convert the generated SQL databe to Redis, apply the the SQL2RedisConverter program, as follows:
+
+```
+java-Xmx32GB eu.excitementproject.eop.lexicalminer.redis.SQL2RedisConverter <in sql dump file> <out l2r redis file> <out r2l redis file> <number of classifiers>
+```
+
+Where:
+* in sql dump file: the dump file of the SQL db
+* out l2r redis file: a path to the output Redis left-to-right similarities file
+* out r2l redis file: a path to the output Redis right-to-left similarities file
+* number of classifiers: The number of classifiers in the database. **Assumption: the classifier ids are in the range [0, number-1] (can be varified by applying the "select id from classifiers" query).
+
 ### How to retrieve rules
 
 1. Define the desired classifier and the other configurable parameters in the retrieval configuration file.
 
-An example of such configuration file is given at: /src/eu/excitementproject/eop/lexicalminer/LexiclRulesRetrieval/ wikipediaLexicalResourceConfig.xml
+An example of such configuration file for SQL-based resource is given at: /src/eu/excitementproject/eop/lexicalminer/LexiclRulesRetrieval/wikipediaLexicalResourceConfig.xml
 
-2. Use the LexicalResource interface with an instance of WikipediaLexicalResource that get the retrieval configuration file path as a parameter.
+An example of such configuration file for Redis-based resource is given at: /src/eu/excitementproject/eop/lexicalminer/LexiclRulesRetrieval/redis/RedisBasedWikipediaLexicalResourceConfig.xml
 
-An example of this usage is given ain the main method of eu.excitementproject.eop.lexicalminer.LexiclRulesRetrieval.WikipediaLexicalResource  class. 
+2. Use the LexicalResource interface for accessing.
+
+An example of this usage for SQL-based database is given in the main method of eu.excitementproject.eop.lexicalminer.LexiclRulesRetrieval.WikipediaLexicalResource class. 
+
+An example of this usage for Redis-based database is given in the main method of eu.excitementproject.eop.lexicalminer.redis.RedisBasedWikipediaLexicalResource class. 
