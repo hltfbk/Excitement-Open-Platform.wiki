@@ -236,6 +236,15 @@ Alternatively, you can apply a simpler test, which check the access to the gener
 >java -cp distsim.jar eu.excitementproject.eop.distsim.resource.TestDIRTSimilarity configurations/dirt/knowledge-resource.xml
 ```
 
+####Conversion of the similarity files to a readable version
+
+The ID-based similarity files (e.g., elements-similarities-left and elements-similarities-right) can be converted to a readable version, by applying the ExportReadableSimilarities program. 
+```
+>java -cp distsim.jar eu.excitementproject.eop.distsim.application.ExportReadableSimilarities <in id-based similarity file> <out string-based similarity file>
+```
+
+This enables the user to examine the whole list of similarities. Each line is composed of a word, and an ordered list of entailing/entailed words with their similarity scores.
+
 ###Scaling to larger corpus
 
 The current version is based on memory. For the case of English, lexical models based on the huge UkWAC corpus, and DIRT model based on the two CDs of Reuters, were generated with 64G RAM. For the case of German and Italian, 32G RAM seems to be sufficient.
