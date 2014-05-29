@@ -1218,7 +1218,14 @@ Converts a given general storage device of type eu.excitementproject.eop.distsim
 
 Converts a given storage device of elements of type eu.excitementproject.eop.distsim.storage.File to eu.excitementproject.eop.distsim.storage.Redis
 
+###Conversion of the similarity files to a readable version
 
+The ID-based similarity files (e.g., elements-similarities-left and elements-similarities-right) can be converted to a readable version, by applying the ExportReadableSimilarities program. 
+```
+>java -cp distsim.jar eu.excitementproject.eop.distsim.application.ExportReadableSimilarities <in id-based similarity file> <out string-based similarity file>
+```
+
+This enables the user to examine the whole list of similarities. Each line is composed of a word, and an ordered list of entailing/entailed words with their similarity scores.
 
 ##References
 
