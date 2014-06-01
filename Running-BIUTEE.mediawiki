@@ -36,7 +36,7 @@ In Linux/Unix, BIUTEE can be run from the command line using <tt>run_biutee.sh</
  -g                gap mode
 
 
-For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
+For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>. See [[Upgrading-BIUTEE|how to upgrade BIUTEE]] and [[BIUTEE-Knowledge-Resources|BIUTEE's knowledge resources]] for more information on <tt>-r</tt>.
 
 ===Pre-trained Models===
 
