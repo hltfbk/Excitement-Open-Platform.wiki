@@ -15,8 +15,8 @@ If you wish to use the tool, perform these steps:
 # In Linux/Unix, run the script <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>, with the mode <tt>visual</tt>. Configure the model and resources using the arguments, as explained [[Running-BIUTEE|here]].
 
 Alternatively, you can run the tool manually:
-# Configure the model and resources in <tt>biutee.xml</tt>, under <tt>rte_pairs_preprocess</tt> and <tt>rte_pairs_train_and_test</tt>. More details [[Running-BIUTEE-(Detailed)#Configuration-File|here]].
-# Make sure that the <tt>EasyFirst parser</tt> server is running. More details [[Running-BIUTEE-(Detailed)#Full-Running-Option|here]].
+# Configure the model and resources in <tt>biutee.xml</tt>, under <tt>rte_pairs_preprocess</tt> and <tt>rte_pairs_train_and_test</tt>. More details [[Running-BIUTEE-(Detailed)#configuration-file|here]].
+# Make sure that the <tt>EasyFirst parser</tt> server is running. More details [[Running-BIUTEE-(Detailed)#full-running-option|here]].
 # Run: <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java -Dexec.mainClass=
 '''eu.excitementproject.eop.biutee.rteflow.systems.gui.VisualTracingTool''' 
 -Dexec.args="biutee.xml"</tt></poem>
