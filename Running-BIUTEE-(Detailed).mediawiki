@@ -361,3 +361,8 @@ KnowledgeResource'''</tt></poem>
 * For these resources, the system shall handle multi-word expressions.
 
 |}
+
+===Log File===
+The system uses the log4j platform for logging. A log4j properties file is automatically created under <tt>$BIUTEE/workdir/log4j.properties</tt> with recommended values. If a file under that name already exists, the system uses it instead of creating a new one. There is no need to change any of the definitions in the file, but you may do so if you wish to change logging behavior. You may be assisted by the [[log4j Manual|http://logging.apache.org/log4j/2.x/manual/index.html]].
+
+Under the recommended values, a new log file is created for every run of the system in <tt>$BIUTEE/workdir/logfile.log</tt>. If this file already exists from a previous run, it is renamed to <tt>logfile.log_''date''_''time''.log</tt>.
