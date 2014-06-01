@@ -1,1 +1,465 @@
-Bla bla bla
+=== Defining Environment Variables ===
+Please create an environment variable called DATA and set it to the path of the data directory in the BIUTEE Environment. On UNIX system using ''bash'' shell, you could do it using the command below (your-path is the path of the data directory in the BIUTEE Environment):
+
+export DATA="your-path"
+
+From now on, you should see this path when you enter the following command in that terminal:
+
+echo $DATA
+
+You may use these external tutorials for defining environment variables [[in Windows|http://www.javux.com/JavuxDocs/Tutorials/SetEnvVars_JT16.html]] and [[in Linux|http://manuals.its.virginia.edu/unixtut/unix8.html]].
+
+=== Running Scenarios ===
+BIUTEE can be run via two interfaces:
+# <a name="interface_eop">EOP Interface</a>, accessing LAP and EDA. Currently this entire interface is provided via the class <tt>'''eu.excitementproject.eop.biutee.rteflow.systems.excitement.BiuteeMain'''</tt>.
+
+# <a name="interface_stand_alone">Stand-alone Interface</a>, accessing proprietary classes for preprocessing, training and testing.
+	
+BIUTEE can be run on these kinds of input:
+# <a name="input_pairs">RTE Pairs</a> - used in RTE 1-5 main task. It is formatted as an XML file, consisting of a sequence of text-hypothesis pairs. This is the common kind of input, if you are not sure what to use - use this kind.
+# <a name="input_sum">RTE Sum</a> - used in RTE 6-7. It is formatted as a folder, with topics, where each topic has documents and hypotheses. To train and test on this input, it must first be indexed (as described later in [[BIUTEE#running-steps | the steps table]]).
+
+In order to run BIUTEE, you can choose between two running options:
+# <a href="#quick-running-option">Quick Running Option</a> - a single script for the entire system's execution. Recommended for first-time users.
+# <a href="#full-running-option">Full Running Option</a> - a series of command line executions for running the system in a more fine-grained level.
+
+=== Quick Running Option ===
+In Linux/Unix, BIUTEE can be quickly run from the command line using <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>. Running with <tt>-h</tt> reveals the modes and options:
+
+ 
+ run_biutee.sh [OPTIONS] MODE
+ 
+ Available modes:  lap_train
+                   train
+                   lap_train,train
+                   lap_test
+                   test
+                   lap_test,test
+ 
+ -i <filename>     raw input file (rte pairs format)
+ -s <filename>     serialized input file (saves/loads the preprocessed pairs after LAP)
+ -m <dir>          models directory
+ -o <filename>     results file (only in test modes)
+ -r <list>         list of resources, separated by commas (no spaces)
+ -t <int>          number of threads
+ -e <port>         easyfirst parser's port
+
+The different modes are thoroughly explained in the following section. For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
+
+=== Full Running Option ===
+The following table describes how to run BIUTEE via command line, in different scenarios. '''The steps are presented in the order in which they should be run.'''
+
+Note that you must follow '''only one specific scenario'''. For example, if you wish to run via the EOP interface and use RTE Pairs input, follow only the '''EOP+Pairs''' rows (and the '''ALL''' rows, which apply to all scenarios). According to this, you should be running steps: '''1, 3, 4, 5, 10, 11'''.
+
+
+For further details regarding running EOP in general via command line, see [[Detailed-manual-for-novice-users#how-to-run-the-system | here]].
+
+{|
+|-
+! <nowiki>#</nowiki>
+! Scenario
+! Step
+! Command
+! Notes
+
+|-
+! scope="row" | 1
+! scope="row" | ALL
+| Configure general system parameters
+| Edit configuration file <tt>biutee.xml</tt>
+| * Parameters like number of threads and knowledge resources. More details [[BIUTEE#configuration-file| here]].
+
+|-
+! scope="row" | 2
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
+| Perform indexing
+| Refer to [[http://cs.biu.ac.il/~nlp/downloads/biutee]]
+| * To perform this step, please download BIUTEE's previous version and follow the required steps on the user guide (Section 1.7 and Section 3).
+
+|-
+! scope="row" | 3
+! scope="row" | ALL
+| Run ''EasyFirst'' parser server
+| ''Windows:'' <tt>runeasyfirst.bat</tt><br>''Linux:'' <tt>runeasyfirst.sh</tt>
+| * Must be run on a separate command line window from BIUTEE.
+* The server must be running at least when BIUTEE's LAP/preprocessing is running, but may be left running in other times. The same ''EasyFirst'' run may be used for multiple runs of BIUTEE.
+* You may want to shut it down when it is not required, to conserve system resources. Do it by pressing <tt>Ctrl-C</tt>.
+
+|-
+! scope="row" | 4
+! scope="row" | ALL
+| Configure ''training'' parameters
+| Edit configuration file
+| * Mostly set the dataset to be the devset. More details [[BIUTEE#configuration-file| here]].
+
+|-
+! scope="row" | 5
+! scope="row" | <a href="#interface_eop">EOP</a> + <a href="#input_pairs">Pairs</a>
+| Preprocess training data + Train
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+excitement.BiuteeMain''' 
+-Dexec.args="biutee.xml lap_train,train"</tt></poem>
+| * In order to just preprocess, instead of <tt>lap_train,train</tt> provide only <tt>lap_train</tt>.
+* Similarly, in order to just train, provide only <tt>train</tt>.
+* <a name="preprocess_output">[1]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_pairs_preprocess/ serialization_filename</tt>.
+* <a name="training_output">[2]</a> The training output is several java-serialized files named <tt>labeled_samplesX.ser</tt> and <tt>serialized_resultsX.ser</tt>, and some XML files named <tt>model_search_X.xml</tt> and <tt>model_predictions_X.xml</tt>.
+
+|-
+! scope="row" | 6
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
+| Preprocess training data
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtepairs.RTEPairsPreProcessor''' 
+-Dexec.args="biutee.xml train"</tt></poem>
+| <a href="#preprocess_output">[1]</a>
+
+|-
+! scope="row" | 7
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
+| Train
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtepairs.
+RTEPairsETETrainer''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a href="#training_output">[2]</a>
+
+|-
+! scope="row" | 8
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
+| Preprocess training data
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtesum.
+preprocess.RTESumPreProcessor''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a name="preprocess_output_sum">[3]</a> The preprocessing output is a java-serialized file, with a name and path determined by the configuration parameter <tt>rte_sum_preprocess/ serialization_filename</tt>.
+
+|-
+! scope="row" | 9
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
+| Train
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtesum.RTESumETETrainer''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a href="#training_output">[2]</a>
+
+|-
+! scope="row" | 10
+! scope="row" | ALL
+| Configure ''testing'' parameters
+| Edit configuration file
+| * Mostly set the dataset to be the testset. More details [[BIUTEE#configuration-file| here]].
+
+|-
+! scope="row" | 11
+! scope="row" | <a href="#interface_eop">EOP</a> + <a href="#input_pairs">Pairs</a>
+| Preprocess testing data + Test
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+excitement.BiuteeMain''' 
+-Dexec.args="biutee.xml lap_test,test"</tt></poem>
+| * In order to just preprocess, instead of <tt>lap_test,test</tt> provide only <tt>lap_test</tt>.
+* Similarly, in order to just test, provide only <tt>test</tt>.
+* The preprocess output is a series of XML files in the folder <tt>$BIUTEE/workdir/lap_output</tt>. Each XMI is  a dump of the UIMA-CAS of one text-hypothesis pair.
+* <a name="test_output">[4]</a> The test output is written in the log file <tt>logfile.log</tt>.
+
+|-
+! scope="row" | 12
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
+| Preprocess testing data
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtepairs.RTEPairsPreProcessor''' 
+-Dexec.args="biutee.xml test"</tt></poem>
+| <a href="#preprocess_output">[1]</a>
+
+|-
+! scope="row" | 13
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_pairs">Pairs</a>
+| Test
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtepairs.
+RTEPairsETETester''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a href="#test_output">[4]</a>
+
+|-
+! scope="row" | 14
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
+| Preprocess testing data
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.rtesum.
+preprocess.RTESumPreProcessor''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a href="#preprocess_output_sum">[3]</a>
+
+|-
+! scope="row" | 15
+! scope="row" | <a href="#interface_stand_alone">Stand-alone</a> + <a href="#input_sum">Sum</a>
+| Test
+| <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java 
+-Dexec.mainClass=
+'''eu.excitementproject.eop.
+biutee.rteflow.systems.
+rtesum.RteSumETETester''' 
+-Dexec.args="biutee.xml"</tt></poem>
+| <a href="#test_output">[4]</a>
+
+|}
+
+'''NOTES:'''
+# All commands must be run from <tt>$BIUTEE/workdir</tt>. This could be achieved using the <tt>cd</tt> command, like: <tt>cd C:\Biutee\workdir</tt>.
+# For the <tt>mvn</tt> commands to work, you need the Maven executable to be in your system path. If it is not, add it, or provide full path to it in the commands.
+# In order to run via [[Eclipse IDE|http://www.eclipse.org]], perform the specified steps by running each class denoted by <tt>-Dexec.mainClass=</tt>, with program arguments denoted by <tt>-Dexec.args=</tt> (without enclosing parentheses), and working directory <tt>$BIUTEE/workdir</tt>.
+
+=== JVM Parameters ===
+To improve JVM efficiency, it is recommended to run it with these JVM parameters:
+* <tt>-server</tt>, for using Java server VM.
+* <tt>-Xmx2g</tt>, for allocating 2GB of memory. Other values can be used, according to available memory and the number of threads used. When preprocessing at least 1.5GB must be allocated. When training and testing, at least 4GB must be allocated, and an additional 1GB for each additional thread. For example, when using 3 threads, allocate at least 6GB.
+* <tt>-XX:+UseParallelGC</tt>, <tt>-XX:+UseParallelOldGC</tt> and <tt>-XX:ParallelGCThreads=<math>\alpha</math></tt>, for using parallel garbage collection, with a threads. <math>\alpha</math> can be specified as the number of threads determined in the configuration file.
+
+In order to specify JVM parameters, put them as a concatenated value of the environment variable MAVEN_OPTS. More details in one of the notes [[Detailed-manual-for-novice-users#run-it-using-the-maven-exec-plugin | here]].
+
+==Configuration File==
+A key element in the BIUTEE environment is the configuration file, found at <tt>$BIUTEE/workdir/biutee.xml</tt>.
+
+Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
+
+
+{| overflow-y:scroll
+|+
+! Section
+! Property
+! Value
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>training_data</tt>
+| Path to a <a href="#input_pairs">pairs</a> dataset XML, for training data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>training_data_annotated</tt>
+| true/false - indicates whether the training dataset is annotated (has gold-standard annotations).
+* Must be true for training.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>training_serialization_filename</tt>
+| Path to a file where preprocessing output will be written to, for training data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_data</tt>
+| Path to a <a href="#input_pairs">pairs</a> dataset XML, for test data.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_data_annotated</tt>
+| true/false - indicates whether the training dataset is annotated (has gold-standard annotations).
+* If the dataset is annotated, the system will output the test accuracy at the end of the test.
+
+|-
+| <tt>rte_pairs_preprocess</tt>
+| <tt>test_serialization_filename</tt>
+| Path to a file where preprocessing output will be written to, for test data.
+
+|-
+| <tt>rte_sum_preprocess</tt>
+| <tt>dataset</tt>
+| Path to a training <a href="#input_sum">sum</a> dataset folder.
+* Note that this parameter is used for both training and test.
+
+|-
+| <tt>rte_sum_preprocess</tt>
+| <tt>serialization_filename</tt>
+| Path to the file where preprocessing output (of the training data) will be written to.
+* Note that this parameter is used for both training and test.
+
+|-
+| <tt>rte_pairs_train_and_test</tt>
+| <tt>serialized_training_data</tt>
+| Path to the file where preprocessing output (of the training data) was written to.
+
+|-
+| <tt>rte_pairs_train_and_test</tt>
+| <tt>serialized_test_data</tt>
+| Path to the file where preprocessing output (of the test data) was written to.
+
+|-
+| <tt>rte_sum_train_and_test</tt>
+| <tt>training_data</tt>
+| An indication to the <a href="#input_sum">sum</a> training data, as 3 values connected with <tt>#</tt>:
+* Dataset name: <tt>RTE6</tt> or <tt>RTE7</tt>
+* Type: <tt>DEV</tt> or <tt>TEST</tt>
+* Relative path to the dataset folder
+For example: <tt>RTE6#DEV#RTE6_DEVSET</tt>
+
+|-
+| <tt>rte_sum_train_and_test</tt>
+| <tt>serialized_training_data</tt>
+| Path to the file where preprocessing output (of the training data) was written to.
+
+|-
+| <tt>rte_sum_train_and_test</tt>
+| <tt>test_data</tt>
+| An indication to the <a href="#input_sum">sum</a> test data, as 3 values connected with <tt>#</tt>:
+* Dataset name: <tt>RTE6</tt> or <tt>RTE7</tt>
+* Type: <tt>DEV</tt> or <tt>TEST</tt>
+* Relative path to the dataset folder
+For example: <tt>RTE6#TEST#RTE6_TESTSET</tt>
+
+|-
+| <tt>rte_sum_train_and_test</tt>
+| <tt>serialized_test_data</tt>
+| Path to the file where preprocessing output (of the test data) was written to.
+
+
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>threads</tt>
+| Number of threads to be used during training and testing.
+* Preprocessing is always single-threaded.
+* The JVM parameter <tt>-Xmx</tt> must be set according to the number of threads to allow a heap that is large enough. '''If this is not set as required, your system may work very slow, and might crash.''' Usually, 4GB suffices for a single thread, plus 1GB for any additional thread.
+
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>gap_hybrid_mode</tt>
+| true or false, indicating whether hybrid mode is active or not (default = false).
+* Hybrid mode is a mode in which on the fly transformations are not performed. Instead, the system uses only reliable transformations, but not always reaches a complete proof. The gap between the partial proof result and the hypothesis is also counted in the confidence calculation.
+* See also the next parameter: collapse-mode
+
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>collapse-mode</tt>
+| true or false, indicating whether all the text is treated as one parse-tree, which includes all its sentences as subtrees (default = false).
+* The common practice is to set the same value to gap_hybrid_mode and collapse-mode (i.e., when gap_hybrid_mode is true, then collapse-mode should be true as well. When gap_hybrid_mode is false, then collapse-mode should be false as well).
+
+|-
+| <tt>rte_pairs_train_and_test</tt>, <tt>rte_sum_train_and_test</tt>
+| <tt>classifier-optimization</tt>
+| An optional parameter. The value can be one of the following strings:
+"ignore_dataset_and_optimize_accuracy" or "ignore_dataset_and_optimize_f1".
+<br>
+This parameter controls whether the learning algorithm optimizes for accuracy or for F1.
+<br>
+If the parameter is not set then the optimization follows the nature of the dataset. For RTE-pairs datasets
+the default is to optimize for accuracy, while for RTE-sum the default is to optimize for F1.
+
+
+|-
+| <tt>transformations</tt>
+| <tt>knowledge_resources</tt>
+| A comma-separated list of knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, GEO, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, ORIG_DIRT, REVERB, BINARY_LIN, FRAMENET, SYNTACTIC, REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP, REDIS_DIRT, REDIS_REVERB''
+<BR><BR>
+These are all values from the enum: <poem><tt>'''eu.excitementproject.eop.
+transformations.
+builtin_knowledge.
+KnowledgeResource'''</tt></poem>
+
+|-
+| <tt>transformations</tt>
+| <tt>multiword_resources</tt>
+| A comma-separated list of '''lexical''' knowledge resources, out of these values: ''WORDNET, WIKIPEDIA, CATVAR, BAP, LIN_DEPENDENCY_ORIGINAL, LIN_PROXIMITY_ORIGINAL, LIN_DEPENDENCY_REUTERS, VERB_OCEAN, REDIS_LIN_PROXIMITY, REDIS_LIN_DEPENDENCY, REDIS_BAP''.
+* Values are from to the same enum with <tt>true</tt> in their last parameter, except for ''GEO'' (which must not be used here).
+* For these resources, the system shall handle multi-word expressions.
+
+|}
+
+== Visual Tracing Tool == 
+BIUTEE's visual tracing tool assists in tracing various aspects and internal steps of the system. 
+
+=== Prerequisites ===
+In order to run the visual tracing tool, you will need to install the prerequisite ''GraphViz'':
+# Download and install the program ''GraphViz'' from [[http://www.graphviz.org]].
+# Make sure that the executable <tt>dot</tt> (in <tt>{GraphVizInstallationFolder}\bin</tt>) is in your system's path: 
+## In Linux: <tt>export PATH=$PATH:{GraphVizInstallationFolder}\bin</tt>
+## In Windows: <tt>set PATH=%PATH%;{GraphVizInstallationFolder}\bin</tt>
+
+=== How to Run BIUTEE's Visual Tracing Tool ===
+If you wish to use the tool, perform these steps:
+# In Linux/Unix, run the script <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>, with the mode <tt>visual</tt>. Configure the model and resources using the arguments, as explained [[BIUTEE#quick-running-option| here]].
+
+Alternatively, you can run the tool manually:
+# Configure the model and resources in <tt>biutee.xml</tt>, under <tt>rte_pairs_preprocess</tt> and <tt>rte_pairs_train_and_test</tt>. More details [[BIUTEE#configuration-file| here]].
+# Make sure that the <tt>EasyFirst parser</tt> server is running. More details [[BIUTEE#running-steps| here]].
+# Run: <poem><tt>mvn -f $EOP/biutee/pom.xml exec:java -Dexec.mainClass=
+'''eu.excitementproject.eop.biutee.rteflow.systems.gui.VisualTracingTool''' 
+-Dexec.args="biutee.xml"</tt></poem>
+
+=== Running a sample ===
+This example will demonstrate how to use the tracer in order to annotate a T/H pair.
+
+# Run the visual tracing tool as explained above.
+# When prompted, click <tt>Initialize</tt> to initialize the system, and wait for this window to close: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/init_log.jpg]]</p>
+# In the main window, choose from the menu <tt>File > Load and Select RTE-Pairs Dataset...</tt>: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/main_window.jpg]]</p>
+# Load the dummy dataset file <tt>dummy_train.xml</tt> found in <tt>$BIUTEE/workdir</tt>.
+# Select the 4th pair, using the numeric up-down control, and click on <tt>Select</tt>: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/main_window.jpg]]</p>
+# Click <tt>Pre-Process</tt> in the main window. The status bar will display the current processing step of the text and the hypothesis. Once done, you will be able to view the trees of the text, as well as other linguistic annotations, in the tabs <tt>Text trees</tt> and <tt>Hypothesis tree</tt> respectively: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/hyp_tree.jpg]]</p> If the text contains more than one sentence, you can browse the parse trees using the combobox at the bottom of the <tt>Text Trees</tt> tab.
+# In order to annotate the pair of text and hypothesis, click the <tt>Automatic Mode</tt> tab. In this example, we will use the automatic proof generation. Click on the button <tt>Generate Proof</tt> to generate proof for <tt>T->H</tt>. After a short while (indicated by the progress bar), the proof will appear on the screen: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/generate_proof.jpg]]</p> After search is done, the progress bar indicates how likely it is that the text entails the hypothesis. 50% or more means entailment, while lower-than-50% means non-entailment.
+# Look at the table at the lower part of the tab. It shows the sequence of transformations that have been applied so far.
+* The costs of each transformation are presented and highlighted by a color. Transformations with high cost, which cause the classifier to decide "no" (i.e., only if all of them had not been applied, the classifier would have been deciding "yes") are colored red. All other transformations are colored yellow or green, where green is for costs higher-than-median of all transformations-costs of current proof.
+* For each transformation, you can see the current feature-vector and the missing elements, by choosing in the menu: <tt>Options > Show Search Details</tt>.
+* The features that were changed by applying the current transformation are presented in bold.
+
+=== Running scenarios and advanced options ===
+This section will describe the different options for each running step. Note that in each tab you have a <tt>?</tt> button which gives help about that tab.
+
+==== Choosing the T/H pair ====
+There are several options to choose the text and the hypothesis:
+# '''Manually''': type the text and the hypothesis on the text and hypothesis text boxes respectively.
+# '''From recent pairs''': choose pairs which you selected recently by choosing from the menu <tt>File > Load and Select recent pairs...</tt>. Navigate the recent pairs using the numeric up-down control. Once the wanted pair shows, click the button <tt>Select</tt>. The pair selection window will close, and in the main window, the text boxes of the text and hypothesis will be populated with the selected pair. <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/recent_pairs.jpg]]</p>
+# '''From a RTE-pairs data set''': choose pairs from a RTE1-5 dataset by choosing from the menu <tt>File > Load and Select RTE-Pairs Dataset...</tt>. Click on the button <tt>Load...</tt> to choose the required dataset. The first pair in the dataset will appear. Navigate the pairs using the numeric up-down control and click on <tt>Select</tt> as in choosing from recent pairs.
+# '''From a RTE sum data set''': 
+## Pre-process the RTE sum data set to obtain a serialized (.ser) dataset file. More details [[BIUTEE#configuration-file| here]].
+## Load the pre-processed file: In the menu, choose <tt>File > Load RTE-Sum Dataset...</tt>, select the required .ser file and click <tt>Open</tt>.
+## Choose the T/H pair: In the menu, choose <tt>File > Select Sentence From Dataset...</tt>. <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/rte-sum.jpg]]</p> Choose the selected topic, document and sentence and click <tt>Select</tt>. The selection will appear as the text.
+## Type the hypothesis in the hypothesis text box in the main window.
+## If you wish to return to RTE-pairs mode, choose <tt>File > Select Sentence From Dataset...</tt> and click on <tt>Discard</tt>.
+
+==== Pre-processing the text and hypothesis ====
+The pre-processing includes sentence splitting, parsing, NER and coreference resolution. After the text and hypothesis text boxes are populated, click on <tt>Pre-Process</tt> in the main window. Once the pre-processing is done, you will be able to view the following:
+# The sentence split for the text appears in the menu window, next to the text.
+# The parse tree(s) for the text appears in the <tt>Text Trees</tt> tab: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/text_trees.jpg]]</p> If the text contains more than one sentence, you can browse the parse trees using the combobox at the bottom of the <tt>Text Trees</tt> tab.
+# The parse tree for the hypothesis appears in the <tt>Hypothesis Tree</tt> tab: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/hyp_tree.jpg]]</p>
+# You can change the size of the trees by scrolling the mouse wheel  while pressing <tt>Ctrl</tt> in the keyboard.
+# You can simplify the visualization of the tree by choosing in the menu: <tt>Options > Show Concise Nodes</tt>: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/concise_nodes.jpg]]</p>
+# In the long nodes version, the nodes contain predicate truth annotation as +, - or ? before the lemma. You can see also clause truth, negation-uncertainty and signature by choosing in the menu <tt>Options > Show Semantic Annotations On Nodes</tt>.
+
+==== Searching for the best proof ====
+There are two ways to build a proof: manually and automatically.
+# '''Manually''': 
+## Click on the <tt>Manual Mode</tt> tab. In this tab, each row represents either the original parse tree of a sentence, or a generated parse tree. For each row, if the column <tt>Missing Elements</tt> is higher than zero, it means that it does not represent a complete proof, and more transformations should be applied.
+## Apply all possible transformations on a parse tree by double-clicking the row: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/transformations.jpg]]</p> For convenience, we usually want that the table will not show any trees, but only trees that were generated as a result of the last double-click. For this, check the checkbox <tt>Display Only Last Generated Trees</tt> at the bottom.
+## To view the last transformation's full description, put the mouse over the row. A tooltip will be displayed. To view the transformation visually, click on the row (not a double-click) and click on <tt>Display Selected Tree</tt>. This will switch to the <tt>View Tree (Manual)</tt> tab with the tree obtained from the last transformation: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/display_tree.jpg]]</p> 
+# '''Automatically''':
+## Click on the <tt>Automatic Mode</tt> tab and click on the button <tt>Generate Proof</tt> at the bottom.
+## After a short while (indicated by the progress bar), the proof will appear on the screen: <p>[[https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/biutee-visual-tracer/generate_proof.jpg]]</p> After search is done, the progress bar indicates how likely it is that the text entails the hypothesis. 50% or more means entailment, while lower-than-50% means non-entailment.
+## If you want to see the feature vector of the whole proof, in addition to the feature-vector of each transformation, choose from the menu: <tt>Options > Show Search Details</tt>. It will display under the transformations table. 
+
+In both modes (manual and automatic), you can view the trees of the different transformations in the proof.
+* Use the buttons <tt>&lt;&lt;</tt>, <tt>&lt;</tt>, <tt>&gt;</tt> and <tt>&gt;&gt;</tt> to see the original-text-tree, the tree-after-last-transformation, the transformation-before-current and the transformation-after-current (respectively). 
+* You can change the sizes of the two parts of this tab by dragging the separator between them up and down.
+* The table at the lower part of the tab shows the sequence of transformations that have been applied so far. 
+* The costs of each transformation are presented and highlighted by a color. Transformations with high cost, which cause the classifier to decide “no” (i.e., only if all of them had not been applied, the classifier would have been deciding “yes”) are colored red. All other transformations are colored yellow or green, where green is for costs higher-than-median of all transformations-costs of current proof. 
+* For each transformation, you can see the current feature-vector and the missing elements, by choosing in the menu: <tt>Options > Show Search Details</tt>. 
+* The features that were changed by applying the current transformation are presented in bold.
