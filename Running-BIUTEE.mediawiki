@@ -1,13 +1,15 @@
 ===BIUTEE Pipeline===
 
 BIUTEE runs in three main phases:
-# [[Linguistic-Analysis-Pipeline|Preprocessing (LAP)]]
+# Preprocessing ([[Linguistic-Analysis-Pipeline|LAP]])
 # Training
 # Testing
 
 Given two XML files in RTE format, one for train and one for test, each needs to be preprocessed separately before training/testing. This converts the original text into an annotated dependency tree, and stores it in an internal format. This is useful, since one may want to experiment with different configurations of BIUTEE without running the entire LAP over and over again.
 
-BIUTEE can then train a model from the preprocessed training data. This model is then used by BIUTEE during inference (the testing phase).
+BIUTEE can then train a model from the preprocessed training data. This model is then used by BIUTEE during inference (the testing phase). It is important to note that BIUTEE can be tested in a certain configuration only when using a model that was trained under that exact configuration (same knowledge resources, optimization, etc).
+
+BIUTEE also has an additional running mode - the [[Running-BIUTEE-Tracer|visual tracing tool]].
 
 ===Running BIUTEE from the Shell===
 
@@ -34,7 +36,7 @@ In Linux/Unix, BIUTEE can be run from the command line using <tt>run_biutee.sh</
  -g                gap mode
 
 
-The different modes are thoroughly explained in the following section. For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
+For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
 
 ===Pre-trained Models===
 
