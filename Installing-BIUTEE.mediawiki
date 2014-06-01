@@ -15,7 +15,7 @@ We refer to EOP's installation directory as <tt>$EOP</tt>. Upgrading and running
 <tt>$EOP/target/EOP-{version}/eop-resources-{version}/BIUTEE_Environment/</tt>
 We refer to this directory as <tt>$BIUTEE</tt>.
 
-In order to use BIUTEE in the [[Eclipse IDE|http://www.eclipse.org]], import the code as Maven projects.
+In order to use BIUTEE in the [[Eclipse IDE|http://www.eclipse.org]], import the code as a Maven project.
 
 === Next Steps ===
 [[Upgrading-BIUTEE|Upgrading BIUTEE]] with additional knowledge resources
