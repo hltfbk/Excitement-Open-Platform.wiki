@@ -217,7 +217,7 @@ To improve JVM efficiency, it is recommended to run it with these JVM parameters
 
 In order to specify JVM parameters, put them as a concatenated value of the environment variable MAVEN_OPTS. More details in one of the notes [[Detailed-manual-for-novice-users#run-it-using-the-maven-exec-plugin | here]].
 
-==Configuration File==
+===Configuration File===
 A key element in the BIUTEE environment is the configuration file, found at <tt>$BIUTEE/workdir/biutee.xml</tt>.
 
 Most values in the configuration file can stay exactly as provided. We bring here the details of some of the values you may wish (or need) to change.
