@@ -8,7 +8,7 @@ It is highly recommended to run BIUTEE on a server, to be able to make full use 
 
 As with the rest of EOP, BIUTEE is officially supported only on Linux. However, it can be run on OSX following the same procedure. Installing BIUTEE on Windows is also possible, though trickier, since Windows does not support the shell scripts used to install and run EOP and BIUTEE. See BIUTEE's [[Running-BIUTEE-(Detailed)|detailed running instructions]] for more information on unsupported operating systems.
 
-=== Downloading and Installing BIUTEE ===
+=== Installing BIUTEE ===
 # [[Quick-Start|Install EOP]].
 # We refer to EOP's installation folder as <tt>$EOP</tt>.
 # Change directory to BIUTEE's environment folder: <tt>$EOP/target/EOP-{version}/eop-resources-{version}/BIUTEE_Environment/</tt>
