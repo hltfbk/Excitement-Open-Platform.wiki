@@ -1,1 +1,6 @@
-Bla
+BIUTEE can leverage multiple knowledge resources. Some resources (such as WordNet) are already contained in the basic installation. Larger resources (such as Wikipedia-based entailment rules) are available for download on demand. To add such a resource, do the following:
+
+# Download the appropriate resource from <a href="http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/">http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/</a>.
+# Extract the compressed file into <tt>$BIUTEE/data/RedisData/</tt>.
+
+For a complete list of available resources, see [[BIUTEE-Knowledge-Resources|BIUTEE Knowledge Resources]].
