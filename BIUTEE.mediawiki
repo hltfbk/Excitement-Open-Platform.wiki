@@ -1,7 +1,7 @@
 BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform ([https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EOP EOP]).
-This [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EDA EDA] requires a specific [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Linguistic-Analysis-Pipeline LAP], provided as part of the as well.
-This page describes how to run these LAP and EDA.
-An older (and now obsolete) stand-alone version of these components can be found here:
+This [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Components-Description#EDA EDA] requires a specific [https://github.com/hltfbk/Excitement-Open-Platform/wiki/Linguistic-Analysis-Pipeline LAP], which is provided internally, as part of BIUTEE.
+
+An older (and now obsolete) stand-alone version of BIUTEE can be found here:
 [[http://cs.biu.ac.il/~nlp/downloads/biutee]].
 
 BIUTEE is provided with a folder called the BIUTEE Environment, containing its configuration, proprietary working folder, file-based resources, and more. It is also provided with very large [[BIUTEE#db-based-knowledge-resources|DB-based]] resources, downloaded and handled separately.
