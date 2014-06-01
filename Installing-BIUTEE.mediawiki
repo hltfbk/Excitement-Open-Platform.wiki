@@ -1,10 +1,15 @@
-== System Requirements ==
-BIUTEE requires the items specified as EOP's [[Detailed-manual-for-novice-users#supported-platforms|Supported Platforms]] and [[Detailed-manual-for-novice-users#prerequisites|Prerequisites]], and additionally:
+=== System Requirements ===
+(See EOP's [[Detailed-manual-for-novice-users#supported-platforms|supported platforms]] and [[Detailed-manual-for-novice-users#prerequisites|prerequisites]].)
+
+BIUTEE requires <b>at least</b>:
 * '''Memory:''' At least 5 GB RAM
 * '''Disk Space:''' At least 20 GB free
+It is highly recommended to run BIUTEE on a server, to be able to make full use of BIUTEE's knowledge resources and multi-threading.
 
-== How to Download and Build BIUTEE ==
-# Follow the corresponding steps in EOP's [[detailed manual (How to Donwload and Build the EOP) | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Detailed-manual-for-novice-users#wiki-How_to_Donwload_and_Build_the_EOP]]. In this guide, the local folder where the EOP source code was extracted to will be referred to as <tt>$EOP</tt>.
+As with the rest of EOP, BIUTEE is officially supported only on Linux. However, it can be run on OSX following the same procedure. Installing BIUTEE on Windows is also possible, though trickier, since Windows does not support the shell scripts used to install and run EOP and BIUTEE. See BIUTEE's [[Running-BIUTEE-(Detailed)|detailed running instructions]] for more information on unsupported operating systems.
+
+=== Downloading and Installing BIUTEE ===
+# Follow the corresponding steps in EOP's [[detailed manual (How to Donwload and Build the EOP) | Detailed-manual-for-novice-users#wiki-How_to_Donwload_and_Build_the_EOP]]. In this guide, the local folder where the EOP source code was extracted to will be referred to as <tt>$EOP</tt>.
 # Download the zip file of '''EOP-resources''' as well, as explained in that "detailed manual". After extracting the zip file, you will find a folder named "BIUTEE_Environment" within it. In this guide, this folder will be referred to as <tt>$BIUTEE</tt>.
 # ''Linux only:'' Make sure the file <tt>$BIUTEE/third-party/nagel_sentence_splitter/linux_64/tokenizer</tt> is in your system's path. For example, by copying it to <tt>/usr/bin</tt>.
 # In order to use BIUTEE in the [[Eclipse IDE|http://www.eclipse.org]], import the code as Maven projects.
