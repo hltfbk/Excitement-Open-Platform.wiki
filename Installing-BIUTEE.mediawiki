@@ -20,4 +20,4 @@ We refer to this directory as <tt>$BIUTEE</tt>.
 
 [[Running-BIUTEE|Running BIUTEE]]
 
-[[Running-BIUTEE-Tracer|Running BIUTEE's tracing tool]]
+[[Running-BIUTEE-Tracer|Running BIUTEE's visual tracing tool]]
