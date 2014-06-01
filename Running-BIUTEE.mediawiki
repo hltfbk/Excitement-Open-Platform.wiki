@@ -1,1 +1,24 @@
-Bla
+In Linux/Unix, BIUTEE can be run from the command line using <tt>run_biutee.sh</tt> from <tt>$BIUTEE/workdir</tt>. Running with <tt>-h</tt> reveals the modes and options:
+ 
+ run_biutee.sh [OPTIONS] MODE
+ 
+ Available modes:  lap_train
+                   train
+                   lap_train,train
+                   lap_test
+                   test
+                   lap_test,test
+                   visual
+ 
+ -i <filename>     raw input file (rte pairs format)
+ -s <filename>     serialized input file (saves/loads the preprocessed pairs after LAP)
+ -m <dir>          models directory
+ -o <filename>     results file (only in test modes)
+ -r <list>         list of resources, separated by commas (no spaces)
+ -t <int>          number of threads
+ -e <port>         easyfirst parser's port
+ -f                optimize F1 (instead of accuracy)
+ -g                gap mode
+
+
+The different modes are thoroughly explained in the following section. For first-time use, we recommend running <tt>lap_train,train</tt> followed by <tt>lap_test,test</tt>.
