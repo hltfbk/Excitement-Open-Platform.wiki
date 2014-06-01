@@ -42,6 +42,8 @@ For first-time use, we recommend running <tt>lap_train,train</tt> followed by <t
 
 BIUTEE comes along with a few pre-trained models. They are all located under <tt>$BIUTEE/workdir/models/</tt>. The following table describes how each one was trained.
 
+<b>TODO!!!</b>
+
 ===More Options===
 
 [[Running-BIUTEE-(Detailed)|Detailed Guide on Running BIUTEE]]
