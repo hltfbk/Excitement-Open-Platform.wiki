@@ -18,7 +18,6 @@ We refer to this directory as <tt>$BIUTEE</tt>.
 In order to use BIUTEE in the [[Eclipse IDE|http://www.eclipse.org]], import the code as Maven projects.
 
 === Next Steps ===
-
 [[Upgrading-BIUTEE|Upgrading BIUTEE]] with additional knowledge resources
 
 [[Running-BIUTEE|Running BIUTEE]]
