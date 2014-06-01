@@ -16,6 +16,6 @@ We refer to EOP's installation directory as <tt>$EOP</tt>. Upgrading and running
 We refer to this directory as <tt>$BIUTEE</tt>.
 
 === Next Steps ===
-[[Upgrading-BIUTEE|Upgrading BIUTEE]] with additional knowledge resources
+[[Upgrading-BIUTEE|Upgrading BIUTEE with additional knowledge resources]]
 
 [[Running-BIUTEE|Running BIUTEE]]
