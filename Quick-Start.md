@@ -9,6 +9,7 @@ The Quick Start guide is intended to allow Excitement Open Platform(EOP) users t
 
 
 
+
 ## Step 1. <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
 
 ![Installation](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images-Installation.jpg?raw=true)
@@ -35,7 +36,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 ## Step 2. <a name="Creating_new_models"></a>Creating new models
 
-![Training](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images-Training.jpg?raw=true)
+![Training](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images-Training.jpg?raw=true)
 
 **Goal**: using Edit Distance EDA(Entailment Decision Algorithm) to create a new model on the English RTE-3 training data set to be used to annotate new text/hypothesis(T/H) pairs.
 
@@ -81,7 +82,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 ## Step 3. <a name="Annotating_text/hypothesis_pairs"></a>Annotating text/hypothesis pairs
 
-![Annotating](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images-Annotation.jpg?raw=true)
+![Annotating](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images-Annotation.jpg?raw=true)
 
 **Goal**: 
 - annotating the English RTE-3 data set containing multiple T/H pairs.
@@ -140,7 +141,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 ## Step 4. <a name="Evaluating_the_results"></a>Evaluating the results
 
-![Evaluating](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images-Evaluation.jpg?raw=true)
+![Evaluating](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images-Evaluation.jpg?raw=true)
 
 **Goal**: evaluating the annotated T/H pairs in terms of accuracy, Precision, Recall, and F1 measure. 
 
@@ -180,6 +181,6 @@ Here is an example:
  
 ## Quick Start is finished!
 
-![Complete](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images.jpg?raw=true)
+![Complete](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images.jpg?raw=true)
 
 Quick Start is finished; now you could try to travel through again the steps with a different EDA like TIE EDA (to do that it is sufficient to follow the steps from 2 to 4 substituting the EditDistanceEDA_EN.xml configuration file with MaxEntClassificationEDA_Base+OpenNLP_EN.xml also available with EOP) or move to the Step by Step Tutorial that will teach you how to exploit the full potential of EOP via its Application Program Interface (API).
