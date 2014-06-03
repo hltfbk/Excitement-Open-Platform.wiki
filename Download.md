@@ -3,7 +3,7 @@ We provide different distributions for people who want to experiment with the pl
 
 ### Users Distribution
 
-EOP is distributed as a compressed file containing the Java code as well as Maven artifacts when you want to use EOP as a library. Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform; this archive file can be downloaded from the EOP repository as described below in [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
+EOP is distributed as a compressed file containing the Java code as well as Maven artifacts when you want to use EOP as a library. Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform: [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
 
 
 #### Java Distribution
