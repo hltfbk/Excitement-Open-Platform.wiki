@@ -18,7 +18,7 @@ We assume some familiarity with Unix-like command-line shells such as bash for L
 Questions about EOP should be directed to the EOP mailing list.
 
 
-### Contents:
+## Contents:
 
 1. [Basic Installation](#Basic Installation)
 2. [Hello World! Example](#Hello World! Example)
