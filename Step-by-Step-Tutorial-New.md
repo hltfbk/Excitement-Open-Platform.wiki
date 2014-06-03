@@ -61,7 +61,7 @@ This is the list of the tools and environments needed by EOP:
 
 There are two ways of installing Java in Ubuntu:
 * Using Ubuntu Software Center  
-* Download Git and then install manually:  
+* Download one of the following Java distributions and then install manually:  
   * IBM JDK (http://www.ibm.com/developerworks/java/jdk/index.html)
   * OpenJDK (http://openjdk.java.net/)
   * Oracle JDK  (http://www.oracle.com/technetwork/java/javase/downloads/index.html)
@@ -81,7 +81,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 2.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven dependencies in the users code whereas the command line can be used by downloading the EOP archive zip file and installing it. These are the two possible choices:
+EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven artifacts in the users code whereas the command line can be used by downloading the Java distribution:
 
 * [Java distribution](#Java distribution) ![cli][cli_image]
 * [Maven artifacts distribution](#EOP maven artifacts distribution) ![api][api_image]
@@ -169,7 +169,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
-We dedicated an entire section to an example showing how to annotate a text/hypothesis(T/H) pairs with EOP. Running it it also a good way to check if the Installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
+Hello World example will show you how to annotate a text/hypothesis(T/H) pair with EOP. Running it it also a good way to check if the EOP installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
 
 1. Pre-processing a given T/H pair by calling a LAP
 2. Initialize an EDA with its configuration file and pre-trained model
@@ -300,8 +300,8 @@ public class Ex0 {
   }
 }
  ```
- Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
-and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/models/.
+ Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. ~/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
+and that the model file name written in that configuration file points to the right model to be used, i.e. ~/eop-resources-{_version_}/models/.
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
 ![eclipse_image12](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg?raw=true)  
