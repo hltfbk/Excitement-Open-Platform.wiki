@@ -3,8 +3,8 @@ We provide different distributions for people who want to use the platform as it
 
 ### Users Distribution
 
-*[java distribution](#Java Distribution )
-*[maven artifacts distribution](#Maven Artifacts Distribution) 
+* [java distribution](#Java Distribution )  
+* [maven artifacts distribution](#Maven Artifacts Distribution)  
 
 Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform; this archive file can be downloaded from the EOP repository as described below in [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
 
