@@ -83,7 +83,8 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven artifacts in the users code whereas ![cli][cli_image] can be used by downloading the Java distribution:
 
-**Java distribution**:
+
+####Java distribution
 
 1. Download the code and save it into your home directory:  
 https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
@@ -100,7 +101,9 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
  > ./install.sh {_version_}
  ``` 
 
-**Maven artifacts distribution**: EOP is also distributed via the EOP maven artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of your project; all transient dependencies are resolved automatically.
+####Maven artifacts distribution
+
+EOP is also distributed via the EOP maven artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
 ```
 <dependencies>
