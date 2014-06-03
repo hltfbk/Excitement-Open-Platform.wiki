@@ -25,8 +25,7 @@ EOP provides for different installation scenarios and this page describes the ha
 
 ### 1. <a name="Hardware Requirements"></a>Hardware Requirements
 
-With EOP two different installations are possible depending on the hardware installed on your computer and the options chosen during the installation process. The first one (i.e. basic installation) is for machines with 4GB of RAM, whereas the second one (i.e. advanced installation) requires at least 5GB of RAM.
-The advanced installation is required when the transformation based algorithm is used as it has been described in the [Step by Step Tutorial](Step-by-Step-Tutorial).
+4GB of RAM are generally sufficient for most of the EOP configurations whereas 6GB could be necessary to exploit the full potential of EOP.
 
 
 ### 2. <a name="Software_Requirements"></a>Software Requirements
