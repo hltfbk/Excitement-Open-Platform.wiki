@@ -3,26 +3,16 @@ We provide different distributions for people who want to experiment with the pl
 
 ### Users Distribution
 
-* [Java Distribution](#Java Distribution)  
-* [Maven Artifacts Distribution](#Maven Artifacts Distribution)  
-
-Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform; this archive file can be downloaded from the EOP repository as described below in [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
+EOP is distributed as a compressed file containing the Java code as well as Maven artifacts when you want to use EOP as a library. Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform; this archive file can be downloaded from the EOP repository as described below in [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
 
 
-### Developers Distribution
-
-Differently to users, people who want to contribute to the platform must use the distribution on GitHub dedicated to the developers (see the Development Section available from the right menu of page: https://github.com/hltfbk/Excitement-Open-Platform/wiki/).
-
-
-### <a name="java distribution"></a>Java Distribution  
-
-EOP is available as zip and tar.gz archives:
+#### Java Distribution
 
 * [[EOP v{_version_}.zip | https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.zip]]
 * [[EOP v{_version_}.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz]]
 
 
-### <a name="maven artifacts distribution"></a>Maven Artifacts Distribution
+#### Maven Distribution
 
 EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located there. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
@@ -56,5 +46,7 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
 ```
 
 
-### <a name="Getting_the_resources_and_the_configuration_files"></a> Configuration Files, Models and Resources
-Resources like WordNet and Wikipedia as well as the platform Configuration Files, the pre-trained models created by training the platform on some data sets and the data sets themselves are distributed in a separate archive file. EOP can work with a number of different tools (e.g. OpenNLP) and resources. Some of them have licences that are compatible with the EOP one and so they are distributed with EOP whereas others, whose licence in not compatible, have to be downloaded and installed under the terms of their licence by users. A complete list of these tools and resources is available from the EOP Licence page while the archive containing the tools and resources that we are allowed to distribute is available from this link: [[EOP Resources Zip File v{_version_}| http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/eop-resources-{version}.tar.gz]]
+### Developers Distribution
+
+Differently to users, people who want to contribute to the platform must use the distribution on GitHub dedicated to the developers (see the Development Section available from the right menu of page: https://github.com/hltfbk/Excitement-Open-Platform/wiki/).
+
