@@ -1,17 +1,17 @@
-We provide different distributions for people who want to use the platform as it is (i.e. users) and for people who want to contribute to the platform (i.e. developers).
+We provide different distributions for people who want to experiment with the platform (i.e. users) and for people who want to contribute to the platform (i.e. developers).
 
 
 ### Users Distribution
 
-* [java distribution](#Java Distribution )  
-* [maven artifacts distribution](#Maven Artifacts Distribution)  
+* [Java Distribution](#Java Distribution)  
+* [Maven Artifacts Distribution](#Maven Artifacts Distribution)  
 
 Common to all of the distributions is the necessity to download an additional archive file containing the resources (like WordNet and Wikipedia) and the configuration files needed to use the platform; this archive file can be downloaded from the EOP repository as described below in [Configuration Files, Models and Resources](#Getting_the_resources_and_the_configuration_files).
 
 
 ### Developers Distribution
 
-Differently to users who want to use the platform as it is, people who want to contribute to the platform must use the distributions dedicated to the developers (see the Development Section available from the right menu of page: https://github.com/hltfbk/Excitement-Open-Platform/wiki/).
+Differently to users, people who want to contribute to the platform must use the distribution on GitHub dedicated to the developers (see the Development Section available from the right menu of page: https://github.com/hltfbk/Excitement-Open-Platform/wiki/).
 
 
 ### <a name="java distribution"></a>Java Distribution  
