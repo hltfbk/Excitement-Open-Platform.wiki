@@ -11,7 +11,7 @@ The Quick Start guide is intended to allow Excitement Open Platform(EOP) users t
 
 ## Step 1. <a name="Downloading_and_Installing_EOP"></a>Downloading and Installing EOP
 
-![Installation](https://github.com/hltfbk/Excitement-Open-Platform/raw/gh-pages/wiki-images/quick-start/Quick-Start-Images-Installation.jpg?raw=true)
+![Installation](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images-Installation.jpg?raw=true)
 
 **Goal**: downloading and installing the EOP code and resources (e.g. lexical resources like WordNet and the platform configuration files).
 
