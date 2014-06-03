@@ -16,10 +16,10 @@ The Quick Start guide is intended to allow Excitement Open Platform(EOP) users t
 **Goal**: downloading and installing the EOP code and resources (e.g. lexical resources like WordNet and the platform configuration files).
 
 1. Download the code and save it into your home directory:  
-https://github.com/hltfbk/Excitement-Open-Platform/archive/v1.1.2.tar.gz
+https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
 
 2. Download the file of the EOP resources and save it into your home directory:  
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/resources/eop-resources-1.1.2.tar.gz 
+http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz 
 
 3. Download and and save the installation shell script into your home directory:  
 http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh
@@ -27,7 +27,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 4. From your home directory, install EOP by running the script:  
  ```
  > cd ~
- > ./install.sh 1.1.2
+ > ./install.sh {_version_}
  ``` 
 
 
@@ -41,7 +41,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 1. Take a look at the training data set format:
  ```
- > cat ~/Excitement-Open-Platform-1.1.2/target/EOP-1.1.2/eop-resources-1.1.2/data-set/English_dev.xml
+ > cat ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/eop-resources-{_version_}/data-set/English_dev.xml
  ```
  Here is an example:
  ```
@@ -59,9 +59,9 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
  </entailment-corpus>
  ```
 
-2. Go into the EOP-1.1.2 directory:
+2. Go into the EOP-{_version_} directory:
  ```
- > cd  ~/Excitement-Open-Platform-1.1.2/target/EOP-1.1.2/
+ > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
  ```
 
 3. Create a tmp directory to save the pre-processed data set:
@@ -71,9 +71,9 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 4. Train the EDA:
  ```
- > java -Djava.ext.dirs=../EOP-1.1.2/ eu.excitementproject.eop.util.runner.EOPRunner
-     -config ./eop-resources-1.1.2/configuration-files/EditDistanceEDA_EN.xml
-     -train -trainFile ./eop-resources-1.1.2/data-set/English_dev.xml
+ > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
+     -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
+     -train -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
  ```
 
 
@@ -96,16 +96,16 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 2. Annotate the data set:
  ```
- > java -Djava.ext.dirs=../EOP-1.1.2/ eu.excitementproject.eop.util.runner.EOPRunner
-       -config ./eop-resources-1.1.2/configuration-files/EditDistanceEDA_EN.xml
-       -test -testFile ./eop-resources-1.1.2/data-set/English_test.xml
-       -output ./eop-resources-1.1.2/results/
+ > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
+       -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
+       -test -testFile ./eop-resources-{_version_}/data-set/English_test.xml
+       -output ./eop-resources-{_version_}/results/
  ```
 
 3. Take a look at the annotated data set:
 
  ```
- > cat eop-resources-1.1.2/results/EditDistanceEDA_EN.xml_results.txt
+ > cat eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt
  ```
  Here is an example:
  ```
@@ -122,17 +122,17 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 1. Annotate the T/H pair:
  ```
- > java -Djava.ext.dirs=../EOP-1.1.2/ eu.excitementproject.eop.util.runner.EOPRunner 
-       -config ./eop-resources-1.1.2/configuration-files/EditDistanceEDA_EN.xml
+ > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
+       -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
        -test -text "Hubble is a telescope"
        -hypothesis "Hubble is an instrument"
-       -output ./eop-resources-1.1.2/results/
+       -output ./eop-resources-{_version_}/results/
  ```
 
 
 2. Take a look at the annotated pair:  
  ```
- > cat eop-resources-1.1.2/results/results.xml
+ > cat eop-resources-{_version_}/results/results.xml
  ```
 
 
@@ -146,13 +146,13 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 Evaluate the results:
  ```
- > java -Djava.ext.dirs=../EOP-1.1.2/ eu.excitementproject.eop.util.runner.EOPRunner
-     -score -results ./eop-resources-1.1.2/results/EditDistanceEDA_EN.xml_results.txt
+ > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
+     -score -results ./eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt
  ```
 
 Take a look at the file of the results:
 ```
-> cat eop-resources-1.1.2/results/EditDistanceEDA_EN.xml_results.txt_report.xml
+> cat eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt_report.xml
 ```
 
 Here is an example:
