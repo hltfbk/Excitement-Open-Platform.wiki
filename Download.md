@@ -12,7 +12,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 * [[EOP v{_version_}.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz]]
 
 
-### Maven Distribution
+### Maven Artifacts Distribution
 
 EOP is also distributed via the EOP maven artifactory repository and the maven artifacts are located there. They include the binary code, the sources code and the javadoc jars. To use EOP in your project specify the following dependencies in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
