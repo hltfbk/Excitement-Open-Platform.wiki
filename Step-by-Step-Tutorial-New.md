@@ -42,10 +42,10 @@ Appendix D: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Plat
 
 Installation, main steps:
 
-  1. [Installing tools and environments](#Installing needed tools and environments)  
+  1. [Installing the needed tools and environment](#Installing needed tools and environments)  
   2. [Obtaining the EOP code and installing it](#Obtaining the EOP code and installing it)  
 
-### 1.  <a name="Installing tools and environments"></a>Installing needed tools and environments
+### 1.  <a name="Installing tools and environments"></a>Installing the needed tools and environment
 
 EOP is written for Java 1.7+. If your JVM is older than 1.7, then you should upgrade. The same applies to Apache Maven: EOP requires version 3.0.x and older versions might not work. The necessity to install some tools like Maven itself or environments like Eclipse depends on the modality being used to run EOP: ![api][api_image] vs ![cli][cli_image]. In the following we report the list of the tools required to run EOP whereas a note after the name of the tool (i.e. ![api][api_image] or ![cli][cli_image]) let users know if such tool is necessary for the chosen EOP modality.
 
@@ -103,7 +103,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 ####Maven artifacts distribution
 
-EOP is also distributed via the EOP maven artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of your project; all transient dependencies are resolved automatically.
+EOP is also distributed via the EOP Maven Artifactory repository. Maven artifacts include the binary code, the sources code and the javadoc jars. All what you would need to do is to specify a dependency to EOP in the pom.xml file of your project; all transient dependencies are resolved automatically.
 
 ```
 <dependencies>
@@ -164,9 +164,11 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
-Hello World example will show you how to annotate a text/hypothesis(T/H) pair with EOP. Running it it also a good way to check if the EOP installation works correctly. The proposed example involves running both a linguistic analysis pipeline (LAP) for pre-processing T/H pairs and an entailment decision algorithms (EDA) to see if an entailment relation exists between T and H. More in details this task can be split in the following main steps:
+Hello World example will show you how to annotate a text/hypothesis(T/H) pair with EOP; running it it also a good way to check if the EOP installation works correctly. 
 
-1. Pre-processing a given T/H pair by calling a LAP
+The main steps to annotate a text/hypothesis(T/H) pair are:
+
+1. Pre-processing the given T/H pair by calling a LAP
 2. Initialize an EDA with its configuration file and pre-trained model
 3. Using the selected EDA to see if an entailment relations exists between T and H
 
@@ -267,7 +269,7 @@ public class Ex0 {
     try {
             //Make sure that the path of the model in the configuration file below refers to:
             //the directory where the models are: /home/user_name/eop-resources-{_version_}/models/
-            File configFile = new File("/home/user_name/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
+            File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
 
             CommonConfig config = new ImplCommonConfig(configFile);
             //creating an instance of TIE EDA
@@ -295,8 +297,8 @@ public class Ex0 {
   }
 }
  ```
- Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. ~/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
-and that the model file name written in that configuration file points to the right model to be used, i.e. ~/eop-resources-{_version_}/models/.
+ Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
+and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/models/.
 
 10. Navigate to Ex0.java > Run As > Java Application to run the code.  
 ![eclipse_image12](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg?raw=true)  
@@ -313,7 +315,7 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
-and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]]
+and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of the EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]]
 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
