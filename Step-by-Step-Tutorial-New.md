@@ -210,11 +210,14 @@ This section shows, with minimal code, how to annotate entailment relation via !
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 
  ```
+
 import java.io.File;
+
 import org.apache.log4j.BasicConfigurator;
 import org.apache.log4j.Level;
 import org.apache.log4j.Logger;
 import org.apache.uima.jcas.JCas;
+
 import eu.excitementproject.eop.common.EDABasic;
 import eu.excitementproject.eop.common.TEDecision;
 import eu.excitementproject.eop.common.configuration.CommonConfig;
@@ -224,16 +227,19 @@ import eu.excitementproject.eop.core.MaxEntClassificationEDA;
 import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
+
 /**
-* Hello World to introduce a minimal "running" example for EOP. It consists of 3 steps:
-* 1. Doing pre-processing by calling a LAP
-* 2. Initialize an EDA with its configuration file and pre-trained model
-* 3. Annotating entailment relations with the selected EDA
+* 
+* Hello World!
+* 
+* A simple, minimal code that runs one LAP & EDA to check if the EOP installation is Okay.
+*
 */
-public class Ex0 {
 
+public class HelloWorld {
+	
   public static void main( String[] args ) {
-
+	  
     // init logs
     BasicConfigurator.resetConfiguration();
     BasicConfigurator.configure();
@@ -241,40 +247,44 @@ public class Ex0 {
     //
     System.out.println( "Hello World!" );
     //
-    // Here's T-H of this Hello World code.
+    // Here's T-H of this welcome code.
     String text = "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment.";
     String hypothesis = "The students must have learned quite a lot about Textual Entailment.";
     //
-    // 1) Do pre-processing, via a LAP.
-    // Here, it runs one pipeline based on OpenNLP tagger for the English language
+    // Minimal "running" example for Excitement open platform EDAs (Entailment Decision Algorithms)
+    // Basically, it is 3 steps:
+    // 1. Doing pre-processing by calling a LAP
+    // 2. Initialize an EDA with configuration & pre-trained model
+    // 3. Annotating entailment relations with the selected EDA
+    //
+    //
+    // 1) Do pre-processing, via an LAP.
+    //    Here, it runs one pipeline based on OpenNLPTaggerEN.
+    //
     System.out.println( "Running LAP for the T-H pair." );
     JCas annotated_THpair = null;
     try {
-            // make a new OpenNLP based LAP
-            LAPAccess lap = new OpenNLPTaggerEN();
-            // make a new MaltParser based LAP 
+            LAPAccess lap = new OpenNLPTaggerEN(); // make a new OpenNLP based LAP
+            // make a new MaltParser based LAP: TreeTagger has to be already installed
             //LAPAccess lap = new MaltParserEN(); 
-            // ask it to process this T-H.
-            annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis);
+            annotated_THpair = lap.generateSingleTHPairCAS(text, hypothesis); // ask it to process this T-H.
     } catch (LAPException e) {
             System.err.print(e.getMessage());
             System.exit(1);
     }
     //
     //
-    // 2) Initialize an EDA with a configuration file (& corresponding model)
-    // (the model path is given in the configuration file)
+    // 2) Initialize an EDA with a configuration (& corresponding model). You have to check that the
+    //    model path in the configuration file points to the directory where the model is, e.g.:
+    //    home/user_name/eop-resources-1.1.2/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
+    //
     System.out.println("Initializing the EDA.");
     EDABasic<ClassificationTEDecision> eda = null;
     try {
-            //Make sure that the path of the model in the configuration file below refers to:
-            //the directory where the models are: /home/user_name/eop-resources-{_version_}/models/
-            File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
-
+            // TIE (i.e. MaxEntClassificationEDA): a simple configuration with no knowledge resource.
+    	    File configFile = new File("/home/user_name/eop-resources-1.1.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
             CommonConfig config = new ImplCommonConfig(configFile);
-            //creating an instance of MaxEntClassification EDA
             eda = new MaxEntClassificationEDA();
-            //EDA initialization
             eda.initialize(config);
     } catch (Exception e) {
             System.err.print(e.getMessage());
@@ -282,21 +292,25 @@ public class Ex0 {
     }
     //
     //
-    // 3) Now, the input data is ready, and the EDA is also ready.
-    // Calling the EDA.
+    // 3) Now, one input data is ready, and the EDA is also ready.
+    //    Call the EDA.
+    //
     System.out.println("Calling the EDA for decision.");
-    // the generic type that holds Entailment decision result
-    TEDecision decision = null;
+    TEDecision decision = null; // the generic type that holds Entailment decision result
     try {
             decision = eda.process(annotated_THpair);
     } catch (Exception e) {
             System.err.print(e.getMessage());
             System.exit(1);         
     }
+    //
     System.out.println("Run complete: EDA returned decision: " + decision.getDecision().toString());
+    //
   }
+  
 }
  ```
+
  Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
 and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/models/.
 
