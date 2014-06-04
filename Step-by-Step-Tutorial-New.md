@@ -272,7 +272,7 @@ public class Ex0 {
             File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");  
 
             CommonConfig config = new ImplCommonConfig(configFile);
-            //creating an instance of TIE EDA
+            //creating an instance of MaxEntClassification EDA
             eda = new MaxEntClassificationEDA();
             //EDA initialization
             eda.initialize(config);
@@ -378,7 +378,7 @@ Then we need to prepare the input file containing the T/H pairs and output direc
 //the English RTE data set
 File f = new File("/home/user_name/eop-resources-{_version_}/data-set/English_dev.xml");
 //the output directory
-File outputDir = new File("/tmp/");
+File outputDir = new File("/tmp/EN/dev/");
 ```
 
 After that we call the method for file processing. This could take some time given that RTE data contains 800 T/H pairs. Each case, will be first annotated as a UIMA CAS, and then it will be serialized into one XMI file.  
@@ -416,13 +416,14 @@ where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
 - **trainFile** is the RTE-formatted data to be pre-processed
 
+The pre-processed files are stored in /tmp/EN/dev/ as set in the configuration file.
 
 
 ## 4. <a name="Creating new models"></a>Creating new models
 
 ![Training](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Training.jpg?raw=true)
 
-This step shows how to train an EDAs on a new data set and build a new model. TIE EDA will be used for this purpose.
+This step shows how to train an EDAs on a new data set and build a new model. MaxEntClassification EDA will be used for this purpose.
 
 
 #### Application Program Interface (![api][api_image])
@@ -432,7 +433,7 @@ Training also requires the configuration file. We will load a configuration file
 ```
 CommonConfig config = null;
 try {
-  //This is the configuration file to be used with the selected EDA (i.e. TIE EDA).
+  //This is the configuration file to be used with the selected EDA (i.e. MaxEntClassification EDA).
   File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   config = new ImplCommonConfig(configFile);
 }
@@ -442,38 +443,12 @@ catch (ConfigurationException e) {
 }
 ```
 
-Before calling start_training() we have to provide pre-processed training data. This EDA will train itself with the provided data that is pointed by trainDir.
-
-```     
-try {
-  //this requires to have TreeTagger already installed
-  //LAPAccess ttLap = new TreeTaggerEN();
-  //The OpenNLP tagger is used for pre-processing the data set (i.e. RTE-3 train data set)
-  LAPAccess ttLap = new OpenNLPTaggerEN(); 
-  Prepare input file, and output directory.
-  //RTE-3 train data set
-  File f = new File("/home/user_name/eop-resources-{_version_}/data-set/English_dev.xml");
-  //The pre-processed data set is stored in the following directory. The resulted files will be read
-  //by the EDA from this directory and so you have to be sure that this is the train input directory 
-  //also set in the EDA configuration file.
-  File outputDir = new File("/tmp/EN/dev/"); 
-  if (!outputDir.exists()) {
-    outputDir.mkdirs();
-  }
-  //data set pre-processing.
-  ttLap.processRawInputFormat(f, outputDir);
-} catch (LAPException e) {
-  System.out.println("Training data annotation failed: " + e.getMessage());                         
-  System.exit(1);
-}
-```
-
-RTE-3 should have been tagged and stored in the outputDir directory. Let's ask EDA to train itself.
+Then we can start training:
 
 ```
 try {
   EDABasic eda = null;
-  //creating an instance of TIE EDA
+  //creating an instance of MaxEntClassification EDA
   eda = new MaxEntClassificationEDA();
   //EDA initialization and start training
   eda.startTraining(config); // This *MAY* take a some time.
@@ -491,30 +466,20 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
-EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. trainDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/dev/) exists and in case create one (e.g. mkdir -p /tmp/EN/dev/). After that you can call the EOPRunner class with either of the following sets of parameters:
+and run the following command:
 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
    -train
-   -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
    -trainDir /tmp/EN/dev/
 ```
 
 where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
 - **train** indicates that the system will perform training
-- **trainFile** the file with training data (in RTE format).
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
-To **train a new model from already preprocessed data**, do not provide the training file (no -trainFile option), but make sure that the training directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
-
-```
-> java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
-       -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
-       -train
-       -trainDir /tmp/EN/dev/
-``` 
 
 
 ## Step 5. <a name="Annotating text/hypothesis pairs"></a>Annotating text/hypothesis pairs
@@ -527,18 +492,18 @@ To **train a new model from already preprocessed data**, do not provide the trai
 
 ### Annotating a single T/H pair.
 
-This step involves annotating a single T/H pair with an entailment relation by using a pre-trained model. To do that we will use TIE EDA.  
+This step involves annotating a single T/H pair with an entailment relation by using a pre-trained model. 
 
 #### Application Program Interface (![api][api_image])
 
-First we need to create an instance of EDA (i.e. TIE EDA) and then we need to initialize it:
+First we need to create an instance of EDA (i.e. MaxEntClassification EDA) and then we need to initialize it:
 
 ```
 EDABasic eda = null;
 try {
-  //creating an instance of TIE EDA
+  //creating an instance of MaxEntClassification EDA
   eda = new MaxEntClassificationEDA();
-  //this is the configuration file we want to use with TIE
+  //this is the configuration file we want to use with MaxEntClassification EDA
   File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   //Loading the configuration file
   CommonConfig config = new ImplCommonConfig(configFile);
@@ -634,16 +599,16 @@ where:
 
 ### Annotating the English RTE-3 data set containing multiple T/H pairs.
 
-Differently to the previuos step when a single T/H pair was annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model. Also in this case we will work with TIE EDA.
+Differently to the previuos step when a single T/H pair was annotated, this step involves annotating multiple T/H pairs that are stored in a file by using a pre-trained model. Also in this case we will work with MaxEntClassification EDA.
 
 #### Application Program Interface (![api][api_image])
 
-As usual we first need to create an instance of an EDA (i.e. TIE EDA) and then we have to initialize it:
+As usual we first need to create an instance of an EDA (i.e. MaxEntClassification EDA) and then we have to initialize it:
 
 ```
 EDABasic eda = null;
 try {
-  eda = new MaxEntClassificationEDA(); //TIE EDA
+  eda = new MaxEntClassificationEDA();
   //the configuration file to be used with the selected EDA
   File configFile = new File("/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
   //Loading the configuration file
@@ -656,7 +621,8 @@ try {
 }
 ```
 
-The EDA is ready now. Let's pre-process the T/H pairs:
+The EDA is ready now. Let's pre-process the T/H pairs as described in the previous section:
+
 ```
 try {
   //this requires to have TreeTagger already installed
@@ -719,13 +685,12 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
-EOPRunner calls the specified LAP for pre-processing the data set and puts the produced files into the directory always specified in the EDA's configuration file by its own parameter (e.g. testDir). Before running EOPRunner you should check that that directory (e.g. /tmp/EN/test/) exists and in case create one (e.g. mkdir -p /tmp/EN/test/). After that you can call the EOPRunner class with either of the following sets of parameters:
+Pre-process the test data set file as you did for the training one and then run the following command:
 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
        -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
        -test
-       -testFile ./eop-resources-{_version_}/data-set/English_test.xml
        -testDir /tmp/EN/test/ 
        -output ./eop-resources-{_version_}/results/
 ```
@@ -733,18 +698,9 @@ EOPRunner calls the specified LAP for pre-processing the data set and puts the p
 where:
 - **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
 - **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
-- **testFile** is the data set of the text/hypothesis pairs that has to be annotated.
 - **testDir** is the directory for writing the analysed (LAP processed) T/H pairs (optional if it is provided in the configuration file).
 - **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
 
-To **test on already preprocessed data**, do not provide the test file (no -testFile option), but make sure that the test directory with the previously preprocessed data (serialized CAS objects in xmi files) is either provided in the configuration file, or as an argument:
-
-```
-> java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
-       -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
-       -test
-       -testDir /tmp/EN/test/
-``` 
 
 
 ## Step 6. <a name="Evaluating the results"></a>Evaluating the results
@@ -871,7 +827,8 @@ and call the EOPRunner class with the needed parameters as reported below, i.e.
 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
-   -score -results <ResultsFile>
+   -score
+   -results <ResultsFile>
 ```
 
 where:
