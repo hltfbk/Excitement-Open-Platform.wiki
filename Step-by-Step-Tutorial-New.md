@@ -28,9 +28,8 @@ Questions about EOP should be directed to the EOP mailing lists.
 6. [Evaluating the results](#Evaluating the results)
 
 Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
-Appendix B: [Code Examples](Step-by-Step, Code-Examples)  
-Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
-Appendix D: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
+Appendix B: [Utility Code](Step-by-Step, Utility-Code)    
+Appendix C: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
 
 
 
