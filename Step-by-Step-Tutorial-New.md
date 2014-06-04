@@ -203,21 +203,18 @@ This section shows, with minimal code, how to annotate entailment relation via !
 7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. Now we have to specify the EOP dependencies and the repository where they are into the pom.xml file.  
 <p>
 ![eclipse_image6](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image6.jpg?raw=true)
-8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as Ex0.  
+8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as HelloWorld.  
 <p>
 ![eclipse_image10](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg?raw=true)
 </p>
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 
  ```
-
 import java.io.File;
-
 import org.apache.log4j.BasicConfigurator;
 import org.apache.log4j.Level;
 import org.apache.log4j.Logger;
 import org.apache.uima.jcas.JCas;
-
 import eu.excitementproject.eop.common.EDABasic;
 import eu.excitementproject.eop.common.TEDecision;
 import eu.excitementproject.eop.common.configuration.CommonConfig;
@@ -227,7 +224,6 @@ import eu.excitementproject.eop.core.MaxEntClassificationEDA;
 import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
-
 /**
 * 
 * Hello World!
@@ -235,7 +231,6 @@ import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
 * A simple, minimal code that runs one LAP & EDA to check if the EOP installation is Okay.
 *
 */
-
 public class HelloWorld {
 	
   public static void main( String[] args ) {
