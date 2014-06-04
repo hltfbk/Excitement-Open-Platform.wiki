@@ -13,7 +13,7 @@ Below we reported a Java code consisting of 4 code fragments (i.e. ex1_1(), ex1_
 2. Copy the following code into the new class 
 3. Be sure that the path of the English data set (i.e. English_dev.xml) in the code refers to the path of that data set on your file system, e.g.
   ```
-  File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+  File f = new File("/home/user_name/programs/eop-resources-{_version_}/data-set/English_dev.xml");
   ```
 4. The class that we have just created uses some functionalities available with the class CASAccessUtilities provided in Appendix C. You need to create a new class namely CASAccessUtilities into your project e copy the content of the class in Appendix C into the new one.
 5. Navigate to Ex1.java > Run As > Java Application to run the code.
@@ -137,7 +137,7 @@ public class Ex1 {
                 }
                 
                 // Prepare input file, and output directory.
-                File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+                File f = new File("/home/user_name/programs/eop-resources-{_version_}/data-set/English_dev.xml");
                 File outputDir = new File("/tmp/EN/dev/");
                 
                 // Call LAP method for file processing.
@@ -307,11 +307,11 @@ This example reports how to train new models on RTE-3 data set.
 2. Copy the following code into the new created class
 3. Be sure that the path of the English data set (i.e. English_dev.xml) in the code refers to the path of that data set on your file system, e.g.
   ```
-  File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+  File f = new File("/home/user_name/programs/eop-resources-{_version_}/data-set/English_dev.xml");
   ```
 4. Be sure that the path of the EDA configuration file (i.e. MaxEntClassificationEDA_Base+WN+VO_EN.xml) in the code refers to the path of that configuration file on your file system, e.g.
   ```
-  File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+  File configFile = new File("/home/user_name/programs/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
   ```
 5. The data set is processed by the selected LAP and the output put in this directory:
   ```   
@@ -374,8 +374,8 @@ public class Ex2 {
                 try {
                         // The configuration uses WordNet and VerbOcean as external resources.
                         // Make sure that the path of the model in the following configuration files
-                        // refers to the directory: ~programs/eop-resources-{version}/model/
-                        File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+                        // refers to the directory: /home/user_name/programs/eop-resources-{_version_}/model/
+                        File configFile = new File("/home/user_name/programs/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
                         config = new ImplCommonConfig(configFile);
                 }
                 catch (ConfigurationException e)
@@ -407,7 +407,7 @@ public class Ex2 {
                 try {
                         LAPAccess ttLap = new TreeTaggerEN();
                         // Prepare input file, and output directory.
-                        File f = new File("~programs/eop-resources-{version}/data-set/English_dev.xml");
+                        File f = new File("/home/user_name/programs/eop-resources-{_version_}/data-set/English_dev.xml");
                         File outputDir = new File("/tmp/EN/dev/"); // as written in configuration!
                         if (!outputDir.exists())
                         {
@@ -518,7 +518,7 @@ public class Ex3 {
                         // We have some TIE configurations in configuration-files
                         // let's use "lexical one": MaxEntClassificationEDA_Base+WN+VO_EN.xml
                         // it uses external resources like WordNet and VerbOcean
-                        File configFile = new File("~programs/eop-resources-{version}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
+                        File configFile = new File("/home/user_name/programs/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+WN+VO_EN.xml");
 
                         CommonConfig config = new ImplCommonConfig(configFile);
                         eda.initialize(config);
