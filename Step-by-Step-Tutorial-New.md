@@ -303,13 +303,12 @@ public class HelloWorld {
     //
   }
   
-}
+ }
  ```
-
  Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
 and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/models/.
 
-10. Navigate to Ex0.java > Run As > Java Application to run the code.  
+10. Navigate to HelloWorld.java > Run As > Java Application to run the code.  
 ![eclipse_image12](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image12.jpg?raw=true)  
 
 
