@@ -9,7 +9,7 @@ End
 
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in: https://github.com/hltfbk/Excitement-Open-Platform/wiki/Contribution-Guide
 
-The EOP library contains several components for preprocessing data and for annotating textual entailment relations. Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP Application Program Interface (![api][api_image]). In addition, a Command Line Interface (![cli][cli_image]) is provided for convenience of experiments and training. 
+The EOP library contains several components for pre-processing data (Linguistic Analysis Pipeline -LAP)and for annotating textual entailment relations (Entailment Decision Algorithm -EDA). Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP Application Program Interface (![api][api_image]). In addition, a Command Line Interface (![cli][cli_image]) is provided for convenience of experiments and training. 
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples is on the line of the material used in the Fall School class for Textual Entailment in Heidelberg; see their web site for further information and code updates: http://fallschool2013.cl.uni-heidelberg.de/. A [basic Maven project] (http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/java_examples/myProject-EOPv{_version_}.tar.gz) containing the _Hello World_ example as well as the examples presented in the rest of this section has been provided too.
 
@@ -79,7 +79,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 2.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven artifacts in the users code whereas ![cli][cli_image] can be used by downloading the Java distribution:
+EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven artifacts whereas ![cli][cli_image] can be used by downloading the Java distribution:
 
 
 ####Java distribution
@@ -166,9 +166,9 @@ Hello World example will show you how to annotate a text/hypothesis(T/H) pair wi
 
 The main steps to annotate a text/hypothesis(T/H) pair are:
 
-1. Pre-processing the given T/H pair by calling a LAP
-2. Initialize an EDA with its configuration file and pre-trained model
-3. Using the selected EDA to see if an entailment relations exists between T and H
+1. Pre-processing the given T/H pair by calling a LAP.
+2. Initialize an EDA with its configuration file and pre-trained model.
+3. Using the selected EDA to annotate the T/H pair.
 
 We will propose this example by ![api][api_image] and ![cli][cli_image].
 
@@ -269,13 +269,13 @@ public class HelloWorld {
     //
     // 2) Initialize an EDA with a configuration (& corresponding model). You have to check that the
     //    model path in the configuration file points to the directory where the model is, e.g.:
-    //    home/user_name/eop-resources-1.1.2/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
+    //    home/user_name/eop-resources-1.1.3/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
     //
     System.out.println("Initializing the EDA.");
     EDABasic<ClassificationTEDecision> eda = null;
     try {
             // TIE (i.e. MaxEntClassificationEDA): a simple configuration with no knowledge resource.
-    	    File configFile = new File("/home/user_name/eop-resources-1.1.2/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
+    	    File configFile = new File("/home/user_name/eop-resources-1.1.3/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml");
             CommonConfig config = new ImplCommonConfig(configFile);
             eda = new MaxEntClassificationEDA();
             eda.initialize(config);
@@ -304,7 +304,7 @@ public class HelloWorld {
  }
  ```
  Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
-and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/models/.
+and that the model file name written in that configuration file points to the right model to be used, i.e. /home/user_name/eop-resources-{_version_}/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN.
 
 10. Navigate to HelloWorld.java > Run As > Java Application to run the code.
 
@@ -376,7 +376,7 @@ try {
 }
 ```
 
-Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE data set that is distributed as part of the _eop-resources_ file while the output directory is the _tmp_ directory: 
+Then we need to prepare the input file containing the T/H pairs and output directory. In the example the input file is the English RTE-3 data set that is distributed as part of the _eop-resources_ file while the output directory is the _tmp_ directory: 
 
 ```
 //the English RTE data set
