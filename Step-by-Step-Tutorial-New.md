@@ -162,13 +162,13 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
-Hello World example will show you how to annotate a text/hypothesis(T/H) pair with EOP; running it it also a good way to check if the EOP installation works correctly. 
+Hello World example will show you how to pre-process a data set, and how to create a new model to be used for annotating a text/hypothesis(T/H) pair; running it it also a good way to check if the EOP installation works correctly. 
 
 The main steps to annotate a text/hypothesis(T/H) pair are:
 
-1. Pre-processing the given T/H pair by calling a LAP.
-2. Initialize an EDA with its configuration file and pre-trained model.
-3. Using the selected EDA to annotate the T/H pair.
+1. Pre-processing a data set by calling a LAP.
+2. Creating a new model for the selected EDA
+3. Using the model to annotate a T/H pair.
 
 We will propose this example by ![api][api_image] and ![cli][cli_image].
 
