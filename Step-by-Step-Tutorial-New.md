@@ -485,7 +485,7 @@ and run the following command:
 ```
 
 where:
-- **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
+- **config** is the configuration containing the linguistic analysis pipeline and the EDA.
 - **train** indicates that the system will perform training
 - **trainFile** is the file with RTE-formatted data for training. If the data was already preprocessed, this parameter is not necessary, but make sure the directory with the preprocessed data is provided either in the configuration file, or through the **trainDir** parameter.
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
@@ -600,7 +600,7 @@ where:
 - **test** means that the selected EDA has to make its annotation by using a pre-trained model.
 - **text** the text portion of the text/hypothesis entailment pair.
 - **hypothesis** the hypothesis portion of the text/hypothesis entailment pair.
-- **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
+- **output** is the directory where the result file (<NAMEofCONFIGFILE>_results.xml) containing the prediction has to be stored. 
 
 
 
@@ -704,10 +704,10 @@ Pre-process the test data set file as you did for the training one and then run 
 ```
 
 where:
-- **MaxEntClassificationEDA_Base+OpenNLP_EN.xml** is the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
+- **config** provides the configuration file containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data.
 - **test** means that the selected EDA has to perform its annotation by using a pre-trained model.
 - **testDir** is the directory for writing the analysed (LAP processed) T/H pairs (optional if it is provided in the configuration file).
-- **output** is the directory where the result file (results.xml) containing the prediction has to be stored. 
+- **output** is the directory where the result file (<NAMEofCONFIGFILE>_results.xml) containing the prediction has to be stored. 
 
 
 
