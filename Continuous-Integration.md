@@ -1,5 +1,3 @@
-### [to be reviewed]
-
 Continuous Integration is a software development practice where developers of a team integrate their work frequently (e.g. daily). Each integration is then checked by an automated build, to detect integration errors as quickly as possible. The main goal of continuous integration is to avoid the so called integration hell, a borderline case happening when developers commit their work all together at the end of their development. 
 
 ![Jenkins](../blob/gh-pages/wiki-images/jenkins.jpg?raw=true)
