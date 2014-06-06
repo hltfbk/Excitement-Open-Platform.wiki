@@ -158,7 +158,7 @@ It will create the directory **eop-resources-{_version_}** containing all the ne
 
 
 
-## Step 2. <a name="Hello World! Example"></a>Hello World!
+## Step 2. <a name="Hello World!"></a>Hello World!
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
