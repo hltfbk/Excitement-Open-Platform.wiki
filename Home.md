@@ -1,4 +1,4 @@
-### This is the documentation of the next Excitement Open Platform(EOP) release. Users who want to use EOP should use the documentation of the released EOP distributions: http://hltfbk.github.io/Excitement-Open-Platform/
+#### This is the documentation of the next Excitement Open Platform(EOP) release. Developers who want to contribute to the software platform can refer to the Development Section on the right menu. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions: http://hltfbk.github.io/Excitement-Open-Platform/
 
 ***
 
