@@ -230,10 +230,8 @@ import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
 // 
 // A simple, minimal code that runs one LAP & EDA to check if the EOP installation is Okay.
 //
-///
-
+//
 public class HelloWorld {
-	
 	//
 	// Data Set pre-processing by using a LAP (i.e. OpenNLP tagger)
 	// @param dataSet the data set to be pre-processed (e.g. RTE-3)
