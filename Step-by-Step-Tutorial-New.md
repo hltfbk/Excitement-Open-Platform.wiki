@@ -224,22 +224,21 @@ import eu.excitementproject.eop.lap.LAPAccess;
 import eu.excitementproject.eop.lap.LAPException;
 import eu.excitementproject.eop.lap.PlatformCASProber;
 import eu.excitementproject.eop.lap.dkpro.OpenNLPTaggerEN;
-
-/**
-* 
-* Hello World!
-* 
-* A simple, minimal code that runs one LAP & EDA to check if the EOP installation is Okay.
-*
-*/
+//
+//
+// Hello World!
+// 
+// A simple, minimal code that runs one LAP & EDA to check if the EOP installation is Okay.
+//
+///
 
 public class HelloWorld {
 	
-	/*
-	 * Data Set pre-processing by using a LAP (i.e. OpenNLP tagger)
-	 * @param dataSet the data set to be pre-processed (e.g. RTE-3)
-	 * @param dirOut the directory containing the .xmi files produced by pre-processing the data set
-	 */
+	//
+	// Data Set pre-processing by using a LAP (i.e. OpenNLP tagger)
+	// @param dataSet the data set to be pre-processed (e.g. RTE-3)
+	// @param dirOut the directory containing the .xmi files produced by pre-processing the data set
+	//
     private void preprocessingDataSet(String dataSet, String dirOut) {
 	  
 		  LAPAccess ttLap = null;
@@ -266,10 +265,10 @@ public class HelloWorld {
     }
     
 	
-    /*
-     * Train the EDA (i.e. MaxEntClassificationEDA) on the pre-processed Data Set
-     * @param configurationFile the EDA configuration file
-     */
+    //
+    // Train the EDA (i.e. MaxEntClassificationEDA) on the pre-processed Data Set
+    // @param configurationFile the EDA configuration file
+    //
     public void creatingNewModels(String configurationFile) {
     	
     	CommonConfig config = null;
@@ -306,12 +305,12 @@ public class HelloWorld {
     }
     
     
-    /*
-     * Annotating a single T/H pair b using a pre-trained model
-     * @param configurationFile the EDA configuration file
-     * @param T the text
-     * @param H the hypothesis
-     */
+    //
+    // Annotating a single T/H pair b using a pre-trained model
+    // @param configurationFile the EDA configuration file
+    // @param T the text
+    // @param H the hypothesis
+    //
 	public void annotatingSingle_T_H_Pair(String configurationFile, String T, String H) {
 		
 		//1) Pre-processing T/H pair by using the LAP (i.e. OpenNLP)
@@ -359,13 +358,13 @@ public class HelloWorld {
 	  }
 	
 	
-	 /**
-     * This method shows how to annotate a data set of multiple T/H pairs by using an EDA with 
-     * one existing (already trained) model. The data set has to been pre-processed as
-     * described in the Preprocessing class.
-     * @param configurationFile the EDA configuration file
-     * @param preprocessedDataSet the directory containing the .xmi files
-     */
+     //
+     // This method shows how to annotate a data set of multiple T/H pairs by using an EDA with 
+     // one existing (already trained) model. The data set has to been pre-processed as
+     // described in the Preprocessing class.
+     // @param configurationFile the EDA configuration file
+     // @param preprocessedDataSet the directory containing the .xmi files
+     //
      public void annotatingDataSet(String configurationFile, String preprocessedDataSet) {
 
     	    //EDA configuration
