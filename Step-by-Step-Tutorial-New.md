@@ -324,6 +324,9 @@ and call the EOPRunner class with the needed parameters as shown in the example 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
      -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
+     -train
+     -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
+     -trainDir /tmp/EN/dev
      -test
      -text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." 
      -hypothesis "The students must have learned quite a lot about Textual Entailment."
@@ -331,11 +334,14 @@ and call the EOPRunner class with the needed parameters as shown in the example 
 ```
 
 where:
-- **config** the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data to be annotated.
+- **config** the configuration containing the linguistic analysis pipeline and the EDA.
+- **train** indicates that the system will train first, and produce a model that will be used to annotate the test pair(s). 
+- **trainFile** the RTE-formatted file containing training T-H pairs. If the training data was already preprocessed, then this parameter is not necessary, but the **trainDir** must be provided either in the configuration file or as a parameter.
+- **trainDir** the directory to output the preprocessed pairs. If specified in the configuration file, this parameter is not necessary.
 - **test** the selected EDA has to make its annotation by using a pre-trained model.
 - **text** the text.
 - **hypothesis** the hypothesis.
-- **output** the directory where the result file (results.xml) containing the prediction has to be stored. 
+- **output** the directory where the result file (<NAMEofCONFIGFILE>_results.xml) containing the prediction has to be stored. 
 
 ***
 
@@ -474,12 +480,14 @@ and run the following command:
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
    -config ./eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml
    -train
+   -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
    -trainDir /tmp/EN/dev/
 ```
 
 where:
 - **config** is the configuration containing the linguistic analysis pipeline, the EDA and the pre-trained model that have to be used to annotate the data. 
 - **train** indicates that the system will perform training
+- **trainFile** is the file with RTE-formatted data for training. If the data was already preprocessed, this parameter is not necessary, but make sure the directory with the preprocessed data is provided either in the configuration file, or through the **trainDir** parameter.
 - **trainDir** the directory for LAP's output. If this is already specified in the configuration file, no need to pass it as an argument here.
 
 
