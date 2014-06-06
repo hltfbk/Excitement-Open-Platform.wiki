@@ -1,5 +1,3 @@
-[reviewed - Alberto]
-
 This page describes the contribution process for the EOP Project. This process is intended for developers who already have the skills required to work on the EOP but who do not yet have full committer rights. Two are the most important aspects when one wants to contribute to the EOP development. The former is more related to the procedure one should follow to declare their intentions to contribute to the code, what issue or feature one wants to work on, their plans to do that and existing developers already working with EOP who can offer advice and help to become familiar with the EOP development process. The latter aspect is more precisely technical and is related to how to work with the EOP repository to get the code and add the contributions (that can be anything from a small documentation to a new component). 
 
 
