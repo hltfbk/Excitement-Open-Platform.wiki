@@ -1,5 +1,3 @@
-### [to be reviewed]
-
 EOP documentation is written as wiki pages by using the GitHub wiki editor. These are the adopted conventions to follow to create new wiki pages or edit existing ones:
 
 * Using English for the documentation.
