@@ -323,7 +323,7 @@ public class HelloWorld {
 	    //
 	    //2) Initialize an EDA with a configuration (& corresponding model). You have to check that the
 	    //   model path in the configuration file points to the directory where the model is, e.g.:
-	    //   home/user_name/eop-resources-1.1.2/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
+	    //   home/user_name/eop-resources-{_version_}/model/MaxEntClassificationEDAModel_Base+OpenNLP_EN
 	    //
 	    System.out.println("Initializing the EDA.");
 	    EDABasic<ClassificationTEDecision> eda = null;
@@ -434,10 +434,10 @@ public class HelloWorld {
 		  
 		  //Pre-processing the Data Set to be used fot training the EDA
 		  //The pre-processed data set will be put in /tmp/EN/dev/; make sure that this directory exists
-		  helloWorld.preprocessingDataSet("/home/user_name/eop-resources-1.1.3/data-set/English_dev.xml", "/tmp/EN/dev/");
+		  helloWorld.preprocessingDataSet("/home/user_name/eop-resources-{_version_}/data-set/English_dev.xml", "/tmp/EN/dev/");
 		  
 		  //Training the EDA on the pre-processed Data Set
-		  String configurationFile = "/home/user_name/eop-resources-1.1.3/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml";
+		  String configurationFile = "/home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml";
 		  helloWorld.creatingNewModels(configurationFile);
 		  
 		  //Annotating a T/H pair by using the created model
@@ -449,7 +449,7 @@ public class HelloWorld {
 		  
 		  //Annotating a T/H pair by using the created model
 		  //The pre-processed data set will be put in /tmp/EN/test/; make sure that this directory exists
-		  //helloWorld.preprocessingDataSet("/home/zanoli/Downloads/eop-resources-1.1.2/data-set/English_test.xml", "/tmp/EN/test/");
+		  //helloWorld.preprocessingDataSet("/home/user_name/eop-resources-{_version_}/data-set/English_test.xml", "/tmp/EN/test/");
 		  //helloWorld.annotatingDataSet(configurationFile, "/tmp/EN/test/");
 		  
 	  	}
