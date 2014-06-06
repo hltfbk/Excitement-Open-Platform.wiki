@@ -453,7 +453,6 @@ public class HelloWorld {
 		  //helloWorld.annotatingDataSet(configurationFile, "/tmp/EN/test/");
 		  
 	  	}
-  
 }
  ```
  Before going on be sure that the _configFile_ variable in the code above contains the right path to the configuration file on your file system, i.e. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml  
