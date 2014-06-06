@@ -208,9 +208,7 @@ This section shows, with minimal code, how to annotate entailment relation via !
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 
  ```
-
 import java.io.File;
-
 import org.apache.uima.jcas.JCas;
 import eu.excitementproject.eop.common.DecisionLabel;
 import eu.excitementproject.eop.common.EDABasic;
