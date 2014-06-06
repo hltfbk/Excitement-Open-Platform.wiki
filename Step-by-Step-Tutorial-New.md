@@ -377,7 +377,7 @@ try {
   //ttLap = new TreeTaggerEN(); //this requires to have TreeTagger already installed
   ttLap = new OpenNLPTaggerEN(); //the OpenNLP tagger
 } catch (LAPException e) {
-  System.out.println("Unable to initiated LAP: " + e.getMessage());   
+  System.err.println("Unable to initiated LAP: " + e.getMessage());   
   System.exit(1);                   
 }
 ```
@@ -397,7 +397,7 @@ After that we call the method for file processing. This could take some time giv
 try {
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
-  System.out.println("Failed to process EOP RTE data format: " + e.getMessage());  
+  System.err.println("Failed to process EOP RTE data format: " + e.getMessage());  
   System.exit(1);                                 
 }
 ```
@@ -446,7 +446,7 @@ try {
   config = new ImplCommonConfig(configFile);
 }
 catch (ConfigurationException e) {
-  System.out.println("Failed to read configuration file: "+ e.getMessage());
+  System.err.println("Failed to read configuration file: "+ e.getMessage());
   System.exit(1);
 }
 ```
@@ -461,7 +461,7 @@ try {
   //EDA initialization and start training
   eda.startTraining(config); // This *MAY* take a some time.
 } catch (Exception e) {
-  System.out.println("Failed to do the training: "+ e.getMessage());
+  System.err.println("Failed to do the training: "+ e.getMessage());
   System.exit(1);
 }   
 ```
@@ -520,7 +520,7 @@ try {
   //EDA initialization
   eda.initialize(config);
 } catch (Exception e) {
-  System.out.println("Failed to init the EDA: "+ e.getMessage());
+  System.err.println("Failed to init the EDA: "+ e.getMessage());
   System.exit(1);
 }
 ```
