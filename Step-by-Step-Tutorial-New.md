@@ -624,7 +624,7 @@ try {
   //EDA initialization
   eda.initialize(config);
 } catch (Exception e) {
-  System.out.println("Failed to init the EDA: "+ e.getMessage());
+  System.err.println("Failed to init the EDA: "+ e.getMessage());
   System.exit(1);
 }
 ```
@@ -648,7 +648,7 @@ try {
   //file pre-processing
   ttLap.processRawInputFormat(f, outputDir);
 } catch (LAPException e) {
-  System.out.println("Training data annotation failed: " + e.getMessage());                         
+  System.err.println("Training data annotation failed: " + e.getMessage());                         
   System.exit(1);
 }
 ```
@@ -781,7 +781,7 @@ try {
   }
   writer.close();
 } catch ( Exception e ) {
-   e.printStackTrace();
+  System.err.print("Error:" + e.getMessage());
 }
 ```
 
