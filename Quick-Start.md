@@ -74,7 +74,9 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
      -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
-     -train -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
+     -train 
+     -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
+     -trainDir /tmp/EN/dev
  ```
 
 
@@ -99,7 +101,9 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
        -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
-       -test -testFile ./eop-resources-{_version_}/data-set/English_test.xml
+       -test 
+       -testFile ./eop-resources-{_version_}/data-set/English_test.xml
+       -testDir /tmp/EN/test/
        -output ./eop-resources-{_version_}/results/
  ```
 
@@ -125,7 +129,8 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
        -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
-       -test -text "Hubble is a telescope"
+       -test 
+       -text "Hubble is a telescope"
        -hypothesis "Hubble is an instrument"
        -output ./eop-resources-{_version_}/results/
  ```
@@ -133,7 +138,7 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 
 2. Take a look at the annotated pair:  
  ```
- > cat eop-resources-{_version_}/results/results.xml
+ > cat eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.xml
  ```
 
 
@@ -148,7 +153,8 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 Evaluate the results:
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
-     -score -results ./eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt
+     -score 
+     -results ./eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt
  ```
 
 Take a look at the file of the results:
