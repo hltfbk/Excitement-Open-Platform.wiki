@@ -325,10 +325,10 @@ has been created before
   ```
   > git clone git@github.com:hltfbk/EOP-1.1.0.wiki.git
   ```
-  * Remove unused pages and substitute the label {_version_} with the EOP release number (e.g. 1.1.0). To do that we have to download and compile the following Java code: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/Replace.java as well as downloading the file containing the list of the pages to be removed: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/pages_list.txt. The we have to run the following command:
-  ```
-  > java Replace ./Excitement-Open-Platform.wiki/ "\{_version_\}" 1.1.0 pages_list.txt
-  ```
+  * Remove unused pages and substitute the label {_version_} with the EOP release number (e.g. 1.1.0). To do that we have to download and compile the following Java code: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/Replace.java as well as downloading the file containing the list of the pages to be removed: http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/pages_list.txt. Then we have to run the following command:
+   ```
+   > java Replace ./Excitement-Open-Platform.wiki/ "\{_version_\}" 1.1.0 pages_list.txt
+   ```
   * Copy all the Wiki pages of the EOP GitHub central repository into the new repository
   ```
   > cp -r Excitement-Open-Platform.wiki/* EOP-1.1.0.wiki/
