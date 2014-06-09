@@ -132,7 +132,7 @@ If you decided to use EOP via ![cli][cli_image] you have to uncomment TreeTagger
 * Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
   ```
-  > cd Excitement-Open-Platform-{version}
+  > cd Excitement-Open-Platform-{_version_}
   ```
 
 * Then, build the code as usual by using the maven command:
