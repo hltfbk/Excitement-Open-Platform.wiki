@@ -89,7 +89,10 @@ This section is about the parameters of the edit distance components that can be
 | Property | Value |
 | :-------------: | :----- |
 | instances | Instances specify the subsection containing the component's parameters to be used and its value can be one of these 4: _basic_, _wordnet_, _wikipedia_, _wordnet,wikipedia_. _basic_ means that only the tokens will be used to compute the edit distance between T and H. _wordnet_ means that the component will use WordNet as an external resource to compute the edit distance between T and H. Use _wikipedia_ if you want to compute the edit distance between T and H by considering the rules extracted from Wikipedia. _wordnet,wikipedia_ can be used to combine the information provided by the two resources. However with FixedWeightTokenEditDistance the rules in WordNet and Wikipedia will be searched by using the tokens and not the lemmas as in the case of FixedWeightLemmaEditDistance. As a results the contribution of these resources could not be of relevance. To be able to use this components, the LAP should provide token and part-of-speech annotations (Currently only TreeTagger provides this for all three languages, and TextPro for Italian). | 
-| stopWordRemoval | Can be ''true'' or ''false'', and indicates to the distance computation component whether to filter stop words or not |
+| stopWordRemoval | Can be ''POS'',''LIST'',''POS,LIST'' or ''false'', and indicates to the distance computation component whether to filter stop words or not. If ''POS'' is selected stop words will be selected on the base of their part of speech. If ''LIST'' is selected stop words will be selected in a file. |
+| pathStopWordFile | The path to the particular file with a stop word in every lines. It's used only if stopWordRemoval ''LIST'' is selected. |
+| ignoreCase | Can be ''true'' or ''false'', and indicates to the distance computation component whether to consider case for the match between words or not. |
+| normalizationType | Can be ''default'' or ''long''. If the first one is selected the distance between T and H will be normalized on the number of possible operation to transform T in H. With ''long'' distance will be normalized on the sum of words of T plus words of H. |
 | wordnet | The path to the particular WordNet resource used. |
 | wikipedia | The path to the particular Wikipedia resource used. Italian and English Wikipedia can be used. | 
 
@@ -151,8 +154,18 @@ a configuration file means allowing other users to replicate the same experiment
 	<!-- FixedWeightTokenEditDistance uses the token to calculate the distance between each pair T-H -->
 	<section name="eu.excitementproject.eop.core.component.distance.FixedWeightTokenEditDistance">
 	    
-	    <!-- Do not consider the stop words: [true|false] -->
-		<property name="stopWordRemoval">true</property>
+	    	<!-- Do not consider the stop words: [POS|LIST|POS,LIST|false] -->
+                <!-- POS eliminate only some part of speech, LIST eliminate only the words listed in a file -->
+                <property name="stopWordRemoval">POS</property>
+
+                <!-- Do not consider the case: [true|false] -->
+                <property name="ignoreCase">true</property>
+
+                <!-- Path to the stop word list -->
+                <property name="pathStopWordFile">../core/src/main/resources/external-data/edit/stopwords_EN.txt</property>
+
+                <!-- Normalization type for the distance: [default|long] -->
+               <property name="normalizationType">default</property>
 	    
 	    <!-- The configuration to be used by the component: [basic|wordnet|wikipedia|wordnet,wikipedia] -->
 	    <property name="instances">basic</property>
@@ -179,8 +192,18 @@ a configuration file means allowing other users to replicate the same experiment
 	<!-- FixedWeightLemmaEditDistance uses the lemma to calculate the distance between each pair T-H -->
 	<section name="eu.excitementproject.eop.core.component.distance.FixedWeightLemmaEditDistance">
 	    
-	    <!-- Do not consider the stop words: [true|false] -->
-		<property name="stopWordRemoval">true</property>
+	    <!-- Do not consider the stop words: [POS|LIST|POS,LIST|false] -->
+                <!-- POS eliminate only some part of speech, LIST eliminate only the words listed in a file -->
+                <property name="stopWordRemoval">POS</property>
+
+                <!-- Do not consider the case: [true|false] -->
+                <property name="ignoreCase">true</property>
+
+                <!-- Path to the stop word list -->
+                <property name="pathStopWordFile">../core/src/main/resources/external-data/edit/stopwords_EN.txt</property>
+
+                <!-- Normalization type for the distance: [default|long] -->
+               <property name="normalizationType">default</property>
 	    
 	    <!-- The configuration to be used by the component: [basic|wordnet|wikipedia|wordnet,wikipedia] -->
 	    <property name="instances">basic</property>
@@ -296,8 +319,18 @@ a configuration file means allowing other users to replicate the same experiment
 	<!-- FixedWeightTokenEditDistance uses the token to calculate the distance between each pair T-H -->
 	<section name="eu.excitementproject.eop.core.component.distance.FixedWeightTokenEditDistance">
 	    
-	    <!-- Do not consider the stop words: [true|false] -->
-		<property name="stopWordRemoval">true</property>
+	   <!-- Do not consider the stop words: [POS|LIST|POS,LIST|false] -->
+                <!-- POS eliminate only some part of speech, LIST eliminate only the words listed in a file -->
+                <property name="stopWordRemoval">POS</property>
+
+                <!-- Do not consider the case: [true|false] -->
+                <property name="ignoreCase">true</property>
+
+                <!-- Path to the stop word list -->
+                <property name="pathStopWordFile">../core/src/main/resources/external-data/edit/stopwords_EN.txt</property>
+
+                <!-- Normalization type for the distance: [default|long] -->
+               <property name="normalizationType">default</property>
 	    
 	    <!-- The configuration to be used by the component: [basic|wordnet|wikipedia|wordnet,wikipedia] -->
 	    <property name="instances">basic</property>
@@ -324,8 +357,18 @@ a configuration file means allowing other users to replicate the same experiment
 	<!-- FixedWeightLemmaEditDistance uses the lemma to calculate the distance between each pair T-H -->
 	<section name="eu.excitementproject.eop.core.component.distance.FixedWeightLemmaEditDistance">
 	    
-	    <!-- Do not consider the stop words: [true|false] -->
-		<property name="stopWordRemoval">true</property>
+	    <!-- Do not consider the stop words: [POS|LIST|POS,LIST|false] -->
+                <!-- POS eliminate only some part of speech, LIST eliminate only the words listed in a file -->
+                <property name="stopWordRemoval">POS</property>
+
+                <!-- Do not consider the case: [true|false] -->
+                <property name="ignoreCase">true</property>
+
+                <!-- Path to the stop word list -->
+                <property name="pathStopWordFile">../core/src/main/resources/external-data/edit/stopwords_EN.txt</property>
+
+                <!-- Normalization type for the distance: [default|long] -->
+               <property name="normalizationType">default</property>
 	    
 	    <!-- The configuration to be used by the component: [basic|wordnet|wikipedia|wordnet,wikipedia] -->
 		<subsection name="basic"/>
