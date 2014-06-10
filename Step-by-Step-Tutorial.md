@@ -11,7 +11,7 @@ This guide explains how to set up and use EOP. It offers step-by-step instructio
 
 The EOP library contains several components for pre-processing data (Linguistic Analysis Pipeline -LAP)and for annotating textual entailment relations (Entailment Decision Algorithm -EDA). Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP Application Program Interface (![api][api_image]). In addition, a Command Line Interface (![cli][cli_image]) is provided for convenience of experiments and training. 
 
-In the rest of this guide we will report examples for both of these possibilities whereas Java code examples is on the line of the material used in the Fall School class for Textual Entailment in Heidelberg; see their web site for further information and code updates: http://fallschool2013.cl.uni-heidelberg.de/. A [basic Maven project] (http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/java_examples/myProject-EOPv{_version_}.tar.gz) containing the _Hello World_ example as well as the examples presented in the rest of this section has been provided too.
+In the rest of this guide we will report examples for both of these possibilities whereas Java code examples is on the line of the material used in the Fall School class for Textual Entailment in Heidelberg; see their web site for further information and code updates: http://fallschool2013.cl.uni-heidelberg.de/
 
 We assume some familiarity with Unix-like command-line shells such as bash for Linux and the reference operating system to be Ubuntu 12.04 LTS (http://www.ubuntu-it.org/download/). 
 
@@ -27,10 +27,10 @@ Questions about EOP should be directed to the EOP mailing lists.
 5. [Annotating text/hypothesis pairs](#Annotating Annotating text/hypothesis pairs)
 6. [Evaluating the results](#Evaluating the results)
 
-Appendix A: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
-Appendix B: [Utility Code](Step-by-Step, Utility-Code)    
-Appendix C: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
-
+Appendix A: [Hello World! code and other examples](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.3/code-examples/myProject-EOPv1.1.3.tar.gz)  
+Appendix B: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
+Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
+Appendix D: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
 
 
 
@@ -929,6 +929,6 @@ The results are saved in a file having the same ResultsFile's name but with exte
 
 ![Pipeline](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline.jpg?raw=true)
 
-The Step by Step tutorial is finished; now you could try to travel through again the steps with a different EDA like EditDistance EDA or move to Appendix A to install TreeTagger that allow using additional EDAs' configurations (The EOP Results Archive contains a number of configuration that you can download and use). Finally to exploit the full potential of EOP, Appendix C will teach you how to install BIUTEE EDA. 
+The Step by Step tutorial is finished; now you could try to travel through again the steps with a different EDA like EditDistance EDA or move to Appendix B to install TreeTagger that allow using additional EDAs' configurations (The EOP Results Archive contains a number of configuration that you can download and use). Finally to exploit the full potential of EOP, Appendix D will teach you how to install BIUTEE EDA. 
 
 
