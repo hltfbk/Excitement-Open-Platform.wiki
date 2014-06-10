@@ -6,13 +6,11 @@
 ! Schema Name
 ! Knowledge Resources in Configuration
 ! Schema Download
-! File Size (Compressed)
 
 |-
 | BAP (Directional Similarity)
 | <tt>BAP</tt>
 | [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]
-| 111 MB
 
 |-
 | Lin Similarity
@@ -46,9 +44,8 @@
 
 |-
 | Geo (Geographical Knowledge Resource)
-| <tt>GEO</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/geo-2.4.1-2012_05_31.sql.bz2]]
-| 1.4 MB
+| <tt>REDIS_GEO</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/geo.tar.gz]]
 
 |-
 | ReVerb (Distributional Similarity with Global Constraints)
