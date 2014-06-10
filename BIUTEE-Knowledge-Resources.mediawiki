@@ -1,6 +1,3 @@
-<b>STILL NEEDS EDITING!!!</b>
-<b>ALSO, ADD BASIC RESOURCES, SUCH AS WORDNET</b>
-
 {|
 |-
 ! Schema Name
