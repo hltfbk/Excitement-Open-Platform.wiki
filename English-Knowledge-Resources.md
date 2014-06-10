@@ -63,7 +63,7 @@ Distributional similarity rules for English nouns, adjectives, adverbs, and verb
 
 About 57M rules.
 
-[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/euters-proximity-top100.tar.gz]]
+[[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-proximity-top100.tar.gz]]
 
 ######Lin dependency-based
 
