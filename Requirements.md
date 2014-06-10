@@ -25,7 +25,7 @@ EOP provides for different installation scenarios and this page describes the ha
 
 ### 1. <a name="Hardware Requirements"></a>Hardware Requirements
 
-4GB of RAM are generally sufficient for most of the EOP configurations whereas 6GB could be necessary to exploit the full potential of EOP.
+4GB of RAM are generally sufficient for most of the EOP configurations whereas 8GB could be necessary to exploit the full potential of EOP.
 
 
 ### 2. <a name="Software_Requirements"></a>Software Requirements
