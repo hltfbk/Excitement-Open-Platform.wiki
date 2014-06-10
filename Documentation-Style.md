@@ -6,6 +6,7 @@ EOP documentation is written as wiki pages by using the GitHub wiki editor. Thes
 * Using relative links among wiki pages, e.g. \[Documentation Style\]\(Documentation Style\)
 * Using relative paths for linking images, e.g. ../blob/gh-pages/wiki-images/step-by-step-tutorial/api_image2.jpg?raw=true
 * Markdown plain text formatting syntax should be used (http://en.wikipedia.org/wiki/Markdown).
+* Use the marker {_version_} when you want to refer to the release under development. During the release creation it will be substituted by the correct rlease number (e.g. 1.1.0). 
 * Quite long pages should have an _Abstract_ to introduce its content and an _Index_ reporting links to the page's _Sections_. Following we report the template that should be used for the wiki pages:
 
 ```
