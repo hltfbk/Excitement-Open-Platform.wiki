@@ -8,9 +8,19 @@
 ! Schema Download
 
 |-
-|
-|
-| Already Exists....
+| WordNet
+| <tt>WORDNET</tt>
+| Installed
+
+|-
+| Categorical Variations
+| <tt>CATVAR</tt>
+| Installed
+
+|-
+| Syntactic Transformations
+| <tt>SYNTACTIC</tt>
+| Installed
 
 |-
 | BAP (Directional Similarity)
