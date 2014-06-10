@@ -26,17 +26,7 @@ Users that would like to share their results with the other EOP users can either
 | | RTE-3 | EN | WN,TP,TPPos,TS | 0.65250 | [link](#T5)  |
 | | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
 
-CV: CatVar  
-WN: WordNet  
-WP: Wikipedia  
-VO: VerbOcean  
-GNPos: GermaNet with POS tags  
-DS: DewakDistributional  
-DBPos: DerivBase with POS tags  
-TP:  TreePattern  
-TPPos:  TreePattern with POS tags  
-TS: TreeSkeleton   
-
+CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
 
 ## <a name="BIUTEE"></a>BIUTEE EDA
