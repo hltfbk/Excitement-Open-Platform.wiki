@@ -1,29 +1,26 @@
-#### EOP
+#### Documentation
 
 * [[Licence | Platform license]]
 * [[Requirements | Requirements]]
-* [[Download | Download]]
+* [[Installation | Installation]]
+* [[Quick Start | quick start]]
+* [[Step by Step Tutorial | step by step tutorial]]
+* Entailment Algorithms
+ * [[BIUTEE | BIUTEE]]          
+ * [[EDITS | Edit Distance EDA]]       
+ * [[TIE | MaxEntClassificationEDA]] 
+* [[Lexical Resources | Lexical Resources]]
+* [[Configuration Files | configuration files]]
 * [[FAQ | Frequently asked questions]]
 
 ***
 
 #### Get Involved
 
-* [[Introduction | Get Involved]]
+* [[How| Get Involved]]
 * [[Mailing Lists | Mailing Lists]]
 * [[Available Projects | Available Projects]]
 * [[Results Archive | Results Archive]]
-
-***
-
-#### Documentation
-
-* [[Quick Start | quick start]]
-* [[Step by Step Tutorial | step by step tutorial]]
-* [[Components Description | components description]]
-* [[Lexical Resources | Lexical Resources]]
-* [[Linguistic Analysis Pipeline | Linguistic Analysis Pipeline]]
-* [[Configuration Files | configuration files]]
 
 ***
 
