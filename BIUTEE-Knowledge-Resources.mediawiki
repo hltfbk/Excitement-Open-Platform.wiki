@@ -8,49 +8,28 @@
 ! Schema Download
 
 |-
+|
+|
+| Already Exists....
+
+|-
 | BAP (Directional Similarity)
-| <tt>BAP</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/bap-2.4.1-2012_05_31.sql.bz2]]
+| <tt>REDIS_BAP</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
 
 |-
-| Lin Similarity
-| <tt>LIN_DEPENDENCY_ORIGINAL</tt>, <tt>LIN_PROXIMITY_ORIGINAL</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/lin-2.4.1-2012_05_31.sql.bz2]]
-| 236 MB
-
-|-
-| Original DIRT
-| <tt>ORIG_DIRT</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/original_dirt-2.4.1-2012_05_31.sql.bz2]]
-| 55 MB
+| ReVerb (Distributional Similarity with Global Constraints)
+| <tt>REDIS_REVERB</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
 
 |-
 | Wikipedia Knowledge Resource
-| <tt>WIKIPEDIA</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/wikikb-2.4.1-2012_05_31.sql.bz2]]
-| 214 MB
-
-|-
-| Binary Lin, Dependency Reuters
-| <tt>BINARY_LIN</tt>, <tt>LIN_DEPENDENCY_REUTERS</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/distsim-2.4.1-2012_05_31.sql.bz2]]
-| 2.4 GB
-
-|-
-| Framenet
-| <tt>FRAMENET</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/framenet-2.4.1-2012_05_31.sql.bz2]]
-| 228 KB
+| <tt>REDIS_WIKIPEDIA</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/wiki3.redis.tar.gz]]
 
 |-
 | Geo (Geographical Knowledge Resource)
 | <tt>REDIS_GEO</tt>
 | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/geo.tar.gz]]
-
-|-
-| ReVerb (Distributional Similarity with Global Constraints)
-| <tt>REVERB</tt>
-| [[Download|http://u.cs.biu.ac.il/~nlp/downloads/biutee/ver-2.4.1/db/reverb-2.4.1-2012_05_31.sql.bz2]]
-| 161 MB
 
 |}
