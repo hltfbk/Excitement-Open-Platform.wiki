@@ -79,7 +79,7 @@ In addition to Eclipse we would need to install m2e Maven plugin. Apache Maven i
 
 ### 2.  <a name="Obtaining the EOP code and installing it"></a>Obtaining the EOP code and installing it
 
-EOP functionalities are accessible both via ![api][api_image] and ![cli][cli_image]. Using EOP via ![api][api_image] involves using the EOP Maven artifacts whereas ![cli][cli_image] can be used by downloading the Java distribution. Follow the instruction reported in the [[Installation | Installation]] page to install one of 2 distributions: Java distribution, Maven artifacts distribution.
+Using EOP via ![api][api_image] involves using the EOP Maven artifacts whereas ![cli][cli_image] can be used by downloading the Java distribution. Follow the instruction reported in the [[Installation | Installation]] page to install one of 2 distributions: Java distribution, Maven artifacts distribution.
 
 
 
