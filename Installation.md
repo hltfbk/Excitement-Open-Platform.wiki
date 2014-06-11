@@ -58,8 +58,8 @@ Repositories exist as a place to collect and store artifacts. Whenever a project
 
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
-* Download the archive file of the resources:
-[[eop-resources-1.1.3.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/resources/eop-resources-1.1.3.tar.gz]]
+* Download the archive file of the resources:  
+[[eop-resources-{_version_}.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz]]
 
 * Copy the downloaded file into your home directory, e.g.
  ```
