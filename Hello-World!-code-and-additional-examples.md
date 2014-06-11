@@ -10,7 +10,7 @@ With EOP we provide some examples that you can try to become more confident with
 
 3. Unzip the file
  ```
- > unizp myProject-EOPv{_version_}.tar.gz
+ > tar -xvzf myProject-EOPv{_version_}.tar.gz
  ```
 
 4. Import the Maven project into Eclipse
