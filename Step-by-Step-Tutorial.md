@@ -24,7 +24,7 @@ Questions about EOP should be directed to the EOP mailing lists.
 2. [Hello World!](#Hello World!)
 3. [Pre-processing data sets](#Pre-processing data sets)
 4. [Creating new models](#Creating new models)
-5. [Annotating text/hypothesis pairs](#Annotating Annotating text/hypothesis pairs)
+5. [Annotating text/hypothesis pairs](#Annotating text/hypothesis pairs)
 6. [Evaluating the results](#Evaluating the results)
 
 Appendix A: [Hello World! code and additional examples](http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/EOP1.1.3/code-examples/myProject-EOPv1.1.3.tar.gz)  
