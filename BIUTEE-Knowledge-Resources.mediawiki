@@ -40,14 +40,14 @@
 | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
 
 |-
-| BAP (Directional Similarity)
-| <tt>REDIS_BAP</tt>
-| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
-
-|-
 | DIRT 
 | <tt>REDIS_DIRT</tt>
 | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt-top100.tar.gz]]
+
+|-
+| ReVerb
+| <tt>REDIS_REVERB</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
 
 |-
 | Wikipedia Knowledge Resource
