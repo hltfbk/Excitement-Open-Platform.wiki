@@ -63,7 +63,7 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
 
 * Copy the downloaded file into your home directory, e.g.
  ```
-    > cp /home/user_name/Downloads/eop-resources-1.1.3.tar.gz ~/
+    > cp /home/user_name/Downloads/eop-resources-{_version_}.tar.gz ~/
  ```
 
 * Extract/unpack it, i.e.
