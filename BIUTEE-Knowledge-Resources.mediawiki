@@ -15,9 +15,24 @@
 | Installed
 
 |-
+| Verb Ocean
+| <tt>VERB_OCEAN</tt>
+| Installed
+
+|-
 | Syntactic Transformations
 | <tt>SYNTACTIC</tt>
 | Installed
+
+|-
+| Lin, proximity
+| <tt>REDIS_LIN_PROXIMITY</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-proximity-top100.tar.gz]]
+
+|-
+| Lin, dependency
+| <tt>REDIS_LIN_DEPENDENCY</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-lin-dependency-top100.tar.gz]]
 
 |-
 | BAP (Directional Similarity)
@@ -25,9 +40,14 @@
 | [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
 
 |-
-| ReVerb (Distributional Similarity with Global Constraints)
-| <tt>REDIS_REVERB</tt>
-| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reverb.tar.gz]]
+| BAP (Directional Similarity)
+| <tt>REDIS_BAP</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-bap-top100.tar.gz]]
+
+|-
+| DIRT 
+| <tt>REDIS_DIRT</tt>
+| [[Download|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/eu/excitementproject/eop-resources/english/reuters-dirt-top100.tar.gz]]
 
 |-
 | Wikipedia Knowledge Resource
