@@ -9,13 +9,13 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 ### Java Distribution
 
 1. Download the code and save it into your home directory:  
-https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
+[[Excitement-Open-Platform-{_version_}.tar.gz | https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz]]
 
 2. Download the file of the EOP resources and save it into your home directory:  
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz 
+[[eop-resources-{_version_}.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz]]
 
 3. Download and and save the installation shell script into your home directory:  
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh
+[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh]]
 
 4. From your home directory, install EOP by running the script:  
  ```
