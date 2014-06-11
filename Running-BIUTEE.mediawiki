@@ -42,7 +42,23 @@ For first-time use, we recommend running <tt>lap_train,train</tt> followed by <t
 
 BIUTEE comes along with a few pre-trained models. They are all located under <tt>$BIUTEE/workdir/models/</tt>. The following table describes how each one was trained.
 
-<b>TODO!!!</b>
+{|
+|-
+! Model
+! Training Data
+! Resources
+
+|-
+| <tt>basic</tt>
+| RTE3 Dev Set
+| <tt>WORDNET,CATVAR,SYNTACTIC</tt>
+
+|-
+| <tt>basic_bap</tt>
+| RTE3 Dev Set
+| <tt>WORDNET,CATVAR,SYNTACTIC,REDIS_BAP</tt>
+
+|}
 
 ===More Options===
 
