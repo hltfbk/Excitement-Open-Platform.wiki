@@ -103,7 +103,7 @@ Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different 
   The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-#### via CLI: Adding TreeTagger in the EOP project
+#### via CLI: Enabling TreeTagger in the EOP project
 
 * Move into the TreeTagger home directory in EOP, e.g.
   ``` 
