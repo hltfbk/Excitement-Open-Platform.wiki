@@ -27,7 +27,7 @@ There are two ways of installing Ant in Ubuntu:
 
 
 **Making a copy the build.xml file**:
-[[build.xml | https://github.com/hltfbk/Excitement-Open-Platform/wiki/Step-by-Step,%20Utility-Code#wiki-build.xml]] is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
+[[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/build.xml]] is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
 
 * Move into the home directory of your project (e.g. myProject) e.g.
 
