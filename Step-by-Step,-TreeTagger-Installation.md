@@ -36,7 +36,7 @@ Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/
 Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different procedures to complete the TreeTagger installation as reported below.
 
 
-### via API: Adding TreeTagger into your own project
+#### via API: Adding TreeTagger into your own project
 
 * Move into the home directory of your project (e.g. myProject) e.g.
   ``` 
