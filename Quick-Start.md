@@ -28,7 +28,8 @@ http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resou
 4. From your home directory, install EOP by running the script:  
  ```
  > cd ~
- > ./install.sh {_version_}
+ > chmod 750 ./install.sh
+ > sh ./install.sh {_version_}
  ``` 
 
 
