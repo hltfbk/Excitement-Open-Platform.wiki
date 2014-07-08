@@ -119,7 +119,7 @@ Experiment 2:
 :** resources '''WordNet'''
 :** components
 :* results '''0.64375'''
-:* [link to archive with configuration file, model and results|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz]
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz link to archive with configuration file, model and results]
 ==== German (FBK) ====
 
 Experiment 1:
