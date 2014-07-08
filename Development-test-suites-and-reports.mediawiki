@@ -107,20 +107,25 @@ Experiment 2:
 
 Experiment 1:
 :* configuration details:
-:** LAP
-:** resources
+:** LAP '''TreeTagger'''
+:** resources -- none
 :** components
-:* results
-:* link
+:* results '''0.62375'''
+:* [link to archive with configuration file, model and results|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz]
 
 Experiment 2:
-
+:* configuration details:
+:** LAP '''TreeTagger'''
+:** resources '''WordNet'''
+:** components
+:* results '''0.64375'''
+:* [link to archive with configuration file, model and results|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz]
 ==== German (FBK) ====
 
 Experiment 1:
 :* configuration details:
-:** LAP
-:** resources
+:** LAP '''TreeTagger'''
+:** resources '''WordNet'''
 :** components
 :* results
 :* link
