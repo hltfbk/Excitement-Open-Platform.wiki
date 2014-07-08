@@ -140,14 +140,18 @@ Experiment 2:
 ==== Italian (FBK) ====
 
 Experiment 1:
-:* configuration details:
-:** LAP
-:** resources
-:* results
-:* link
+:* configuration details: '''EditDIstanceEDA_IT'''
+:** LAP '''TextPro'''
+:** resources -- none
+:* results '''0.60625'''
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz link to archive with configuration file, model and results]
 
 Experiment 2:
-
+:* configuration details: '''EditDIstanceEDA_IT_WordNet'''
+:** LAP '''TextPro'''
+:** resources '''WordNet'''
+:* results '''0.61625'''
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz link to archive with configuration file, model and results]
 
 === Industrial data ===
 
