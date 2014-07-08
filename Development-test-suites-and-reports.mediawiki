@@ -106,32 +106,37 @@ Experiment 2:
 ==== English (FBK) ====
 
 Experiment 1:
-:* configuration details:
+:* configuration details: '''EditDistanceEDA_EN'''
 :** LAP '''TreeTagger'''
 :** resources -- none
 :** components
 :* results '''0.62375'''
-:* [link to archive with configuration file, model and results|http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz]
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz link to archive with configuration file, model and results]
 
 Experiment 2:
-:* configuration details:
+:* configuration details: '''EditDistanceEDA_EN_WordNet'''
 :** LAP '''TreeTagger'''
 :** resources '''WordNet'''
 :** components
 :* results '''0.64375'''
-:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz link to archive with configuration file, model and results]
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz link to archive with configuration file, model and results]
 ==== German (FBK) ====
 
 Experiment 1:
-:* configuration details:
+:* configuration details: '''EditDistanceEDA_DE'''
 :** LAP '''TreeTagger'''
-:** resources '''WordNet'''
+:** resources -- none
 :** components
-:* results
-:* link
+:* results '''0.61250'''
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz link to archive with configuration file, model and results]
 
 Experiment 2:
-
+:* configuration details: '''EditDistanceEDA_DE_WordNet'''
+:** LAP '''TreeTagger'''
+:** resources '''GermaNet'''
+:** components
+:* results '''0.61375'''
+:* [http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz link to archive with configuration file, model and results]
 ==== Italian (FBK) ====
 
 Experiment 1:
