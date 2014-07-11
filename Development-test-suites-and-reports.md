@@ -1,0 +1,289 @@
+This page contains a log of the (most relevant) tests of the EOP on both RTE and industrial data, performed with **version 1.1.3 of the EOP release**. Please add the summary of your test: dataset used, configuration details (LAP and resources used) and the results (accuracy), as well as a link to a directory with the configuration file used, the model and the generated results file.
+
+
+***
+
+
+| EDA/Group | Data | Lang | Lexical Resources| Results | Exp |
+| --- | :--: | :-------: | :------------------: | :---------: | ----------- |
+| | | | | | |
+| [BIUTEE](#BIUTEE) | | | | | |
+| Bar Ilan | RTE-3 | EN |       |      |              |
+| Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
+| | | | | | |
+| Bar Ilan | NICE | EN |       |      |              |
+| Bar Ilan | NICE | EN | WN,CV |      |              |
+| | | | | | |
+| [EDITS](#EDITS) | | | | | |
+| FBK | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
+| FBK | RTE-3 | DE | WN | 0.61375 | [link](#E2)  |
+| DFKI | OMQ | DE |    |  |  |
+| DFKI | OMQ | DE | WN |  |  |
+| | | | | | |
+| FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
+| FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
+| Bar Ilan | NICE | EN |    |  |   |
+| Bar Ilan | NICE | EN | WN |  |   |
+| | | | | | |
+| FBK | RTE-3 | IT |    | 0.60625 | [link](#E5)  |
+| FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
+| FBK | ALMA | IT |    |  |  |
+| FBK | ALMA | IT | WN |  |  |
+| | | | | | |
+
+| [TIE](#TIE) | | | | | |
+| | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS | 0.62875 | [link](#T1)  |
+| | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS | 0.63125 | [link](#T2)  |
+| | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
+| | RTE-3 | EN | VO,TP,TPPos,TS  | 0.64000 | [link](#T4)  |
+| | RTE-3 | EN | WN,TP,TPPos,TS | 0.65250 | [link](#T5)  |
+| | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
+
+CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
+
+
+## <a name="BIUTEE"></a>BIUTEE EDA
+
+<p></p>
+**EXPERIMENT:** <a name="B1"></a>B1
+
+Configuration ID: BIUTEE_WordNet_CatVar_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: WN, CV   
+Preprocessing:  
+Results(Accuracy): ----
+
+Author name: Omer Levy  
+Affiliation: Bar-Ilan University  
+Contact:  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/EN/RTE-3/BIUTEE_WordNet_CatVar_EN.tgz)
+
+
+
+
+## <a name="EDITS"></a>EditDistance EDA
+ 
+<p></p>
+**EXPERIMENT:** <a name="E1"></a>E1
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: none  
+Preprocessing: TreeTagger   
+Results(Accuracy): 0.61250  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E2"></a>E2
+
+Configuration ID: EditDistanceEDA_DE_WordNet
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: WN  
+Preprocessing: TreeTagger   
+Results(Accuracy): 0.61375  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E3"></a>E3
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: none  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.62375  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E4"></a>E4
+
+Configuration ID: EditDistanceEDA_EN_WordNet
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.64375  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E5"></a>E5
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: RTE-3  
+Language: IT   
+Lexical Resources: none  
+Preprocessing: TextPro  
+Results(Accuracy): 0.60625  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E6"></a>E6
+
+Configuration ID: EditDistanceEDA_IT_WordNet
+
+Data Set: RTE-3  
+Language: IT    
+Lexical Resources: WN  
+Preprocessing: TextPro  
+Results(Accuracy): 0.61625  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+
+
+
+
+## <a name="TIE"></a>TIE EDA
+ 
+<p></p>
+**EXPERIMENT:** <a name="T1"></a>T1
+
+Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.62875   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T2"></a>T2
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.63125  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T3"></a>T3
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE   
+Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.63125  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T4"></a>T4
+
+Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: VO,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.64000   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T5"></a>T5
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN    
+Lexical Resources: WN,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.65250  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T6"></a>T6
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN     
+Lexical Resources:  WN,VO,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.64625   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+
+
+***
