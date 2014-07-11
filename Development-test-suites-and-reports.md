@@ -10,8 +10,8 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | Bar Ilan | RTE-3 | EN |       |      |              |
 | Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
 | | | | | | |
-| ****Bar Ilan**** | NICE | EN |       |      |             |
-| Bar Ilan | NICE | EN | WN,CV |      |              |
+| _**Bar Ilan**_ | NICE | EN |       |      |             |
+| _**Bar Ilan**_ | NICE | EN | WN,CV |      |              |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
