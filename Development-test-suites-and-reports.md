@@ -16,33 +16,37 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61375 | [link](#E2)  |
-| DFKI | OMQ | DE |    |  |  |
-| DFKI | OMQ | DE | WN |  |  |
+| _**DFKI**_ | OMQ | DE |    |  |  |
+| _**DFKI**_ | OMQ | DE | WN |  |  |
 | | | | | | |
 | FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
-| Bar Ilan | NICE | EN |    |  |   |
-| Bar Ilan | NICE | EN | WN |  |   |
+| _**Bar Ilan**_ | NICE | EN |    |  |   |
+| _**Bar Ilan**_ | NICE | EN | WN |  |   |
 | | | | | | |
 | FBK | RTE-3 | IT |    | 0.60625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
-| FBK | ALMA | IT |    |  |  |
-| FBK | ALMA | IT | WN |  |  |
+| _**FBK**_ | ALMA | IT |    |  |  |
+| _**FBK**_ | ALMA | IT | WN |  |  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
 | DFKI | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
 | DFKI | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
 | DFKI | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
-| DFKI | OMQ | DE |                             |
-| DFKI | OMQ | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
-| DFKI | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
-| DFKI | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
+| _**DFKI**_ | OMQ | DE |                             |  |  |
+| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS       |  |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS |  |  |
 | | | | | | |
 | DFKI | RTE-3 | EN |                   |         |              |
 | DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.64000 | [link](#T4)  |
 | DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.65250 | [link](#T5)  |
 | DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
+| _**DFKI**_ | NICE | EN |                   |  |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS |  |  |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
