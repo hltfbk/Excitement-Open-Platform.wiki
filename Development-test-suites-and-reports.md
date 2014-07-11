@@ -30,14 +30,20 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | FBK | ALMA | IT |    |  |  |
 | FBK | ALMA | IT | WN |  |  |
 | | | | | | |
-
 | [TIE](#TIE) | | | | | |
-| | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS | 0.62875 | [link](#T1)  |
-| | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS | 0.63125 | [link](#T2)  |
-| | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
-| | RTE-3 | EN | VO,TP,TPPos,TS  | 0.64000 | [link](#T4)  |
-| | RTE-3 | EN | WN,TP,TPPos,TS | 0.65250 | [link](#T5)  |
-| | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
+| DFKI | RTE-3 | DE |                             |
+| DFKI | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
+| DFKI | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
+| DFKI | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
+| DFKI | OMQ | DE |                             |
+| DFKI | OMQ | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
+| DFKI | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
+| DFKI | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
+| | | | | | |
+| DFKI | RTE-3 | EN |                   |         |              |
+| DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.64000 | [link](#T4)  |
+| DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.65250 | [link](#T5)  |
+| DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
