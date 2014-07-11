@@ -11,7 +11,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | Bar Ilan | RTE-3 | EN |       |      |              |
 | Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
 | | | | | | |
-| Bar Ilan | NICE | EN |       |      |              |
+|<font color="red"> Bar Ilan | NICE | EN |       |      |              </font>|
 | Bar Ilan | NICE | EN | WN,CV |      |              |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
