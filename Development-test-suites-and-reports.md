@@ -1,8 +1,7 @@
-<font color="red">This page contains a log of the (most relevant) tests of the EOP on both RTE and industrial data, performed with **version 1.1.3 of the EOP release**. Please add the summary of your test: dataset used, configuration details (LAP and resources used) and the results (accuracy), as well as a link to a directory with the configuration file used, the model and the generated results file.</font>
+This page contains a log of the (most relevant) tests of the EOP on both RTE and industrial data, performed with **version 1.1.3 of the EOP release**. Please add the summary of your test: dataset used, configuration details (LAP and resources used) and the results (accuracy), as well as a link to a directory with the configuration file used, the model and the generated results file.
 
 
 ***
-
 
 | EDA/Group | Data | Lang | Lexical Resources| Results | Exp |
 | --- | :--: | :-------: | :------------------: | :---------: | ----------- |
@@ -11,7 +10,7 @@
 | Bar Ilan | RTE-3 | EN |       |      |              |
 | Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
 | | | | | | |
-| `Bar Ilan` | NICE | EN |       |      |             |
+| ****Bar Ilan**** | NICE | EN |       |      |             |
 | Bar Ilan | NICE | EN | WN,CV |      |              |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
