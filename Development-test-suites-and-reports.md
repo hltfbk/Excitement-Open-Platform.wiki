@@ -303,8 +303,8 @@ Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
 Data Set: RTE-3  
 Language: EN     
 Lexical Resources:  
-Preprocessing: ??????  
-Results(Accuracy): ???????  
+Preprocessing: OpenNLP tokenization  
+Results(Accuracy): 0.67375  
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
