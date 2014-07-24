@@ -302,7 +302,7 @@ Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
 
 Data Set: RTE-3  
 Language: EN     
-Lexical Resources:
+Lexical Resources:  
 Preprocessing: ??????  
 Results(Accuracy): ???????  
 
