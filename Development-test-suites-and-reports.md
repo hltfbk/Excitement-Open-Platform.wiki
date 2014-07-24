@@ -256,7 +256,7 @@ Author name: Günter Neumann
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN-1.1.3.tgz)
 
 
 <p></p>
@@ -274,7 +274,7 @@ Author name: Günter Neumann
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN-1.1.3.tgz)
 
 
 <p></p>
@@ -292,7 +292,7 @@ Author name: Günter Neumann
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN-1.1.3.tgz)
 
 
 ***
