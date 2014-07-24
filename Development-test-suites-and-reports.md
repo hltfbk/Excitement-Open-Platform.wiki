@@ -39,10 +39,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    |  |  |
 | _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS |  |  |
 | | | | | | |
-| DFKI | RTE-3 | EN |                   |         |  [link](#T7)  |
-| DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.64000 | [link](#T4)  |
-| DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.65250 | [link](#T5)  |
-| DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
+| DFKI | RTE-3 | EN |                   | 0.67375 |  [link](#T7)  |
+| DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.67625 | [link](#T4)  |
+| DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.67625 | [link](#T5)  |
+| DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.67500 | [link](#T6)  |
 | _**DFKI**_ | NICE | EN |                   |  |  |
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |  |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |  |  |
@@ -250,7 +250,7 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: VO,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.64000   
+Results(Accuracy): 0.67625   
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
@@ -268,7 +268,7 @@ Data Set: RTE-3
 Language: EN    
 Lexical Resources: WN,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.65250  
+Results(Accuracy): 0.67625 
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
@@ -286,7 +286,7 @@ Data Set: RTE-3
 Language: EN     
 Lexical Resources:  WN,VO,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.64625   
+Results(Accuracy): 0.675   
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
