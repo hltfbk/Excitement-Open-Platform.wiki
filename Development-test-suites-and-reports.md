@@ -39,7 +39,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    |  |  |
 | _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS |  |  |
 | | | | | | |
-| DFKI | RTE-3 | EN |                   |         |              |
+| DFKI | RTE-3 | EN |                   |         |  [link](#T7)  |
 | DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.64000 | [link](#T4)  |
 | DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.65250 | [link](#T5)  |
 | DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
@@ -294,5 +294,22 @@ Contact Information: neumann [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN-1.1.3.zip)
 
+
+<p></p>
+**EXPERIMENT:** <a name="T7"></a>T7
+
+Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
+
+Data Set: RTE-3  
+Language: EN     
+Lexical Resources:
+Preprocessing: ??????
+Results(Accuracy): ??????? 
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+OpenNLP_EN-1.1.3.zip)
 
 ***
