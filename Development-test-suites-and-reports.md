@@ -190,11 +190,11 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_IT
 
-Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.6916
+Results(Accuracy): 0.6926  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -207,7 +207,7 @@ Contact Information: nastase [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_IT
 
-Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
@@ -225,7 +225,7 @@ Contact Information: nastase [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_IT_WordNet
 
-Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
@@ -242,7 +242,7 @@ Contact Information: nastase [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_IT_WN
 
-Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
