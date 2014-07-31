@@ -194,7 +194,7 @@ Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.61625  
+Results(Accuracy): 0.6916
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -211,7 +211,7 @@ Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a clust
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.61625  
+Results(Accuracy): 0.7038  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -229,7 +229,7 @@ Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.61625  
+Results(Accuracy): 0.6908  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -246,7 +246,7 @@ Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a clust
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.61625  
+Results(Accuracy): 0.7084
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
