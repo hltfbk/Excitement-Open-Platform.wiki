@@ -16,13 +16,13 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61375 | [link](#E2)  |
-| _**DFKI**_ | OMQ | DE |    |  |  |
-| _**DFKI**_ | OMQ | DE | WN |  |  |
+| _**FBK**_ | OMQ | DE |    |  |  |
+| _**FBK**_ | OMQ | DE | WN |  |  |
 | | | | | | |
 | FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
-| _**Bar Ilan**_ | NICE | EN |    |  |   |
-| _**Bar Ilan**_ | NICE | EN | WN |  |   |
+| _**FBK**_ | NICE | EN |    |  |   |
+| _**FBK**_ | NICE | EN | WN |  |   |
 | | | | | | |
 | FBK | RTE-3 | IT |    | 0.60625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
