@@ -28,8 +28,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 | [link](#AMB) |
 | _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 | [link](#APB) |
+| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075 (but F+ = 0.091) | [link](#API) |
 | _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852 (but F+ = 0.0444) | [link](#APIW) |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
@@ -219,9 +221,29 @@ Contact Information: nastase [at] fbk.eu
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_1X.tar.gz)
 
+<p></p>
+**EXPERIMENT:** <a name="APB"></a>APB
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a cluster in the same partition)   
+Test set details: 515 positive/ 34355 negative   
+Language: IT    
+Lexical Resources:  
+Preprocessing: TextPro  
+Results(Accuracy): 0.8075   
+Results(F+): 0.0910   
+ 
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_pureSplit_1X.tar.gz)
+
 
 <p></p>
-**EXPERIMENT:** <a name="AMB"></a>AMBW
+**EXPERIMENT:** <a name="AMBW"></a>AMBW
 
 Configuration ID: EditDistanceEDA_IT_WordNet
 
@@ -238,7 +260,7 @@ Contact Information: nastase [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_balanced_mixSplit_1X.tar.gz)
 
 <p></p>
-**EXPERIMENT:** <a name="APB"></a>APBW
+**EXPERIMENT:** <a name="APBW"></a>APBW
 
 Configuration ID: EditDistanceEDA_IT_WN
 
@@ -246,7 +268,7 @@ Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a clust
 Language: IT    
 Lexical Resources:  
 Preprocessing: TextPro  
-Results(Accuracy): 0.7084
+Results(Accuracy): 0.7084   
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -255,6 +277,24 @@ Contact Information: nastase [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_balanced_pureSplit_1X.tar.gz)
 
 
+<p></p>
+**EXPERIMENT:** <a name="APIW"></a>APIW
+
+Configuration ID: EditDistanceEDA_IT_WN
+
+Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a cluster in the same partition)   
+Test set details: 515 positive/34355 negative   
+Language: IT    
+Lexical Resources:  
+Preprocessing: TextPro  
+Results(Accuracy): 0.9852   
+Results(F+): 0.0444   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_pureSplit_1X.tar.gz)
 
 ## <a name="TIE"></a>TIE EDA
  
