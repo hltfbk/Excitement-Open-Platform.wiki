@@ -249,7 +249,7 @@ Configuration ID: EditDistanceEDA_IT_WordNet
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
-Lexical Resources:  
+Lexical Resources: WordNet    
 Preprocessing: TextPro  
 Results(Accuracy): 0.6908  
 
@@ -266,7 +266,7 @@ Configuration ID: EditDistanceEDA_IT_WN
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
-Lexical Resources:  
+Lexical Resources: WordNet    
 Preprocessing: TextPro  
 Results(Accuracy): 0.7084   
 
@@ -285,7 +285,7 @@ Configuration ID: EditDistanceEDA_IT_WN
 Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a cluster in the same partition)   
 Test set details: 515 positive/34355 negative   
 Language: IT    
-Lexical Resources:  
+Lexical Resources:  WordNet   
 Preprocessing: TextPro  
 Results(Accuracy): 0.9852   
 Results(F+): 0.0444   
