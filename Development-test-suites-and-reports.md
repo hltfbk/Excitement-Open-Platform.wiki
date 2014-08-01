@@ -28,10 +28,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 | [link](#AMB) |
 | _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 | [link](#APB) |
-| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075 (but F+ = 0.091) | [link](#API) |
+| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075 (F+ : 0.091) | [link](#API) |
 | _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
-| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852 (but F+ = 0.0444) | [link](#APIW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852 (F+ : 0.0444) | [link](#APIW) |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
