@@ -222,7 +222,7 @@ Contact Information: nastase [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_1X.tar.gz)
 
 <p></p>
-**EXPERIMENT:** <a name="APB"></a>APB
+**EXPERIMENT:** <a name="API"></a>API
 
 Configuration ID: EditDistanceEDA_IT
 
