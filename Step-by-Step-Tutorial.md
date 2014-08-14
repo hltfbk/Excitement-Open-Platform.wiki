@@ -397,7 +397,9 @@ Go into the **EOP-{_version_}** directory, i.e.
 > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
 ```
 
-and call the EOPRunner class with the needed parameters as shown in the example below. A complete list of the EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]]
+and call the EOPRunner class with the needed parameters as shown in the example below. (For the example, make sure /tmp/EN/dev directory is available for writing pre-processed training data, if you have not done so already.) 
+
+A complete list of the EOPRunner parameters can be seen [[here|EOPRunner Command Line Parameters]].
 
 ```
 > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner 
