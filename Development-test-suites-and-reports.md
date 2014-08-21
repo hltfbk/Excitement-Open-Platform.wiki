@@ -32,6 +32,8 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852    (F+ : 0.0444) | [link](#APIW) |
+| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) | 0.7047 | [link](#AMBB) |
+| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) | 0.7297 | [link](#APBB) |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
@@ -195,7 +197,7 @@ Configuration ID: EditDistanceEDA_IT
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources:  
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.6926  
 
 Author name: Vivi Nastase 
@@ -212,7 +214,7 @@ Configuration ID: EditDistanceEDA_IT
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources:  
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.7038  
 
 Author name: Vivi Nastase 
@@ -230,7 +232,7 @@ Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a c
 Test set details: 515 positive/ 34355 negative   
 Language: IT    
 Lexical Resources:  
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.8075   
 Results(F+): 0.0910   
  
@@ -250,7 +252,7 @@ Configuration ID: EditDistanceEDA_IT_WordNet
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: WordNet    
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.6908  
 
 Author name: Vivi Nastase 
@@ -267,7 +269,7 @@ Configuration ID: EditDistanceEDA_IT_WN
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources: WordNet    
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.7084   
 
 Author name: Vivi Nastase 
@@ -286,7 +288,7 @@ Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a c
 Test set details: 515 positive/34355 negative   
 Language: IT    
 Lexical Resources:  WordNet   
-Preprocessing: TextPro  
+Preprocessing: TreeTagger  
 Results(Accuracy): 0.9852   
 Results(F+): 0.0444   
 
@@ -295,6 +297,42 @@ Affiliation: Fondazione Bruno Kessler (FBK)
 Contact Information: nastase [at] fbk.eu 
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_pureSplit_1X.tar.gz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="AMBB"></a>AMBB
+
+Configuration ID: EditDistanceEDA_IT_BAP
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7047  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBB"></a>APBB
+
+Configuration ID: EditDistanceEDA_IT_BAP
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7297   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_pureSplit_1X.tar.gz)
+
 
 ## <a name="TIE"></a>TIE EDA
  
