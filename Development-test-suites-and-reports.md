@@ -308,13 +308,13 @@ Contact Information: nastase [at] fbk.eu
 <p></p>
 **EXPERIMENT:** <a name="AMBB"></a>AMBB
 
-Configuration ID: EditDistanceEDA_IT_BAP
+Configuration ID: EditDistanceEDA_BAP_IT
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.7047  
+Results(Accuracy): 0.5732  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -325,11 +325,45 @@ Contact Information: nastase [at] fbk.eu
 <p></p>
 **EXPERIMENT:** <a name="APBB"></a>APBB
 
-Configuration ID: EditDistanceEDA_IT_BAP
+Configuration ID: EditDistanceEDA_BAP_IT
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6789   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBD"></a>AMBD
+
+Configuration ID: EditDistanceEDA_IT_DIRT
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6314  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_DIRT_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBD"></a>APBD
+
+Configuration ID: EditDistanceEDA_IT_DIRT
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.7297   
 
@@ -337,7 +371,76 @@ Author name: Vivi Nastase
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_pureSplit_1X.tar.gz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_DIRT_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBLd"></a>AMBLd
+
+Configuration ID: EditDistanceEDA_IT_LIN-deps
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6418  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-deps_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBLd"></a>APBLd
+
+Configuration ID: EditDistanceEDA_IT_LIN-deps
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6789   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-deps_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBLp"></a>AMBLp
+
+Configuration ID: EditDistanceEDA_IT_LIN-prox
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6447  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-prox_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBLp"></a>APBLp
+
+Configuration ID: EditDistanceEDA_IT_LIN-prox
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7297   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-prox_balanced_pureSplit_1X.tar.gz)
+
 
 
 ## <a name="TIE"></a>TIE EDA
