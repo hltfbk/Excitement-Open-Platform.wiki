@@ -32,8 +32,14 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852    (F+ : 0.0444) | [link](#APIW) |
-| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) | 0.7047 | [link](#AMBB) |
-| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) | 0.7297 | [link](#APBB) |
+| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) | 0.5732 | [link](#AMBB) |
+| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) | 0.6789 | [link](#APBB) |
+| _**FBK**_ | ALMA | IT | DIRT (mixed split, balanced) | 0.6314 | [link](#AMBD) |
+| _**FBK**_ | ALMA | IT | DIRT (pure split, balanced) | 0.7297 | [link](#APBD) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) | 0.6418 | [link](#AMBLd) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) | 0.6789 | [link](#APBLd) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) | 0.6447 | [link](#AMBLp) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (pure split, balanced) | 0.6737 | [link](#APBLp) |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
