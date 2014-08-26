@@ -102,7 +102,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
 
 
 <p></p>
@@ -120,7 +120,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
 
 
 <p></p>
@@ -138,7 +138,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
 
 
 <p></p>
@@ -156,7 +156,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
 
 
 <p></p>
@@ -174,7 +174,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
 
 
 <p></p>
@@ -192,7 +192,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu 
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
 
 
 
