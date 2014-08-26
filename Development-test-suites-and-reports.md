@@ -17,7 +17,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61375      | [link](#E2)  |
 | FBK | OMQ | DE | (balanced)   | 0.71698 (F1:0.70779) | [link](#EOMQ1) |
-| FBK*| OMQ | DE | (unbalanced) | 0.94542 (F1:0.24208) | [link](#EOMQ2) |
+| FBK | OMQ | DE | (unbalanced) | 0.94542 (F1:0.24208) | [link](#EOMQ2) |
 | | | | | | |
 | FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
