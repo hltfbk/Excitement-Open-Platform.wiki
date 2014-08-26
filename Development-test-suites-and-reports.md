@@ -16,15 +16,15 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
-| FBK | OMQ | DE | WN (balanced)   | 0.71698 (F1 : 0.70779) | [link](#EOMQ1) |
-| FBK | OMQ | DE | WN (unbalanced) | 0.94542 (F1 : 0.24208) | [link](#EOMQ2) |
+| FBK | OMQ | DE | WN (balanced)   | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
+| FBK | OMQ | DE | WN (unbalanced) | 0.94542 (F+ : 0.24208) | [link](#EOMQ2) |
 | | | | | | |
 | FBK | RTE-3 | EN | | 0.62000 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.63625 | [link](#E4)  |
-| FBK | NICE | EN | WN (mixed split, balanced) | 0.61698 (F1 : 0.64634) | [link](#ENICE1) |
-| FBK | NICE | EN | WN (pure split, balanced)  |  0.55677 (F1 : 0.66571)| [link](#ENICE2) |
-| FBK | NICE | EN | WN (mixed split)           |  0.68415 (F1 : 0.53688)| [link](#ENICE3) |
-| FBK | NICE | EN | WN (pure split)            |  0.63228 (F1 : 0.33439)| [link](#ENICE4) |
+| FBK | NICE | EN | WN (mixed split, balanced) | 0.61698 (F+ : 0.64634) | [link](#ENICE1) |
+| FBK | NICE | EN | WN (pure split, balanced)  |  0.55677 (F+ : 0.66571)| [link](#ENICE2) |
+| FBK | NICE | EN | WN (mixed split)           |  0.68415 (F+ : 0.53688)| [link](#ENICE3) |
+| FBK | NICE | EN | WN (pure split)            |  0.63228 (F+ : 0.33439)| [link](#ENICE4) |
 | | | | | | |
 | FBK | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
