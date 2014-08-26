@@ -114,7 +114,7 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: WN  
 Preprocessing: TreeTagger   
-Results(Accuracy): 0.61375  
+Results(Accuracy): 0.61250  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -132,7 +132,7 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: none  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.62375  
+Results(Accuracy): 0.62000    
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -150,7 +150,7 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.64375  
+Results(Accuracy): 0.63625  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -168,7 +168,7 @@ Data Set: RTE-3
 Language: IT   
 Lexical Resources: none  
 Preprocessing: TextPro  
-Results(Accuracy): 0.60625  
+Results(Accuracy): 0.62625  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
