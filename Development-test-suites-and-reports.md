@@ -14,10 +14,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**Bar Ilan**_ | NICE | EN | WN,CV |      |              |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
-| FBK | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
-| FBK | RTE-3 | DE | WN | 0.61375 | [link](#E2)  |
-| _**FBK**_ | OMQ | DE |    |  |  |
-| _**FBK**_ | OMQ | DE | WN |  |  |
+| FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
+| FBK | RTE-3 | DE | WN | 0.61375      | [link](#E2)  |
+| FBK | OMQ | DE | (balanced)   | 0.71698 (F1:0.70779) | [link](#EOMQ1) |
+| FBK*| OMQ | DE | (unbalanced) | 0.94542 (F1:0.24208) | [link](#EOMQ2) |
 | | | | | | |
 | FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
@@ -193,6 +193,44 @@ Affiliation: Fondazione Bruno Kessler (FBK)
 Contact Information: zanoli [at] fbk.eu 
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="EOMQ1"></a>EOMQ1
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: OMQ, OMQ_BALANCED_TH_SET
+Language: DE    
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.71698 (F1:0.70779, Pr:0.73154, Re:0.68553)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/OMQ/OMQ_BALANCED_TH_SET.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="EOMQ2"></a>EOMQ2
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET
+Language: DE    
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.94542 (F1:0.24208, Pr:0.18905, Re:0.33648)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/OMQ/OMQ_UNBALANCED_TH_SET.tgz)
 
 
 <p></p>
