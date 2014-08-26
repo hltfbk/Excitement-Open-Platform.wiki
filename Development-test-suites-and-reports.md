@@ -15,16 +15,16 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
-| FBK | RTE-3 | DE | WN | 0.61375      | [link](#E2)  |
+| FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
 | FBK | OMQ | DE | WN (balanced)   | 0.71698 (F1 : 0.70779) | [link](#EOMQ1) |
 | FBK | OMQ | DE | WN (unbalanced) | 0.94542 (F1 : 0.24208) | [link](#EOMQ2) |
 | | | | | | |
-| FBK | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
-| FBK | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
+| FBK | RTE-3 | EN |    | 0.62000 | [link](#E3)  |
+| FBK | RTE-3 | EN | WN | 0.63625 | [link](#E4)  |
 | _**FBK**_ | NICE | EN |    |  |   |
 | _**FBK**_ | NICE | EN | WN |  |   |
 | | | | | | |
-| FBK | RTE-3 | IT |    | 0.60625 | [link](#E5)  |
+| FBK | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 | [link](#AMB) |
 | _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 | [link](#APB) |
