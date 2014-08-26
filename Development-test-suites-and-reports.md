@@ -201,7 +201,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_DE
 
-Data Set: OMQ, OMQ_BALANCED_TH_SET
+Data Set: OMQ, OMQ_BALANCED_TH_SET  
 Language: DE    
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
@@ -220,7 +220,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_DE
 
-Data Set: OMQ, OMQ_UNBALANCED_TH_SET
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET  
 Language: DE    
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
