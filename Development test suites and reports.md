@@ -1,0 +1,689 @@
+This page contains a log of the (most relevant) tests of the EOP on both RTE and industrial data, performed with **version 1.1.3 of the EOP release**. Please add the summary of your test: dataset used, configuration details (LAP and resources used) and the results (accuracy), as well as a link to a directory with the configuration file used, the model and the generated results file.
+
+
+***
+
+| EDA/Group | Data | Lang | Lexical Resources| Results | Exp |
+| --- | :--: | :-------: | :------------------: | :---------: | ----------- |
+| | | | | | |
+| [BIUTEE](#BIUTEE) | | | | | |
+| Bar Ilan | RTE-3 | EN |       |      |              |
+| Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
+| | | | | | |
+| _**Bar Ilan**_ | NICE | EN |       |      |             |
+| _**Bar Ilan**_ | NICE | EN | WN,CV |      |              |
+| | | | | | |
+| [EDITS](#EDITS) | | | | | |
+| FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
+| FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
+| FBK | OMQ | DE | WN (balanced)     | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
+| FBK | OMQ | DE | WN (not balanced) | 0.94542 (F+ : 0.24208) | [link](#EOMQ2) |
+| | | | | | |
+| FBK | RTE-3 | EN | | 0.62000 | [link](#E3)  |
+| FBK | RTE-3 | EN | WN | 0.63625 | [link](#E4)  |
+| FBK | NICE | EN | WN (mixed split, balanced) | 0.61698 (F+ : 0.64634) | [link](#ENICE1) |
+| FBK | NICE | EN | WN (pure split, balanced)  | 0.55677 (F+ : 0.66571) | [link](#ENICE2) |
+| FBK | NICE | EN | WN (mixed split, not balanced) |  0.68415 (F+ : 0.53688)| [link](#ENICE3) |
+| FBK | NICE | EN | WN (pure split, not balanced)  |  0.63228 (F+ : 0.33439)| [link](#ENICE4) |
+| | | | | | |
+| FBK | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
+| FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
+| _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 | [link](#AMB) |
+| _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 | [link](#APB) |
+| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075    (F+ : 0.091) | [link](#API) |
+| _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852    (F+ : 0.0444) | [link](#APIW) |
+| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) | 0.5732 | [link](#AMBB) |
+| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) | 0.6789 | [link](#APBB) |
+| _**FBK**_ | ALMA | IT | DIRT (mixed split, balanced) | 0.6314 | [link](#AMBD) |
+| _**FBK**_ | ALMA | IT | DIRT (pure split, balanced) | 0.7297 | [link](#APBD) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) | 0.6418 | [link](#AMBLd) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) | 0.6789 | [link](#APBLd) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) | 0.6447 | [link](#AMBLp) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (pure split, balanced) | 0.6737 | [link](#APBLp) |
+| | | | | | |
+| [TIE](#TIE) | | | | | |
+| DFKI | RTE-3 | DE |                             |
+| DFKI | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
+| DFKI | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
+| DFKI | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
+| _**DFKI**_ | OMQ | DE |                             |  |  |
+| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS       |  |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS |  |  |
+| | | | | | |
+| DFKI | RTE-3 | EN |                   | 0.67375 |  [link](#T7)  |
+| DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.67625 | [link](#T4)  |
+| DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.67625 | [link](#T5)  |
+| DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.67500 | [link](#T6)  |
+| _**DFKI**_ | NICE | EN |                   |  |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |  |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS |  |  |
+
+CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
+
+
+## <a name="BIUTEE"></a>BIUTEE EDA
+
+<p></p>
+**EXPERIMENT:** <a name="B1"></a>B1
+
+Configuration ID: BIUTEE_WordNet_CatVar_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: WN, CV   
+Preprocessing:  
+Results(Accuracy): ----
+
+Author name: Omer Levy  
+Affiliation: Bar-Ilan University  
+Contact:  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/BIUTEE/EN/RTE-3/BIUTEE_WordNet_CatVar_EN.tgz)
+
+
+
+
+## <a name="EDITS"></a>EditDistance EDA
+ 
+<p></p>
+**EXPERIMENT:** <a name="E1"></a>E1
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: none  
+Preprocessing: TreeTagger   
+Results(Accuracy): 0.61250  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E2"></a>E2
+
+Configuration ID: EditDistanceEDA_DE_WordNet
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: WN  
+Preprocessing: TreeTagger   
+Results(Accuracy): 0.61250  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E3"></a>E3
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: none  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.62000    
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E4"></a>E4
+
+Configuration ID: EditDistanceEDA_EN_WordNet
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.63625  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E5"></a>E5
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: RTE-3  
+Language: IT   
+Lexical Resources: none  
+Preprocessing: TextPro  
+Results(Accuracy): 0.62625  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu  
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="E6"></a>E6
+
+Configuration ID: EditDistanceEDA_IT_WordNet
+
+Data Set: RTE-3  
+Language: IT    
+Lexical Resources: WN  
+Preprocessing: TextPro  
+Results(Accuracy): 0.61625  
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="EOMQ1"></a>EOMQ1
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: OMQ, OMQ_BALANCED_TH_SET  
+Language: DE    
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.71698 (F1:0.70779, Pr:0.73154, Re:0.68553)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/OMQ/OMQ_BALANCED_TH_SET.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="EOMQ2"></a>EOMQ2
+
+Configuration ID: EditDistanceEDA_DE
+
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET  
+Language: DE    
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.94542 (F1:0.24208, Pr:0.18905, Re:0.33648)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/OMQ/OMQ_UNBALANCED_TH_SET.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="ENICE1"></a>ENICE1
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: NICE, NICE_revised_balanced_mixSplit_1X
+Language: ENG  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.61698 (F1:0.64634, Pr:0.59341, Re:0.70964)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/NICE/NICE_revised_balanced_mixSplit_1X.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="ENICE2"></a>ENICE2
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: NICE, NICE_revised_balanced_pureSplit_1X
+Language: ENG  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.55677 (F1:0.64634, Pr:0.53437, Re:0.88266)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/NICE/NICE_revised_balanced_pureSplit_1X.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="ENICE3"></a>ENICE3
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: NICE, NICE_revised_mixSplit_1X
+Language: ENG  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.68414 (F1:0.53688, Pr:0.42841, Re:0.71892)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/NICE/NICE_revised_mixSplit_1X.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="ENICE4"></a>ENICE4
+
+Configuration ID: EditDistanceEDA_EN
+
+Data Set: NICE, NICE_revised_pureSplit_1X
+Language: ENG  
+Lexical Resources: WN  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.63228 (F1:0.33439, Pr:0.21707, Re:0.72762)
+
+Author name: Roberto Zanoli  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: zanoli [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/NICE/NICE_revised_pureSplit_1X.tgz)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="AMB"></a>AMB
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources:  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6926  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APB"></a>APB
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources:  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7038  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="API"></a>API
+
+Configuration ID: EditDistanceEDA_IT
+
+Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a cluster in the same partition)   
+Test set details: 515 positive/ 34355 negative   
+Language: IT    
+Lexical Resources:  
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.8075   
+Results(F+): 0.0910   
+ 
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_pureSplit_1X.tar.gz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="AMBW"></a>AMBW
+
+Configuration ID: EditDistanceEDA_IT_WordNet
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: WordNet    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6908  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBW"></a>APBW
+
+Configuration ID: EditDistanceEDA_IT_WN
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: WordNet    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7084   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_balanced_pureSplit_1X.tar.gz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="APIW"></a>APIW
+
+Configuration ID: EditDistanceEDA_IT_WN
+
+Data Set: ALMA (revised July 2014) -- not balanced, pure (all instances from a cluster in the same partition)   
+Test set details: 515 positive/34355 negative   
+Language: IT    
+Lexical Resources:  WordNet   
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.9852   
+Results(F+): 0.0444   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_WN_pureSplit_1X.tar.gz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="AMBB"></a>AMBB
+
+Configuration ID: EditDistanceEDA_BAP_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.5732  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBB"></a>APBB
+
+Configuration ID: EditDistanceEDA_BAP_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6789   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBD"></a>AMBD
+
+Configuration ID: EditDistanceEDA_IT_DIRT
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6314  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_DIRT_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBD"></a>APBD
+
+Configuration ID: EditDistanceEDA_IT_DIRT
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7297   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_DIRT_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBLd"></a>AMBLd
+
+Configuration ID: EditDistanceEDA_IT_LIN-deps
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6418  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-deps_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBLd"></a>APBLd
+
+Configuration ID: EditDistanceEDA_IT_LIN-deps
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6789   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-deps_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBLp"></a>AMBLp
+
+Configuration ID: EditDistanceEDA_IT_LIN-prox
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
+Language: IT    
+Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.6447  
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-prox_balanced_mixSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="APBLp"></a>APBLp
+
+Configuration ID: EditDistanceEDA_IT_LIN-prox
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Preprocessing: TreeTagger  
+Results(Accuracy): 0.7297   
+
+Author name: Vivi Nastase 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-prox_balanced_pureSplit_1X.tar.gz)
+
+
+
+## <a name="TIE"></a>TIE EDA
+ 
+<p></p>
+**EXPERIMENT:** <a name="T1"></a>T1
+
+Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.62875   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T2"></a>T2
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE  
+Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.63125  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T3"></a>T3
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: RTE-3  
+Language: DE   
+Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.63125  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/DE/RTE-3/MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.tgz)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T4"></a>T4
+
+Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN  
+Lexical Resources: VO,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.67625   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN-1.1.3.zip)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T5"></a>T5
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN    
+Lexical Resources: WN,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.67625 
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN-1.1.3.zip)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T6"></a>T6
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
+
+Data Set: RTE-3  
+Language: EN     
+Lexical Resources:  WN,VO,TP,TPPos,TS  
+Preprocessing: MaltParserEN  
+Results(Accuracy): 0.675   
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN-1.1.3.zip)
+
+
+<p></p>
+**EXPERIMENT:** <a name="T7"></a>T7
+
+Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
+
+Data Set: RTE-3  
+Language: EN     
+Lexical Resources:  
+Preprocessing: OpenNLP tokenization  
+Results(Accuracy): 0.67375  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+OpenNLP_EN.zip)
+
+***
