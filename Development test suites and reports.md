@@ -240,7 +240,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_EN
 
-Data Set: NICE, NICE_revised_balanced_mixSplit_1X
+Data Set: NICE, NICE_revised_balanced_mixSplit_1X  
 Language: ENG  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
@@ -259,7 +259,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_EN
 
-Data Set: NICE, NICE_revised_balanced_pureSplit_1X
+Data Set: NICE, NICE_revised_balanced_pureSplit_1X  
 Language: ENG  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
@@ -278,7 +278,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_EN
 
-Data Set: NICE, NICE_revised_mixSplit_1X
+Data Set: NICE, NICE_revised_mixSplit_1X  
 Language: ENG  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
@@ -297,7 +297,7 @@ Contact Information: zanoli [at] fbk.eu
 
 Configuration ID: EditDistanceEDA_EN
 
-Data Set: NICE, NICE_revised_pureSplit_1X
+Data Set: NICE, NICE_revised_pureSplit_1X  
 Language: ENG  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
