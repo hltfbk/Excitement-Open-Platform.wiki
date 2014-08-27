@@ -263,7 +263,7 @@ Data Set: NICE, NICE_revised_balanced_pureSplit_1X
 Language: ENG  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.55677 (F1:0.64634, Pr:0.53437, Re:0.88266)
+Results(Accuracy): 0.55677 (F1:0.66571, Pr:0.53437, Re:0.88266)
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
