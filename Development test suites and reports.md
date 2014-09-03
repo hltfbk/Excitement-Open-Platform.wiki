@@ -45,13 +45,13 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) |  | [link](#AMBLd) |
 |  |  |  | ALMA_BootCat | 0.6418 (F+: 0.5430) | |
 |  |  |  | Wikipedia | 0.6493 (F+ 0.5088) | |
-| _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) | 0.6789 | [link](#APBLd) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) |  | [link](#APBLd) |
 |  |  |  | ALMA_BootCat | 0.6789 (F+: 0.6106) | |
 |  |  |  | Wikipedia | 0.6437 (F+ 0.5145) | |
-| _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) | 0.6447 | [link](#AMBLp) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) |  | [link](#AMBLp) |
 |  |  |  | ALMA_BootCat | 0.6447 (F+: 0.5157) | |
 |  |  |  | Wikipedia | 0.6585 (F+ 0.5218) | |
-| _**FBK**_ | ALMA | IT | LIN-proximity (pure split, balanced) | 0.6737 | [link](#APBLp) |
+| _**FBK**_ | ALMA | IT | LIN-proximity (pure split, balanced) |  | [link](#APBLp) |
 |  |  |  | ALMA_BootCat | 0.6737 (F+: 0.6255) | |
 |  |  |  | Wikipedia | 0.6443 (F+ 0.5195) | |
 | | | | | | |
@@ -324,7 +324,7 @@ Contact Information: zanoli [at] fbk.eu
 
 
 <p></p>
-**EXPERIMENT:** <a name="AMB"></a>AMB
+**EXPERIMENT:** <a name="AMB">AMB</a>
 
 Configuration ID: EditDistanceEDA_IT
 
@@ -341,7 +341,7 @@ Contact Information: nastase [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_mixSplit_1X.tar.gz)
 
 <p></p>
-**EXPERIMENT:** <a name="APB"></a>APB
+**EXPERIMENT:** <a name="APB">APB</a>
 
 Configuration ID: EditDistanceEDA_IT
 
@@ -358,7 +358,7 @@ Contact Information: nastase [at] fbk.eu
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_1X.tar.gz)
 
 <p></p>
-**EXPERIMENT:** <a name="API"></a>API
+**EXPERIMENT:** <a name="API">API</a>
 
 Configuration ID: EditDistanceEDA_IT
 
@@ -378,7 +378,7 @@ Contact Information: nastase [at] fbk.eu
 
 
 <p></p>
-**EXPERIMENT:** <a name="AMBW"></a>AMBW
+**EXPERIMENT:** <a name="AMBW">AMBW</a>
 
 Configuration ID: EditDistanceEDA_IT_WordNet
 
