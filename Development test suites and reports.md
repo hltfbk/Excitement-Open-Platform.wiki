@@ -439,11 +439,11 @@ Configuration ID: EditDistanceEDA_BAP_IT
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: BAP-style  
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data 
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)    
+ ..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data  
+ ..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)    
 Preprocessing: TreeTagger  
 Results(Accuracy):  
-..* ALMA_BootCat -- 0.6528 (F+: 5466)  
+ * ALMA_BootCat -- 0.6528 (F+: 5466)   
 ..* Wikipedia -- 0.6516 (F+: 0.5206)
 
 
