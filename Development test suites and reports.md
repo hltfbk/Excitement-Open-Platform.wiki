@@ -439,12 +439,12 @@ Configuration ID: EditDistanceEDA_BAP_IT
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: BAP-style  
- ..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data  
- ..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)    
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data  
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)    
 Preprocessing: TreeTagger  
 Results(Accuracy):  
  * ALMA_BootCat -- 0.6528 (F+: 5466)   
-..* Wikipedia -- 0.6516 (F+: 0.5206)
+ * Wikipedia -- 0.6516 (F+: 0.5206)
 
 
 Author name: Vivi Nastase 
@@ -461,12 +461,12 @@ Configuration ID: EditDistanceEDA_BAP_IT
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources: BAP-style  
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
 Preprocessing: TreeTagger  
 Results(Accuracy):  
-..* ALMA_BootCat -- 0.6789 (F+: 0.6308)
-..* Wikipedia -- 0.6680 (F+: 5930)     
+ * ALMA_BootCat -- 0.6789 (F+: 0.6308)
+ * Wikipedia -- 0.6680 (F+: 5930)     
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -516,12 +516,12 @@ Configuration ID: EditDistanceEDA_IT_LIN-deps
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: LIN dependency 
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
 Results(Accuracy): 
-..* ALMA_BootCat -- 0.6418 (F+: 0.5430)
-..* Wikipedia -- 0.6493 (F+: 0.5088)
+ * ALMA_BootCat -- 0.6418 (F+: 0.5430)
+ * Wikipedia -- 0.6493 (F+: 0.5088)
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -537,12 +537,12 @@ Configuration ID: EditDistanceEDA_IT_LIN-deps
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources: LIN dependency 
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
 Results(Accuracy): 
-..* ALMA_BootCat -- 0.6789 (F+: 0.6308)
-..* Wikipedia -- 0.6680 (F+: 5930)  
+ * ALMA_BootCat -- 0.6789 (F+: 0.6308)
+ * Wikipedia -- 0.6680 (F+: 5930)  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -558,12 +558,12 @@ Configuration ID: EditDistanceEDA_IT_LIN-prox
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
 Lexical Resources: LIN proximity 
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
 Results(Accuracy): 
-..* ALMA_BootCat -- 0.6447 (F+: 0.5157)  
-..* Wikipedia -- 0.6585 (F+: 0.5218) 
+ * ALMA_BootCat -- 0.6447 (F+: 0.5157)  
+ * Wikipedia -- 0.6585 (F+: 0.5218) 
 
 
 Author name: Vivi Nastase 
@@ -580,12 +580,12 @@ Configuration ID: EditDistanceEDA_IT_LIN-prox
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
 Lexical Resources: LIN proximity 
-..* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
-..* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+ * Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
 Preprocessing: TreeTagger  
 Results(Accuracy): 
-..* ALMA_BootCat -- 0.6737 (F+: 0.6255) 
-..* Wikipedia -- 0.6443 (F+: 0.5195)  
+ * ALMA_BootCat -- 0.6737 (F+: 0.6255) 
+ * Wikipedia -- 0.6443 (F+: 0.5195)  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
