@@ -40,12 +40,20 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | BAP (pure split, balanced) |  | [link](#APBB) |
 |  |  |  | ALMA_BootCat | 0.6789 (F+: 0.6308) | |
 |  |  |  | Wikipedia | 0.6680 (F+ 0.5930) | |
-| _**FBK**_ | ALMA | IT | DIRT (mixed split, balanced) | 0.6314 | [link](#AMBD) |
-| _**FBK**_ | ALMA | IT | DIRT (pure split, balanced) | 0.7297 | [link](#APBD) |
-| _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) | 0.6418 | [link](#AMBLd) |
+| _**FBK**_ | ALMA | IT | DIRT (mixed split, balanced) |  | [link](#AMBD) |
+| _**FBK**_ | ALMA | IT | DIRT (pure split, balanced) |  | [link](#APBD) |
+| _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) |  | [link](#AMBLd) |
+|  |  |  | ALMA_BootCat | 0.6418 (F+: 0.5430) | |
+|  |  |  | Wikipedia | 0.6493 (F+ 0.5088) | |
 | _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) | 0.6789 | [link](#APBLd) |
+|  |  |  | ALMA_BootCat | 0.6789 (F+: 0.6106) | |
+|  |  |  | Wikipedia | 0.6437 (F+ 0.5145) | |
 | _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) | 0.6447 | [link](#AMBLp) |
+|  |  |  | ALMA_BootCat | 0.6447 (F+: 0.5157) | |
+|  |  |  | Wikipedia | 0.6585 (F+ 0.5218) | |
 | _**FBK**_ | ALMA | IT | LIN-proximity (pure split, balanced) | 0.6737 | [link](#APBLp) |
+|  |  |  | ALMA_BootCat | 0.6737 (F+: 0.6255) | |
+|  |  |  | Wikipedia | 0.6443 (F+ 0.5195) | |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
