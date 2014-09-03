@@ -16,15 +16,15 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
-| FBK | OMQ | DE | WN (balanced)     | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
-| FBK | OMQ | DE | WN (not balanced) | 0.94542 (F+ : 0.24208) | [link](#EOMQ2) |
+| _**FBK**_ | OMQ | DE | WN (balanced)     | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
+| _**FBK**_ | OMQ | DE | WN (not balanced) | 0.94542 (F+ : 0.24208) | [link](#EOMQ2) |
 | | | | | | |
 | FBK | RTE-3 | EN | | 0.62000 | [link](#E3)  |
 | FBK | RTE-3 | EN | WN | 0.63625 | [link](#E4)  |
-| FBK | NICE | EN | WN (mixed split, balanced) | 0.61698 (F+ : 0.64634) | [link](#ENICE1) |
-| FBK | NICE | EN | WN (pure split, balanced)  | 0.55677 (F+ : 0.66571) | [link](#ENICE2) |
-| FBK | NICE | EN | WN (mixed split, not balanced) |  0.68415 (F+ : 0.53688)| [link](#ENICE3) |
-| FBK | NICE | EN | WN (pure split, not balanced)  |  0.63228 (F+ : 0.33439)| [link](#ENICE4) |
+| _**FBK**_ | NICE | EN | WN (mixed split, balanced) | 0.61698 (F+ : 0.64634) | [link](#ENICE1) |
+| _**FBK**_ | NICE | EN | WN (pure split, balanced)  | 0.55677 (F+ : 0.66571) | [link](#ENICE2) |
+| _**FBK**_ | NICE | EN | WN (mixed split, not balanced) |  0.68415 (F+ : 0.53688)| [link](#ENICE3) |
+| _**FBK**_ | NICE | EN | WN (pure split, not balanced)  |  0.63228 (F+ : 0.33439)| [link](#ENICE4) |
 | | | | | | |
 | FBK | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
@@ -34,8 +34,12 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
 | _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852    (F+ : 0.0444) | [link](#APIW) |
-| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) | 0.5732 | [link](#AMBB) |
-| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) | 0.6789 | [link](#APBB) |
+| _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) |  | [link](#AMBB) |
+|  |  |  | ALMA_BootCat | 0.6528 (F+: 0.5466) | |
+|  |  |  | Wikipedia | 0.6516 (F+ 0.5206) | |
+| _**FBK**_ | ALMA | IT | BAP (pure split, balanced) |  | [link](#APBB) |
+|  |  |  | ALMA_BootCat | 0.6789 (F+: 0.6308) | |
+|  |  |  | Wikipedia | 0.6680 (F+ 0.5930) | |
 | _**FBK**_ | ALMA | IT | DIRT (mixed split, balanced) | 0.6314 | [link](#AMBD) |
 | _**FBK**_ | ALMA | IT | DIRT (pure split, balanced) | 0.7297 | [link](#APBD) |
 | _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) | 0.6418 | [link](#AMBLd) |
