@@ -4,7 +4,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 ***
 
 | EDA/Group | Data | Lang | Lexical Resources| Results | Exp |
-| --- | :--: | :-------: | :------------------: | :---------: | ----------- |
+| --- | :--: | :-------: | :-----------------: | :------------: | ----------- |
 | | | | | | |
 | [BIUTEE](#BIUTEE) | | | | | |
 | Bar Ilan | RTE-3 | EN |       |      |              |
@@ -28,12 +28,12 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | | | | | | |
 | FBK | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
 | FBK | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
-| _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 | [link](#AMB) |
-| _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 | [link](#APB) |
-| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075    (F+ : 0.091) | [link](#API) |
-| _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 | [link](#AMBW) |
-| _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 | [link](#APBW) |
-| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852    (F+ : 0.0444) | [link](#APIW) |
+| _**FBK**_ | ALMA | IT |  (mixed split, balanced)  | 0.6926 (F+: 0.6001)| [link](#AMB) |
+| _**FBK**_ | ALMA | IT |  (pure split, balanced)  | 0.7038 (F+: 0.6531) | [link](#APB) |
+| _**FBK**_ | ALMA | IT |  (pure split, not balanced)  | 0.8075 (F+ : 0.091) | [link](#API) |
+| _**FBK**_ | ALMA | IT | WN (mixed split, balanced) | 0.6908 (F+: 0.5982)| [link](#AMBW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, balanced) | 0.7084 (F+: 0.6562) | [link](#APBW) |
+| _**FBK**_ | ALMA | IT | WN (pure split, not balanced) | 0.9852 (F+ : 0.0444) | [link](#APIW) |
 | _**FBK**_ | ALMA | IT | BAP (mixed split, balanced) |  | [link](#AMBB) |
 |  |  |  | ALMA_BootCat | 0.6528 (F+: 0.5466) | |
 |  |  |  | Wikipedia | 0.6516 (F+ 0.5206) | |
@@ -332,7 +332,7 @@ Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
 Language: IT    
 Lexical Resources:  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6926  
+Results(Accuracy): 0.6926 (F+: 0.6001)   
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -349,7 +349,7 @@ Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a clust
 Language: IT    
 Lexical Resources:  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.7038  
+Results(Accuracy): 0.7038 (F+: 0.6531)    
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -367,8 +367,7 @@ Test set details: 515 positive/ 34355 negative
 Language: IT    
 Lexical Resources:  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.8075   
-Results(F+): 0.0910   
+Results(Accuracy): 0.8075 (F+: 0.0910)   
  
 
 Author name: Vivi Nastase 
@@ -387,7 +386,7 @@ Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
 Language: IT    
 Lexical Resources: WordNet    
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6908  
+Results(Accuracy): 0.6908 (F+: 0.5982)     
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -404,7 +403,7 @@ Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a clust
 Language: IT    
 Lexical Resources: WordNet    
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.7084   
+Results(Accuracy): 0.7084 (F+: 0.6562)    
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -423,8 +422,7 @@ Test set details: 515 positive/34355 negative
 Language: IT    
 Lexical Resources:  WordNet   
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.9852   
-Results(F+): 0.0444   
+Results(Accuracy): 0.9852 (F+: 0.0444)   
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -440,9 +438,14 @@ Configuration ID: EditDistanceEDA_BAP_IT
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
-Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Lexical Resources: BAP-style
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)    
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.5732  
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6528 (F+: 5466)  
+* Wikipedia -- 0.6516 (F+: 0.5206)
+
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -457,9 +460,13 @@ Configuration ID: EditDistanceEDA_BAP_IT
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
-Lexical Resources: BAP (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Lexical Resources: BAP-style 
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6789   
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6789 (F+: 0.6308)
+* Wikipedia -- 0.6680 (F+: 5930)     
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -508,9 +515,13 @@ Configuration ID: EditDistanceEDA_IT_LIN-deps
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
-Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Lexical Resources: LIN dependency 
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6418  
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6418 (F+: 0.5430)
+* Wikipedia -- 0.6493 (F+: 0.5088)
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -525,9 +536,13 @@ Configuration ID: EditDistanceEDA_IT_LIN-deps
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
-Lexical Resources: LIN dependency (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Lexical Resources: LIN dependency 
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6789   
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6789 (F+: 0.6308)
+* Wikipedia -- 0.6680 (F+: 5930)  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -542,9 +557,13 @@ Configuration ID: EditDistanceEDA_IT_LIN-prox
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)   
 Language: IT    
-Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)    
+Lexical Resources: LIN proximity )
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)      
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.6447  
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6447 (F+: 0.5157)  
+* Wikipedia -- 0.6585 (F+: 0.5218) 
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
@@ -559,9 +578,13 @@ Configuration ID: EditDistanceEDA_IT_LIN-prox
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
 Language: IT    
-Lexical Resources: LIN proximity (from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data)     
+Lexical Resources: LIN proximity 
+* ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+* Wikipedia -- from a corpus of Wikipedia articles (Italian Wikipedia version of 20140228)       
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.7297   
+Results(Accuracy): 
+* ALMA_BootCat -- 0.6737 (F+: 0.6255) 
+* Wikipedia -- 0.6443 (F+: 0.5195)  
 
 Author name: Vivi Nastase 
 Affiliation: Fondazione Bruno Kessler (FBK)  
