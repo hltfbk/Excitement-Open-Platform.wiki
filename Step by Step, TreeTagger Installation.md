@@ -25,7 +25,7 @@ There are two ways of installing Ant in Ubuntu:
   * Using Ubuntu Software Center
   * Download ant and then install manually (http://ant.apache.org/)
 
-Please note that Ant 1.9.4 version has [a bug in dealing with FTP URLs](https://issues.apache.org/bugzilla/show_bug.cgi?id=56873), and can't handle FTP URLs, which are required for TreeTagger building. Only 1.9.4 has this bug --- if your Ant version is 1.9.4, please download other version from ant homepage. (e.g. 1.9.3) 
+Please note that Ant 1.9.4 version has [a bug in dealing with FTP URLs](https://issues.apache.org/bugzilla/show_bug.cgi?id=56873), and can't handle the URLs that are required for TreeTagger building. Only 1.9.4 has this bug --- if your Ant version is 1.9.4, please download other version from the Ant homepage. (e.g. 1.9.3) 
 
 ## Downloading the build.xml file
 
