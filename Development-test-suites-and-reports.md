@@ -54,6 +54,8 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT | LIN-dependency (pure split, balanced) |  | [link](#APBLd) |
 |  |  |  | ALMA_BootCat | 0.6789 (F+: 0.6106) | |
 |  |  |  | Wikipedia | 0.6437 (F+ 0.5145) | |
+| _**FBK**_ | ALMA | IT | LIN-dependency (mixed split, balanced) |  | [link](#AMBLdTP) |
+|  |  |  | ALMA_BootCat | 0.6931 (F+: 0.6232) | |
 | _**FBK**_ | ALMA | IT | LIN-proximity (mixed split, balanced) |  | [link](#AMBLp) |
 |  |  |  | ALMA_BootCat | 0.6447 (F+: 0.5157) | |
 |  |  |  | Wikipedia | 0.6585 (F+ 0.5218) | |
@@ -569,6 +571,29 @@ Affiliation: Fondazione Bruno Kessler (FBK)
 Contact Information: nastase [at] fbk.eu 
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_LIN-deps_balanced_pureSplit_1X.tar.gz)
+
+<p></p>
+**EXPERIMENT:** <a name="AMBLdTP">AMBLdTP</a>
+
+Configuration ID: EditDistanceEDA_IT_LIN-deps
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (all instances from a cluster in the same partition)   
+Language: IT    
+Lexical Resources: LIN dependency
+
+ * ALMA_BootCat -- from a "custom-made" corpus for ALMA, using BootCat and query terms from ALMA data
+
+Preprocessing: TextPro 
+Results(Accuracy): 
+
+ * ALMA_BootCat -- 0.6931 (F+: 0.6232)
+
+
+Author name: Simone Magnolini 
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: magnolini [at] fbk.eu 
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/ALMA/ALMA_revised_RTE3_BAP_balanced_mixSplit_1X_TP.tar.gz)
 
 <p></p>
 **EXPERIMENT:** <a name="AMBLp">AMBLp</a>
