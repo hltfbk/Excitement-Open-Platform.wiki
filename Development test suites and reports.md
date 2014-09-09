@@ -10,14 +10,14 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | Bar Ilan | RTE-3 | EN |       |      |              |
 | Bar Ilan | RTE-3 | EN | WN,CV |      | [link](#B1)  |
 | | | | | | |
-| _**Bar Ilan**_ | NICE | EN |(mixed split, balanced)        | 0.6309 (F1: 0.7171)     |             |
-| _**Bar Ilan**_ | NICE | EN |       |      |                |
-| _**Bar Ilan**_ | NICE | EN |       |      |                |
-| _**Bar Ilan**_ | NICE | EN |       |      |                |
-| _**Bar Ilan**_ | NICE | EN | WN,VO (mixed split, balanced) |      |             |
-| _**Bar Ilan**_ | NICE | EN | WN,VO |      |              |
-| _**Bar Ilan**_ | NICE | EN | WN,VO |      |             |
-| _**Bar Ilan**_ | NICE | EN | WN,VO |      |              |
+| _**Bar Ilan**_ | NICE | EN |no res (mixed split, balanced)        | 0.6309 (F1: 0.7171)     |             |
+| _**Bar Ilan**_ | NICE | EN |no res (pure split, balanced          | 0.6204 (F1: 0.7119)     |                |
+| _**Bar Ilan**_ | NICE | EN |no res (mixed split, not balanced)    | 0.7919 (F1: 0.6196)     |                |
+| _**Bar Ilan**_ | NICE | EN |no res (pure split, not balanced)     | 0.8043 (F1: 0.3929)     |                |
+| _**Bar Ilan**_ | NICE | EN | WN,VO (mixed split, balanced)        | 0.6406 (F1: 0.7227)     | |
+| _**Bar Ilan**_ | NICE | EN | WN,VO (pure split, balanced)         | 0.6209 (F1: 0.7125)     | |
+| _**Bar Ilan**_ | NICE | EN | WN,VO (mixed split, not balanced)    | 0.7911 (F1: 0.6270)     |             |
+| _**Bar Ilan**_ | NICE | EN | WN,VO (pure split, not balanced)     | 0.8482 (F1: 0.2394)     |              |
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
