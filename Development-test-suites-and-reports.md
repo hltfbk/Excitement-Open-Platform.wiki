@@ -77,10 +77,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.67625 | [link](#T4)  |
 | DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.67625 | [link](#T5)  |
 | DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.67500 | [link](#T6)  |
-| _**DFKI**_ | NICE | EN |                   |  |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |  |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |  |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS |  |  |
+| _**DFKI**_ | NICE | EN | base (mixed split, balanced)                  | 0.57377 |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |0.61208  |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |0.61736  |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS |0.61755  |  |
 | | | | | | |
 | DFKI | RTE-3 | IT |                   | | |
 | _**FBK**_ | ALMA | IT |               | | |
