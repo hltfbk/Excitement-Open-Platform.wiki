@@ -81,7 +81,9 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS    |  |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS    |  |  |
 | _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS |  |  |
-
+| | | | | | |
+| DFKI | RTE-3 | IT |                   | | |
+| _**FBK**_ | ALMA | IT |               | | |
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
 
