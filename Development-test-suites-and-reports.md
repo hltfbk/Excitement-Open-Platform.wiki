@@ -82,18 +82,18 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.61208 (F+: 0.64206)  |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.61736 (F+: 0.65179)  |  |
 | _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.61755 (F+: 0.65178) |  |
-| _**DFKI**_ | NICE | EN | base (pure split, balanced) |0.58952 |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.62604  |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.62737  |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.62850  |  |
-| _**DFKI**_ | NICE | EN | base (mixed split, no balanced)|0.48330  |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)          |0.59023  |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)         |0.61509  |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)       |0.62092  |  |
-| _**DFKI**_ | NICE | EN | base (pure split, not balanced) |0.38277 |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)           |0.55226  |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)          |0.59490  |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)        |0.58644  |  |
+| _**DFKI**_ | NICE | EN | base (pure split, balanced) |0.58952 (F+: 0.67280) |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.62604 (F+: 0.68950) |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.62737 (F+: 0.69065) |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.62850 (F+: 0.69130) |  |
+| _**DFKI**_ | NICE | EN | base (mixed split, no balanced)|0.48330 (F+: 0.32384) |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)          |0.59023 (F+: 0.30757) |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)         |0.61509 (F+: 0.30801) |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)       |0.62092 (F+: 0.30638) |  |
+| _**DFKI**_ | NICE | EN | base (pure split, not balanced) |0.38277 (F+: 0.24408)|  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)           |0.55226 (F+: 0.23625) |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)          |0.59490 (F+: 0.21376)  |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)        |0.58644 (F+: 0.21265) |  |
 | | | | | | |
 | DFKI | RTE-3 | IT |                   | | |
 | _**FBK**_ | ALMA | IT |               | | |
