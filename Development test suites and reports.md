@@ -78,10 +78,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.67625 | [link](#T5)  |
 | DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.67500 | [link](#T6)  |
 | | | | | | |
-| _**DFKI**_ | NICE | EN | base (mixed split, balanced)|0.57377  |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.61208  |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.61736  |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.61755  |  |
+| _**DFKI**_ | NICE | EN | base (mixed split, balanced)|0.57377 (F+: 0.65622)  |  |
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.61208 (F+: 0.64206)  |  |
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.61736 (F+: 0.65179)  |  |
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.61755 (F+: 0.65178) |  |
 | _**DFKI**_ | NICE | EN | base (pure split, balanced) |0.58952 |  |
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.62604  |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.62737  |  |
