@@ -90,10 +90,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.62604 (F+: 0.68950) |  [link] (#TieNice6)|
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.62737 (F+: 0.69065) |  [link] (#TieNice7)|
 | _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.62850 (F+: 0.69130) |  [link] (#TieNice8)|
-| _**DFKI**_ | NICE | EN | base (mixed split, no balanced)|0.48330 (F+: 0.32384) |  |
-| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)          |0.59023 (F+: 0.30757) |  |
-| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)         |0.61509 (F+: 0.30801) |  |
-| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)       |0.62092 (F+: 0.30638) |  |
+| _**DFKI**_ | NICE | EN | base (mixed split, no balanced)|0.48330 (F+: 0.32384) |  [link] (#TieNice9)|
+| _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)          |0.59023 (F+: 0.30757) |  [link] (#TieNice10)|
+| _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)         |0.61509 (F+: 0.30801) |  [link] (#TieNice11)|
+| _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)       |0.62092 (F+: 0.30638) |  [link] (#TieNice12)|
 | _**DFKI**_ | NICE | EN | base (pure split, not balanced) |0.38277 (F+: 0.24408)|  |
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)           |0.55226 (F+: 0.23625) |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)          |0.59490 (F+: 0.21376)  |  |
@@ -920,4 +920,69 @@ Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
 Contact Information: neumann [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_balanced_pureSplit_1X_MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+
+**EXPERIMENT:** <a name="TieNice9"></a>TieNice9
+
+Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
+
+Data Set: NICE_revised_mixSplit_1X  
+Language: EN     
+Lexical Resources:  
+Preprocessing: OpenNLP tokenization  
+Results(Accuracy): 0.48330 (F+: 0.32384) 
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_MaxEntClassificationEDA_Base+OpenNLP_EN.tgz)
+
+**EXPERIMENT:** <a name="TieNice10"></a>TieNice10
+
+Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
+
+Data Set:  NICE_revised_mixSplit_1X   
+Language: EN     
+Lexical Resources: VO,TP,TPPos,TS  
+Preprocessing: MaltParserEN    
+Results(Accuracy): 0.59023 (F+: 0.30757) 
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_1X_MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+
+**EXPERIMENT:** <a name="TieNice11"></a>TieNice11
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN
+
+Data Set: NICE_revised_mixSplit_1X  
+Language: EN     
+Lexical Resources: WN,TP,TPPos,TS  
+Preprocessing: MaltParserEN    
+Results(Accuracy): 0.61509 (F+: 0.30801)
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
+
+**EXPERIMENT:** <a name="TieNice12"></a>TieNice12
+
+Configuration ID: MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN
+
+Data Set: NICE_revised_mixSplit_1X
+Language: EN     
+Lexical Resources: WN,VO, TP,TPPos,TS  
+Preprocessing: MaltParserEN    
+Results(Accuracy): 0.62092 (F+: 0.30638)
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+
 ***
