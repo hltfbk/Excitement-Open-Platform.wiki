@@ -70,9 +70,9 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
 | | | | | | |
 | _**DFKI**_ | OMQ | DE |                             |  |  |
-| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (balanced) | 0.7437107 |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced) | 0.7468553 |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced)| 0.7484277 |  |
+| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (balanced) | 0.74371 |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced) | 0.74686 |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced)| 0.74843 |  |
 | | | | | | |
 | DFKI | RTE-3 | EN |                   | 0.67375 |  [link](#T7)  |
 | DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.67625 | [link](#T4)  |
