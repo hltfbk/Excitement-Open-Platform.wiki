@@ -1163,7 +1163,7 @@ Contact Information: neumann [@] dfki.de
 
 Configuration ID: MaxEntClassificationEDA_IT
 
-Data Set: RTE3-Italian
+Data Set: RTE3-Italian   
 Language: IT     
 Lexical Resources: 
 Preprocessing: TreeTaggerIT    
@@ -1180,7 +1180,7 @@ Contact Information: nastase [@] fbk.eu
 
 Configuration ID: MaxEntClassificationEDA_IT
 
-Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)    
 Language: IT     
 Lexical Resources: 
 Preprocessing: TreeTaggerIT    
@@ -1196,7 +1196,7 @@ Contact Information: nastase [@] fbk.eu
 
 Configuration ID: MaxEntClassificationEDA_IT
 
-Data Set: ALMA (revised July 2014) -- balanced, pure (from clusters)
+Data Set: ALMA (revised July 2014) -- balanced, pure (from clusters)    
 Language: IT     
 Lexical Resources: 
 Preprocessing: TreeTaggerIT    
