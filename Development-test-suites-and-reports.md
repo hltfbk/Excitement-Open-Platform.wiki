@@ -784,14 +784,13 @@ Data Set: OMQ, OMQ_UNBALANCED_TH_SET
 Language: DE  
 Lexical Resources: DS,DBPos,TP,TPPos,TS  
 Preprocessing: MaltParserDE  
-Results(Accuracy):   
+Results(Accuracy): 0.97613 (F+: 0.23097)  
 
 Author name: Günter Neumann, Aleksandra Gabryszak  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_UNBALANCED_TH_SET_MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.zip)
-
 
 
 <p></p>
@@ -803,7 +802,7 @@ Data Set: OMQ, OMQ_UNBALANCED_TH_SET
 Language: DE  
 Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
 Preprocessing: MaltParserDE  
-Results(Accuracy): 
+Results(Accuracy): 0.97613 (F+: 0.23097)
 
 Author name: Günter Neumann, Aleksandra Gabryszak  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
@@ -821,7 +820,7 @@ Data Set: OMQ, OMQ_UNBALANCED_TH_SET
 Language: DE   
 Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
 Preprocessing: MaltParserDE  
-Results(Accuracy): 
+Results(Accuracy): 0.97613 (F+: 0.23097)
 
 Author name: Günter Neumann, Aleksandra Gabryszak  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
