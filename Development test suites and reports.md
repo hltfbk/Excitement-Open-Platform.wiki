@@ -79,7 +79,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | EN | WN,TP,TPPos,TS    | 0.67625 | [link](#T5)  |
 | DFKI | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.67500 | [link](#T6)  |
 | | | | | | |
-| _**DFKI**_ | NICE | EN | base (mixed split, balanced)|0.57377 (F+: 0.65622)  |  |
+| _**DFKI**_ | NICE | EN | base (mixed split, balanced)|0.57377 (F+: 0.65622)  | [link] (#TieNice1) |
 | _**DFKI**_ | NICE | EN | VO,TP,TPPos,TS (dito)       |0.61208 (F+: 0.64206)  |  |
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)      |0.61736 (F+: 0.65179)  |  |
 | _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)    |0.61755 (F+: 0.65178) |  |
@@ -789,5 +789,21 @@ Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
 Contact Information: neumann [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+OpenNLP_EN.zip)
+
+**EXPERIMENT:** <a name="TieNice1"></a>TieNice1
+
+Configuration ID: MaxEntClassificationEDA_Base+OpenNLP_EN
+
+Data Set: NICE_revised_balanced_mixSplit_1X  
+Language: EN     
+Lexical Resources:  
+Preprocessing: OpenNLP tokenization  
+Results(Accuracy): 0.57378  
+
+Author name: Günter Neumann  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_balanced_mixSplit_1X_MaxEntClassificationEDA_Base+OpenNLP_EN.tgz)
 
 ***
