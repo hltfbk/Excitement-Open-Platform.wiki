@@ -70,9 +70,9 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
 | | | | | | |
 | _**DFKI**_ | OMQ | DE |                             |  |  |
-| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (balanced) | 0.74371 |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced) | 0.74686 |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced)| 0.74843 |  |
+| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (balanced) | 0.74371 (F+: 0.71945) |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced) | 0.74686 (F+: 0.72289) |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced)| 0.74843 (F+: 0.72414) |  |
 | _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (not balanced) | 0.97613 |  |
 | _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (not balanced) | 0.97613 |  |
 | _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (not balanced)| 0.97613 |  |
