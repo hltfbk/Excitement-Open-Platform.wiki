@@ -99,7 +99,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**DFKI**_ | NICE | EN | WN,TP,TPPos,TS  (dito)          |0.59490 (F+: 0.21376)  |  [link] (#TieNice15)|
 | _**DFKI**_ | NICE | EN | WN,VO,TP,TPPos,TS (dito)        |0.58644 (F+: 0.21265) |  [link] (#TieNice16)|
 | | | | | | |
-| DFKI | RTE-3 | IT |                   | 0.6375 (F+: 0.6375) | [link] (#TRTEI) |
+| DFKI | RTE-3 | IT |                   | 0.6375 (F+: 0.6375) | [link] (#TRTEIT) |
 | _**FBK**_ | ALMA | IT |    (mixed split, balanced)   | 0.5916 (F+: 0.6435) | [link] (#TAMB) |
 | _**FBK**_ | ALMA | IT |    (pure split, balanced)   | 0.5577 (F+: 0.5947) | [link] (#TAPB) |
 
@@ -363,7 +363,7 @@ Lexical Resources:
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.6926 (F+: 0.6001)   
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -380,7 +380,7 @@ Lexical Resources:
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.7038 (F+: 0.6531)    
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -399,7 +399,7 @@ Preprocessing: TreeTagger
 Results(Accuracy): 0.8075 (F+: 0.0910)   
  
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -417,7 +417,7 @@ Lexical Resources: WordNet
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.6908 (F+: 0.5982)     
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -434,7 +434,7 @@ Lexical Resources: WordNet
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.7084 (F+: 0.6562)    
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -453,7 +453,7 @@ Lexical Resources:  WordNet
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.9852 (F+: 0.0444)   
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -479,7 +479,7 @@ Results(Accuracy):
  * Wikipedia -- 0.6516 (F+: 0.5206)
 
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase   
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -503,7 +503,7 @@ Results(Accuracy):
  * ALMA_BootCat -- 0.6789 (F+: 0.6308)
  * Wikipedia -- 0.6680 (F+: 5930)     
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -520,7 +520,7 @@ Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.6314  
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -537,7 +537,7 @@ Lexical Resources: DIRT (from a "custom-made" corpus for ALMA, using BootCat and
 Preprocessing: TreeTagger  
 Results(Accuracy): 0.7297   
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -562,7 +562,7 @@ Results(Accuracy):
  * Wikipedia -- 0.6493 (F+: 0.5088)
 
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -587,7 +587,7 @@ Results(Accuracy):
  * Wikipedia -- 0.6680 (F+: 5930)  
 
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -635,7 +635,7 @@ Results(Accuracy):
  * Wikipedia -- 0.6585 (F+: 0.5218) 
 
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -660,7 +660,7 @@ Results(Accuracy):
  * Wikipedia -- 0.6443 (F+: 0.5195)  
 
 
-Author name: Vivi Nastase 
+Author name: Vivi Nastase    
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [at] fbk.eu 
 
@@ -1169,10 +1169,42 @@ Lexical Resources:
 Preprocessing: TreeTaggerIT    
 Results(Accuracy): 0.6375 (F+: 0.6555)
 
-Author name: Vivi Nastase  
+Author name: Vivi Nastase     
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/RTE/TIE_RTE3_IT.tar.gz)
 
+
+**EXPERIMENT:** <a name="TAMB">TAMB</a>
+
+Configuration ID: MaxEntClassificationEDA_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)
+Language: IT     
+Lexical Resources: 
+Preprocessing: TreeTaggerIT    
+Results(Accuracy): 0.5916 (F+: 0.6435)
+
+Author name: Vivi Nastase     
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [@] fbk.eu
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_mixSplit_1X.tar.gz)
+
+**EXPERIMENT:** <a name="TAMB">TAMB</a>
+
+Configuration ID: MaxEntClassificationEDA_IT
+
+Data Set: ALMA (revised July 2014) -- balanced, pure (from clusters)
+Language: IT     
+Lexical Resources: 
+Preprocessing: TreeTaggerIT    
+Results(Accuracy): 0.5577 (F+: 0.5947)
+
+Author name: Vivi Nastase     
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [@] fbk.eu
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_pureSplit_1X.tar.gz)
 ***
