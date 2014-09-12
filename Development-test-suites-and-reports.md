@@ -776,6 +776,61 @@ Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_BALANCED_TH_SET_MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.zip)
 
 <p></p>
+**EXPERIMENT:** <a name="TieOMQ4"></a>TieOMQ4
+
+Configuration ID: MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET  
+Language: DE  
+Lexical Resources: DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy):   
+
+Author name: Günter Neumann, Aleksandra Gabryszak  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_UNBALANCED_TH_SET_MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.zip)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="TieOMQ5"></a>TieOMQ5
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
+
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET   
+Language: DE  
+Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 
+
+Author name: Günter Neumann, Aleksandra Gabryszak  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_UNBALANCED_TH_SET_MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.zip)
+
+
+<p></p>
+**EXPERIMENT:** <a name="TieOMQ6"></a>TieOMQ6
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: OMQ, OMQ_UNBALANCED_TH_SET  
+Language: DE   
+Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 
+
+Author name: Günter Neumann, Aleksandra Gabryszak  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_UNBALANCED_TH_SET_MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.zip)
+
+
+<p></p>
 **EXPERIMENT:** <a name="T4"></a>T4
 
 Configuration ID: MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN
