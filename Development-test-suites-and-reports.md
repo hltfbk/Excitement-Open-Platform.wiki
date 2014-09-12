@@ -1158,4 +1158,21 @@ Contact Information: neumann [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_pureSplit_1X_MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
 
+
+**EXPERIMENT:** <a name="TRTEIT">TRTEIT</a>
+
+Configuration ID: MaxEntClassificationEDA_IT
+
+Data Set: RTE3-Italian
+Language: IT     
+Lexical Resources: 
+Preprocessing: TreeTaggerIT    
+Results(Accuracy): 0.6375 (F+: 0.6555)
+
+Author name: Vivi Nastase  
+Affiliation: Fondazione Bruno Kessler (FBK)  
+Contact Information: nastase [@] fbk.eu
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/RTE/TIE_RTE3_IT.tar.gz)
+
 ***
