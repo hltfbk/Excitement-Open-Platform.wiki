@@ -951,7 +951,7 @@ Author name: Günter Neumann
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_1X_MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_mixSplit_1X_MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
 **EXPERIMENT:** <a name="TieNice11"></a>TieNice11
 
@@ -1015,7 +1015,7 @@ Author name: Günter Neumann
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_pureSplit_1X_1X_MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/NICE/NICE_revised_pureSplit_1X_MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
 **EXPERIMENT:** <a name="TieNice15"></a>TieNice15
 
