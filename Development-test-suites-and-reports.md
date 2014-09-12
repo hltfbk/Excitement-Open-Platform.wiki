@@ -71,11 +71,11 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | | | | | | |
 | _**DFKI**_ | OMQ | DE |                             |  |  |
 | _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS (balanced) | 0.74371 (F+: 0.71945) | [link] (#TieOMQ1) |
-| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced)       | 0.74686 (F+: 0.72289) |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced)    | 0.74843 (F+: 0.72414) |  |
-| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS    (not balanced)   | 0.97613 (F+: 0.23097) |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (not balanced)   | 0.97613 (F+: 0.23097) |  |
-| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (not balanced)| 0.97613 (F+: 0.23097) |  |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (balanced) | 0.74686 (F+: 0.72289) | [link] (#TieOMQ2) |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (balanced) | 0.74843 (F+: 0.72414) | [link] (#TieOMQ3) |
+| _**DFKI**_ | OMQ | DE |  DS,DBPos,TP,TPPos,TS  (not balanced) | 0.97613 (F+: 0.23097) | [link] (#TieOMQ4) |
+| _**DFKI**_ | OMQ | DE |  GNPos,DBPos,TP,TPPos,TS (not balanced) | 0.97613 (F+: 0.23097) |[link] (#TieOMQ5) |
+| _**DFKI**_ | OMQ | DE |  GNPos,DS,DBPos,TP,TPPos,TS (not balanced)|0.97613 (F+: 0.23097)|[link] (#TieOMQ6)  |
 | | | | | | |
 | DFKI | RTE-3 | EN |                   | 0.67375 |  [link](#T7)  |
 | DFKI | RTE-3 | EN | VO,TP,TPPos,TS    | 0.67625 | [link](#T4)  |
@@ -737,6 +737,43 @@ Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)
 Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_BALANCED_TH_SET_MaxEntClassificationEDA_Base+DS+DBPos+TP+TPPos+TS_DE.zip)
+
+
+
+<p></p>
+**EXPERIMENT:** <a name="TieOMQ2"></a>TieOMQ2
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE
+
+Data Set: OMQ, OMQ_BALANCED_TH_SET   
+Language: DE  
+Lexical Resources: GNPos,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.74686 (F+: 0.72289)
+
+Author name: Günter Neumann, Aleksandra Gabryszak  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_BALANCED_TH_SET_MaxEntClassificationEDA_Base+GNPos+DBPos+TP+TPPos+TS_DE.zip)
+
+
+<p></p>
+**EXPERIMENT:** <a name="TieOMQ3"></a>TieOMQ3
+
+Configuration ID: MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE
+
+Data Set: OMQ, OMQ_BALANCED_TH_SET  
+Language: DE   
+Lexical Resources: GNPos,DS,DBPos,TP,TPPos,TS  
+Preprocessing: MaltParserDE  
+Results(Accuracy): 0.74843 (F+: 0.72414)
+
+Author name: Günter Neumann, Aleksandra Gabryszak  
+Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
+Contact Information: neumann [@] dfki.de, aleksandra.gabryszak [@] dfki.de
+
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/DE/OMQ/OMQ_BALANCED_TH_SET_MaxEntClassificationEDA_Base+GNPos+DS+DBPos+TP+TPPos+TS_DE.zip)
 
 <p></p>
 **EXPERIMENT:** <a name="T4"></a>T4
