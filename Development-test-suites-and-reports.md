@@ -107,7 +107,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, balanced) | 0.798 (F+ : 0.796) | [link](#TDNICE1) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, balanced)  | 0.659 (F+ : 0.693) | [link](#TDNICE2) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, not balanced) |  0.868 (F+ : 0.702)| [link](#TDNICE3) |
-| _**FBK**_ | NICE | EN | WN,VO,CV(pure split, not balanced)  |  0.702 (F+ : 0.271)| [link](#ENICE4) |
+| _**FBK**_ | NICE | EN | WN,VO,CV(pure split, not balanced)  |  0.702 (F+ : 0.271)| [link](#TDNICE4) |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
