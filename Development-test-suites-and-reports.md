@@ -102,6 +102,12 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | DFKI | RTE-3 | IT |                   | 0.6375 (F+: 0.6375) | [link] (#TRTEIT) |
 | _**FBK**_ | ALMA | IT |    (mixed split, balanced)   | 0.5916 (F+: 0.6435) | [link] (#TAMB) |
 | _**FBK**_ | ALMA | IT |    (pure split, balanced)   | 0.5577 (F+: 0.5947) | [link] (#TAPB) |
+| | | | | | |
+| [TD-EDA](#TD-EDA) | | | | | |
+| _**FBK**_ | NICE | EN | WN,VO,CatVar(mixed split, balanced) | 0.798 (F+ : 0.796) | [link](#TDNICE1) |
+| _**FBK**_ | NICE | EN | WN,VO,CatVar(pure split, balanced)  | 0.659 (F+ : 0.693) | [link](#TDNICE2) |
+| _**FBK**_ | NICE | EN | WN,VO,CatVar(mixed split, not balanced) |  0.868 (F+ : 0.702)| [link](#TDNICE3) |
+| _**FBK**_ | NICE | EN | WN,VO,CatVar(pure split, not balanced)  |  0.702 (F+ : 0.271)| [link](#ENICE4) |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
