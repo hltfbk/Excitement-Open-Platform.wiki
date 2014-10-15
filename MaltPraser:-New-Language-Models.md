@@ -14,11 +14,11 @@ Steps of adding a new model, (DKPro-based) MaltParser example
 
   Adding a model for UIMA modules in the platform is relatively easy, especially when the underlying UIMA module is provided by DKPro.
 
-DKPro model generations are automated, and always provide a build script. You can extend this build script by copying an existing entry and modify to suit your need. To do this, you need DKPro source code. 
+  DKPro model generations are automated, and always provide a build script. You can extend this build script by copying an existing entry and modify to suit your need. To do this, you need DKPro source code. 
 
-For now (EOP 1.1.3 / 1.1.4) we are using DKPro 1.4.0. So let's checkout a copy of that version of DKPro source. 
+  For now (EOP 1.1.3 / 1.1.4) we are using DKPro 1.4.0. So let's checkout a copy of that version of DKPro source. 
 
-In our case, it would be done like this (since 1.4.0 checking out) 
+  In our case, it would be done like this (since 1.4.0 checking out) 
 svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.core-asl/trunk/ dkpro-core-asl-read-only    
 
 
