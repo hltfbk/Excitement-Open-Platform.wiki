@@ -20,7 +20,8 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 4. From your home directory, install EOP by running the script:  
  ```
  > cd ~
- > ./install.sh {_version_}
+ > chmod 750 install.sh
+ > sh ./install.sh {_version_}
  ``` 
 
 ### Maven Artifacts Distribution
