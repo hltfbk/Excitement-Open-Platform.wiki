@@ -12,7 +12,7 @@ Steps of adding a new model, (DKPro-based) MaltParser example
 
 * Prepare DKPro source for MaltParser AE 
 
-Adding a model for UIMA modules in the platform is relatively easy, especially when the underlying UIMA module is provided by DKPro.
+  Adding a model for UIMA modules in the platform is relatively easy, especially when the underlying UIMA module is provided by DKPro.
 
 DKPro model generations are automated, and always provide a build script. You can extend this build script by copying an existing entry and modify to suit your need. To do this, you need DKPro source code. 
 
