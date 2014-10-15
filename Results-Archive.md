@@ -12,10 +12,10 @@ Users that would like to share their results with the other EOP users can either
 | | | | | | |
 | [EDITS](#EDITS) | | | | | |
 | | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
-| | RTE-3 | DE | WN | 0.61375 | [link](#E2)  |
-| | RTE-3 | EN |    | 0.62375 | [link](#E3)  |
-| | RTE-3 | EN | WN | 0.64375 | [link](#E4)  |
-| | RTE-3 | IT |    | 0.60625 | [link](#E5)  |
+| | RTE-3 | DE | WN | 0.61250 | [link](#E2)  |
+| | RTE-3 | EN |    | 0.62000 | [link](#E3)  |
+| | RTE-3 | EN | WN | 0.63625 | [link](#E4)  |
+| | RTE-3 | IT |    | 0.62625 | [link](#E5)  |
 | | RTE-3 | IT | WN | 0.61625 | [link](#E6)  |
 | | | | | | |
 | [TIE](#TIE) | | | | | |
@@ -27,6 +27,7 @@ Users that would like to share their results with the other EOP users can either
 | | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
+
 
 
 ## <a name="BIUTEE"></a>BIUTEE EDA
@@ -68,7 +69,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE.tgz)
 
 
 <p></p>
@@ -80,13 +81,13 @@ Data Set: RTE-3
 Language: DE  
 Lexical Resources: WN  
 Preprocessing: TreeTagger   
-Results(Accuracy): 0.61375  
+Results(Accuracy): 0.61250  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/DE/RTE-3/EditDistanceEDA_DE_WordNet.tgz)
 
 
 <p></p>
@@ -98,13 +99,13 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: none  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.62375  
+Results(Accuracy): 0.62000  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN.tgz)
 
 
 <p></p>
@@ -116,13 +117,13 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: WN  
 Preprocessing: TreeTagger  
-Results(Accuracy): 0.64375  
+Results(Accuracy): 0.63625  
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/EN/RTE-3/EditDistanceEDA_EN_WordNet.tgz)
 
 
 <p></p>
@@ -134,13 +135,13 @@ Data Set: RTE-3
 Language: IT   
 Lexical Resources: none  
 Preprocessing: TextPro  
-Results(Accuracy): 0.60625  
+Results(Accuracy): 0.62625
 
 Author name: Roberto Zanoli  
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT.tgz)
 
 
 <p></p>
@@ -158,7 +159,7 @@ Author name: Roberto Zanoli
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: zanoli [at] fbk.eu 
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/EDITS/IT/RTE-3/EditDistanceEDA_IT_WordNet.tgz)
 
 
 
