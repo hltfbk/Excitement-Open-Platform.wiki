@@ -16,22 +16,7 @@ The Quick Start guide is intended to allow Excitement Open Platform(EOP) users t
 
 **Goal**: downloading and installing the EOP code and resources (e.g. lexical resources like WordNet and the platform configuration files).
 
-1. Download the code and save it into your home directory:  
-https://github.com/hltfbk/Excitement-Open-Platform/archive/v{_version_}.tar.gz
-
-2. Download the file of the EOP resources and save it into your home directory:  
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz 
-
-3. Download and and save the installation shell script into your home directory:  
-http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh
-
-4. From your home directory, install EOP by running the script:  
- ```
- > cd ~
- > chmod 750 ./install.sh
- > sh ./install.sh {_version_}
- ``` 
-
+Download and Install the EOP Java distribution as described in page [[Installation | Installation]].
 
 
 
