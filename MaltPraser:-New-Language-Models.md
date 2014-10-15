@@ -24,12 +24,12 @@ svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.c
 
 * Edit build script 
 
-So, let's first locate the model-build script. move to directory: 
+  So, let's first locate the model-build script. move to directory: 
 /dkpro-core-asl-1.4.0/de.tudarmstadt.ukp.dkpro.core.maltparser-asl/src/scripts
 
-It has one Ant build script (.xml). And it knows to how to handle a model. Briefly take a look. Check some existing models such as French, or English version. 
+  It has one Ant build script (.xml). And it knows to how to handle a model. Briefly take a look. Check some existing models such as French, or English version. 
 
-Let add one additional entry for our case. Here, we are adding an Italian entry --- note that, we need a URL for pre-built model of the underlying tool (here, Malt parser model). 
+  Let add one additional entry for our case. Here, we are adding an Italian entry --- note that, we need a URL for pre-built model of the underlying tool (here, Malt parser model). 
 
         <target name="it">
 		<mkdir dir="target/download"/>
@@ -48,37 +48,37 @@ Let add one additional entry for our case. Here, we are adding an Italian entry 
 		<delete dir="target/model-staging"/>          
         </target> 
 
-The above example dictates download, and building a model file that can be accessed by DKPro maltparser UIMA AE. It sets language code as "IT", and model variant (if there's more than one model) "linear". Note that, for malt parser, default model variant is "linear". You can provide more than one models, but for now, for here, let's just use default model variant (as copied from other language model). 
+  The above example dictates download, and building a model file that can be accessed by DKPro maltparser UIMA AE. It sets language code as "IT", and model variant (if there's more than one model) "linear". Note that, for malt parser, default model variant is "linear". You can provide more than one models, but for now, for here, let's just use default model variant (as copied from other language model). 
 
 * Run build script 
 
-Since the ant build script is ready, build the ant script by running "ant [target]" 
+  Since the ant build script is ready, build the ant script by running "ant [target]" 
 
-in this case, > ant it  
+  in this case, > ant it  
 
-If successful, Ant will report all done, and the newly built Jar file will be ready in ../../target directory. 
+  If successful, Ant will report all done, and the newly built Jar file will be ready in ../../target directory. 
 
 * Now the model file is ready.
 
-Deploy it (on artifactory), or install it locally. (For this Malt Italian model case, I have deployed it on the project artifactory, as private-internal repository -- it is actually a public repository -- http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/de/tudarmstadt/ukp/dkpro/core/ Note that all our other internally trained models are there.) 
+  Deploy it (on artifactory), or install it locally. (For this Malt Italian model case, I have deployed it on the project artifactory, as private-internal repository -- it is actually a public repository -- http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/de/tudarmstadt/ukp/dkpro/core/ Note that all our other internally trained models are there.) 
 
-Then, add dependency of the project that will use this model (here, LAP) 
+  Then, add dependency of the project that will use this model (here, LAP) 
 
-<dependency>
+  <dependency>
     <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
     <artifactId>de.tudarmstadt.ukp.dkpro.core.maltparser-model-parser-it-linear</artifactId>
     <version>20141002.0</version>
     <type>pom</type>
-</dependency>
+  </dependency>
 
 * Finally, the model is ready for the project. Test them. 
 
-Testing would require making of a new LAP pipeline, and test it. 
+  Testing would require making of a new LAP pipeline, and test it. 
 
-For this case, I have prepared a pipeline, called MaltParserIT. It is a normal LAPAccess instance. https://github.com/hltfbk/Excitement-Open-Platform/blob/master/lap/src/main/java/eu/excitementproject/eop/lap/dkpro/MaltParserIT.java
+  For this case, I have prepared a pipeline, called MaltParserIT. It is a normal LAPAccess instance. https://github.com/hltfbk/Excitement-Open-Platform/blob/master/lap/src/main/java/eu/excitementproject/eop/lap/dkpro/MaltParserIT.java
 
-Make a simple test code, run its output to check the dependency output is as expected. For this case, I have added a JUnit test case that is called MaltParserITTest. https://github.com/hltfbk/Excitement-Open-Platform/blob/master/lap/src/test/java/eu/excitementproject/eop/lap/dkpro/MaltParserItTest.java This is a simple test without any assertion --- however, the result is outputted on log, and can be checked out. Also, if anything (e.g. classpath of the model) was wrong, the test would fail.  (Note that this test will simply ignored, if there is no TreeTagger related binaries and models are included in LAP POM). 
+  Make a simple test code, run its output to check the dependency output is as expected. For this case, I have added a JUnit test case that is called MaltParserITTest. https://github.com/hltfbk/Excitement-Open-Platform/blob/master/lap/src/test/java/eu/excitementproject/eop/lap/dkpro/MaltParserItTest.java This is a simple test without any assertion --- however, the result is outputted on log, and can be checked out. Also, if anything (e.g. classpath of the model) was wrong, the test would fail.  (Note that this test will simply ignored, if there is no TreeTagger related binaries and models are included in LAP POM). 
   
-If something is wrong, an exception or error will bring about (such as unable to find the model, etc). In that case, you have to make sure on which rules (conditions / names, class pathes) that the underlying UIMA/DKPro AE is looking for the  model files. 
+  If something is wrong, an exception or error will bring about (such as unable to find the model, etc). In that case, you have to make sure on which rules (conditions / names, class pathes) that the underlying UIMA/DKPro AE is looking for the  model files. 
 
-The parse result output also need to be checked to make sure everything works as is. (e.g. no POS tag mismatch, correct  model, etc) 
+  The parse result output also need to be checked to make sure everything works as is. (e.g. no POS tag mismatch, correct  model, etc) 
