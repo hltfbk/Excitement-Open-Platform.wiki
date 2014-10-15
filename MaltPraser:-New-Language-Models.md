@@ -12,26 +12,27 @@ following and changing existing "model-packing" script examples.
 * Steps of adding a new model, (DKPro-based) MaltParser example 
 
   * Prepare DKPro source for MaltParser AE 
-Adding a model for UIMA modules in the platform is relatively easy ---
-especially when the underlying UIMA module is provided by DKPro. 
 
-DKPro model generations are automated, and always provide a build
-script. You can extend this build script by copying an existing entry
-and modify to suit your need. To do this, you need DKPro source code. 
+  Adding a model for UIMA modules in the platform is relatively easy, especially when the underlying UIMA module is provided by DKPro.
 
-For now (EOP 1.1.3 / 1.1.4) we are using DKPro 1.4.0. So let's
-checkout a copy of that version of DKPro source. 
+  DKPro model generations are automated, and always provide a build script. You can extend this build script by copying an existing entry and modify to suit your need. To do this, you need DKPro source code. 
 
-- In our case, it would be done like this (since 1.4.0 checking out) 
+  For now (EOP 1.1.3 / 1.1.4) we are using DKPro 1.4.0. So let's checkout a copy of that version of DKPro source. 
+
+  In our case, it would be done like this (since 1.4.0 checking out) 
 svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.core-asl/trunk/ dkpro-core-asl-read-only    
 
-  ** Edit build script 
-- So, let's first locate the model-build script. move to directory: 
+
+  * Edit build script 
+
+  So, let's first locate the model-build script. move to directory: 
 /dkpro-core-asl-1.4.0/de.tudarmstadt.ukp.dkpro.core.maltparser-asl/src/scripts
-- It has one Ant build script (.xml). And it knows to how to handle a
+
+ It has one Ant build script (.xml). And it knows to how to handle a
   model. Briefly take a look. Check some existing models such as
   French, or English version. 
-- Let add one additional entry for our case. Here, we are adding an
+
+  Let add one additional entry for our case. Here, we are adding an
   Italian entry --- note that, we need a URL for pre-built model of
   the underlying tool (here, Malt parser model). 
 
