@@ -9,4 +9,4 @@ A number of EOP functionalities are accessible both via the EOP Application Prog
 
 ### <a name="MaltPraser_New_Language_Models"></a> How to add a new language model for MaltParser
 
-Dependency trees in the EOP are produced by MaltPaser that is available for the 3 languages: English, German and Italian. In case you need to port it into a new language you have to produce a new language model to be used with MaltParser. The following page explains how it can be done:  
+Dependency trees in the EOP are produced by MaltPaser that is available for the 3 languages: English, German and Italian. In case you need to port it into a new language you have to produce a new language model to be used with MaltParser. The following page explains how it can be done: [new language model for MaltParser](MaltPraser:-New-Language-Models)
