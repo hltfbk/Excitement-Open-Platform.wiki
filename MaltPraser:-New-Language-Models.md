@@ -10,7 +10,8 @@ following and changing existing "model-packing" script examples.
 
 
 * Steps of adding a new model, (DKPro-based) MaltParser example 
-** Prepare DKPro source for MaltParser AE 
+
+  * Prepare DKPro source for MaltParser AE 
 Adding a model for UIMA modules in the platform is relatively easy ---
 especially when the underlying UIMA module is provided by DKPro. 
 
@@ -24,7 +25,7 @@ checkout a copy of that version of DKPro source.
 - In our case, it would be done like this (since 1.4.0 checking out) 
 svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.core-asl/trunk/ dkpro-core-asl-read-only    
 
-** Edit build script 
+  ** Edit build script 
 - So, let's first locate the model-build script. move to directory: 
 /dkpro-core-asl-1.4.0/de.tudarmstadt.ukp.dkpro.core.maltparser-asl/src/scripts
 - It has one Ant build script (.xml). And it knows to how to handle a
@@ -59,14 +60,14 @@ svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.c
   here, let's just use default model variant (as copied from other
   language model). 
 
-** Run build script 
+  ** Run build script 
 - Since the ant build script is ready, build the ant script by running
   "ant [target]" 
 - in this case, > ant it  
 - If successful, Ant will report all done, and the newly built Jar
   file will be ready in ../../target directory. 
 
-** Now the model file is ready.
+  ** Now the model file is ready.
 - Deploy it (on artifactory), or install it locally.
   (For this Malt Italian model case, I have deployed it on the project
   artifactory, as private-internal repository -- it is actually a
@@ -84,7 +85,7 @@ svn checkout http://dkpro-core-asl.googlecode.com/svn/de.tudarmstadt.ukp.dkpro.c
     <type>pom</type>
 </dependency>
 
-** Finally, the model is ready for the project. Test them. 
+  ** Finally, the model is ready for the project. Test them. 
 - Testing would require making of a new LAP pipeline, and test it. 
 - For this case, I have prepared a pipeline, called MaltParserIT. It
   is a normal LAPAccess instance. 
