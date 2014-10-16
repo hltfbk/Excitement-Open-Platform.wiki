@@ -51,7 +51,7 @@ Download and Install the EOP Java distribution as described in page [[Installati
  > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
  ```
 
-3. Create a tmp directory to save the pre-processed data set:
+3. Create a tmp directory to save the pre-processed data set (in case this directory already exists be sure that is totally empty):
  ```
  > mkdir -p /tmp/EN/dev/
  ```
@@ -78,7 +78,7 @@ Download and Install the EOP Java distribution as described in page [[Installati
 
 #### Annotating the English RTE-3 data set
 
-1. Create a tmp directory where to store the pre-processed test data set:
+1. Create a tmp directory where to store the pre-processed test data set (in case this directory already exists be sure that is totally empty):
  ```
  > mkdir -p /tmp/EN/test/
  ```
