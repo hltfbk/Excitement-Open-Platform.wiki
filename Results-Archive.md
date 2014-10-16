@@ -2,7 +2,7 @@ This page reports the experiments did by users and the results they obtained. Th
 
 Users that would like to share their results with the other EOP users can either upload their results into this page directly (a GitHub account is needed) or they can contact the EOP members by the provided mailing lists. 
 
-Please note that some of the experiments reported below might have been done using a previous version of the EOP. That is for those experiments whose configuration files can be used also with the current release of the EOP and whose results do not change. The only thing that people should check before using the distributed configuration files is that they refer to the correct version of the file of the resources (i.e., eop-resources-X.Y.Z) available with the current EOP release (i.e., EOP-X.Y.Z) and in case change them accordingly.
+Please note that some of the experiments reported below might have been done using a previous version of the EOP. That is for those experiments whose configuration files can be used also with the current release of the EOP and whose results do not change. The only thing that people should check before using the distributed configuration files is that they refer to the correct version of the file of the resources (e.g., eop-resources-X.Y.Z) available with the current EOP release (e.g., EOP-X.Y.Z) and in case change them accordingly.
 
 #### Experiments List:
 
