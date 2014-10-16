@@ -1,1 +1,3 @@
-_This is the documentation of the next Excitement Open Platform(EOP) release and should be used by EOP developers only. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions: http://hltfbk.github.io/Excitement-Open-Platform/_
+The EXCITEMENT Open Platform (EOP) is an open source software platform containing state-of-the-art algorithms for recognizing texual entailment relations.
+
+_This documentation is for the EOP developers only. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/_
