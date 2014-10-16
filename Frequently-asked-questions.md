@@ -18,7 +18,7 @@ Dependency trees in the EOP are produced by MaltPaser that is available for the 
 
 ### <a name="401_Unauthorized_example_code"></a> 401 Unauthorized using the example code
 
-myProject-EOPv{_version_}.tar.gz contains some code examples that you can use to become more confident with the EOP. It could happen that when you import it into Eclipse, Eclipse produces a 401 Unauthorized error. Generally it is due two to one of the following:
+myProject-EOPv{_version_}.tar.gz contains some code examples that you can use to become more confident with the EOP. It could happen that when you import it into Eclipse, Eclipse produces a 401 Unauthorized error. Generally it is due to one of the following:
 
 * TreeTagger has not been installed
 * The version of the TreeTagger artifacts in the pom.xml file of myProject are different from those installed with TreeTagger and that are in the user local maven repository (e.g., /home/user_name/.m2/).
