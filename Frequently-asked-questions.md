@@ -23,4 +23,4 @@ myProject-EOPv{_version_}.tar.gz contains some [examples of code](Hello World! c
 * TreeTagger has not been installed
 * The TreeTagger artifacts version reported in the pom.xml file of myProject is different from that installed with TreeTagger and that is in the user local maven repository (e.g., /home/user_name/.m2/).
 
-The documentation [here](Step-by-Step, TreeTagger-Installation) reports the correct procedure to install TreeTagger and let it work with the EOP. 
+The documentation [here](Step-by-Step, TreeTagger-Installation) reports the correct procedure to install TreeTagger and how let it work with the EOP. 
