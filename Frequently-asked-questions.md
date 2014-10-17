@@ -4,6 +4,8 @@
 
 * [401 Unauthorized error using using myProject's code examples](#401_Unauthorized_example_code)
 
+* [ERROR EOPRunner: Could not perform training](#EOPRunner_Could_not_perform_training)
+
 ***
 
 #### <a name="How_to_use_EOP_as_a_library"></a> Using EOP as a library and let my code use it
@@ -24,3 +26,8 @@ myProject-EOPv{_version_}.tar.gz contains some [examples of code](Hello World! c
 * The TreeTagger artifacts version reported in the pom.xml file of myProject is different from that installed with TreeTagger and that is in the user local maven repository (e.g., /home/user_name/.m2/).
 
 The documentation [here](Step-by-Step, TreeTagger-Installation) reports the correct procedure to install TreeTagger and how let it work with the EOP. 
+
+
+#### <a name="EOPRunner_Could_not_perform_training"></a> ERROR EOPRunner: Could not perform training
+
+EOPRunner is the Java class to be used when you want to use the EOP from the command line. When you call EOPRunner so that it pre-process the data set and then train/test an EDA, EOPRunner saves the pre-processed files into a temporary directory (it is set in the configuration file of the used EDA); it could happen that if you do not remember to remove the pre-processed files of a previuous run, EOPRunner will use both the previous and current files for training/testing. As a consequence in the best case you will have unexpected results while in other cases, when for example those files have been annotated with a different pre-processing, EOPRunner could stop with an error: Could not perform training/test.
