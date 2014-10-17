@@ -1,7 +1,5 @@
 The Quick Start guide is intended to allow Excitement Open Platform(EOP) users to start working right now. The only constraints is that the steps proposed in the guide have to be completed in the same order as they are reported whereas [[EOP hardware and software requirements | Requirements]] to use EOP via Command Line Interface are meet.
 
-![Installation](../blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png?raw=true)
-
 ### Contents:
 
 1. [Downloading and Installing EOP](#Downloading_and_Installing_EOP)
