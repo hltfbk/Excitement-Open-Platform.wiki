@@ -150,3 +150,13 @@ Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different 
   ```
   > mvn package assembly:assembly
   ```
+
+#### If an MD5 checksum error stops building of Ant Script 
+
+TreeTagger binaries and models are often updated to a newer version, and stored in the same URL. Thus, MD5 checkshum fails on such case. Current ANT script is updated in June, 2013. 
+
+In such a case, do one of the followings: 
+
+1. update MD5 sum in the ant script: check the url is correct, and if you trust the updated binary, just update MD5 sum as the actual file in the website shows. 
+
+2. notify the responsible person and get an updated version: contact noh@cl.uni-heidelberg.de (Tae-Gil Noh) for an updated ant script. 
