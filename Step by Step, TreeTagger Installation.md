@@ -34,7 +34,7 @@ Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/
 
 ## Installing TreeTagger
 
-Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different procedures to complete the TreeTagger installation as reported below.
+Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves different procedures to complete the TreeTagger installation as reported below.
 
 
 #### via API: Adding TreeTagger into your own project
@@ -142,7 +142,6 @@ Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different 
 * Updating the project
 
  * via CLI  
-   Go into the Excitement-Open-Platform-{_version_} directory, and build the code by using the maven command:
   ```
   > cd ~/Excitement-Open-Platform-{_version_}
   > mvn package assembly:assembly
