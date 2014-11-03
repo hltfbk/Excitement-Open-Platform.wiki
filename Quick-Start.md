@@ -1,11 +1,12 @@
 The Quick Start guide is intended to allow Excitement Open Platform(EOP) users to start working right now. The only constraints is that the steps proposed in the guide have to be completed in the same order as they are reported whereas [[EOP hardware and software requirements | Requirements]] to use EOP via Command Line Interface are meet.
 
+
 ### Contents:
 
 1. [Downloading and Installing EOP](#Downloading_and_Installing_EOP)
 2. [Creating new models](#Creating_new_models)
 3. [Annotating text/hypothesis pairs](#Annotating_text/hypothesis_pairs)
-4. [Evaluating the results](#Evaluating_the_results)
+4. [Evaluating the results](#Evaluating_the_results)  
 
 
 
@@ -51,19 +52,14 @@ Download and Install the EOP Java distribution as described in page [[Installati
  > cd  ~/Excitement-Open-Platform-{_version_}/target/EOP-{_version_}/
  ```
 
-3. Create a tmp directory to save the pre-processed data set (in case this directory already exists be sure that is totally empty):
- ```
- > mkdir -p /tmp/EN/dev/
- ```
-
-4. Train the EDA:
+3. Train the EDA:
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
      -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
      -train 
      -trainFile ./eop-resources-{_version_}/data-set/English_dev.xml
-     -trainDir /tmp/EN/dev
  ```
+ <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/dev (see EditDistanceEDA_EN.xml); each time you train an EDA be sure that that directory is empty.
 
 
 
@@ -78,22 +74,17 @@ Download and Install the EOP Java distribution as described in page [[Installati
 
 #### Annotating the English RTE-3 data set
 
-1. Create a tmp directory where to store the pre-processed test data set (in case this directory already exists be sure that is totally empty):
- ```
- > mkdir -p /tmp/EN/test/
- ```
-
-2. Annotate the data set:
+1. Annotate the data set:
  ```
  > java -Djava.ext.dirs=../EOP-{_version_}/ eu.excitementproject.eop.util.runner.EOPRunner
        -config ./eop-resources-{_version_}/configuration-files/EditDistanceEDA_EN.xml
        -test 
        -testFile ./eop-resources-{_version_}/data-set/English_test.xml
-       -testDir /tmp/EN/test/
        -output ./eop-resources-{_version_}/results/
  ```
+ <img src="https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/quick-start/danger-sign-segnale-di-pericolo-clipart.png" alt="danger" align="left" width="10%" height="10%"> As default the pre-processed files are save into /tmp/EN/test (see EditDistanceEDA_EN.xml); each time you annotate be sure that that directory is empty.
 
-3. Take a look at the annotated data set:
+2. Take a look at the annotated data set:
 
  ```
  > cat eop-resources-{_version_}/results/EditDistanceEDA_EN.xml_results.txt
