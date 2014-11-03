@@ -10,6 +10,12 @@
 
 * [How can I use linguistic pipeline of EOP? (such as POS tagging, lemmatize and parsing pipeline)](#Example_lap_usage)
 
+* [Extending TIE EDA with a new lexical resource](#Extending_TIE_lexical_resource) (To be added, by Britta(?)) 
+
+* [Extending TIE EDA with a new scorer](#Extending_TIE_scorer) (To be added, by Madhumita(?)) 
+
+* [Extending P1EDA with a new lexical resource](#Extending_P1EDA_lexical_resource) (To be added, by Gil) 
+
 ***
 
 #### <a name="How_to_use_EOP_as_a_library"></a> Using EOP as a library and let my code use it
