@@ -104,7 +104,7 @@ Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different 
   The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
 
-#### via CLI: Enabling TreeTagger in the EOP project
+#### via CLI/Eclipse: Enabling TreeTagger in the EOP project
 
 * Move into the TreeTagger home directory in EOP, e.g.
   ``` 
@@ -139,17 +139,25 @@ Using EOP via ![api][api_image] or via ![cli][cli_image] involves two different 
 
  The same check should be done for the other two models: **treetagger-model-de**, **treetagger-model-en**.
 
-* Go into the Excitement-Open-Platform-{_version_} directory, i.e.
+* Updating the project
+
+ ** via CLI
+
+  *** Go into the Excitement-Open-Platform-{_version_} directory, i.e.
 
   ```
   > cd ~/Excitement-Open-Platform-{_version_}
   ```
 
-* Then, build the code by using the maven command:
+  *** Then, build the code by using the maven command:
 
   ```
   > mvn package assembly:assembly
   ```
+ 
+  ** Eclipse
+
+   *** eop --> Maven --> Update Project
 
 #### If an MD5 checksum error stops building of Ant Script 
 
