@@ -146,7 +146,7 @@ Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves d
   > cd ~/Excitement-Open-Platform-{_version_}
   > mvn package assembly:assembly
   ```
-  * Eclipse  
+  * via Eclipse  
     eop --> Maven --> Update Project
 
 #### If an MD5 checksum error stops building of Ant Script 
