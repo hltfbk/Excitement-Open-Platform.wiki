@@ -3,10 +3,10 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 ***
 
 * [BIUTEE](#BIUTEE_T)
-* EDITS
-* TIE
-* YaABOT
-* P1EDA
+* [EDITS](#EDITS_T)
+* [TIE](#TIE_T)
+* [YaABOT](#YaABOT_T)
+* [P1EDA](#P1EDA_T)
 
 ***
 
@@ -26,7 +26,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**Bar Ilan**_ | NICE | EN | WN,VO (mixed split, not balanced)    | 0.7911 (F1: 0.6270)     |             |
 | _**Bar Ilan**_ | NICE | EN | WN,VO (pure split, not balanced)     | 0.8482 (F1: 0.2394)     |              |
 | | | | | | |
-| [EDITS](#EDITS) | | | | | |
+| <a name=EDITS_T></a>[EDITS](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
 | _**FBK**_ | OMQ | DE | WN (balanced)     | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
@@ -70,7 +70,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 |  |  |  | ALMA_BootCat | 0.6737 (F+: 0.6255) | |
 |  |  |  | Wikipedia | 0.6443 (F+ 0.5195) | |
 | | | | | | |
-| [TIE](#TIE) | | | | | |
+| <a name=TIE_T></a>[TIE](#TIE) | | | | | |
 | DFKI | RTE-3 | DE |                             |
 | DFKI | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS       | 0.62875 | [link](#T1)  |
 | DFKI | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS    | 0.63125 | [link](#T2)  |
@@ -110,13 +110,13 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT |    (mixed split, balanced)   | 0.5916 (F+: 0.6435) | [link] (#TAMB) |
 | _**FBK**_ | ALMA | IT |    (pure split, balanced)   | 0.5577 (F+: 0.5947) | [link] (#TAPB) |
 | | | | | | |
-| [YaABOT](#YaABOT) | | | | | |
+| <a name=YaABOT_T></a>[YaABOT](#YaABOT) | | | | | |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, balanced) | 0.798 (F+ : 0.796) | [link](#TDNICE1) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, balanced)  | 0.659 (F+ : 0.693) | [link](#TDNICE2) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, not balanced) |  0.868 (F+ : 0.702)| [link](#TDNICE3) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, not balanced)  |  0.702 (F+ : 0.271)| [link](#TDNICE4) |
 | | | | | | |
-| [P1EDA](#P1EDA) | | | | | |
+| <a name=P1EDA_T></a>[P1EDA](#P1EDA) | | | | | |
 | _**FBK**_ | ALMA | IT |    (mixed split, balanced)   |  | [link] (#P1AMB) |
 |           |      |    |    no resource               | 0.7445 (F+: 0.6942) |  |
 |           |      |    |    paraphrase table          | 0.7474 (F+: 0.6975) |  | 
@@ -1254,7 +1254,7 @@ Author name: Vivi Nastase
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_mixSplit_1X.tar.gz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/IT/ALMA/ALMA_revised_RTE3_balanced_mixSplit_P1EDA.tar.gz)
 
 
 <p></p>
@@ -1272,7 +1272,7 @@ Author name: Vivi Nastase
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_mixSplit_1X.tar.gz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_P1EDA.tar.gz )
 
 <p></p>
 **EXPERIMENT:** <a name="P1NMB">P1NMB</a>
@@ -1289,7 +1289,7 @@ Author name: Vivi Nastase
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_mixSplit_1X.tar.gz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/EN/NICE/NICE_revised_balanced_mixSplit_P1EDA.tar.gz)
 
 
 <p></p>
@@ -1310,4 +1310,4 @@ Author name: Vivi Nastase
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_mixSplit_1X.tar.gz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/EN/NICE/NICE_revised_balanced_pureSplit_P1EDA.tar.gz)
