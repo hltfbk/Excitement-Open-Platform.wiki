@@ -1232,82 +1232,89 @@ Affiliation: Fondazione Bruno Kessler (FBK)
 Contact Information: nastase [@] fbk.eu
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/IT/ALMA/ALMA_revised_RTE3_TIE_balanced_pureSplit_1X.tar.gz)
+
 ***
 
 ## <a name="P1EDA">P1EDA (Alignment EDA)</a>
  
 <p></p>
+
 **EXPERIMENT:** <a name="P1AMB">P1AMB</a>
 
-Configuration ID: P1EDA_Base
+Configuration ID: P1EDA_Base  
 
 Data Set: ALMA (revised July 2014) -- balanced, mixed (from clusters)    
 Language: IT     
-Lexical Resources: none / Italian paraphrase table
-Preprocessing: TreeTaggerIT    
-Results(Accuracy): 
+Lexical Resources: none / Italian paraphrase table  
+Preprocessing: TreeTaggerIT      
+Results(Accuracy):   
 
-* none : 0.7445 (F+: 0.6942)
-* Italian paraphrase table: 0.7474 (F+: 0.6975)
+* none : 0.7445 (F+: 0.6942)  
+* Italian paraphrase table: 0.7474 (F+: 0.6975)  
 
 Author name: Vivi Nastase     
 Affiliation: Fondazione Bruno Kessler (FBK)  
-Contact Information: nastase [@] fbk.eu
+Contact Information: nastase [@] fbk.eu  
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/IT/ALMA/ALMA_revised_RTE3_balanced_mixSplit_P1EDA.tar.gz)
 
 
 <p></p>
+
 **EXPERIMENT:** <a name="P1APB">P1APB</a>
 
-Configuration ID: P1EDA_Base
+Configuration ID: P1EDA_Base  
 
 Data Set: ALMA (revised July 2014) -- balanced, pure (from clusters)    
 Language: IT     
-Lexical Resources: Italian paraphrase table
+Lexical Resources: Italian paraphrase table  
 Preprocessing: TreeTaggerIT    
-Results(Accuracy): 0.7344 (F+: 0.6949)
+Results(Accuracy): 0.7344 (F+: 0.6949)  
 
 Author name: Vivi Nastase     
 Affiliation: Fondazione Bruno Kessler (FBK)  
-Contact Information: nastase [@] fbk.eu
+Contact Information: nastase [@] fbk.eu  
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_P1EDA.tar.gz )
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/IT/ALMA/ALMA_revised_RTE3_balanced_pureSplit_P1EDA.tar.gz)
 
 <p></p>
+
 **EXPERIMENT:** <a name="P1NMB">P1NMB</a>
 
-Configuration ID: P1EDA_Base
+Configuration ID: P1EDA_Base  
 
 Data Set: NICE (revised July 2014) -- balanced, mixed (from clusters)    
 Language: EN     
-Lexical Resources: English paraphrase table
+Lexical Resources: English paraphrase table  
 Preprocessing: TreeTaggerEN    
 Results(Accuracy): 0.6704 (F+: 0.6477)   
 
 Author name: Vivi Nastase     
 Affiliation: Fondazione Bruno Kessler (FBK)  
-Contact Information: nastase [@] fbk.eu
+Contact Information: nastase [@] fbk.eu  
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/EN/NICE/NICE_revised_balanced_mixSplit_P1EDA.tar.gz)
 
 
 <p></p>
+
 **EXPERIMENT:** <a name="P1NPB">P1NPB</a>
 
 Configuration ID: P1EDA_Base
 
 Data Set: NICE (revised July 2014) -- balanced, pure (from clusters)    
 Language: EN     
-Lexical Resources: none / English paraphrase table
-Preprocessing: TreeTaggerEN    
-Results(Accuracy): 
+Lexical Resources: none / English paraphrase table  
+Preprocessing: TreeTaggerEN      
+Results(Accuracy):   
 
 * none: 0.6671 (F+: 0.6918)   
-* English paraphrase table: 0.6665 (F+: 0.6915)   
+* English paraphrase table: 0.6665 (F+: 0.6915)     
 
 Author name: Vivi Nastase     
 Affiliation: Fondazione Bruno Kessler (FBK)  
 Contact Information: nastase [@] fbk.eu
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/EN/NICE/NICE_revised_balanced_pureSplit_P1EDA.tar.gz)
+
+***
