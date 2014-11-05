@@ -108,6 +108,18 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, balanced)  | 0.659 (F+ : 0.693) | [link](#TDNICE2) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, not balanced) |  0.868 (F+ : 0.702)| [link](#TDNICE3) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, not balanced)  |  0.702 (F+ : 0.271)| [link](#TDNICE4) |
+| | | | | | |
+| [P1EDA](#P1EDA) | | | | | |
+| _**FBK**_ | ALMA | IT |    (mixed split, balanced)   |  | [link] (#P1AMB) |
+|           |      |    |    no resource               | 0.7445 (F+: 0.6942) |  |
+|           |      |    |    paraphrase table          | 0.7474 (F+: 0.6975) |  | 
+| _**FBK**_ | ALMA | IT |    (pure split, balanced)   | 0.7344 (F+: 0.6949) | [link] (#P1APB) |
+| | | | | | |
+| _**FBK**_ | NICE | EN |    (mixed split, balanced)   | 0.6704 (F+: 0.6477) | [link] (#P1NMB) |
+| _**FBK**_ | NICE | EN |    (pure split, balanced)   |  | [link] (#P1NPB) |
+|           |      |    |    no resource               | 0.6671 (F+: 0.6918) |  |
+|           |      |    |    paraphrase table          | 0.6665 (F+: 0.6915) |  | 
+
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
