@@ -5,7 +5,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 * [BIUTEE](#BIUTEE_T)
 * [EDITS](#EDITS_T)
 * [TIE](#TIE_T)
-* [YaTDEDA (Yet another Transformation Driven EDA](#YaTDEDA_T)
+* [YaTDEDA (Yet another Transformation Driven EDA)](#YaTDEDA_T)
 * [P1EDA](#P1EDA_T)
 
 ***
