@@ -12,7 +12,7 @@ As with the rest of EOP, BIUTEE is officially supported only on Linux. However, 
 BIUTEE is installed automatically when [[Quick-Start|installing EOP]].
 
 We refer to EOP's installation directory as <tt>$EOP</tt>. Upgrading and running BIUTEE requires changing directory to:
-<tt>$EOP/target/EOP-{_version_}/eop-resources-{_version_}/BIUTEE_Environment/</tt>
+<tt>$EOP/target/EOP-{{CURRENTVERSION}}/eop-resources-{_version_}/BIUTEE_Environment/</tt>
 We refer to this directory as <tt>$BIUTEE</tt>.
 
 === Next Steps ===
