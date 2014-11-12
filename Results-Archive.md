@@ -24,9 +24,9 @@ Please note that some of the experiments reported below might have been done usi
 | | RTE-3 | DE |  DS,DBPos,TP,TPPos,TS | 0.62875 | [link](#T1)  |
 | | RTE-3 | DE |  GNPos,DBPos,TP,TPPos,TS | 0.63125 | [link](#T2)  |
 | | RTE-3 | DE |  GNPos,DS,DBPos,TP,TPPos,TS | 0.63125 | [link](#T3)  |
-| | RTE-3 | EN | VO,TP,TPPos,TS  | 0.64000 | [link](#T4)  |
-| | RTE-3 | EN | WN,TP,TPPos,TS | 0.65250 | [link](#T5)  |
-| | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.64625 | [link](#T6)  |
+| | RTE-3 | EN | VO,TP,TPPos,TS  | 0.6425 | [link](#T4)  |
+| | RTE-3 | EN | WN,TP,TPPos,TS | 0.6525 | [link](#T5)  |
+| | RTE-3 | EN | WN,VO,TP,TPPos,TS | 0.65125 | [link](#T6)  |
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
@@ -231,13 +231,13 @@ Data Set: RTE-3
 Language: EN  
 Lexical Resources: VO,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.64000   
+Results(Accuracy): 0.6425   
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+VO+TP+TPPos+TS_EN.tgz)
 
 
 <p></p>
@@ -249,13 +249,13 @@ Data Set: RTE-3
 Language: EN    
 Lexical Resources: WN,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.65250  
+Results(Accuracy): 0.6525  
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+TP+TPPos+TS_EN.tgz)
 
 
 <p></p>
@@ -267,13 +267,13 @@ Data Set: RTE-3
 Language: EN     
 Lexical Resources:  WN,VO,TP,TPPos,TS  
 Preprocessing: MaltParserEN  
-Results(Accuracy): 0.64625   
+Results(Accuracy): 0.65125   
 
 Author name: Günter Neumann  
 Affiliation: Deutsche Forschungszentrum für Künstliche Intelligenz GmbH (DFKI)  
 Contact Information: neumann [@] dfki.de
 
-[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.2/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
+[Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/TIE/EN/RTE-3/MaxEntClassificationEDA_Base+WN+VO+TP+TPPos+TS_EN.tgz)
 
 
 ***
