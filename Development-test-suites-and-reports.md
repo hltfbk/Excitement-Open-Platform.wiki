@@ -6,7 +6,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 * [EDITS](#EDITS_T)
 * [TIE](#TIE_T)
 * [P1EDA](#P1EDA_T)
-* [Casper](#YaTDEDA_T), also known as YaTDEDA (Yet another Transformation Driven EDA)
+* [YaTDA](#YaTDEDA_T), (Yet another Transformation Driven Algorithm)
 
 ***
 
