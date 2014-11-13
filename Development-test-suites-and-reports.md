@@ -110,7 +110,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | ALMA | IT |    (mixed split, balanced)   | 0.5916 (F+: 0.6435) | [link] (#TAMB) |
 | _**FBK**_ | ALMA | IT |    (pure split, balanced)   | 0.5577 (F+: 0.5947) | [link] (#TAPB) |
 | | | | | | |
-| <a name=YaTDEDA_T></a>[Casper](#YaTDEDA) | | | | | |
+| <a name=YaTDEDA_T></a>[YaTDA](#YaTDEDA) | | | | | |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, balanced) | 0.798 (F+ : 0.796) | [link](#TDNICE1) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(pure split, balanced)  | 0.659 (F+ : 0.693) | [link](#TDNICE2) |
 | _**FBK**_ | NICE | EN | WN,VO,CV(mixed split, not balanced) |  0.868 (F+ : 0.702)| [link](#TDNICE3) |
