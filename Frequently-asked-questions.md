@@ -10,7 +10,7 @@
 
 * [How can I use linguistic pipeline of EOP? (such as POS tagging, lemmatize and parsing pipeline)](#Example_lap_usage)
 
-* [Extending TIE EDA with a new lexical resource](#Extending_TIE_lexical_resource) (To be added, by Britta(?)) 
+* [Extending TIE EDA with a new lexical resource](#Extending_TIE_lexical_resource)
 
 * [Extending TIE EDA with a new scorer](#Extending_TIE_scorer) (To be added, by Madhumita(?)) 
 
@@ -58,3 +58,51 @@ A: The best way to learn how to access LAP pipelines would be learning by some e
 
 Guide: https://docs.google.com/document/d/1eVaqN6FnQeEYwotw_TwZfKHbU3SBjhx2z4z82alF8EM/edit#heading=h.l6hgglfnjpz3
 Code: https://github.com/gilnoh/Excitement-Open-Platform/blob/fallschool/fallschool/src/main/java/eu/excitementproject/fallschool/EX1.java
+
+#### <a name="Extending_TIE_lexical_resource"></a> Extending TIE EDA with a new lexical resource
+
+Q: I have a `LexicalResource` which I would like to add to the resources used in TIE. What do I need to do to integrate it?
+
+A: Adding a `LexicalResource` to [TIE](https://github.com/hltfbk/Excitement-Open-Platform/wiki/MaxEntClassificationEDA) is done with a few code changes. In the following, we assume the **addition of a resource for English**. Adding **resources for German** works similar; in this case, the changes need to be made to `core/src/main/java/eu/excitementproject/eop/core/component/scoring/BagOfLexesPosScoringDE` or `core/src/main/java/eu/excitementproject/eop/core/component/scoring/BagOfLexesScoringDE` (depending on whether one wants the resource to be able to employ part-of-speech information, or not).
+
+Do the following changes in `core/src/main/java/eu/excitementproject/eop/core/component/scoring/BagOfLexesScoringEN.java`:
+
+- Add your LexicalResource as a class variable, e.g.:
+```
+private MyResource myRes;
+```
+- Change the constructors:
+  * If you plan to call your resource only via a configuration file, it is enough to change the second constructor (using parameter `CommonConfig`). But to avoid confusion, we recommend to adapt both constructors.
+  * The first action in the constructors is to check whether any of the LexicalResources for English exists; you need to add your resource in this if-query.
+  * Add code so that your resource is correctly initialised. As an example, consider how e.g. WordNet is initialised. But your initialisation can look much simpler, i.e. as simple as:
+```
+ // initialize MyResource
+ if (null != comp.getString("MyResource")) {
+   try {
+     myRes = new MyResource();
+     numOfFeats++; 
+     // This 'try' part may need additional steps; for inspiration, look at existing initailisations.
+   } catch (MyResourceNotInstalledException e) {
+     logger.warning("WARNING: some sensible error message");
+     throw new LexicalResourceException(e.getMessage());
+   } catch (BaseException e) {
+     throw new LexicalResourceException(e.getMessage());
+   }
+   logger.info("Load MyResource done.");
+}
+```
+- Write a method very similar to `calculateSingleLexScoreWithWNRelations`, which you name, e.g., `calculateSingleLexScoreWithMyRelations`. This is your central method, which gathers information from your LexicalResource:
+  * The easiest is to copy-paste the code from the `...WithWNRelations` method, and just use your resource as last input parameter instead of the WN resource
+  * **NOTE:** If you plan to add more resources which are called exactly in the same way, you might want to write a method `calculateSingleLexScore` which handles any kind of `LexicalResource`. For example code, see the method `calculateSingleLexScore` in `core/src/main/java/eu/excitementproject/eop/core/component/scoring/BagOfLexesScoringDE.java`.
+- Modify the method `calculateScores` so that the new method you've just created is actually called:
+```
+if (checkInSomeWayThatYourResourceIsActivatedAndInitialised) { //TODO
+  scoresVector.add(calculateSingleLexScoreWithVORelations(tBag, hBag, myRes));
+}
+```
+- Add your resource to the close() method: 
+```
+if (null != myRes) {
+  myRes.close();
+}
+```
