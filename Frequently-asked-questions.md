@@ -106,3 +106,5 @@ if (null != myRes) {
   myRes.close();
 }
 ```
+
+For examples how the TIE EDA with resources can be called, consider the JUnit test class `core/src/test/java/eu/excitementproject/eop/core/component/scoring/BagOfWordsScoringTest.java`.
