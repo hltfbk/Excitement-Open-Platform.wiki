@@ -25,11 +25,11 @@ There are two ways of installing Ant in Ubuntu:
   * Using Ubuntu Software Center
   * Download ant and then install manually (http://ant.apache.org/)
 
-Please note that Ant 1.9.4 version has [a bug in dealing with FTP URLs](https://issues.apache.org/bugzilla/show_bug.cgi?id=56873), and can't handle the URLs that are required for TreeTagger building. Only 1.9.4 has this bug --- if your Ant version is 1.9.4, please download other version from the Ant homepage. (e.g. 1.9.3) 
+Please note that Ant 1.9.4 version has [a bug in dealing with FTP URLs](https://issues.apache.org/bugzilla/show_bug.cgi?id=56873), and can't handle the URLs that are required for TreeTagger building. Only 1.9.4 has this bug --- if your Ant version is 1.9.4, please download other version from the Ant homepage. (e.g. 1.9.3 or 1.9.5) 
 
 ## Downloading the build.xml file
 
-Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/build.xml]] build.xml file. It is a script provided by DKPro. (Thanks! DKPro.) and it will be used in the next step to install TreeTagger.
+Download the [[build.xml | https://raw.githubusercontent.com/hltfbk/Excitement-Open-Platform/ced91c6b247ca1547134e16508d56b7c4ff9381a/lap/src/scripts/treetagger/build.xml]] build.xml file. It is a script provided by DKPro. (Thanks! DKPro developers.) and it will be used in the next step to install TreeTagger.
 
 
 ## Installing TreeTagger
