@@ -71,7 +71,7 @@ Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves d
         <dependency>
                 <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
                 <artifactId>de.tudarmstadt.ukp.dkpro.core.treetagger-bin</artifactId>
-                <version>20131118.0</version>
+                <version>20130228.0</version>
         </dependency>
         <dependency>
                 <groupId>de.tudarmstadt.ukp.dkpro.core</groupId>
@@ -90,13 +90,13 @@ Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves d
         </dependency>
   <!-- end of TreeTagger related dependencies -->
   ```
-  where **20131118.0** is the version of the artifact **treetagger-bin** that has been installed. To know the version of the software that has been installed on your machine you have to take a look at the  artifact installed in your maven local repository in the .m2 directory, i.e.
+  where **20130228.0** is the version of the artifact **treetagger-bin** that has been installed. To know the version of the software that has been installed on your machine you have to take a look at the  artifact installed in your maven local repository in the .m2 directory, i.e.
 
   ```
   > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
-20131118.0
+20130228.0
   ```
-  **20131118.0** is really the version of the artifact that has been installed and this is the version that has to be reported as part of the dependency information. **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
+  **20130228.0** is really the version of the artifact that has been installed and this is the version that has to be reported as part of the dependency information. **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
   ```
   > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-model-it/
 20101115.0
@@ -124,11 +124,11 @@ Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves d
 
 * Open with your favourite text editor (e.g. emacs) the pom.xml file that is in the directory ~/Excitement-Open-Platform-{_version_}/lap/ and uncomment the TreeTagger dependencies; in the file they are preceded by: <!-- TreeTagger related dependencies --> 
 
-* Check if the TreeTagger dependency versions (e.g. **20131118.0**) reported in the pom file really correspond to the artifacts installed in your local maven repository in the .m2 directory. To do that we can follow the procedure that has also been reported when using EOP via API, e.g.
+* Check if the TreeTagger dependency versions (e.g. **20130228.0**) reported in the pom file really correspond to the artifacts installed in your local maven repository in the .m2 directory. To do that we can follow the procedure that has also been reported when using EOP via API, e.g.
 
  ```
 > ls ~/.m2/repository/de/tudarmstadt/ukp/dkpro/core/de.tudarmstadt.ukp.dkpro.core.treetagger-bin/
-20131118.0
+20130228.0
  ```
 
  **20101115.0** is instead the version of the Italian model **treetagger-model-it**. To see that:
@@ -151,7 +151,7 @@ Using EOP via ![api][api_image], via ![cli][cli_image] or via Eclipse involves d
 
 #### If an MD5 checksum error stops building of Ant Script 
 
-TreeTagger binaries and models are often updated to a newer version, and stored in the same URL. Thus, MD5 checkshum fails on such case. Current ANT script is updated in June, 2013. 
+TreeTagger binaries and models are often updated to a newer version, and stored in the same URL. Thus, MD5 checkshum fails on such case. Current ANT script is updated in Novermber, 2014. 
 
 In such a case, do one of the followings: 
 
