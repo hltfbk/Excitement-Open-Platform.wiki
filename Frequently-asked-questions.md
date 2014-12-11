@@ -115,9 +115,9 @@ A new scorer can be added to TIE by adding a class for your scorer. The steps he
 Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java` , add a class for your scorer. There can be two scenarios:
 <ol>
 <li>Your scorer extends the existing scorers, for example BagOfWordsScoring or BagOfLemmasScoring. </li>
-<li> Your scorer is an independent scorer which implements the `ScoringComponent` , with the path  
+<li> Your scorer is an independent scorer which implements the <code>ScoringComponent</code> , with the path  
 
-`eu.excitementproject.eop.common.component.scoring.ScoringComponent` .
+<code>eu.excitementproject.eop.common.component.scoring.ScoringComponent</code> .
 
 </li>
 </ol>
@@ -135,12 +135,12 @@ static Logger logger = Logger.getLogger(YourScoring.class.getName());
 </li>
 <li> Add a variable numOfFeats which is equal to the additional no. of features that your scorer adds.  Assuming it to be x,
 
-```
+<code>
 private int numOfFeats = x;
-```
+</code>
 
 </li>
-<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, `getNumOfFeats()` method in the parent class should be updated to return the new numOfFeats:
+<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, <code>getNumOfFeats()</code> method in the parent class should be updated to return the new numOfFeats:
 
 <code>
 @Override
@@ -155,7 +155,7 @@ Similarly, any other function with details like ComponentName will be updated.
 <li> Within the constructor, initialize any scorer specific details that you may have. </li>
 <li> Override the function 
 
-`public Vector<Double> calculateScores(JCas aCas)` . 
+<code>public Vector<Double> calculateScores(JCas aCas)</code> . 
 
 This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
 </li>
