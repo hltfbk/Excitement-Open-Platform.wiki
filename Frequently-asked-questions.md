@@ -112,9 +112,9 @@ For examples how the TIE EDA with resources can be called, consider the JUnit te
 #### <a name="Extending_TIE_scorer"></a> Extending TIE EDA with a new Scoring component
 
 A new scorer can be added to TIE by adding a class for your scorer. The steps here describe the procedure to do the same. 
-Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java` , add a class for your scorer. There can be two scenarios:
+Within the package <code>eu.excitementproject.eop.core.component.scoring</code> in <code>core/src/main/java</code> , add a class for your scorer. There can be two scenarios:
 <ol>
-<li>Your scorer extends the existing scorers, for example BagOfWordsScoring or BagOfLemmasScoring. </li>
+<li>Your scorer extends the existing scorers, for example <code>BagOfWordsScoring</code> or <code>BagOfLemmasScoring</code>. </li>
 <li> Your scorer is an independent scorer which implements the <code>ScoringComponent</code> , with the path  
 
 <code>eu.excitementproject.eop.common.component.scoring.ScoringComponent</code> .
@@ -135,20 +135,11 @@ static Logger logger = Logger.getLogger(YourScoring.class.getName());
 </li>
 <li> Add a variable numOfFeats which is equal to the additional no. of features that your scorer adds.  Assuming it to be x,
 
-<code>
-private int numOfFeats = x;
-</code>
+<code>private int numOfFeats = x;</code>
+
 
 </li>
-<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, <code>getNumOfFeats()</code> method in the parent class should be updated to return the new numOfFeats:
-
-// multi-line
-{{ 
-@Override
-	public int getNumOfFeats() {
-		return numOfFeats;
-	}
-}}
+<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, <code>getNumOfFeats()</code> method in the parent class should be updated to return the new numOfFeats.
 
 Similarly, any other function with details like ComponentName will be updated.
 </li>
