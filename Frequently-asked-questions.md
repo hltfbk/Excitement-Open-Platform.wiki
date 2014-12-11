@@ -12,7 +12,7 @@
 
 * [Extending TIE EDA with a new lexical resource](#Extending_TIE_lexical_resource)
 
-* [Extending TIE EDA with a new scorer](#Extending_TIE_scorer) (To be added, by Madhumita(?)) 
+* [Extending TIE EDA with a new scorer](#Extending_TIE_scorer)
 
 * [Extending P1EDA with a new lexical resource](#Extending_P1EDA) (To be added, by Gil) 
 
@@ -114,8 +114,12 @@ For examples how the TIE EDA with resources can be called, consider the JUnit te
 A new scorer can be added to TIE by adding a class for your scorer. The steps here describe the procedure to do the same. 
 Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java`, add a class for your scorer. There can be two scenarios:
 <ol>
-<li>Your scorer extends the existing scorers, for example BagOfWordsScoring or BagOfLemmasScoring etc. </li>
-<li> Your scorer is an independent scorer which implements the ScoringComponent, with the path  `eu.excitementproject.eop.common.component.scoring.ScoringComponent;` </li>
+<li>Your scorer extends the existing scorers, for example `BagOfWordsScoring` or `BagOfLemmasScoring` etc. </li>
+<li> Your scorer is an independent scorer which implements the `ScoringComponent`, with the path  
+
+`eu.excitementproject.eop.common.component.scoring.ScoringComponent;`
+
+</li>
 </ol>
 
 In the first case, do the following:
@@ -133,7 +137,7 @@ static Logger logger = Logger.getLogger(YourScoring.class.getName());
 private int numOfFeats = x;
 ```
 </li>
-<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, getNumOfFeats() method in the parent class should be updated to return the new numOfFeats:
+<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, `getNumOfFeats()` method in the parent class should be updated to return the new numOfFeats:
 
 ```
 @Override
@@ -145,7 +149,7 @@ Similarly, any other function with details like ComponentName will be updated.
 </li>
 
 <li> Within the constructor, initialize any scorer specific details that you may have. </li>
-<li> Override the function “public Vector<Double> calculateScores(JCas aCas)”. This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
+<li> Override the function `public Vector<Double> calculateScores(JCas aCas)` . This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
 </li>
 </ol>
 
