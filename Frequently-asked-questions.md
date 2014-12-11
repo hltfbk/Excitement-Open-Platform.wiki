@@ -107,17 +107,17 @@ if (null != myRes) {
 }
 ```
 
-For examples how the TIE EDA with resources can be called, consider the JUnit test class `core/src/test/java/eu/excitementproject/eop/core/component/scoring/BagOfWordsScoringTest.java`.
+For examples how the TIE EDA with resources can be called, consider the JUnit test class `core/src/test/java/eu/excitementproject/eop/core/component/scoring/BagOfWordsScoringTest.java` .
 
 #### <a name="Extending_TIE_scorer"></a> Extending TIE EDA with a new Scoring component
 
 A new scorer can be added to TIE by adding a class for your scorer. The steps here describe the procedure to do the same. 
-Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java`, add a class for your scorer. There can be two scenarios:
+Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java` , add a class for your scorer. There can be two scenarios:
 <ol>
 <li>Your scorer extends the existing scorers, for example `BagOfWordsScoring` or `BagOfLemmasScoring` etc. </li>
-<li> Your scorer is an independent scorer which implements the `ScoringComponent`, with the path  
+<li> Your scorer is an independent scorer which implements the `ScoringComponent` , with the path  
 
-`eu.excitementproject.eop.common.component.scoring.ScoringComponent;`
+`eu.excitementproject.eop.common.component.scoring.ScoringComponent`
 
 </li>
 </ol>
@@ -127,15 +127,18 @@ In the first case, do the following:
 <li> Create a class YourScoring extends ParentScoring </li>
 <li> Within the members of the class, add a logger using:
 
+
 ```
 static Logger logger = Logger.getLogger(YourScoring.class.getName());
 ```
+
 </li>
 <li> Add a variable numOfFeats which is equal to the additional no. of features that your scorer adds.  Assuming it to be x,
 
 ```
 private int numOfFeats = x;
 ```
+
 </li>
 <li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, `getNumOfFeats()` method in the parent class should be updated to return the new numOfFeats:
 
@@ -145,11 +148,16 @@ private int numOfFeats = x;
 		return numOfFeats;
 	}
 ```
+
 Similarly, any other function with details like ComponentName will be updated.
 </li>
 
 <li> Within the constructor, initialize any scorer specific details that you may have. </li>
-<li> Override the function `public Vector<Double> calculateScores(JCas aCas)` . This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
+<li> Override the function 
+
+`public Vector<Double> calculateScores(JCas aCas)` . 
+
+This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
 </li>
 </ol>
 
