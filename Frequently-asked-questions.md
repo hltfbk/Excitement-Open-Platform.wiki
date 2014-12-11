@@ -114,10 +114,10 @@ For examples how the TIE EDA with resources can be called, consider the JUnit te
 A new scorer can be added to TIE by adding a class for your scorer. The steps here describe the procedure to do the same. 
 Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java` , add a class for your scorer. There can be two scenarios:
 <ol>
-<li>Your scorer extends the existing scorers, for example `BagOfWordsScoring` or `BagOfLemmasScoring` etc. </li>
+<li>Your scorer extends the existing scorers, for example BagOfWordsScoring or BagOfLemmasScoring. </li>
 <li> Your scorer is an independent scorer which implements the `ScoringComponent` , with the path  
 
-`eu.excitementproject.eop.common.component.scoring.ScoringComponent`
+`eu.excitementproject.eop.common.component.scoring.ScoringComponent` .
 
 </li>
 </ol>
@@ -128,9 +128,9 @@ In the first case, do the following:
 <li> Within the members of the class, add a logger using:
 
 
-```
+<code>
 static Logger logger = Logger.getLogger(YourScoring.class.getName());
-```
+</code>
 
 </li>
 <li> Add a variable numOfFeats which is equal to the additional no. of features that your scorer adds.  Assuming it to be x,
@@ -142,12 +142,12 @@ private int numOfFeats = x;
 </li>
 <li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, `getNumOfFeats()` method in the parent class should be updated to return the new numOfFeats:
 
-```
+<code>
 @Override
 	public int getNumOfFeats() {
 		return numOfFeats;
 	}
-```
+</code>
 
 Similarly, any other function with details like ComponentName will be updated.
 </li>
