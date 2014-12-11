@@ -142,12 +142,13 @@ private int numOfFeats = x;
 </li>
 <li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, <code>getNumOfFeats()</code> method in the parent class should be updated to return the new numOfFeats:
 
-<code>
+// multi-line
+{{ 
 @Override
 	public int getNumOfFeats() {
 		return numOfFeats;
 	}
-</code>
+}}
 
 Similarly, any other function with details like ComponentName will be updated.
 </li>
@@ -155,7 +156,7 @@ Similarly, any other function with details like ComponentName will be updated.
 <li> Within the constructor, initialize any scorer specific details that you may have. </li>
 <li> Override the function 
 
-<code>public Vector<Double> calculateScores(JCas aCas)</code> . 
+<code>public Vector <Double> calculateScores(JCas aCas)</code> . 
 
 This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
 </li>
