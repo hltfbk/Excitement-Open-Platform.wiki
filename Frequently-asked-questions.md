@@ -108,3 +108,59 @@ if (null != myRes) {
 ```
 
 For examples how the TIE EDA with resources can be called, consider the JUnit test class `core/src/test/java/eu/excitementproject/eop/core/component/scoring/BagOfWordsScoringTest.java`.
+
+#### <a name="Extending_TIE_scorer"></a> Extending TIE EDA with a new Scoring component
+
+A new scorer can be added to TIE by adding a class for your scorer. The steps here describe the procedure to do the same. 
+Within the package `eu.excitementproject.eop.core.component.scoring` in `core/src/main/java`, add a class for your scorer. There can be two scenarios:
+<ol>
+<li>Your scorer extends the existing scorers, for example BagOfWordsScoring or BagOfLemmasScoring etc. </li>
+<li> Your scorer is an independent scorer which implements the ScoringComponent, with the path  `eu.excitementproject.eop.common.component.scoring.ScoringComponent;` </li>
+</ol>
+
+In the first case, do the following:
+<ol>
+<li> Create a class YourScoring extends ParentScoring </li>
+<li> Within the members of the class, add a logger using:
+
+```
+static Logger logger = Logger.getLogger(YourScoring.class.getName());
+```
+</li>
+<li> Add a variable numOfFeats which is equal to the additional no. of features that your scorer adds.  Assuming it to be x,
+
+```
+private int numOfFeats = x;
+```
+</li>
+<li> Override all the relevant methods in the ParentScoring to your Scoring specific details. For example, getNumOfFeats() method in the parent class should be updated to return the new numOfFeats:
+
+```
+@Override
+	public int getNumOfFeats() {
+		return numOfFeats;
+	}
+```
+Similarly, any other function with details like ComponentName will be updated.
+</li>
+
+<li> Within the constructor, initialize any scorer specific details that you may have. </li>
+<li> Override the function “public Vector<Double> calculateScores(JCas aCas)”. This function takes as input parameter a JCas object corresponding to T/H pair and returns a vector of the scores. The scoresVector constitutes of n values, where n = numOfFeats, such that we have 1 score for each feature we wish to use for training.
+</li>
+</ol>
+
+For the second scenario, when your scorer does not extend any existing scorers, do the following:
+<ol>
+<li> Create a class YourScoring implements ScoringComponent. </li>
+<li> Specify the no. of features for your scorer. </li>
+<li> Within the constructor, initialize various scorer specific details. </li>
+<li> Add function definitions for the functions that are defined in the interface and need to be implemented. Follow steps 2, 4 and 6 from the previous case. </li>
+</ol>
+
+The scorer can be tested by adding a test class within the package `eu.excitementproject.core.component.scoring` in the path `core/src/test/java/` .
+
+These steps makes a scorer compatible with the EDA. Now to be able to use this scorer, changes need to be made in the EDA to use the scorer.
+
+Within the package in `eu.excitementproject.eop.core` in the path `core/src/main/java/`, TIE is implemented as the class MaxEntClassification EDA. Within this class, in the function `initializeComponents(CommonConfig config)`, add a section for the case when the configuration file contains your scorer. Within this section, add a call to the constructor of the scoring class implemented in the previous step. In the same class in the function `void shutdown()`, add a statement to close your ScoringComponent.
+
+The scorer can be used in the EDA by adding a section for this scorer in the configuration file.
