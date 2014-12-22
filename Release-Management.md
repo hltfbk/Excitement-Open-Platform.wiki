@@ -379,7 +379,7 @@ has been created before
 
 
 
-## 4. <a name="Fixing_Discovered_Bugs"></a>Fixing Discovered Bugs
+## 4. <a name="Fixing_Discovered_Bugs"></a>Fixing Discovered Bugs (not implemented yet)
 
 Despite the test passing it could happen to find a bug after shipping a release. To address such bugs we create a maintenance branch off of release, fix the bugs by the needed commits. As soon as the fix is complete, it is merged into both release and master, and release is then tagged with an updated version number. For example suppose finding bug_15 in release 1.1.0:
 
