@@ -1,5 +1,5 @@
 === System Requirements ===
-(See EOP's [[Detailed-manual-for-novice-users#supported-platforms|supported platforms]] and [[Detailed-manual-for-novice-users#prerequisites|prerequisites]].)
+(See EOP's [[Requirements|supported platform and prerequisites]].)
 
 BIUTEE requires <b>at least</b>:
 * '''Memory:''' At least 5 GB RAM
