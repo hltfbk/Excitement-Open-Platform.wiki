@@ -6,8 +6,8 @@ A template to help you write your introduction email is below:
 
  * Your name
  * Your background/skills
- * What you're using the EOP for
- * What you're interested in doing within the EOP (developers)
+ * What you will use the EOP for
+ * What you are interested in doing within the EOP (developers)
 
 ### Users
 This list is the general users mailing list and is for posting most relevant questions. If you are not sure of which list you should use, post here first.
