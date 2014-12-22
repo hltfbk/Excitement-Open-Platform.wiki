@@ -5,6 +5,7 @@ Users and Developers should join the mailing list and introduce themselves.
 A template to help you write your introduction email is below:
 
  * Your name
+ * Your affiliation
  * Your background/skills
  * What you will use the EOP for
  * What you are interested in doing within the EOP (developers)
