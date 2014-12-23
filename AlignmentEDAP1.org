@@ -1,4 +1,4 @@
-* P1EDA 
+** An alignment-based EDA in EOP - P1EDA 
 P1EDA is a new alignment based EDA that has been added on the
 EXCITEMENT open platform (EOP) in the 3rd year, as a result of common
 effort to build a new EDA that can work better in multilingual, and 
@@ -23,7 +23,7 @@ instances of P1EDAs that is already provided with EOP. The other
 describes what to do if you want to extend the EDA with your own code
 (or resource). 
 
-* P1EDA usage example
+*** P1EDA usage example
 If you want to use EOP just as a library, out-of-the-box entailment
 decision tool, please follow this examples. The following GitHub
 repository holds a small Maven project (single file example for each
@@ -31,12 +31,12 @@ language) that shows how you can use P1EDA. It shows how you can train
 a new model, how you can ask decision for a new Text-Hypothesis pair,
 and how you evaluate on a test set. 
 
-- P1EDA usage example in GitHub: https://github.com/gilnoh/p1eda-usage.git
+- [[https://github.com/gilnoh/p1eda-usage.git][P1EDA usage example in GitHub]]
 
-* Extending / making a new P1EDA instances
+*** Extending / making a new P1EDA instances
 Previous usage example code, only shows how you can use an already
 existing P1EDA instances. But if you want to add more features, or add
-new aligners (lexical resources, syntactc resources, etc) --- you need
+new aligners (lexical resources, syntactic resources, etc) --- you need
 to extend and make a new P1EDA instance. 
 
 To do so, I would recommend that you take a look at P1EDATemplate code
@@ -46,23 +46,23 @@ written by adding small pieces of codes.
 You can find P1EDATemplate (all P1EDA instances are an extension of
 this) and P1EDA instances in the following locations within EOP. 
 
-- P1EDA Template: https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/P1EDATemplate.java
+- [[https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/P1EDATemplate.java][P1EDA Template]]
 
-- P1EDA official instances: https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/instances
+- [[https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/instances][P1EDA official instances]]
 
-- P1EDA sandbox instances: https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/sandbox
+- [[https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/sandbox][P1EDA sandbox instances]]
 
 Pick an instance, try to follow the code, and feel free to change /
 add sandbox instances. You will see in no time that how the P1EDA
 works. 
 
-* Looking into, why the P1EDA instance give me -this/that- result. 
+*** Inspector, to check why the P1EDA instance give me -this/that- result. 
 Some "inspector" services are provided to check which alignments and
 which feature values were contributed for the decision given by a
 P1EDA instance. To see how you can access the inspector service,
 please consult the following code example. 
 
-- Inspector usage: https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/test/java/eu/excitementproject/eop/alignmentedas/p1eda/insepctor/InspectorUsageExample.java
+- [[https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/test/java/eu/excitementproject/eop/alignmentedas/p1eda/insepctor/InspectorUsageExample.java][Inspector usage]]
 
 It explains how you can check all alignments from an Entailment
 decision of a P1EDA, and also the contributing feature values, too. 
