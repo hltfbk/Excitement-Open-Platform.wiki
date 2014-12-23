@@ -10,7 +10,7 @@ syntactical and other linguistic levels of information.
 For more detailed information about this EDA and its data flow. please
 consult the following Google Slides. 
 
-- Introduction to an alignment-based EDA in EOP: http://goo.gl/DpEvHN
+- [[http://goo.gl/DpEvHN][Introduction to an alignment-based EDA in EOP]]
 
 Currently, the P1EDA supports English, German and Italian. Its decision
 accuracy tested on RTE3 and industrial datasets are competitive with
