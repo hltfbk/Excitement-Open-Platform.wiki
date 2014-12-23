@@ -33,6 +33,8 @@ and how you evaluate on a test set.
 
 - [[https://github.com/gilnoh/p1eda-usage.git][P1EDA usage example in GitHub]]
 
+NOTE: This example (and P1EDA instances in general) requires TreeTagger modules. Check [[Step by Step, TreeTagger Installation][TreeTagger Installation]] page to install them. 
+
 *** Extending / making a new P1EDA instances
 Previous usage example code, only shows how you can use an already
 existing P1EDA instances. But if you want to add more features, or add
