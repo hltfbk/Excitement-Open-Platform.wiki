@@ -9,6 +9,7 @@
  * [[BIUTEE | BIUTEE]]          
  * [[EDITS | Edit Distance EDA]]       
  * [[TIE | MaxEntClassificationEDA]] 
+ * [[P1EDA | AlignmentEDAP1]]
 * [[Lexical Resources | Lexical Resources]]
 * [[Configuration Files | configuration files]]
 * [[FAQ | Frequently asked questions]]
