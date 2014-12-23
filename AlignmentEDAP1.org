@@ -1,4 +1,4 @@
-** An alignment-based EDA in EOP (the P1EDA) 
+** An alignment-based EDA in EOP
 P1EDA is a new alignment based EDA that has been added on the
 EXCITEMENT open platform (EOP) in the 3rd year, as a result of common
 effort to build a new EDA that can work better in multilingual, and 
