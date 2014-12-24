@@ -3,4 +3,4 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 **This documentation is for the EOP developers only**. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/
 
 #### Release Schedule 
-EOP 1.2.0: December 2014 (19th freezing the code, 24th release available)
+EOP 1.2.1: January 2015
