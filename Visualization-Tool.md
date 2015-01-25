@@ -2,7 +2,7 @@ The visualization tool visualizes the annotations of a given text and hypothesis
 
 The tool is defined at the [eu.excitementproject.eop.alignmentedas.p1eda.visualization](https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization) package, of the alignmentedas project. The package contains the Visualizer interface and its implementation.
 
-The [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/Visualizer.java) interface provide two options for generating stand-alone html string, with filtering options:
+The [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/Visualizer.java) interface provide two options for generating a stand-alone html string, with filtering options:
 - For a given JCas: the html will contain annotations and alignments.
 - For a given TEDecisionWithAlignment: the html will contain annotations, alignments, entailment decision, and the extracted feature vector.
 
