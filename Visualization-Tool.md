@@ -1,4 +1,4 @@
-The visualization tool visualizes the annotations of a given text and hypothesis and alignments between them, in an html format.
+The visualization tool visualizes the annotations of a given text and hypothesis and the alignments between them, in an html format.
 
 The tool is defined at the [eu.excitementproject.eop.alignmentedas.p1eda.visualization](https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization) package, of the alignmentedas project. The package contains the Visualizer interface and its implementation.
 
