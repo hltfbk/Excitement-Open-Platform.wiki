@@ -10,28 +10,37 @@ The [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/
 public interface Visualizer {
 	
 	/**
-	 * Generates an html string, which visualizes the various annotations and alignments defined in the JCas (with filtering options).
+	 * Generates an html string, which visualizes the various annotations 
+           and alignments defined in the JCas (with filtering options).
 	 * 
-	 * @param jcas JCas object, composed of text, hypothesis and their annotations (e.g., part-of-speech, dependency relations, alignments)
-	 * @return an html string, which visualizes the various annotations and alignments defined in the JCas.
+	 * @param jcas JCas object, composed of text, hypothesis and their annotations 
+            (e.g., part-of-speech, dependency relations, alignments)
+	 * @return an html string, 
+            which visualizes the various annotations and alignments defined in the JCas.
 	 * @throws VisualizerGenerationException
 	 */
-	String generateHTML(JCas jcas) throws VisualizerGenerationException;
+	String generateHTML(JCas jcas) 
+                 throws VisualizerGenerationException;
 	
 	/**
-	 * Generates an html string, which visualizes the various annotations and alignments defined in the JCas (with filtering options), and some details on the entailment decision
+	 * Generates an html string, which visualizes the various annotations
+           and alignments defined in the JCas (with filtering options), 
+           and some details on the entailment decision
 	 * 
-	 * @param decision TEDecisionWithAlignment object, composed of JCas, feature vector and entailment decision
-	 * @return an html string, which visualizes the various annotations and alignments defined in the JCas, the features, and the entailment decision.
+	 * @param decision TEDecisionWithAlignment object, composed of JCas, 
+           feature vector and entailment decision
+	 * @return an html string, which visualizes the various annotations 
+            and alignments defined in the JCas, the features, and the entailment decision.
 	 * @throws VisualizerGenerationException
 	 */
-	String generateHTML(TEDecisionWithAlignment decision) throws VisualizerGenerationException;
+	String generateHTML(TEDecisionWithAlignment decision) 
+               throws VisualizerGenerationException;
 }
 ```
 
 The [P1EdaVisualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/P1EdaVisualizer.java) class implements the [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/Visualizer.java) interface for the P1EDA entailment decision algorithm. The returned html contains POS and dependency-tree annotations and all the alignments, with filtering options.
 
-In order use the tool, you should generate a P1EdaVisualizer object, and call the generateHTML method with a TEDecisionWithAlignment parameter, given by the process() method of the P1Eda. An example for the whole process is given in the [VisualizerTest](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/test/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/VisualizerTest.java) program.
+In order use the tool, you should generate a P1EdaVisualizer object, and call the generateHTML method with a TEDecisionWithAlignment parameter, given by the process() method of the P1Eda. An example for the whole process is given in the [VisualizerTest](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/test/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/VisualizerTest.java) program. The returned stand-alone html string can be saved in a file and opened in any browser. 
 
-The returned stand-alone html string can be saved in a file and opened in any browser. The visualization tool is now part of the [EOP demo application](http://hlt-services4.fbk.eu/eop/). In order to visualize the decision for each pair, click the 'Show Ins.' cell in the right.
+The visualization tool is now part of the [EOP demo application](http://hlt-services4.fbk.eu/eop/). In order to visualize the decision for each pair, click the 'Show Ins.' cell in the right.
 
