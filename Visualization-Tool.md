@@ -39,7 +39,7 @@ public interface Visualizer {
 }
 ```
 
-The [P1EdaVisualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/P1EdaVisualizer.java) class implements the [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/Visualizer.java) interface for the P1EDA entailment decision algorithm. The returned html contains POS and dependency-tree annotations and all the alignments, with filtering options.
+The [P1EdaVisualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/P1EdaVisualizer.java) class implements the [Visualizer](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/Visualizer.java) interface for the P1Eda engine. The returned html contains POS and dependency-tree annotations and all alignments, with filtering options.
 
 In order use the tool, you should generate a P1EdaVisualizer object, and call the generateHTML method with a TEDecisionWithAlignment parameter, given by the process() method of the P1Eda. An example for the whole process is given in the [VisualizerTest](https://github.com/hltfbk/Excitement-Open-Platform/blob/master/alignmentedas/src/test/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization/VisualizerTest.java) program. The returned stand-alone html string can be saved in a file and opened in any browser. 
 
