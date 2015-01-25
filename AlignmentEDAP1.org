@@ -68,3 +68,5 @@ please consult the following code example.
 
 It explains how you can check all alignments from an Entailment
 decision of a P1EDA, and also the contributing feature values, too. 
+
+In addition, a [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/AlignmentEDAP1/Visualization Tool][visualization tool]] is provided, for visualizing the annotations of the text and the hypothesis and the alignments between them, in an html format.
