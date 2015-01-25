@@ -45,3 +45,6 @@ In order use the tool, you should generate a P1EdaVisualizer object, and call th
 
 The visualization tool is now part of the [EOP demo application](http://hlt-services4.fbk.eu/eop/). In order to visualize the decision for each pair, click the 'Show Ins.' cell in the right.
 
+
+![](www.cs.biu.ac.il/~nlp/vis.ex.png)
+
