@@ -1,7 +1,6 @@
 The visualization tool visualizes the annotations of a given text and hypothesis and alignments between them, in an html format.
 
-The tool is defined at the [[https://github.com/hltfbk/Excitement-Open-Platform/wiki/Visualization Tool][visualization tool]] 
- [[https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization] [eu.excitementproject.eop.alignmentedas.p1eda.visualization]] package, of the alignmentedas project. The package contains the Visualizer interface and its implementation.
+The tool is defined at the [[https://github.com/hltfbk/Excitement-Open-Platform/tree/master/alignmentedas/src/main/java/eu/excitementproject/eop/alignmentedas/p1eda/visualization|eu.excitementproject.eop.alignmentedas.p1eda.visualization]] package, of the alignmentedas project. The package contains the Visualizer interface and its implementation.
 
 The Visualizer interface provide two options for generating stand-alone html string, with filtering options:
 - For a given JCas: the html will contain annotations and alignments.
