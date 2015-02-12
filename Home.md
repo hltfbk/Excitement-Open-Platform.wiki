@@ -3,4 +3,7 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 **This documentation is for the EOP developers only**. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/
 
 #### Release Schedule 
-EOP 1.2.2: March 2015
+EOP 1.2.2
+date: March 2015
+feature: LAP based on DKPro 1.7
+
