@@ -10,6 +10,7 @@
  * [[EDITS | Edit Distance EDA]]       
  * [[TIE | MaxEntClassificationEDA]] 
  * [[P1EDA | AlignmentEDAP1]]
+ * [[AdArte | AdArte]]
 * [[Lexical Resources | Lexical Resources]]
 * [[Configuration Files | configuration files]]
 * [[FAQ | Frequently asked questions]]
