@@ -3,7 +3,6 @@ EOP is being developed as a reference implementation of algorithms for textual e
 
 ### Code Development
 
-##### _Implementation of new algorithms for Textual Entailment_:
 
 ##### _Visualization tool for AdArte EDA_:
 Assigned to: 
