@@ -5,9 +5,11 @@ EOP is being developed as a reference implementation of algorithms for textual e
 
 ##### _Implementation of new algorithms for Textual Entailment_:
 
-Assigned to: Roberto Zanoli and Silvia Colombo
+##### _Visualization tool for AdArte EDA_:
+Assigned to: 
 
-This project aims at studying and evaluating a new algorithm for Textual Entailment based on modelling the Entailment Relations (i.e., Entailment, Not-Entailment) as a classification problem. First texts (T) are mapped into hypothesis (H) by sequences of editing operations (i.e., insertion, deletion, substitution of text portions) needed to transform T into H, where each edit operation has a cost associated with it. Then, and this is different from the algorithms which use these operations to calculate a threshold value that best separates the Entailment Relations from the Not-Entailment ones, the proposed algorithm uses the calculated operations as a feature set to feed a Supervised Learning Classifier System being able to classify the relations between T and H. The system will be evaluated on different data sets including the SemEval-2014 data set and in case of encouraging results it will be integrated into the EXCITEMENT Open Platform (EOP) for Textual Entailment
+The visualization tool visualizes the annotations of a given Text and Hypothesis and the transformations done by the EDA to transform T into H.
+
 
 ##### _Software quality evaluation_
 
