@@ -15,13 +15,19 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 [[eop-resources-{_version_}.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz]]
 
 3. Download and and save the installation shell script into your home directory:  
-[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh]]
+[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/{_version_}/resources/install.sh]]
 
-4. From your home directory, install EOP by running the script:  
+4. Optional in case you want to also install TreeTagger: Download and and save the the build.xml ant file into your home directory:  
+[[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/build.xml]]
+
+5. From your home directory, install EOP by running the script:  
  ```
  > cd ~
  > chmod 750 install.sh
- > sh ./install.sh {_version_}
+ // Then for installing the EOP without TreeTagger (i) or 
+ // both the EOP and TreeTagger (ii).
+ (i)  > sh ./install.sh {_version_}
+ (ii) > sh ./install.sh {_version_} treetagger
  ``` 
 
 ### Maven Artifacts Distribution
