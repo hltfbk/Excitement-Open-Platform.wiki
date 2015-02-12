@@ -1,4 +1,4 @@
-With the EOP we distribute a number of annotated data set you can use with it. Some of them are distribute with the EOP (i.e. Bulgarian, English, German and Italian) while some other due to their restrictive licence have to be downloaded manually and you have to read and agree with their licences before using them.
+With the EOP we distribute a number of annotated data sets you can use with it. Some of them are distribute with the EOP (i.e. Bulgarian, English, German and Italian) while some other due to their restrictive licence have to be downloaded manually and you have to read and agree with their licences before using them.
 
 ##### SICK Data Set
 The SICK data set (Marelli et al, 2014) is the data set that was used at
