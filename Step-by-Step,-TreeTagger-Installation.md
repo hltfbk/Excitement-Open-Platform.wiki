@@ -29,7 +29,7 @@ Please note that Ant 1.9.4 version has [a bug in dealing with FTP URLs](https://
 
 ## Downloading the build.xml file
 
-Download the [[build.xml | https://raw.githubusercontent.com/hltfbk/Excitement-Open-Platform/350057e9c194cdcb4a44fdefb11bc38c605d821d/lap/src/scripts/treetagger/build.xml]] build.xml file. It is a script provided by DKPro. (Thanks! DKPro developers.) and it will be used in the next step to install TreeTagger.
+Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/build.xml]] build.xml file. It is a script provided by DKPro. (Thanks! DKPro developers.) and it will be used in the next step to install TreeTagger.
 
 
 ## Installing TreeTagger
