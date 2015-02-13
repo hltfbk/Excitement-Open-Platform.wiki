@@ -1,6 +1,6 @@
 There are  a number of annotated data sets you can use for experimenting. Some of them are distributed with the EOP (i.e. RTE-3 data set for Bulgarian, English, German and Italian language) while others have to be downloaded separately due to their restrictive licence. All the data sets are distributed in RTE-3 style format that is fully compatible with the EOP.
 
-#### Available annotated Data Sets to be downloded separately 
+#### Data Sets to be downloaded separately 
 
 **SICK** (Marelli et al, 2014) is the data set that was used at [SemEval-2014](http://alt.qcri.org/semeval2014/task1/) for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). It consists of 9,840 English sentence pairs, built starting from two existing sets: the 8K ImageFlickr data
 and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/data-sets/SICK.zip)
