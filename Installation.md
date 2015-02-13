@@ -26,9 +26,10 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
  > chmod 750 install.sh
  // Then for installing the EOP without TreeTagger (i) or 
  // both the EOP and TreeTagger (ii).
- (i)  > sh ./install.sh {_version_}
- (ii) > sh ./install.sh {_version_} treetagger
+ > sh ./install.sh 1.2.1 // (i)
+ // > sh ./install.sh 1.2.1 treetagger // (ii)
  ``` 
+
 
 ### Maven Artifacts Distribution
 
