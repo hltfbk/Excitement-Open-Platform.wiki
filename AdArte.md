@@ -7,14 +7,8 @@ The transformations are calculated by applying tree edit distance (Tai, 1979) on
 #### Classification
 The transformations are used as features for the T-H pairs classification. In this  context we adopt Weka (Hall et al, 2009), that is a collection of machine learning algorithms that allows for trying different algorithms like Random Forest and Support Vector Machines (SVM).
 
-#### Evaluation
-AdArte has been evaluated on two different data sets. The SICK data set (Marelli et al, 2014b) that was used at SemEval-2014 Task#1. EXCITEMENT Entailment Graph is instead a new data set developed within EXCITEMENT and containing email feedbacks sent by customers of a railway company. A first comparison of this implemented approach with other existing methods shows state-of-the-art performance.
-
-#### Future Work
+#### Current Limitation
 The current implementation of AdArte has some limitations whose solution is subject to future work. In fact with some data sets like RTE-3 where the number of labelled examples is limited (a few hundreds of pairs) and the number of the produced transformations could exceed the examples, the predictive power of the learned model could be considerably reduced.
-
-#### Related Work
-The AdArte approach is different from other approaches based on edit distance (e.g., EDITS) that calculate threshold values best separating positive from negative examples or approaches applying the transformations derived from knowledge and linguistic resources like WordNet and Wikipedia (e.g., BIUTEE).
 
 #### References
 Hall M, Frank E, Holmes G, Pfahringer B, Reutemann P, Witten IH (2009)
