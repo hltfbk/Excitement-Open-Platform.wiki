@@ -5,5 +5,7 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 #### Release Schedule 
 EOP 1.2.2  
 date: March 2015  
-feature: LAP based on DKPro 1.7  
+new features: 
+* LAP based on DKPro 1.7
+* Scorer for multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
 
