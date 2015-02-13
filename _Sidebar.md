@@ -11,7 +11,7 @@
  * [[TIE | MaxEntClassificationEDA]] 
  * [[P1EDA | AlignmentEDAP1]]
  * [[AdArte | AdArte]]
-* [[Data Set | Data Set]]
+* [[Data Sets | Data Sets]]
 * [[Lexical Resources | Lexical Resources]]
 * [[Configuration Files | configuration files]]
 * [[FAQ | Frequently asked questions]]
