@@ -2,18 +2,16 @@ There are  a number of annotated data sets you can use for experimenting. Some o
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <entailment-corpus lang="EN">
-        <pair id="1" entailment="ENTAILMENT" task="IE" >
-                <t>The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfina
-nsgroup which was later bought by the Russian state-owned oil company Rosneft .</t>
-                <h>Baikalfinansgroup was sold to Rosneft.</h>
-        </pair>
-        ................
-        ................
-        <pair id="800" entailment="ENTAILMENT" task="SUM" >
-                <t>US Steel could even have a technical advantage over Nucor since one new method of steel making it is considering, thin strip casting, may produce highe
-r quality steel than the Nucor thin slab technique.</t>
-                <h>US Steel may invest in strip casting.</h>
-        </pair>
+  <pair id="1" entailment="ENTAILMENT" task="IE" >
+    <t>The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfinansgroup which was later bought by the Russian state-owned oil company Rosneft .</t>
+    <h>Baikalfinansgroup was sold to Rosneft.</h>
+  </pair>
+  ................
+  ................
+  <pair id="800" entailment="ENTAILMENT" task="SUM" >
+    <t>US Steel could even have a technical advantage over Nucor since one new method of steel making it is considering, thin strip casting, may produce higher quality steel than the Nucor thin slab technique.</t>
+    <h>US Steel may invest in strip casting.</h>
+  </pair>
 </entailment-corpus>
 ```
 
