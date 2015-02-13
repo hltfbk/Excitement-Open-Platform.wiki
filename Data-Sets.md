@@ -1,5 +1,19 @@
 There are  a number of annotated data sets you can use for experimenting. Some of them are distributed with the EOP (i.e. RTE-3 data set for Bulgarian, English, German and Italian language) while others have to be downloaded separately due to their restrictive licence. All the data sets are distributed in RTE-3 style format that is fully compatible with the EOP.
 
+<?xml version="1.0" encoding="UTF-8"?>
+<entailment-corpus lang="EN">
+        <pair id="1" entailment="ENTAILMENT" task="IE" >
+                <t>The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$ 9.4 billion to a little known company Baikalfina
+nsgroup which was later bought by the Russian state-owned oil company Rosneft .</t>
+                <h>Baikalfinansgroup was sold to Rosneft.</h>
+        </pair>
+        <pair id="2" entailment="NONENTAILMENT" task="IE" >
+                <t>The sale was made to pay Yukos' US$ 27.5 billion tax bill, Yuganskneftegaz was originally sold for US$9.4 billion to a little known company Baikalfinan
+sgroup which was later bought by the Russian state-owned oil company Rosneft .</t>
+                <h>Yuganskneftegaz cost US$ 27.5 billion.</h>
+        </pair>
+
+
 #### Data Sets to be downloaded separately 
 
 **SICK** (Marelli et al, 2014) is the data set that was used at [SemEval-2014](http://alt.qcri.org/semeval2014/task1/) for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). It consists of 9,840 English sentence pairs, built starting from two existing sets: the 8K ImageFlickr data
