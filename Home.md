@@ -9,5 +9,6 @@ date: March 2015
 
 new features: 
 * LAP based on DKPro 1.7
+
 * Scorer for multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
 
