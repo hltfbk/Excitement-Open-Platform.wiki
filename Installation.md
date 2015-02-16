@@ -24,10 +24,10 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
  ```
  > cd ~
  > chmod 750 install.sh
- ### Then for installing the EOP without TreeTagger (i) or 
+ ### Then for installing the EOP without TreeTagger (i) OR
  ### both the EOP and TreeTagger (ii).
- > sh ./install.sh 1.2.1 ### (i)
- ### > sh ./install.sh 1.2.1 treetagger ### (ii)
+ (i)  > sh ./install.sh 1.2.1
+ (ii) > sh ./install.sh 1.2.1 treetagger
  ``` 
 
 
