@@ -5,7 +5,7 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 #### Release Schedule 
 EOP 1.2.2  
 
-date: March-April 2015  
+date: March 2015  
 
 new features: 
 * LAP based on DKPro 1.7.
