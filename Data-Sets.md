@@ -1,4 +1,4 @@
-There are  a number of annotated data sets you can use with the EOP. Some of them are distributed as part of the EOP itself (i.e. RTE-3 data set for Bulgarian, English, German and Italian language), while others have to be downloaded separately due to their restrictive licence. All the data sets are distributed in RTE-3 style format that is fully compatible with the EOP, i.e.
+There are  a number of annotated data sets you can use with the EOP. Some of them are distributed as part of the EOP itself (i.e., RTE-3 data set for Bulgarian, English, German and Italian language), while others have to be downloaded separately due to their restrictive licence. All the data sets are distributed in RTE-3 style format that is fully compatible with the EOP, i.e.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <entailment-corpus lang="EN">
