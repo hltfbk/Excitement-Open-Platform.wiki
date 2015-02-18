@@ -12,3 +12,8 @@ new features:
 
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown).
 
+
+TO DO:
+* moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
+
+* reorganizing the artifacts that are in Artifacory
