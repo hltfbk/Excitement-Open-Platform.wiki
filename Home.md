@@ -14,6 +14,8 @@ new features:
 
 
 TO DO:
-* if possible moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
+* reorganizing the Artifactory repositories
 
-* reorganizing the artifacts that are in Artifactory
+* when possible moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
+
+
