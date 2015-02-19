@@ -20,6 +20,12 @@ TO DO:
 
 * removing src/site from the EOP project
 
+* the issues tracker in GitHub seems to report a number of issues, some of which may be already been resolved. May we check?
+
+* Do you think we could remove the following ones given that they are already present in core/resources?
+
+* check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). Other files to be removed?
+
 
 
 
