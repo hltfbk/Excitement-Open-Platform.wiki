@@ -14,6 +14,11 @@ new features:
 
 
 TO DO:
+
+* LAP based on DKPro 1.7.
+
+* Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). [done]
+
 * reorganizing the Artifactory's repositories
 
 * when possible moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
