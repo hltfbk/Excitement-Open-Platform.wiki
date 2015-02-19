@@ -18,4 +18,9 @@ TO DO:
 
 * when possible moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
 
+* removing src/site from the EOP project
+
+
+
+
 
