@@ -20,7 +20,9 @@ TO DO:
 
 * reorganizing the Artifactory's repositories
 
-* when possible moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
+* Bulgarian pipeline:
+** moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
+** allowing CLARK to be use with EOPRunner from the command line
 
 * removing src/site from the EOP project
 
