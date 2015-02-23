@@ -8,7 +8,6 @@ EOP 1.2.2
 date: March 2015  
 
 new features: 
-* LAP based on DKPro 1.7.
 
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown).
 
