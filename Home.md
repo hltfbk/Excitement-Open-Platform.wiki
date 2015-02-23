@@ -14,7 +14,7 @@ new features:
 
 TO DO:
 
-* LAP based on DKPro 1.7 (developers who are interested in)
+* LAP based on DKPro 1.7
 
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [done]
 
