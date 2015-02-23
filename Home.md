@@ -18,8 +18,6 @@ TO DO:
 
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [done]
 
-* reorganizing the Artifactory's repositories; some artifacts are in a wrong place and have to be moved  (Roberto)
-
 * Bulgarian pipeline (Iliana):
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
   * allowing CLARK to be use with EOPRunner from the command line
