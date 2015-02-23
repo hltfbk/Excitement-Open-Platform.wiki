@@ -30,7 +30,7 @@ TO DO:
 
 * check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). Other files to be removed? (Meni)
 
-* AdArte EDA uses an aligner component that has been deprecated; moved to the new one. (Roberto) 
+* AdArte EDA uses an alignment component that has been deprecated; using the new one. (Roberto) 
 
 
 
