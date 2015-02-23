@@ -14,21 +14,21 @@ new features:
 
 TO DO:
 
-* LAP based on DKPro 1.7.
+* LAP based on DKPro 1.7 (Roberto and people who are interested in)
 
-* Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). [done]
+* Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [done]
 
-* reorganizing the Artifactory's repositories
+* reorganizing the Artifactory's repositories; some artifacts are in a wrong place and have to be moved  (Roberto)
 
-* Bulgarian pipeline:
+* Bulgarian pipeline (Iliana):
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
   * allowing CLARK to be use with EOPRunner from the command line
 
-* removing src/site from the EOP project
+* removing src/site from the EOP project (Roberto)
 
-* the issues tracker in GitHub seems to report a number of issues, some of which may be already been resolved. May we check?
+* the issues tracker in GitHub seems to report a number of issues, some of which may be already been resolved. May we check? (Meni and Roberto)
 
-* check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). Other files to be removed?
+* check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). Other files to be removed? (Meni)
 
 
 
