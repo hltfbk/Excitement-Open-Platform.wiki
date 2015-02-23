@@ -20,7 +20,7 @@ TO DO:
 
 * Bulgarian pipeline (Iliana):
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
-  * allowing CLARK to be use with EOPRunner from the command line
+  * allowing CLARK to be used with EOPRunner from the command line
 
 * removing src/site from the EOP project (Roberto)
 
