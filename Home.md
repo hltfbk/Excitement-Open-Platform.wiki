@@ -24,16 +24,16 @@ TO DO:
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency  
   * allowing CLARK to be used with EOPRunner from the command line  
 
-  Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipelin is not available from the command like.
+  Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command like.
 
 * Removing src/site from the EOP project (Roberto) [working time:1, status: in progress]  
   Description: this directory is not necessary any more.
 
 * Removing solved issues from the the issues tracker. (Meni, Roberto) [working time:2, status: in progress]  
-  Description: the issue tracker seems to report a number of issues, some of which may be already been resolved. May we check? (Meni, Roberto) [working time:2, status: in progress]
+  Description: the issue tracker seems to report a number of issues, some of which may be already been resolved. (Meni, Roberto) [working time:2, status: in progress]
   
-* Checking if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). (Meni) [working time:1, status: in progress]  
-  Description: this directories are already present in the EOP GitHub repository.
+* Checking if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. (Meni) [working time:1, status: in progress]  
+  Description: this directories are already present in the GitHub repository.
 
 * Updating AdArte EDA (Roberto) [working time:4, optional task, status: not planned]
   Description: The EDA uses an alignment component that has been deprecated; we would need to use new one. 
