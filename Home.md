@@ -24,7 +24,7 @@ TO DO:
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency  
   * allowing CLARK to be used with EOPRunner from the command line  
 
-Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipelin is not available from the command like.
+  Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipelin is not available from the command like.
 
 * Removing src/site from the EOP project (Roberto) [working time:1, status: in progress]  
   Description: this directory is not necessary any more.
