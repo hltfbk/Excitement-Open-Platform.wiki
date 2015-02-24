@@ -58,6 +58,8 @@ With EOP we provide some examples that you can try to become more confident with
  * Check the method main in the code and set the value of the reported variables so that they correspond
 to the path where the EOP file of the resources is, e.g. /home/user_name/eop-resources-{_version_}/
 
+* Open and Check the EDA's configuration file (e.g. /home/user_name/eop-resources-{_version_}/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml) so that the reported parameters point to the path of the resources file.
+
  * Right click on HelloWorld.java in myProject/src/main/java and the Run As → Java Application
 
 
