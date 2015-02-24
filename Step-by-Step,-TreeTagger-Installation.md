@@ -11,7 +11,7 @@ End
 
 TreeTagger is a tool for annotating text with part-of-speech and lemma information. It is essential for other linguistic processing pipelines (e.g., MaltParser), and also needed for running some EDAs' configuration. The EOP cannot ship this tool given that it has its own license, which is not compatible with the EOP one. 
 
-**TreeTagger can be installed automatically during the EOP installation. The install.sh script allows you to do that.** 
+**TreeTagger can be installed automatically during the EOP installation. The install.sh script allows you to do that. However in case you would like to use the EOP as a library from you own code you have to install TreeTagger manually as reported below.** 
 
 If you have instead decided to install TreeTagger manually, the first thing is reading the license agreement and agree with it:  http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/Tagger-Licence
 Actual installation is almost automated with a script. (The script will force you to read the license agreement, and won’t process unless you agree with it). Installing TreeTagger requires these 3 steps:
