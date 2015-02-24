@@ -13,15 +13,53 @@ With EOP we provide some examples that you can try to become more confident with
  > tar -xvzf myProject-EOPv{_version_}.tar.gz
  ```
 
-4. Import the Maven project into Eclipse
+4. Download [[eop-resources-{_version_}.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/eop-resources-{_version_}.tar.gz]] containing the needed resources (e.g. configuration files, data sets, WordNet) and save it into your home directory.
+
+5. Unzip the file
+ ```
+ > tar -xvzf eop-resources-{_version_}.tar.gz
+ ```
+
+6. Install TreeTagger
+
+  * Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP{_version_}/resources/build.xml]] build.xml file.
+
+  * Move into the home directory of your project (e.g. myProject) e.g.
+    ```
+    > cd ~/programs/myProject/
+    ```
+
+  * Create the new directory treetagger, i.e.
+    ```
+    > mkdir -p src/scripts/treetagger/
+    ```
+
+  * Go into the new directory, i.e.
+    ```
+    > cd src/scripts/treetagger/
+    ```
+
+  * Copy the build.xml file into the current directory, e.g.
+    ```
+    > cp /home/user_name/Downloads/build.xml ./
+    ```
+
+  * Run the installation script by calling ANT build tool, i.e.
+    ```
+    > ant local-maven
+    ```
+
+7. Import the Maven project into Eclipse
 
  Maven projects can be imported using File → Import → Maven → Existing Maven Projects
 
-5. Run one of the examples in the project (e.g. Hello World!)
+8. Run one of the examples in the project (e.g. Hello World!)
 
- * Check the method main in the code and set the value of the reported variable so that they correspond
-to the path where EOP has been installed.
+ * Check the method main in the code and set the value of the reported variables so that they correspond
+to the path where the EOP file of the resources is, e.g. /home/user_name/eop-resources-{_version_}/
 
  * Right click on HelloWorld.java in myProject/src/main/java and the Run As → Java Application
+
+
 
 
