@@ -36,7 +36,7 @@ TO DO:
   Description: this directories are already present in the GitHub repository.
 
 * Updating AdArte EDA (Roberto) [working time:4, optional task, status: not planned]
-  Description: The EDA uses an alignment component that has been deprecated; we would need to use new one. 
+  Description: The EDA uses an alignment component that has been deprecated; we would need to use a new version of it. 
 
 
 
