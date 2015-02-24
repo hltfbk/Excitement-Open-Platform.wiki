@@ -16,7 +16,7 @@ new features:
 
 TO DO:
 
-* LAP based on DKPro 1.7 (Roberto, DKPro people) [working time:4, status: in progress]  
+* LAP based on DKPro 1.7 (Roberto, DKPro people) [working time:5, status: in progress]  
   Description: moving to DKPro 1.7 allows to exploit DKPro improvements and using new tools/model for preprocessing. 
 
 * Adding a scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [working time:2, status: completed]  
