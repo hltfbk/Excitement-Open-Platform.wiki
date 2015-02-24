@@ -32,7 +32,7 @@ TO DO:
 * Removing solved issues from the the issues tracker. (Meni, Roberto) [working time:2, status: in progress]  
   Description: the issue tracker seems to report a number of issues, some of which may be already been resolved. (Meni, Roberto) [working time:2, status: in progress]
   
-* Checking if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. (Meni) [working time:1, status: in progress]  
+* Checking if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. (Meni) [working time:2, status: in progress]  
   Description: this directories are already present in the GitHub repository.
 
 * Updating AdArte EDA (Roberto) [working time:4, optional task, status: not planned]
