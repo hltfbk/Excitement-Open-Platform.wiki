@@ -14,21 +14,22 @@ new features:
 
 TO DO:
 
-* LAP based on DKPro 1.7
+* LAP based on DKPro 1.7 (Roberto, DKPro people) [working time:4, status: in progress]
+  Description: moving to DKPro 1.7 allows to exploit DKPro improvements and using new tools/model for preprocessing. 
 
-* Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [done]
+* Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [working time:2, status: completed]
 
-* Bulgarian pipeline (Iliana):
+* Bulgarian pipeline (Iliana, Roberto) [working time:4, status: in progress]
   * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency
   * allowing CLARK to be used with EOPRunner from the command line
 
-* removing src/site from the EOP project (Roberto)
+* removing src/site from the EOP project (Roberto) [working time:1, status: in progress]
 
-* the issues tracker in GitHub seems to report a number of issues, some of which may be already been resolved. May we check? (Meni and Roberto)
+* the issues tracker in GitHub seems to report a number of issues, some of which may be already been resolved. May we check? (Meni, Roberto) [working time:2, status: in progress]
 
-* check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). Other files to be removed? (Meni)
+* check if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file (they are already in GitHub). (Meni) [working time:1, status: in progress]
 
-* AdArte EDA uses an alignment component that has been deprecated; using the new one. (Roberto) 
+* AdArte EDA uses an alignment component that has been deprecated; using the new one. (Roberto) [working time:4, optional task, status: not planned]
 
 
 
