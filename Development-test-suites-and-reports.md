@@ -1330,9 +1330,9 @@ Configuration ID: P1fnr_de_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: base (i.e. identical lemma alignment + meteor-paraphrase alignments)
-Preprocessing: describe the pipeline here 
-Results(Accuracy): 0.7107
+Lexical Resources: base (i.e. identical lemma alignment + meteor-paraphrase alignments)  
+Preprocessing: describe the pipeline here  
+Results(Accuracy): 0.7107  
 
 Author name: Kathrin Eichler
 Affiliation: 
@@ -1346,8 +1346,8 @@ Configuration ID: P1fnr_de_1_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: base + derivBase
-Preprocessing: describe the pipeline here  
+Lexical Resources: base + derivBase  
+Preprocessing: describe the pipeline here   
 Results(Accuracy): 0.7327
 
 Author name: Kathrin Eichler
@@ -1362,8 +1362,8 @@ Configuration ID: P1fnr_de_2_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: base + transDM distsim  
-Preprocessing: describe the pipeline here  
+Lexical Resources: base + transDM distsim    
+Preprocessing: describe the pipeline here   
 Results(Accuracy): 0.6572
 
 Author name: Kathrin Eichler
@@ -1378,8 +1378,8 @@ Configuration ID: P1fnr_de_3_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: base + derivBase and distsim
-Preprocessing: describe the pipeline here  
+Lexical Resources: base + derivBase and distsim   
+Preprocessing: describe the pipeline here   
 Results(Accuracy): 0.6808
 
 Author name: Kathrin Eichler
@@ -1394,8 +1394,8 @@ Configuration ID: P1fnr_de_4_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: base - meteor-paraphrase (means == only identical lemma with no resources == bare minimum)  
-Preprocessing: describe the pipeline here  
+Lexical Resources: base - meteor-paraphrase (means == only identical lemma with no resources == bare minimum)   
+Preprocessing: describe the pipeline here    
 Results(Accuracy): 0.7091
 
 Author name: Kathrin Eichler
