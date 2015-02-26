@@ -126,7 +126,12 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**FBK**_ | NICE | EN |    (pure split, balanced)   |  | [link] (#P1NPB) |
 |           |      |    |    no resource               | 0.6671 (F+: 0.6918) |  |
 |           |      |    |    paraphrase table          | 0.6665 (F+: 0.6915) |  | 
-
+| | | | | | |
+| _**DFKI**_ | OMQ | DE | resource_name? (balanced) | 0.7107 (F+: 0.6923) | [link] (#P1fnr_de_report)   |
+|            |     |    | resource_name? (balanced) | 0.7327 (F+: 0.7240) | [link] (#P1fnr_de_1_report) |
+|            |     |    | resource_name? (balanced) | 0.6572 (F+: 0.6305) | [link] (#P1fnr_de_2_report) |
+|            |     |    | resource_name? (balanced) | 0.6808 (F+: 0.6622) | [link] (#P1fnr_de_3_report) |
+|            |     |    | resource_name? (balanced) | 0.7091 (F+: 0.6848) | [link] (#P1fnr_de_4_report) | 
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
