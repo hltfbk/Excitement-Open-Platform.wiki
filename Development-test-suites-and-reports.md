@@ -1334,8 +1334,8 @@ Lexical Resources: base (i.e. identical lemma alignment + meteor-paraphrase alig
 Preprocessing: describe the pipeline here  
 Results(Accuracy): 0.7107  
 
-Author name: Kathrin Eichler
-Affiliation: 
+Author name: Kathrin Eichler  
+Affiliation:  
 Contact Information: XXX [@] YYYYY
 
 <p></p>
@@ -1350,8 +1350,8 @@ Lexical Resources: base + derivBase
 Preprocessing: describe the pipeline here   
 Results(Accuracy): 0.7327
 
-Author name: Kathrin Eichler
-Affiliation: 
+Author name: Kathrin Eichler  
+Affiliation:  
 Contact Information: XXX [@] YYYYY
 
 <p></p>
@@ -1366,8 +1366,8 @@ Lexical Resources: base + transDM distsim
 Preprocessing: describe the pipeline here   
 Results(Accuracy): 0.6572
 
-Author name: Kathrin Eichler
-Affiliation: 
+Author name: Kathrin Eichler  
+Affiliation:   
 Contact Information: XXX [@] YYYYY
 
 <p></p>
@@ -1380,11 +1380,11 @@ Data Set: OMQ (data set revision?) -- balanced
 Language: DE     
 Lexical Resources: base + derivBase and distsim   
 Preprocessing: describe the pipeline here   
-Results(Accuracy): 0.6808
+Results(Accuracy): 0.6808  
 
-Author name: Kathrin Eichler
-Affiliation: 
-Contact Information: XXX [@] YYYYY
+Author name: Kathrin Eichler  
+Affiliation:  
+Contact Information: XXX [@] YYYYY  
 
 <p></p>
 
@@ -1396,10 +1396,10 @@ Data Set: OMQ (data set revision?) -- balanced
 Language: DE     
 Lexical Resources: base - meteor-paraphrase (means == only identical lemma with no resources == bare minimum)   
 Preprocessing: describe the pipeline here    
-Results(Accuracy): 0.7091
+Results(Accuracy): 0.7091  
 
-Author name: Kathrin Eichler
-Affiliation: 
+Author name: Kathrin Eichler  
+Affiliation:  
 Contact Information: XXX [@] YYYYY
 
 
