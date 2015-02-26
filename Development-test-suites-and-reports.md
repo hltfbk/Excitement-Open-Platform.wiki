@@ -1322,4 +1322,82 @@ Contact Information: nastase [@] fbk.eu
 
 [Download the configuration file, model and results](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.1.3/configurations/P1EDA/EN/NICE/NICE_revised_balanced_pureSplit_P1EDA.tar.gz)
 
+<p></p>
+
+**EXPERIMENT:** <a name="P1fnr_de_report">P1fnr_de_report</a>
+
+Configuration ID: P1fnr_de_report
+
+Data Set: OMQ (data set revision?) -- balanced  
+Language: DE     
+Lexical Resources: describe the resources here 
+Preprocessing: describe the pipeline here 
+Results(Accuracy): 0.7107
+
+Author name:   
+Affiliation: 
+Contact Information: XXX [@] YYYYY
+
+<p></p>
+
+**EXPERIMENT:** <a name="P1fnr_de_1_report">P1fnr_de_1_report</a>
+
+Configuration ID: P1fnr_de_1_report
+
+Data Set: OMQ (data set revision?) -- balanced  
+Language: DE     
+Lexical Resources: describe the resources here 
+Preprocessing: describe the pipeline here 
+Results(Accuracy): 
+
+Author name:   
+Affiliation: 
+Contact Information: XXX [@] YYYYY
+
+<p></p>
+
+**EXPERIMENT:** <a name="P1fnr_de_2_report">P1fnr_de_2_report</a>
+
+Configuration ID: P1fnr_de_2_report
+
+Data Set: OMQ (data set revision?) -- balanced  
+Language: DE     
+Lexical Resources: describe the resources here 
+Preprocessing: describe the pipeline here 
+Results(Accuracy): 
+
+Author name:   
+Affiliation: 
+Contact Information: XXX [@] YYYYY
+
+<p></p>
+
+**EXPERIMENT:** <a name="P1fnr_de_4_report">P1fnr_de_4_report</a>
+
+Configuration ID: P1fnr_de_4_report
+
+Data Set: OMQ (data set revision?) -- balanced  
+Language: DE     
+Lexical Resources: describe the resources here 
+Preprocessing: describe the pipeline here 
+Results(Accuracy):
+
+<p></p>
+
+**EXPERIMENT:** <a name="P1fnr_de_3_report">P1fnr_de_3_report</a>
+
+Configuration ID: P1fnr_de_3_report
+
+Data Set: OMQ (data set revision?) -- balanced  
+Language: DE     
+Lexical Resources: describe the resources here 
+Preprocessing: describe the pipeline here 
+Results(Accuracy): 0.7107
+
+Author name:   
+Affiliation: 
+Contact Information: XXX [@] YYYYY
+
+
+
 ***
