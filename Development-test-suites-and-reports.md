@@ -127,11 +127,11 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 |           |      |    |    no resource               | 0.6671 (F+: 0.6918) |  |
 |           |      |    |    paraphrase table          | 0.6665 (F+: 0.6915) |  | 
 | | | | | | |
-| _**DFKI**_ | OMQ | DE | resource_name? (balanced) | 0.7107 (F+: 0.6923) | [link] (#P1fnr_de_report)   |
-|            |     |    | resource_name? (balanced) | 0.7327 (F+: 0.7240) | [link] (#P1fnr_de_1_report) |
-|            |     |    | resource_name? (balanced) | 0.6572 (F+: 0.6305) | [link] (#P1fnr_de_2_report) |
-|            |     |    | resource_name? (balanced) | 0.6808 (F+: 0.6622) | [link] (#P1fnr_de_3_report) |
-|            |     |    | resource_name? (balanced) | 0.7091 (F+: 0.6848) | [link] (#P1fnr_de_4_report) | 
+| _**DFKI**_ | OMQ | DE | base                                      (balanced) | 0.7107 (F+: 0.6923) | [link] (#P1fnr_de_report)   |
+|            |     |    | base + derivBase (balanced)              | 0.7327 (F+: 0.7240) | [link] (#P1fnr_de_1_report) |
+|            |     |    | base + transDM distsim  (balanced)       | 0.6572 (F+: 0.6305) | [link] (#P1fnr_de_2_report) |
+|            |     |    | base + derivBase and distsim  (balanced) | 0.6808 (F+: 0.6622) | [link] (#P1fnr_de_3_report) |
+|            |     |    | base - meteor-paraphrase (balanced)      | 0.7091 (F+: 0.6848) | [link] (#P1fnr_de_4_report) | 
 
 CV: CatVar, WN: WordNet, WP: Wikipedia, VO: VerbOcean, GNPos: GermaNet with POS tags, DS: DewakDistributional, DBPos: DerivBase with POS tags, TP: TreePattern, TPPos:  TreePattern with POS tags, TS: TreeSkeleton   
 
@@ -1330,7 +1330,7 @@ Configuration ID: P1fnr_de_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here 
+Lexical Resources: base (i.e. identical lemma alignment + meteor-paraphrase alignments)
 Preprocessing: describe the pipeline here 
 Results(Accuracy): 0.7107
 
@@ -1346,7 +1346,7 @@ Configuration ID: P1fnr_de_1_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here  
+Lexical Resources: base + derivBase
 Preprocessing: describe the pipeline here  
 Results(Accuracy): 0.7327
 
@@ -1362,7 +1362,7 @@ Configuration ID: P1fnr_de_2_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here  
+Lexical Resources: base + transDM distsim  
 Preprocessing: describe the pipeline here  
 Results(Accuracy): 0.6572
 
@@ -1378,7 +1378,7 @@ Configuration ID: P1fnr_de_3_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here  
+Lexical Resources: base + derivBase and distsim
 Preprocessing: describe the pipeline here  
 Results(Accuracy): 0.6808
 
@@ -1394,7 +1394,7 @@ Configuration ID: P1fnr_de_4_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here  
+Lexical Resources: base - meteor-paraphrase (means == only identical lemma with no resources == bare minimum)  
 Preprocessing: describe the pipeline here  
 Results(Accuracy): 0.7091
 
