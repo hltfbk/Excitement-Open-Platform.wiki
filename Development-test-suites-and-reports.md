@@ -1334,7 +1334,7 @@ Lexical Resources: describe the resources here
 Preprocessing: describe the pipeline here 
 Results(Accuracy): 0.7107
 
-Author name:   
+Author name: Kathrin Eichler
 Affiliation: 
 Contact Information: XXX [@] YYYYY
 
@@ -1346,11 +1346,11 @@ Configuration ID: P1fnr_de_1_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here 
-Preprocessing: describe the pipeline here 
-Results(Accuracy): 
+Lexical Resources: describe the resources here  
+Preprocessing: describe the pipeline here  
+Results(Accuracy): 0.7327
 
-Author name:   
+Author name: Kathrin Eichler
 Affiliation: 
 Contact Information: XXX [@] YYYYY
 
@@ -1362,11 +1362,11 @@ Configuration ID: P1fnr_de_2_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here 
-Preprocessing: describe the pipeline here 
-Results(Accuracy): 
+Lexical Resources: describe the resources here  
+Preprocessing: describe the pipeline here  
+Results(Accuracy): 0.6572
 
-Author name:   
+Author name: Kathrin Eichler
 Affiliation: 
 Contact Information: XXX [@] YYYYY
 
@@ -1378,9 +1378,13 @@ Configuration ID: P1fnr_de_3_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here 
-Preprocessing: describe the pipeline here 
-Results(Accuracy):
+Lexical Resources: describe the resources here  
+Preprocessing: describe the pipeline here  
+Results(Accuracy): 0.6808
+
+Author name: Kathrin Eichler
+Affiliation: 
+Contact Information: XXX [@] YYYYY
 
 <p></p>
 
@@ -1390,11 +1394,11 @@ Configuration ID: P1fnr_de_4_report
 
 Data Set: OMQ (data set revision?) -- balanced  
 Language: DE     
-Lexical Resources: describe the resources here 
-Preprocessing: describe the pipeline here 
-Results(Accuracy): 0.7107
+Lexical Resources: describe the resources here  
+Preprocessing: describe the pipeline here  
+Results(Accuracy): 0.7091
 
-Author name:   
+Author name: Kathrin Eichler
 Affiliation: 
 Contact Information: XXX [@] YYYYY
 
