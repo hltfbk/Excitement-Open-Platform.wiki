@@ -6,7 +6,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 * [EDITS](#EDITS_T)
 * [TIE](#TIE_T)
 * [P1EDA](#P1EDA_T)
-* [AdArte](#YaTDEDA_T), (A Transformation-Driven Approach for Recognizing Textual Entailment)
+* [AdArte](#YaTDEDA_T)
 
 ***
 
