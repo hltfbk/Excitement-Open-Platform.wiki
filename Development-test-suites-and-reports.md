@@ -1335,8 +1335,8 @@ Preprocessing: describe the pipeline here
 Results(Accuracy): 0.7107  
 
 Author name: Kathrin Eichler  
-Affiliation:  
-Contact Information: XXX [@] YYYYY
+Affiliation: DFKI 
+Contact Information: kathrin.eichler [@] dfki.de
 
 <p></p>
 
@@ -1351,8 +1351,8 @@ Preprocessing: describe the pipeline here
 Results(Accuracy): 0.7327
 
 Author name: Kathrin Eichler  
-Affiliation:  
-Contact Information: XXX [@] YYYYY
+Affiliation: DFKI 
+Contact Information: kathrin.eichler [@] dfki.de
 
 <p></p>
 
@@ -1367,8 +1367,8 @@ Preprocessing: describe the pipeline here
 Results(Accuracy): 0.6572
 
 Author name: Kathrin Eichler  
-Affiliation:   
-Contact Information: XXX [@] YYYYY
+Affiliation: DFKI 
+Contact Information: kathrin.eichler [@] dfki.de
 
 <p></p>
 
@@ -1383,8 +1383,8 @@ Preprocessing: describe the pipeline here
 Results(Accuracy): 0.6808  
 
 Author name: Kathrin Eichler  
-Affiliation:  
-Contact Information: XXX [@] YYYYY  
+Affiliation: DFKI 
+Contact Information: kathrin.eichler [@] dfki.de
 
 <p></p>
 
@@ -1399,8 +1399,8 @@ Preprocessing: describe the pipeline here
 Results(Accuracy): 0.7091  
 
 Author name: Kathrin Eichler  
-Affiliation:  
-Contact Information: XXX [@] YYYYY
+Affiliation: DFKI 
+Contact Information: kathrin.eichler [@] dfki.de
 
 
 
