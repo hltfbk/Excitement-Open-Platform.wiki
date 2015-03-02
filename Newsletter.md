@@ -2,6 +2,4 @@ It is our pleasure to distribute this newsletter to members and supporters in th
 
 People can contribute to this newsletter in different ways, e.g. reporting what they use the EOP for, new available features, or the obtained results. They could also give their availability for writing and/or reviewing the newsletter.
 
-Issues:
-
-[Newsletter N.1, February 2015](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/Newsletter/EOP_Newsletter_February_2015.pdf)
+Take a look at Issue #1: [Newsletter N.1, February 2015](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/Newsletter/EOP_Newsletter_February_2015.pdf)
