@@ -22,8 +22,8 @@ TO DO:
 * Adding a scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [working time:2, status: completed]  
   Description: the current scorer can not evaluate multi-class classification problems; working with data sets like RTE-5 and SICK requires this type of evaluation.
 
-* Bulgarian pipeline (Iliana, Roberto) [working time:4, status: in progress]
-  * moving CLARK (Bulgarian pipeline) data from lap/resources to a jar file and use it as a dependency  
+* Bulgarian pipeline (Iliana, Roberto) [working time:3, status: in progress]
+  * moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file  
   * allowing CLARK to be used with EOPRunner from the command line  
 
   Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.
