@@ -34,7 +34,7 @@ TO DO:
 
 
 * Removing solved issues from the the issues tracker. (Meni, Roberto) [working time:2, status: in progress]  
-  Description: the issue tracker seems to report a number of issues, some of which may be already been resolved. (Meni, Roberto) [working time:2, status: in progress]
+  Description: the issue tracker seems to report a number of issues, some of which may be already been resolved.
   
 
 * Removing the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data (Britta,Meni,Roberto) [working time:1, status: completed]  
