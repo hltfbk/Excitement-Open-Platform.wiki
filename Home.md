@@ -22,20 +22,20 @@ TO DO:
 * Adding a scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown). (Roberto) [working time:2, status: completed]  
   Description: the current scorer can not evaluate multi-class classification problems; working with data sets like RTE-5 and SICK requires this type of evaluation.
 
-* Bulgarian pipeline (Iliana, Roberto) [working time:3, status: in progress]
-  * moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file  
-  * allowing CLARK to be used with EOPRunner from the command line  
+* Bulgarian pipeline (Iliana, Roberto) [working time:2, status: in progress]
+  * moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file (e.g. eop-resources); users to use CLARK will set the global variable EOP_RESOURCES pointing to the directory eop-resources containing the data required by CLARK.
 
   Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.
 
-* Removing src/site from the EOP project (Roberto) [working time:1, status: in progress]  
+* Removing src/site from the EOP project (Roberto) [working time:1, status: completed]  
   Description: this directory is not necessary any more.
 
 * Removing solved issues from the the issues tracker. (Meni, Roberto) [working time:2, status: in progress]  
   Description: the issue tracker seems to report a number of issues, some of which may be already been resolved. (Meni, Roberto) [working time:2, status: in progress]
   
-* Checking if we can remove the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. (Meni) [working time:2, status: in progress]  
-  Description: this directories are already present in the GitHub repository.
+* Removing the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. Removing the directories derivbase, and dewakdistributional-data from core/../resources), as they are deprecated, while we do not have to touch dewakdistributional-data-10k (Britta,Meni,Roberto) [working time:1, status: completed]  
+
+  Description: the same directories are present in the eop-resources file, GitHub repository, and artifactory. Some of them are deprecated too. 
 
 * Updating AdArte EDA (Roberto) [working time:4, optional task, status: not planned]
   Description: The EDA uses an alignment component that has been deprecated; we would need to use a new version of it. 
