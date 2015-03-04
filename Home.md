@@ -25,7 +25,7 @@ TO DO:
 
 
 * Bulgarian pipeline (Iliana, Roberto) [working time:2, status: in progress]
-  Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.  
+  Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.    
   Working plan: moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file (e.g. eop-resources); users to use CLARK will set the global variable EOP_RESOURCES pointing to the directory eop-resources containing the data required by CLARK.
 
  
@@ -38,7 +38,7 @@ TO DO:
   
 
 * Removing the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data (Britta,Meni,Roberto) [working time:1, status: completed]  
-  Description: the same directories are present in the eop-resources file, GitHub repository, and artifactory. Some of them are deprecated too. 
+  Description: the same directories are present in the eop-resources file, GitHub repository, and artifactory. Some of them are deprecated too.   
   Working plan: removing the directories derivbase, dewakdistributional-data-10k and dewakdistributional-data from the eop-resources file. Removing the directories derivbase, and dewakdistributional-data from core/../resources), as they are deprecated, while we do not have to touch dewakdistributional-data-10k 
 
 
