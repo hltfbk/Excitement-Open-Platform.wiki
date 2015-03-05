@@ -26,7 +26,7 @@ TO DO:
 
 * Bulgarian pipeline (Iliana, Roberto) [working time:2, status: in progress]
   Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.    
-  Working plan: moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file (e.g. eop-resources); users to use CLARK will set the global variable EOP_RESOURCES pointing to the directory eop-resources containing the data required by CLARK.
+  Working plan: moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file (e.g. eop-resources). Users to use CLARK will set the global variable EOP_RESOURCES pointing to the directory eop-resources containing the data required by CLARK: CLARK is not able to read these files from a jar file!
 
  
 * Removing src/site from the EOP project (Roberto) [working time:1, status: completed]  
