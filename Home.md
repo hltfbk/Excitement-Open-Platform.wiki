@@ -24,7 +24,7 @@ TO DO:
   Description: the current scorer can not evaluate multi-class classification problems; working with data sets like RTE-5 and SICK requires this type of evaluation.
 
 
-* Bulgarian pipeline (Iliana, Roberto) [working time:2, status: in progress]
+* Bulgarian pipeline (Iliana, Roberto) [working time:2, status: completed]
   Description: (i) if you commit binary files to the repository, the size of the repository will become much larger. (ii) the current versions of the Bulgarian pipeline is not available from the command line.    
   Working plan: moving CLARK (Bulgarian pipeline) data from lap/resources to a separate file (e.g. eop-resources). Users to use CLARK will set the global variable EOP_RESOURCES pointing to the directory eop-resources containing the data required by CLARK. Please note that CLARK is not able to read these files from a jar file!
 
