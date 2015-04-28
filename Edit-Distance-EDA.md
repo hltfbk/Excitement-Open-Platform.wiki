@@ -1,4 +1,4 @@
-Edit distance EDA casts textual entailment as the problem of mapping the whole
+Edit distance EDA, i.e. a fairly basic implementation of the system described in (Kouylekov and Magnini 2005), casts textual entailment as the problem of mapping the whole
 content of H into the content of T. Mappings are performed as sequences of editing
 operations (i.e. insertion, deletion, substitution of text portions) needed to transform T
 into H, where each edit operation has a cost associated with it. Different costs mean different distance functions. These are the most commonly used:
