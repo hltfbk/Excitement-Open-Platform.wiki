@@ -7,7 +7,7 @@
 * [[Step by Step Tutorial | step by step tutorial]]
 * Entailment Algorithms
  * [[BIUTEE | BIUTEE]]          
- * [[EditDistance | Edit Distance EDA]]       
+ * [[EditDistance | EditDistance]]       
  * [[TIE | MaxEntClassificationEDA]] 
  * [[P1EDA | AlignmentEDAP1]]
  * [[AdArte | AdArte]]
