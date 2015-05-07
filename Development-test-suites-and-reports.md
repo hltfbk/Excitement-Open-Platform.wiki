@@ -3,7 +3,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 ***
 
 * [BIUTEE](#BIUTEE_T)
-* [EDITS](#EDITS_T)
+* [EditDistance](#EDITS_T)
 * [TIE](#TIE_T)
 * [P1EDA](#P1EDA_T)
 * [AdArte](#YaTDEDA_T)
@@ -26,7 +26,7 @@ This page contains a log of the (most relevant) tests of the EOP on both RTE and
 | _**Bar Ilan**_ | NICE | EN | WN,VO (mixed split, not balanced)    | 0.7911 (F1: 0.6270)     |             |
 | _**Bar Ilan**_ | NICE | EN | WN,VO (pure split, not balanced)     | 0.8482 (F1: 0.2394)     |              |
 | | | | | | |
-| <a name=EDITS_T></a>[EDITS](#EDITS) | | | | | |
+| <a name=EDITS_T></a>[EditDistance](#EDITS) | | | | | |
 | FBK | RTE-3 | DE |    | 0.61250      | [link](#E1)  |
 | FBK | RTE-3 | DE | WN | 0.61250      | [link](#E2)  |
 | _**FBK**_ | OMQ | DE | WN (balanced)     | 0.71698 (F+ : 0.70779) | [link](#EOMQ1) |
