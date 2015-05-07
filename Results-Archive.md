@@ -12,7 +12,7 @@ Please note that some of the experiments reported below might have been done usi
 | [BIUTEE](#BIUTEE) | | | | | |
 | | RTE-3 | EN | WN,CV |      | [link](#B1)  |
 | | | | | | |
-| [EDITS](#EDITS) | | | | | |
+| [EditDistance](#EDITS) | | | | | |
 | | RTE-3 | DE |    | 0.61250 | [link](#E1)  |
 | | RTE-3 | DE | WN | 0.61250 | [link](#E2)  |
 | | RTE-3 | EN |    | 0.62000 | [link](#E3)  |
