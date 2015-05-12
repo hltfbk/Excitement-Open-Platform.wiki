@@ -1,6 +1,6 @@
 The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/) (EOP) is a generic architecture and a comprehensive implementation for textual inference in multiple languages. The platform includes state-of-art algorithms, a large number of knowledge resources, and facilities for experimenting and testing innovative approaches. 
 
-**This documentation is the documentation of the next EOP release. Users who want to use EOP should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/**
+**This is the documentation of the next EOP release. Users who want to use EOP should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/**
 
 #### Release Schedule 
 EOP 1.2.2  
