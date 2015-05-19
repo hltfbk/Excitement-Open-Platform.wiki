@@ -161,7 +161,31 @@ Here is an example:
        </Negative_Pairs>
      </Result>
 ```
- 
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<results>
+  <label id="NONENTAILMENT">
+    <Precision>65.033</Precision>
+    <Recall>51.026</Recall>
+    <F1>57.184</F1>
+    <ContingencyTable FN="191" FP="107" TN="303" TP="199"/>
+  </label>
+  <label id="ENTAILMENT">
+    <Precision>61.336</Precision>
+    <Recall>73.902</Recall>
+    <F1>67.035</F1>
+    <ContingencyTable FN="107" FP="191" TN="199" TP="303"/>
+  </label>
+  <Accuracy>62.750</Accuracy>
+  <Precision>62.750</Precision>
+  <Recall>62.750</Recall>
+  <F1micro>62.750</F1micro>
+  <ContingencyTable FN="298" FP="298" TN="502" TP="502"/>
+</results>
+```
+
+
 ## Quick Start is finished!
 
 ![Complete](../blob/gh-pages/wiki-images/quick-start/Quick-Start-Images.jpg?raw=true)
