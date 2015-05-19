@@ -811,7 +811,7 @@ Scorer (that is in util/eval/) is the class implementing the scorer for evaluati
 509     ENTAILMENT      Entailment      0.07417582417582214
 ```
 
-The first columns is the T/H pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation.
+The first columns is the T/H pair id, the second is the annotation of the gold standard, the third is the annotation made by the EDA and the last one is the confidence of that annotation. 
 To produce that file we need to revise a little bit the code in Section 5. In the rest of the section we suppose that the data set has been already processed by LAPs.
 
 The first thing to do when one wants to use Scorer is to add an additional EOP dependency into your project. Open the pom.xml file of your project and add this dependency:
@@ -899,7 +899,31 @@ Finally Scorer can be called.
 Scorer.score(new File(/home/user_name/eop-resources-{_version_}/results/myResults.txt), /home/user_name/eop-resources-{_version_}/results/myResults.eval);
 ```
 
-where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set while myResults.txt is the file containing the annotated T/H pairs produced with the code above.
+where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set, e.g.:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<results>
+  <label id="NONENTAILMENT">
+    <Precision>65.033</Precision>
+    <Recall>51.026</Recall>
+    <F1>57.184</F1>
+    <ContingencyTable FN="191" FP="107" TN="303" TP="199"/>
+  </label>
+  <label id="ENTAILMENT">
+    <Precision>61.336</Precision>
+    <Recall>73.902</Recall>
+    <F1>67.035</F1>
+    <ContingencyTable FN="107" FP="191" TN="199" TP="303"/>
+  </label>
+  <Accuracy>62.750</Accuracy>
+  <Precision>62.750</Precision>
+  <Recall>62.750</Recall>
+  <F1micro>62.750</F1micro>
+  <ContingencyTable FN="298" FP="298" TN="502" TP="502"/>
+</results>
+```
+
+myResults.txt is instead the file containing the annotated T/H pairs produced with the code above.
 
 
 
