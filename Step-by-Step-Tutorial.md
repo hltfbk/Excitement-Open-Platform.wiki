@@ -899,17 +899,19 @@ Finally Scorer can be called.
 Scorer.score(new File(/home/user_name/eop-resources-{_version_}/results/myResults.txt), /home/user_name/eop-resources-{_version_}/results/myResults.eval);
 ```
 
-where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set, e.g.:
+where myResults.eval will contain the scorer output consisting of the accuracy and F1 measure for the annotated data set, e.g.,
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <results>
   <label id="NONENTAILMENT">
+    <Accuracy>62.750</Accuracy>
     <Precision>65.033</Precision>
     <Recall>51.026</Recall>
     <F1>57.184</F1>
     <ContingencyTable FN="191" FP="107" TN="303" TP="199"/>
   </label>
   <label id="ENTAILMENT">
+    <Accuracy>62.750</Accuracy>
     <Precision>61.336</Precision>
     <Recall>73.902</Recall>
     <F1>67.035</F1>
