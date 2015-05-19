@@ -141,37 +141,17 @@ Take a look at the file of the results:
 
 Here is an example:
 ```
-   <?xml version="1.0" encoding="UTF-8"?>
-   <Result EDA_Configuration="EditDistanceEDA_EN.xml_results.txt">
-     <Total_Pairs>800</Total_Pairs>
-       <Accuracy>0.62375</Accuracy>
-       <Positive_Pairs Number="410">
-         <Precision>0.60380954</Precision>
-         <Recall>0.7731707</Recall>
-         <F_Measure>0.67807484</F_Measure>
-         <Classified_As_Positive>317</Classified_As_Positive>
-         <Classified_As_Negative>93</Classified_As_Negative>
-       </Positive_Pairs>
-       <Negative_Pairs Number="390">
-         <Precision>0.6618182</Precision>
-         <Recall>0.46666667</Recall>
-         <F_Measure>0.54736847</F_Measure>
-         <Classified_As_Positive>208</Classified_As_Positive>
-         <Classified_As_Negative>182</Classified_As_Negative>
-       </Negative_Pairs>
-     </Result>
-```
-
-```
 <?xml version="1.0" encoding="UTF-8"?>
 <results>
   <label id="NONENTAILMENT">
+    <Accuracy>62.750</Accuracy>
     <Precision>65.033</Precision>
     <Recall>51.026</Recall>
     <F1>57.184</F1>
     <ContingencyTable FN="191" FP="107" TN="303" TP="199"/>
   </label>
   <label id="ENTAILMENT">
+    <Accuracy>62.750</Accuracy>
     <Precision>61.336</Precision>
     <Recall>73.902</Recall>
     <F1>67.035</F1>
