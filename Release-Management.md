@@ -159,7 +159,7 @@ What is the new development version for "common"? (eu.excitementproject:common) 
   * a pull request to merge from your **master** branch into the EOP upstream one
   * a pull request to merge from your **release** branch into the EOP upstream one
 
-  Please not that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
+  Please note that a pull request does not include tags. To assign a tag to the created release in the EOP release branch you can use the GitHub web interface functionalities:
 
   * Select **releases** from the menu bar on top of the GitHub web interface
   * Press the **Draft a new release** button
