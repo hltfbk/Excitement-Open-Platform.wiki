@@ -5,7 +5,7 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 #### Release Schedule 
 EOP 1.2.4 
 
-date: September 2015  
+date:  
 
 new features: 
 
