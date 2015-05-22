@@ -1,5 +1,3 @@
-### [to be reviewed] 
-
 This page keeps information about German Lexical Resource modules (that implements `LexicalResource` interface) within EXCITEMENT open platform. 
 
 
