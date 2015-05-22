@@ -13,6 +13,6 @@ The Entailment Core itself can be further decomposed into exactly one Entailment
 | EDA                       | Language                | Description                        | 
 | --------------------------| :---------------------: | :--------------------------------: |
 | BIUTEE                    | English                 | [[link | BIUTEE]]                  |
-| EditDistance              | English,German,Italian  | [[link | Edit Distance]]           |
+| EditDistance              | English,German,Italian  | [[link | EditDistance]]            |
 | TIE(MaxEntClassification) | English,German          | [[link | MaxEntClassificationEDA]] |
 
