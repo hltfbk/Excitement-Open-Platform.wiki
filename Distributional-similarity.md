@@ -1,10 +1,10 @@
-The _distsim_ project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#main-high-level-interfaces) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
+The _distsim_ project implements a distributional similarity tool. The input of the process is a corpus, defined in files (with an implementation of the [SentenceReader](https://github.com/hltfbk/EOP-{_version_}/wiki/Distsim-user-guide#main-high-level-interfaces) interface). The output of the process is composed of two Redis databases, per each generated distributional model. The generation process is characterized by a set of configuration files which defines the type of the distributional models, as well as various engineering aspects. 
 
 The _distsim_ project can be downloaded from the [Git repository](https://github.com/hltfbk/Excitement-Open-Platform) of the Excitement open Platform.
 
 A demonstration of the tool, with an executable jar, can be downloaded from the [[artifactory repository|http://hlt-services4.fbk.eu:8080/artifactory/simple/private-internal/BIU/exci-dist-sim/6/demo.rar]]
 
-For details on distributional similarity methods and a guide to the tool and its options see the [[user guide|https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide]]. The rest of this paper, describes the steps for generating the basic and common models for the EOP - Lin (proximity and dependency), balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
+For details on distributional similarity methods and a guide to the tool and its options see the [[user guide|https://github.com/hltfbk/EOP-{_version_}/wiki/Distsim-user-guide]]. The rest of this paper, describes the steps for generating the basic and common models for the EOP - Lin (proximity and dependency), balanced exclusion, and DIRT -, based on a given set of pre-defined configurations, with special focus on configuration parameters that might be tuned according to the given input corpus.
 
 
 ##Building distributional similarity model files
@@ -103,7 +103,7 @@ In case none of the above fits your corpus representation, you should implement 
 
 #### Method for co-occurrence extraction
 
-The eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrenceExtraction interface defines the method for extracting co-occurrences from sentences (see [user guide](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#co-occurrence-extraction)). 
+The eu.excitementproject.eop.distsim.builders.cooccurrence.CooccurrenceExtraction interface defines the method for extracting co-occurrences from sentences (see [user guide](https://github.com/hltfbk/EOP-{_version_}/wiki/Distsim-user-guide#co-occurrence-extraction)). 
 
 ```
 Models: lin, bap, dirt
@@ -137,7 +137,7 @@ Extraction of co-occurrences, composed of predicates and arguments, based on a g
 
 #### Method for element-feature extraction
 
-The eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface defines the method for extracting elements and features from co-occurrences (see [user guide](https://github.com/hltfbk/Excitement-Open-Platform/wiki/Distsim-user-guide#element-feature-counting)). 
+The eu.excitementproject.eop.distsim.builders.elementfeature.ElementFeatureExtraction interface defines the method for extracting elements and features from co-occurrences (see [user guide](https://github.com/hltfbk/EOP-{_version_}/wiki/Distsim-user-guide#element-feature-counting)). 
 
 The properties of the configured ElementFeatureExtraction  class are defined in a separated module, indicated by the element-feature-extraction-module property.
 ```
