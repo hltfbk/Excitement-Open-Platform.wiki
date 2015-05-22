@@ -10,8 +10,8 @@ EDAs can use external resources like WordNet, VerbOcean and Wikipedia to make th
 
 The table below reports the available resources (Resource), which language they can be used with (LG) and if they are ready for use or have to be installed  (INSTL; "YES" if it needs to be installed, "NO" otherwise). When the resources have to be installed, prerequisite (P) refers to the tools you need to have already installed to do that. EDAs that are using those resources are reported too (EDA) whereas the filed description (DES) contains links to the resource pages. 
 
-| Resource               | LG | INSTL | P     |       EDA      | DES | 
-|----------------------| :------: | :--------: | :--------------: | :---------:    | :---------: |
+| Resource               | LG | INSTL | P     |       EDA      |
+|----------------------| :------: | :--------: | :--------------: | :---------:    |
 | Lin similarity (proximity, dependency)| 
 [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#lin-proximity-based)
 <br> 
