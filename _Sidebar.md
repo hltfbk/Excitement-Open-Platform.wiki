@@ -12,6 +12,7 @@
  * [[P1EDA | AlignmentEDAP1]]
  * [[AdArte | AdArte]]
 * [[Data Sets | Data Sets]]
+* [[Linguistic Analysis Pipeline | Linguistic Analysis Pipeline]]
 * [[Lexical Resources | Lexical Resources]]
 * [[Configuration Files | configuration files]]
 * [[FAQ | Frequently asked questions]]
