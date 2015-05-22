@@ -13,7 +13,6 @@ The table below reports the available resources (Resource), which language they 
 | Resource               | LG | INSTL | P     |       EDA      |
 |----------------------| :------: | :--------: | :--------------: | :---------:    |
 | Lin similarity (proximity, dependency) | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#lin-proximity-based) <br> [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE<br> BIUTEE,TIE |
-
 | Directional | [ENG (Reuters,UKWac)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#directional-similarities-reuters) <br> [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE |
 
 | DIRT | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#dirt-reuters-redis-based) | NO | [Redis](redis)|  BIUTEE| 
