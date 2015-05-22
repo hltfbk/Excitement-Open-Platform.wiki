@@ -22,7 +22,6 @@ The table below reports the available resources (Resource), which language they 
 | DErivBase | [GER](GermanLexicalResources) | NO | -  | TIE  | 
 | DewakDistributional | [GER](GermanLexicalResources) | NO | - | TIE | 
 | Italian WordNet  | [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWordNet) |  NO  | - | EDITS |
-                    |
 
 \* We use an asterisk (i.e. \*) to mark resources that are available for a specific EDA only. Other EDAs cannot use it. It could be due to the fact that the resource does not implement the expected interface yet and so the other EDAs cannot deal with it.
 
