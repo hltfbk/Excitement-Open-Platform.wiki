@@ -4,12 +4,6 @@ EOP is being developed as a reference implementation of algorithms for textual e
 ### Code Development
 
 
-##### _Visualization tool for AdArte EDA_:
-Assigned to: 
-
-The visualization tool visualizes the annotations of a given Text and Hypothesis and the transformations done by the EDA to transform T into H.
-
-
 ##### _Software quality evaluation_
 
 Assigned to:
