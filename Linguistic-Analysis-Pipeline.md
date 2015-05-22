@@ -1,4 +1,4 @@
-The Linguistic Analysis Pipeline (LAP) is a collection of annotation components for Natural Language Processing (NLP) where component integration is based on the Apache UIMA framework, and this is achieved by using <a href="https://code.google.com/p/dkpro-core-asl/" target="_blank">DKPro tool</a>.  
+The Linguistic Analysis Pipeline (LAP) is a collection of annotation components for Natural Language Processing (NLP) where component integration is based on the Apache UIMA framework, and this is achieved by using the <a href="https://code.google.com/p/dkpro-core-asl/" target="_blank">DKPro tool</a>.  
 The table below reports the available pipelines (Pipeline), which language they can be used with (LG) and if they are ready for use or have to be installed  (INSTL; "YES" if it needs to be installed, "NO" otherwise). EDAs that are currently using those pipelines are reported too (EDA) whereas the field description (DESC) contains links to the pipeline pages. 
 
 | Pipeline               | LG | INSTL |       EDA      | DESC | 
