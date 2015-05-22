@@ -12,16 +12,16 @@ The table below reports the available resources (Resource), which language they 
 
 | Resource               | LG | INSTL | P     |       EDA      |
 |----------------------| :------: | :--------: | :--------------: | :---------:    |
-| Lin similarity (proximity, dependency) | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#lin-proximity-based) <br> [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE<br> BIUTEE,TIE |
-| Directional | [ENG (Reuters,UKWac)](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#directional-similarities-reuters) <br> [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE |
-| DIRT | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#dirt-reuters-redis-based) | NO | [Redis](redis)|  BIUTEE| 
-| Reverb | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#distributional-similarity-with-global-constraints-reverb-redis-based) | NO | [Redis](redis)|  BIUTEE| 
-| Wikipedia | [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#wikipedia) <br> [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWikipedia) | YES <br> YES | [Redis](Redis)<br>[MySQL](MySQL)| BIUTEE,TIE <br> EDITS | 
-|Geo| [ENG](https://github.com/hltfbk/Excitement-Open-Platform/wiki/English-Knowledge-Resources#geo-geographical-knowledge-resource) | YES| [Redis](Redis)|  BIUTEE| 
+| Lin similarity (proximity, dependency) | [ENG](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#lin-proximity-based) <br> [ITA](https://github.com/hltfbk/EOP-{_version_}/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE<br> BIUTEE,TIE |
+| Directional | [ENG (Reuters,UKWac)](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#directional-similarities-reuters) <br> [ITA](https://github.com/hltfbk/EOP-{_version_}/wiki/ItalianLexicalResources#DistributionalResources) <br> [GER]() | NO <br> NO <br> NO| [Redis](redis)<br>[Redis](redis)<br>[Redis](redis)|  BIUTEE,TIE <br> BIUTEE,TIE <br> BIUTEE,TIE |
+| DIRT | [ENG](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#dirt-reuters-redis-based) | NO | [Redis](redis)|  BIUTEE| 
+| Reverb | [ENG](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#distributional-similarity-with-global-constraints-reverb-redis-based) | NO | [Redis](redis)|  BIUTEE| 
+| Wikipedia | [ENG](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#wikipedia) <br> [ITA](https://github.com/hltfbk/EOP-{_version_}/wiki/ItalianLexicalResources#ItalianWikipedia) | YES <br> YES | [Redis](Redis)<br>[MySQL](MySQL)| BIUTEE,TIE <br> EDITS | 
+|Geo| [ENG](https://github.com/hltfbk/EOP-{_version_}/wiki/English-Knowledge-Resources#geo-geographical-knowledge-resource) | YES| [Redis](Redis)|  BIUTEE| 
 | GermaNet | [GER](GermanLexicalResources) | YES | GermaNet XML files installed | TIE  | 
 | DErivBase | [GER](GermanLexicalResources) | NO | -  | TIE  | 
 | DewakDistributional | [GER](GermanLexicalResources) | NO | - | TIE | 
-| Italian WordNet  | [ITA](https://github.com/hltfbk/Excitement-Open-Platform/wiki/ItalianLexicalResources#ItalianWordNet) |  NO  | - | EDITS |
+| Italian WordNet  | [ITA](https://github.com/hltfbk/EOP-{_version_}/wiki/ItalianLexicalResources#ItalianWordNet) |  NO  | - | EDITS |
 
 \* We use an asterisk (i.e. \*) to mark resources that are available for a specific EDA only. Other EDAs cannot use it. It could be due to the fact that the resource does not implement the expected interface yet and so the other EDAs cannot deal with it.
 
