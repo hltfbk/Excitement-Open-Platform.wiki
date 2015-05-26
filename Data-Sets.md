@@ -41,4 +41,4 @@ while the data set which was used to produce the 4 splits is available by follow
 
 Kotlerman, Lili, Ido Dagan, Bernardo Magnini, and Luisa Bentivogli. To be published. Textual entailment graphs. Journal of Natural Language Engineering Special Issue on Graphs for NLP, 12.
 
-Marelli, Marco, Stefano Menini, Marco Baroni, Luisa Bentivogli, Raffaella Bernardi, and Roberto Zamparelli. 2014b. A SICK cure for the evaluation of compositional distributional semantic models. In Proceedings of the Ninth International Conference on Language  Resources  and  Evaluation  (LREC-2014),  Reykjavik, Iceland, May 26-31, 2014., pages 216-223.
+Marelli, Marco, Stefano Menini, Marco Baroni, Luisa Bentivogli, Raffaella Bernardi, and Roberto Zamparelli. 2014. A SICK cure for the evaluation of compositional distributional semantic models. In Proceedings of the Ninth International Conference on Language  Resources  and  Evaluation  (LREC-2014),  Reykjavik, Iceland, May 26-31, 2014., pages 216-223.
