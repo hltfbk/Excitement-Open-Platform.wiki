@@ -164,7 +164,7 @@ Here is an example:
   <ContingencyTable FN="298" FP="298" TN="502" TP="502"/>
 </results>
 ```
-
+Precision, Recall, F1micro and Accuracy (i.e. Rand Accuracy) are defined here: https://en.wikipedia.org/wiki/Precision_and_recall
 
 ## Quick Start is finished!
 
