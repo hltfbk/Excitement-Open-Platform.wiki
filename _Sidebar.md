@@ -11,6 +11,7 @@
  * [[TIE | MaxEntClassificationEDA]] 
  * [[P1EDA | AlignmentEDAP1]]
  * [[AdArte | AdArte]]
+ * [[NemexClassification | NemexClassification]]
 * [[Data Sets | Data Sets]]
 * [[Linguistic Analysis Pipeline | Linguistic Analysis Pipeline]]
 * [[Lexical Resources | Lexical Resources]]
