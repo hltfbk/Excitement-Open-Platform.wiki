@@ -30,7 +30,9 @@ The version number of the EOP installation and the eop-resources needs to be upd
 
 ### Configuration File
 
-Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use, the data set to be annotated and so on. The standard configuration file provided consists of all options for configurable parameter values. These values can be modified according to the requirements of the user. The fields present in the configuration file are explained in the comments in the file. 
+Configuration files are used to create and use a particular instance of an EDA. With them it is for example possible to specify which resources the EDA has to use, the data set to be annotated and so on. The standard configuration file provided consists of all options for configurable parameter values. These values can be modified according to the requirements of the user. The fields present in the configuration file are explained in the comments in the file.
+
+Given in Appendix A is a sample configuration file. One important update that needs to be made to this configuration file before use, is to download the files ```en-chunker.bin``` and ```en-ner-person.bin``` and add the paths to these in the fields ``` chunkerModelPath ``` and ``` personNameModelPath ``` respectively, if those components are being used.
 
 ### Appendix A: NemexWekaClassificationEDA_SNLI_AllFeats_EN.xml
 ```
