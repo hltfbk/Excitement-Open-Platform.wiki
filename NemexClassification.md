@@ -19,9 +19,10 @@ For using the component BagOfChunkVectorScoring, the vectors for chunks need to 
 
 If you are using the RTE3, RTE6 or the SNLI data sets, these vectors have already been calculated. They have been saved in the directory ```chunkVectors``` within the eop-resources directory. Otherwise, the word embeddings pre-trained on the Google News corpus using word2vec needs to be first downloaded from here. This needs to be extracted to the directory ```vectorModel``` within the eop-resources directory that has been downloaded with the software distribution.
 
-Next, the following command needs to be executed:
+Next, the pre-trained model for chunking English text using opennlp, en-chunker.bin, needs to be downloaded from the web address: http://opennlp.sourceforge.net/models-1.5/ . 
+Next, the following command needs to be executed (Replace ```<path-to-chunker-model>``` with the path, example, ```./eop-resources-1.2.4/en-chunker.bin```:
 
-```java -Djava.ext.dirs=../EOP-1.2.4-SNAPSHOT/ eu.excitementproject.eop.util.vectorizer.chunk.ChunkVectorizer ./eop-resources-1.2.4/data-set/data.xml /tmp/EN/dev/ ./eop-resources-1.2.4/chunkVectors/data.txt ./eop-resources-1.2.4/en-chunker.bin google ./eop-resources-1.2.4/vectorModel/GoogleNews-vectors-negative300.bin ./eop-resources-1.2.4/external-data/ignorePosTags.txt ```, where,
+```java -Djava.ext.dirs=../EOP-1.2.4-SNAPSHOT/ eu.excitementproject.eop.util.vectorizer.chunk.ChunkVectorizer ./eop-resources-1.2.4/data-set/data.xml /tmp/EN/dev/ ./eop-resources-1.2.4/chunkVectors/data.txt <path-to-chunker-model> google ./eop-resources-1.2.4/vectorModel/GoogleNews-vectors-negative300.bin ./eop-resources-1.2.4/external-data/ignorePosTags.txt ```, where,
 
 ```data.xml``` is the data-set for which chunk vectors needs to be generated, ```/tmp/EN/dev/``` is the folder where XMI files for pairs in this data set will be written (directory to be created before command execution), and ```data.txt``` is the name of resulting file which stores vectors for all chunks in this data-set.
 
@@ -184,7 +185,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 
 		<property name="direction">TtoH</property>
 
-		<!-- Path to model file for identifying names of people using opennlp Named Entity Recognizer. -->
+		<!-- Path to model file for identifying names of people using opennlp Named Entity Recognizer. This file, 'en-ner-person.bin' can be downloaded for research purposes from the website: http://opennlp.sourceforge.net/models-1.5/ . The path to the downloaded file needs to be entered here.-->
 		<property name="personNameModelPath">eop-resources-1.2.4/en-ner-person.bin</property>
 
 	</section>
@@ -213,7 +214,9 @@ Configuration files are used to create and use a particular instance of an EDA. 
 		<!-- path to pre-trained vectors for chunks for the given data set. Important: these values would be different for both training and test set, depending on which task is being performed. -->
 		<property name="chunkVecModel">eop-resources-1.2.4/chunkVectors/SNLITrain.txt</property>
 
-		<property name="chunkerModelPath">eop-resources-1.2.4/en-chunker.bin</property>
+                 <!-- Path to trained model for opennlp chunker. This file, 'en-chunker.bin' can be downloaded for research purposes from the website: http://opennlp.sourceforge.net/models-1.5/ . The path to the downloaded file needs to be entered here. -->		
+
+                <property name="chunkerModelPath">eop-resources-1.2.4/en-chunker.bin</property>
 		<property name="threshold">0.6</property>
 
 		<property name="removeStopWords">false</property>
