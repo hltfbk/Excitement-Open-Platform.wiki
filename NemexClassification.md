@@ -156,7 +156,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 		<property name="useCoverageFeats">true</property>
 		<property name="coverageFeats">word,content,verb,properNoun</property>
 
-		<!-- Path to trained model for opennlp chunker -->
+		<!-- Path to trained model for opennlp chunker. This file, 'en-chunker.bin' can be downloaded for research purposes from the website: http://opennlp.sourceforge.net/models-1.5/ . The path to the downloaded file needs to be entered here. -->
 		<property name="chunkerModelPath">eop-resources-1.2.4/en-chunker.bin</property>
 
 	</section>
@@ -212,6 +212,7 @@ Configuration files are used to create and use a particular instance of an EDA. 
 	<section name="BagOfChunkVectorScoring">
 		<!-- path to pre-trained vectors for chunks for the given data set. Important: these values would be different for both training and test set, depending on which task is being performed. -->
 		<property name="chunkVecModel">eop-resources-1.2.4/chunkVectors/SNLITrain.txt</property>
+
 		<property name="chunkerModelPath">eop-resources-1.2.4/en-chunker.bin</property>
 		<property name="threshold">0.6</property>
 
